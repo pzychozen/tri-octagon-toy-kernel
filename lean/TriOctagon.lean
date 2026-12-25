@@ -259,3 +259,6 @@ public import TriOctagon.Slab
 public import TriOctagon.Forced
 public import TriOctagon.SlabExistence
 public import TriOctagon.SlabUnique
+public import TriOctagon.Historical
+public import TriOctagon.AxialLedger
+public import TriOctagon.LoopTables

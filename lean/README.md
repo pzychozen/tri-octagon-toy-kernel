@@ -79,6 +79,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Alternating states | [Cycle lifting and attraction](ALTERNATING.md) | Native phase limits, branch joins and endpoint derivative bounds. |
 | Exchange episodes | [Capacity and recovery](EPISODES.md) | Conditional finite-time thresholds and separate stock denominators. |
 | Transport | [Forced intervals](SLABS.md) | Absolute continuity, energy, first exit and uniqueness. |
+| Historical comparison | [Matched dynamics](HISTORICAL.md) and [axial accounting](AXIAL_LEDGER.md) | Recurrence equivalence and the seven-term identity. |
+| Passive loop tables | [Saved-value checks](LOOPTABLES.md) | Exact rounding, reported differences and comparison tolerances. |
 
 ## Reproduce the checks
 

@@ -232,6 +232,9 @@ LINKS = {
     "CAP-03": ("Part", "Concentration.certificate TransferWindow.measured TransferWindow.drift TransferWindow.transfer", "Receiver concentration and 80/81 net recovery using the same intermediate stock, with the strong trajectory and comparison estimates supplied."),
     "RECEIVE-01": ("Part", "ReceivingEpisode.primitive_bound ReceivingEpisode.oscillator ReceivingEpisode.reference ReceivingEpisode.receiving ReceivingEpisode.recovery", "Quarter-capacity and 24/25 recovery bounds using the two stated stocks. The normalized oscillator and projected work and error estimates remain premises."),
     "WT-03": ("Part", "Slab.path_ac Slab.work Slab.incoming Forced.clipped SlabExistence.forced SlabUnique.unique SlabUnique.delay SlabUnique.matched", "Existence, uniqueness and exact work on each forced interval for integrable inputs. The concrete characteristic histories, receiver and work matching across slabs remain open."),
+    "HISTORY-01": ("Part", "Historical.L_action Historical.others Historical.matched Historical.trajectories Historical.changed_profile Historical.zero_angle", "Matched ideal polar recurrence and its iterates, with witnesses for changed profile and zero-angle conventions. Documentary lineage and executable equivalence remain separate."),
+    "KERNEL-01": ("Part", "AxialLedger.five AxialLedger.pair_rotation AxialLedger.two AxialLedger.seven AxialLedger.linear AxialLedger.prediction", "The real seven-term axial identity and predicted observation, including zero components. Package version, binary64 execution and supplied-pair behavior require a software audit."),
+    "GM06:C23": ("Exact", "LoopTables.all_fifteen LoopTables.reported_bounds LoopTables.coax_agreement LoopTables.native_agreement", "Exact rounding of all 15 reported controls from saved decimals and agreement checks against the other saved estimates. This is a finite transcription claim only."),
 }
 
 

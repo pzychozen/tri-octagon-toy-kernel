@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2700 named public theorems in 259 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2722 named public theorems in 262 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -171,6 +171,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Attachment.step_identity`](TriOctagon/Attachment.lean#L161)
 - [`TriOctagon.Attachment.conjugacy`](TriOctagon/Attachment.lean#L167)
 - [`TriOctagon.Attachment.iterates`](TriOctagon/Attachment.lean#L171)
+
+## AxialLedger · 9
+
+- [`TriOctagon.AxialLedger.lap_left`](TriOctagon/AxialLedger.lean#L24)
+- [`TriOctagon.AxialLedger.lap_right`](TriOctagon/AxialLedger.lean#L29)
+- [`TriOctagon.AxialLedger.lap_both`](TriOctagon/AxialLedger.lean#L34)
+- [`TriOctagon.AxialLedger.five`](TriOctagon/AxialLedger.lean#L57)
+- [`TriOctagon.AxialLedger.pair_rotation`](TriOctagon/AxialLedger.lean#L66)
+- [`TriOctagon.AxialLedger.two`](TriOctagon/AxialLedger.lean#L81)
+- [`TriOctagon.AxialLedger.seven`](TriOctagon/AxialLedger.lean#L90)
+- [`TriOctagon.AxialLedger.linear`](TriOctagon/AxialLedger.lean#L99)
+- [`TriOctagon.AxialLedger.prediction`](TriOctagon/AxialLedger.lean#L103)
 
 ## Balance · 6
 
@@ -1295,6 +1307,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Product.necessary`](TriOctagon/Helicity.lean#L74)
 - [`TriOctagon.Product.generic_failure`](TriOctagon/Helicity.lean#L95)
 
+## Historical · 9
+
+- [`TriOctagon.Historical.L_action`](TriOctagon/Historical.lean#L34)
+- [`TriOctagon.Historical.matched_stage`](TriOctagon/Historical.lean#L42)
+- [`TriOctagon.Historical.others`](TriOctagon/Historical.lean#L48)
+- [`TriOctagon.Historical.canonical`](TriOctagon/Historical.lean#L54)
+- [`TriOctagon.Historical.matched_phase`](TriOctagon/Historical.lean#L57)
+- [`TriOctagon.Historical.matched`](TriOctagon/Historical.lean#L60)
+- [`TriOctagon.Historical.trajectories`](TriOctagon/Historical.lean#L64)
+- [`TriOctagon.Historical.changed_profile`](TriOctagon/Historical.lean#L73)
+- [`TriOctagon.Historical.zero_angle`](TriOctagon/Historical.lean#L84)
+
 ## Increments · 5
 
 - [`TriOctagon.NPC.potential_lower`](TriOctagon/Increments.lean#L20)
@@ -1387,6 +1411,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Loops.fourier`](TriOctagon/LoopLift.lean#L113)
 - [`TriOctagon.Loops.conjugate`](TriOctagon/LoopLift.lean#L126)
 - [`TriOctagon.Loops.launch_cost`](TriOctagon/LoopLift.lean#L139)
+
+## LoopTables · 4
+
+- [`TriOctagon.LoopTables.all_fifteen`](TriOctagon/LoopTables.lean#L49)
+- [`TriOctagon.LoopTables.reported_bounds`](TriOctagon/LoopTables.lean#L55)
+- [`TriOctagon.LoopTables.coax_agreement`](TriOctagon/LoopTables.lean#L68)
+- [`TriOctagon.LoopTables.native_agreement`](TriOctagon/LoopTables.lean#L80)
 
 ## LoopWork · 7
 
