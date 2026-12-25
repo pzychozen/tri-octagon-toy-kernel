@@ -184,6 +184,11 @@ LINKS = {
     "GM06:C02": ("Exact", "Coaxial.geometry Coaxial.clearance Coaxial.pair Coaxial.positive Coaxial.sign Coaxial.centre Coaxial.rim", "Aligned coaxial control only. Finite radii, positive gain, nonzero axial separation. Zero at the center and a signed tangent measurement on the rim."),
     "GM06:C15": ("Exact", "Ports.centre_injective Receiver.proper Receiver.registered Receiver.component LoopLift.fourier", "Held launch, distinct source centers and the cyclically registered finite receiver. The body and circle centers differ."),
     "GM06:C18": ("Exact", "Receiver.upper Receiver.latest Receiver.early Receiver.plateau Receiver.bounds", "Straight delays with a held plateau and zero prehistory. The disk and rim share their latest delay. Strict waiting gives a neighborhood."),
+    "PAIR-II-01": ("Part", "CarrierWork.local_balance CarrierWork.periodic_parts CarrierWork.signed_work CarrierWork.integrated_work CarrierWork.finite_time CarrierWork.tent_integrals", "Local classical identity and strong Hilbert evolution with periodic integration by parts. The weak distributional extension remains separate."),
+    "INT-02": ("Part", "CutBalance.short_arc CutBalance.selected CutBalance.cut_geometry CutBalance.outward_orientation CutBalance.signed_cut CutBalance.short_arc_balance CutBalance.strong_balance", "Exact cut signs and integrated smooth and strong balances. The a.e. spatial H¹ formulation needs an extension."),
+    "WT-04": ("Exact", "ZeroPort.decoupled ZeroPort.inherited ZeroPort.separate ZeroPort.normal ZeroPort.stationary ZeroPort.transit", "Zero coupling removes feedback for arbitrary added preparations. Uses inherited uniqueness. Includes positive stationary stock in the adjoint kernel."),
+    "WT-05": ("Exact", "Preload.early Preload.reaches Preload.scalar Preload.receiving", "From the specified carrier preload, early uniform convergence, integrating-factor formula and conserved total. Strict receiving just after the first transit."),
+    "WT-06": ("Exact", "Preload.early_forcing Preload.elapsed Preload.backward Preload.active Preload.return_energy", "Witness characteristic and stated early envelope. Nonzero return in the double-delay interval, a.e. in time for energy traces. No inference of projected feedback."),
 }
 
 

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1710 named public theorems in 144 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1757 named public theorems in 148 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -253,6 +253,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CarrierMean.roundtrip`](TriOctagon/CarrierMean.lean#L90)
 - [`TriOctagon.CarrierMean.startup`](TriOctagon/CarrierMean.lean#L97)
 
+## CarrierWork · 17
+
+- [`TriOctagon.CarrierWork.local_balance`](TriOctagon/CarrierWork.lean#L26)
+- [`TriOctagon.CarrierWork.periodic_parts`](TriOctagon/CarrierWork.lean#L39)
+- [`TriOctagon.CarrierWork.work_eq`](TriOctagon/CarrierWork.lean#L78)
+- [`TriOctagon.CarrierWork.signed_work`](TriOctagon/CarrierWork.lean#L83)
+- [`TriOctagon.CarrierWork.source_sq`](TriOctagon/CarrierWork.lean#L92)
+- [`TriOctagon.CarrierWork.energy_nonneg`](TriOctagon/CarrierWork.lean#L100)
+- [`TriOctagon.CarrierWork.work_bound`](TriOctagon/CarrierWork.lean#L104)
+- [`TriOctagon.CarrierWork.sqrt_estimate`](TriOctagon/CarrierWork.lean#L121)
+- [`TriOctagon.CarrierWork.time_cauchy`](TriOctagon/CarrierWork.lean#L153)
+- [`TriOctagon.CarrierWork.Path.energy_cont`](TriOctagon/CarrierWork.lean#L184)
+- [`TriOctagon.CarrierWork.Path.work_cont`](TriOctagon/CarrierWork.lean#L188)
+- [`TriOctagon.CarrierWork.integrated_work`](TriOctagon/CarrierWork.lean#L192)
+- [`TriOctagon.CarrierWork.source_off`](TriOctagon/CarrierWork.lean#L197)
+- [`TriOctagon.CarrierWork.negative_work`](TriOctagon/CarrierWork.lean#L203)
+- [`TriOctagon.CarrierWork.finite_time`](TriOctagon/CarrierWork.lean#L208)
+- [`TriOctagon.CarrierWork.tent_integrals`](TriOctagon/CarrierWork.lean#L224)
+- [`TriOctagon.CarrierWork.mixed_storage`](TriOctagon/CarrierWork.lean#L248)
+
 ## CellBounds · 11
 
 - [`TriOctagon.CellBounds.pulse`](TriOctagon/CellBounds.lean#L46)
@@ -448,6 +468,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CrystalGroup.preserves_faces`](TriOctagon/CrystalGroup.lean#L337)
 - [`TriOctagon.CrystalGroup.complex_group`](TriOctagon/CrystalGroup.lean#L342)
 - [`TriOctagon.CrystalGroup.group_sizes`](TriOctagon/CrystalGroup.lean#L351)
+
+## CutBalance · 14
+
+- [`TriOctagon.CutBalance.short_arc`](TriOctagon/CutBalance.lean#L23)
+- [`TriOctagon.CutBalance.cut_angles`](TriOctagon/CutBalance.lean#L34)
+- [`TriOctagon.CutBalance.cut_geometry`](TriOctagon/CutBalance.lean#L44)
+- [`TriOctagon.CutBalance.signed_cut`](TriOctagon/CutBalance.lean#L67)
+- [`TriOctagon.CutBalance.derivative_inside`](TriOctagon/CutBalance.lean#L78)
+- [`TriOctagon.CutBalance.density_smooth`](TriOctagon/CutBalance.lean#L116)
+- [`TriOctagon.CutBalance.trace_space`](TriOctagon/CutBalance.lean#L120)
+- [`TriOctagon.CutBalance.trace_time`](TriOctagon/CutBalance.lean#L124)
+- [`TriOctagon.CutBalance.arc_derivative`](TriOctagon/CutBalance.lean#L128)
+- [`TriOctagon.CutBalance.short_arc_balance`](TriOctagon/CutBalance.lean#L155)
+- [`TriOctagon.CutBalance.selected`](TriOctagon/CutBalance.lean#L166)
+- [`TriOctagon.CutBalance.outward_orientation`](TriOctagon/CutBalance.lean#L171)
+- [`TriOctagon.CutBalance.strong_derivative`](TriOctagon/CutBalance.lean#L191)
+- [`TriOctagon.CutBalance.strong_balance`](TriOctagon/CutBalance.lean#L202)
 
 ## CutDistance · 6
 
@@ -1295,6 +1332,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 
 - [`TriOctagon.NPC.pre_decrease`](TriOctagon/PreDescent.lean#L86)
 
+## Preload · 10
+
+- [`TriOctagon.Preload.early`](TriOctagon/Preload.lean#L20)
+- [`TriOctagon.Preload.reaches`](TriOctagon/Preload.lean#L31)
+- [`TriOctagon.Preload.scalar`](TriOctagon/Preload.lean#L52)
+- [`TriOctagon.Preload.stock`](TriOctagon/Preload.lean#L86)
+- [`TriOctagon.Preload.backward`](TriOctagon/Preload.lean#L101)
+- [`TriOctagon.Preload.active`](TriOctagon/Preload.lean#L123)
+- [`TriOctagon.Preload.receiving`](TriOctagon/Preload.lean#L134)
+- [`TriOctagon.Preload.elapsed`](TriOctagon/Preload.lean#L153)
+- [`TriOctagon.Preload.early_forcing`](TriOctagon/Preload.lean#L163)
+- [`TriOctagon.Preload.return_energy`](TriOctagon/Preload.lean#L176)
+
 ## Product · 13
 
 - [`TriOctagon.Product.overlap_left`](TriOctagon/Product.lean#L41)
@@ -2131,6 +2181,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Work.gravity_change`](TriOctagon/Work.lean#L129)
 - [`TriOctagon.Work.no_state_correction`](TriOctagon/Work.lean#L136)
 - [`TriOctagon.Work.native_potential_change`](TriOctagon/Work.lean#L156)
+
+## ZeroPort · 6
+
+- [`TriOctagon.ZeroPort.decoupled`](TriOctagon/ZeroPort.lean#L20)
+- [`TriOctagon.ZeroPort.inherited`](TriOctagon/ZeroPort.lean#L25)
+- [`TriOctagon.ZeroPort.separate`](TriOctagon/ZeroPort.lean#L31)
+- [`TriOctagon.ZeroPort.stationary`](TriOctagon/ZeroPort.lean#L37)
+- [`TriOctagon.ZeroPort.normal`](TriOctagon/ZeroPort.lean#L45)
+- [`TriOctagon.ZeroPort.transit`](TriOctagon/ZeroPort.lean#L56)
 
 ## ZeroStratum · 11
 
