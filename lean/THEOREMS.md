@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1424 named public theorems in 116 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1514 named public theorems in 125 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -428,6 +428,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CrystalGroup.preserves_faces`](TriOctagon/CrystalGroup.lean#L337)
 - [`TriOctagon.CrystalGroup.complex_group`](TriOctagon/CrystalGroup.lean#L342)
 - [`TriOctagon.CrystalGroup.group_sizes`](TriOctagon/CrystalGroup.lean#L351)
+
+## Damping · 10
+
+- [`TriOctagon.Speed.b_mono`](TriOctagon/Damping.lean#L19)
+- [`TriOctagon.Speed.slope_pos`](TriOctagon/Damping.lean#L29)
+- [`TriOctagon.Speed.slope_le_one`](TriOctagon/Damping.lean#L32)
+- [`TriOctagon.Speed.slope_anti`](TriOctagon/Damping.lean#L36)
+- [`TriOctagon.Speed.theta_anti`](TriOctagon/Damping.lean#L51)
+- [`TriOctagon.Speed.b_deriv`](TriOctagon/Damping.lean#L55)
+- [`TriOctagon.Speed.posD_deriv`](TriOctagon/Damping.lean#L58)
+- [`TriOctagon.Speed.phi_deriv`](TriOctagon/Damping.lean#L63)
+- [`TriOctagon.Speed.secant`](TriOctagon/Damping.lean#L76)
+- [`TriOctagon.Speed.phi_secant`](TriOctagon/Damping.lean#L89)
 
 ## Delayed · 6
 
@@ -927,6 +940,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.bearing_estimate`](TriOctagon/NestedLimit.lean#L77)
 - [`TriOctagon.Bearings.bearing_limit`](TriOctagon/NestedLimit.lean#L91)
 
+## OpeningClearance · 12
+
+- [`TriOctagon.Opening.radius_limits`](TriOctagon/OpeningClearance.lean#L33)
+- [`TriOctagon.Opening.certified_ratio`](TriOctagon/OpeningClearance.lean#L44)
+- [`TriOctagon.Opening.cauchy`](TriOctagon/OpeningClearance.lean#L50)
+- [`TriOctagon.Opening.separator_bound`](TriOctagon/OpeningClearance.lean#L59)
+- [`TriOctagon.Opening.carrier_gap`](TriOctagon/OpeningClearance.lean#L69)
+- [`TriOctagon.Opening.gain`](TriOctagon/OpeningClearance.lean#L83)
+- [`TriOctagon.Opening.cap_convex`](TriOctagon/OpeningClearance.lean#L102)
+- [`TriOctagon.Opening.vertex_cap`](TriOctagon/OpeningClearance.lean#L112)
+- [`TriOctagon.Opening.hull_envelope`](TriOctagon/OpeningClearance.lean#L134)
+- [`TriOctagon.Opening.physical_dist`](TriOctagon/OpeningClearance.lean#L146)
+- [`TriOctagon.Opening.pointwise`](TriOctagon/OpeningClearance.lean#L153)
+- [`TriOctagon.Opening.opening_clearance`](TriOctagon/OpeningClearance.lean#L165)
+
 ## Origins · 12
 
 - [`TriOctagon.Shell.octagon_bound`](TriOctagon/Origins.lean#L18)
@@ -1109,6 +1137,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Balance.repeated`](TriOctagon/Quotient.lean#L89)
 - [`TriOctagon.Balance.roots`](TriOctagon/Quotient.lean#L119)
 - [`TriOctagon.Balance.unbalanced`](TriOctagon/Quotient.lean#L126)
+
+## Radial · 3
+
+- [`TriOctagon.Speed.signed_segment`](TriOctagon/Radial.lean#L65)
+- [`TriOctagon.Speed.phi_component`](TriOctagon/Radial.lean#L79)
+- [`TriOctagon.Speed.numerator_bounds`](TriOctagon/Radial.lean#L82)
 
 ## Rays · 10
 
@@ -1424,6 +1458,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.action_permuted_seam`](TriOctagon/ShellGroup.lean#L581)
 - [`TriOctagon.Shell.vertex_symmetry_iff`](TriOctagon/ShellGroup.lean#L604)
 
+## SignedBands · 12
+
+- [`TriOctagon.Speed.Band.cap_has`](TriOctagon/SignedBands.lean#L30)
+- [`TriOctagon.Speed.Band.upper_eq`](TriOctagon/SignedBands.lean#L33)
+- [`TriOctagon.Speed.Band.bound`](TriOctagon/SignedBands.lean#L38)
+- [`TriOctagon.Speed.Band.nested`](TriOctagon/SignedBands.lean#L44)
+- [`TriOctagon.Speed.Band.average_has`](TriOctagon/SignedBands.lean#L48)
+- [`TriOctagon.Speed.Band.midpoint`](TriOctagon/SignedBands.lean#L52)
+- [`TriOctagon.Speed.Band.cancellation`](TriOctagon/SignedBands.lean#L58)
+- [`TriOctagon.Speed.Band.collective`](TriOctagon/SignedBands.lean#L65)
+- [`TriOctagon.Speed.Band.refinement`](TriOctagon/SignedBands.lean#L75)
+- [`TriOctagon.Speed.pair_identity`](TriOctagon/SignedBands.lean#L90)
+- [`TriOctagon.Speed.spread_mono`](TriOctagon/SignedBands.lean#L100)
+- [`TriOctagon.Speed.variance_tests`](TriOctagon/SignedBands.lean#L109)
+
 ## SignedGrid · 44
 
 - [`TriOctagon.SignedGrid.stencil`](TriOctagon/SignedGrid.lean#L43)
@@ -1514,6 +1563,63 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Spectrum.eigen_lift`](TriOctagon/Spectrum.lean#L177)
 - [`TriOctagon.Spectrum.eigen_neg`](TriOctagon/Spectrum.lean#L185)
 - [`TriOctagon.Spectrum.spectrum_twelve`](TriOctagon/Spectrum.lean#L202)
+
+## SpeedAccount · 11
+
+- [`TriOctagon.Speed.b_one`](TriOctagon/SpeedAccount.lean#L26)
+- [`TriOctagon.Speed.b_pos`](TriOctagon/SpeedAccount.lean#L31)
+- [`TriOctagon.Speed.norm_sq`](TriOctagon/SpeedAccount.lean#L33)
+- [`TriOctagon.Speed.norm_nn`](TriOctagon/SpeedAccount.lean#L36)
+- [`TriOctagon.Speed.square_change`](TriOctagon/SpeedAccount.lean#L38)
+- [`TriOctagon.Speed.square_balance`](TriOctagon/SpeedAccount.lean#L43)
+- [`TriOctagon.Speed.stable_loss`](TriOctagon/SpeedAccount.lean#L49)
+- [`TriOctagon.Speed.loss_nn`](TriOctagon/SpeedAccount.lean#L60)
+- [`TriOctagon.Speed.speed_balance`](TriOctagon/SpeedAccount.lean#L79)
+- [`TriOctagon.Speed.eight_centres`](TriOctagon/SpeedAccount.lean#L91)
+- [`TriOctagon.Speed.variance_identity`](TriOctagon/SpeedAccount.lean#L100)
+
+## SpeedChain · 10
+
+- [`TriOctagon.Speed.amount_nn`](TriOctagon/SpeedChain.lean#L11)
+- [`TriOctagon.Speed.amount_add`](TriOctagon/SpeedChain.lean#L14)
+- [`TriOctagon.Speed.amount_scale`](TriOctagon/SpeedChain.lean#L18)
+- [`TriOctagon.Speed.amount_sub`](TriOctagon/SpeedChain.lean#L21)
+- [`TriOctagon.Speed.amount_reverse`](TriOctagon/SpeedChain.lean#L27)
+- [`TriOctagon.Speed.gain_pos`](TriOctagon/SpeedChain.lean#L41)
+- [`TriOctagon.Speed.gain_diff`](TriOctagon/SpeedChain.lean#L44)
+- [`TriOctagon.Speed.geometry_bound`](TriOctagon/SpeedChain.lean#L56)
+- [`TriOctagon.Speed.amount_unit`](TriOctagon/SpeedChain.lean#L62)
+- [`TriOctagon.Speed.source_chain`](TriOctagon/SpeedChain.lean#L82)
+
+## SpeedEnvelope · 11
+
+- [`TriOctagon.Speed.top_bound`](TriOctagon/SpeedEnvelope.lean#L15)
+- [`TriOctagon.Speed.top_nn`](TriOctagon/SpeedEnvelope.lean#L18)
+- [`TriOctagon.Speed.floor_bound`](TriOctagon/SpeedEnvelope.lean#L20)
+- [`TriOctagon.Speed.roof_bound`](TriOctagon/SpeedEnvelope.lean#L37)
+- [`TriOctagon.Speed.quotient_bound`](TriOctagon/SpeedEnvelope.lean#L65)
+- [`TriOctagon.Speed.quotient_nested`](TriOctagon/SpeedEnvelope.lean#L87)
+- [`TriOctagon.Speed.radial_enclosure`](TriOctagon/SpeedEnvelope.lean#L113)
+- [`TriOctagon.Speed.centre_bounds`](TriOctagon/SpeedEnvelope.lean#L137)
+- [`TriOctagon.Speed.centre_refines`](TriOctagon/SpeedEnvelope.lean#L144)
+- [`TriOctagon.Speed.block_enclosure`](TriOctagon/SpeedEnvelope.lean#L158)
+- [`TriOctagon.Speed.full_variance`](TriOctagon/SpeedEnvelope.lean#L164)
+
+## SpeedProfile · 13
+
+- [`TriOctagon.Speed.triangle`](TriOctagon/SpeedProfile.lean#L11)
+- [`TriOctagon.Speed.norm_sub`](TriOctagon/SpeedProfile.lean#L20)
+- [`TriOctagon.Speed.reverse`](TriOctagon/SpeedProfile.lean#L25)
+- [`TriOctagon.Speed.norm_scale`](TriOctagon/SpeedProfile.lean#L32)
+- [`TriOctagon.Speed.norm_D_profile`](TriOctagon/SpeedProfile.lean#L37)
+- [`TriOctagon.Speed.component_bound`](TriOctagon/SpeedProfile.lean#L55)
+- [`TriOctagon.Speed.signed_bounds`](TriOctagon/SpeedProfile.lean#L67)
+- [`TriOctagon.Speed.profile_bound`](TriOctagon/SpeedProfile.lean#L80)
+- [`TriOctagon.Speed.dominance`](TriOctagon/SpeedProfile.lean#L86)
+- [`TriOctagon.Speed.component_le`](TriOctagon/SpeedProfile.lean#L92)
+- [`TriOctagon.Speed.mean_mono`](TriOctagon/SpeedProfile.lean#L96)
+- [`TriOctagon.Speed.abs_mean`](TriOctagon/SpeedProfile.lean#L99)
+- [`TriOctagon.Speed.short_chain`](TriOctagon/SpeedProfile.lean#L107)
 
 ## Splitting · 27
 
@@ -1731,6 +1837,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.encode_turns`](TriOctagon/Transport.lean#L230)
 - [`TriOctagon.Shell.transport_tangent`](TriOctagon/Transport.lean#L239)
 - [`TriOctagon.Shell.projected_rotation`](TriOctagon/Transport.lean#L248)
+
+## Uncross · 8
+
+- [`TriOctagon.Speed.cost_flip`](TriOctagon/Uncross.lean#L14)
+- [`TriOctagon.Speed.uncross`](TriOctagon/Uncross.lean#L32)
+- [`TriOctagon.Speed.compare_cost`](TriOctagon/Uncross.lean#L39)
+- [`TriOctagon.Speed.sorted_order`](TriOctagon/Uncross.lean#L56)
+- [`TriOctagon.Speed.extrema`](TriOctagon/Uncross.lean#L61)
+- [`TriOctagon.Speed.profile_nn`](TriOctagon/Uncross.lean#L65)
+- [`TriOctagon.Speed.sorted_sum`](TriOctagon/Uncross.lean#L68)
+- [`TriOctagon.Speed.sorted_cost`](TriOctagon/Uncross.lean#L89)
 
 ## Unfolding · 10
 

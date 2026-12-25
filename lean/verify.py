@@ -161,6 +161,10 @@ LINKS = {
     "CZ-01": ("Exact", "Throat.area_identity Throat.positive_wedges Throat.actual_twist Throat.throat Throat.throat_height", "From the shifted section vertices for either hand. A unique positive minimum corresponds to a complementary maximum."),
     "CZ-02": ("Exact", "ContactThreshold.frozen_threshold ContactThreshold.wave_flip ContactThreshold.first_four ContactThreshold.clock_contacts", "Continuous frozen amplitude test and separate twelve-sample clock under the specified clearance hypotheses."),
     "CZ-04": ("Exact", "ChiralStep.native_pair ChiralStep.finite_step ChiralStep.magnitude_criterion ChiralDomains.uniform_gain ChiralDomains.uniform_loss", "Weighted finite-step test and uniform margins on the two supplied closed domains. Entry into those domains is separate."),
+    "EARLY-03-01": ("Exact", "SpeedAccount.square_balance SpeedAccount.stable_loss SpeedAccount.speed_balance SpeedAccount.eight_centres SpeedAccount.variance_identity", "Realized path, signed alignment, damping and finite-population decomposition. Saved counts are empirical evidence."),
+    "EARLY-04-01": ("Exact", "Uncross.uncross SpeedProfile.component_bound SpeedProfile.profile_bound SpeedProfile.short_chain SpeedChain.source_chain", "Complete component-profile chain including the weighted three-coordinate ordering and stated source bounds."),
+    "EARLY-05-01": ("Exact", "Radial.numerator_bounds SignedBands.cancellation SignedBands.collective SignedBands.refinement SpeedEnvelope.radial_enclosure SpeedEnvelope.centre_refines SpeedEnvelope.block_enclosure SpeedEnvelope.full_variance", "Nested signed bounds for one and four segments. Population tests leave an overlap undecided."),
+    "ROUTE-04": ("Exact", "OpeningClearance.separator_bound OpeningClearance.hull_envelope OpeningClearance.certified_ratio OpeningClearance.opening_clearance", "Positive widths. Uniform separation beyond 0.0594 times width for each opening and its own convex hull."),
 }
 
 
@@ -190,6 +194,19 @@ def parse():
                     raise SystemExit(f"Unrecognized theorem line in {path}:{line}")
                 named[key] = (f"{namespace}.{match[1]}", f"TriOctagon/{path.name}#L{line}")
     return modules, named, sorted(deps)
+
+
+def check_claim_links(named):
+    """Catch a missing or renamed theorem before the costly Lake build."""
+    errors = []
+    for claim, (status, keys, _) in LINKS.items():
+        if status not in {"Exact", "Part"} or not keys.split():
+            errors.append(f"{claim} needs an Exact or Part label and a theorem")
+        for key in keys.split():
+            if key not in named:
+                errors.append(f"{claim} refers to missing theorem {key}")
+    if errors:
+        raise SystemExit("\n".join(errors))
 
 
 def audit(named):
@@ -262,6 +279,7 @@ def main():
     parser.add_argument("--write", action="store_true", help="regenerate indexes after a successful audit")
     args = parser.parse_args()
     modules, named, deps = parse()
+    check_claim_links(named)
     if args.prepare:
         lake("exe", "cache", "get", *deps)
     lake("build")

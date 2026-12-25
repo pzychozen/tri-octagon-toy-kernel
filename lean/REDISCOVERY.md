@@ -47,3 +47,26 @@ $$L^3\left(\frac{\pi^2 H_M}{64 N^2} + \frac{1}{8\pi^3 M^2} + \frac{\delta}{8 N^3
 * [FadingLimit.lean](TriOctagon/FadingLimit.lean) proves `Fading.endpoint` for every real α. `on_orbit` and `off_axis` keep the remap regular after admission. `radial_step` implies summability of the radial errors. `angular_step` bounds the chord distance between successive unit azimuths by a summable sequence. The horizontal direction thus converges, as does the full state. At α = 0, `zero_drive_fixed` and `distinct_endpoints` show that distinct directions on the circle survive unchanged.
 
 This proof concerns the limit point. It does not certify the degree of a lifted phase map, the historical producer or the separate 800-update returning-clock certificate.
+
+## Early SRG collective speed
+
+These modules study a single update of eight three-dimensional velocities. They use exact real arithmetic in `TriOctagon.Speed`. They place no distributional assumptions on the input velocities or the population of blocks.
+
+### [EARLY-03-01 · Driving and alignment](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT/publication/v0.1/SRG_SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT_v0.1.tex#L118)
+
+[SpeedAccount.lean](TriOctagon/SpeedAccount.lean) proves `square_balance` for the observed pre-damping vector w = v + a. Its change in squared speed splits into the squared impulse, twice the signed dot product and a subtracted nonnegative damping loss. `stable_loss` gives the algebraic form using log(1 + |wᵢ|). `speed_balance` and `eight_centres` transfer that accounting to actual speeds, including the zero-denominator cases. `variance_identity` shows exactly where covariance enters the change of population variance. It leaves the sign of that change to the inputs. The recorded signs at particular phases belong to the saved finite population.
+
+### [EARLY-04-01 · Component profiles](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM04_FINITE_STEP_COLLECTIVE_SPEED_BOUNDS/publication/v0.1/SRG_SIM04_COMPONENT_PROFILE_BOUNDS_v0.1.tex#L78)
+
+* [Damping.lean](TriOctagon/Damping.lean) bounds the logarithmic damping slopes and proves the two secant inequalities, including intervals starting at zero.
+* [Uncross.lean](TriOctagon/Uncross.lean) proves the matching inequality `uncross` by finite differences. Three comparisons sort the absolute components, preserve their transformed sums and never increase the weighted discrepancy.
+* [SpeedProfile.lean](TriOctagon/SpeedProfile.lean) proves `short_chain`, bounding the absolute difference in mean damped speed by the mean sorted-profile bound P, then the signed component bound K, then the pre-damping vector gap Q. Norm projection and averaging both allow slack.
+* [SpeedChain.lean](TriOctagon/SpeedChain.lean) proves `source_chain`, extending Q ≤ T ≤ Γ ≤ Ω for the common drive and the two state-dependent gains. Each geometric impulse direction must have norm at most one. `geometry_bound` checks this for normalized finite displacements. The inequalities allow equality and imply no strict contraction of the full dynamics.
+
+### [EARLY-05-01 · Signed radial intervals](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM05_SIGNED_RADIAL_CANCELLATION_BOUNDS/publication/v0.1/SRG_SIM05_SIGNED_RADIAL_INTERVALS_v0.1.tex#L164)
+
+* [Radial.lean](TriOctagon/Radial.lean) proves `numerator_bounds` for both the single segment and its subdivision into four. The finer signed enclosure lies inside the coarser one.
+* [SpeedEnvelope.lean](TriOctagon/SpeedEnvelope.lean) proves `floor_bound` and `roof_bound` for the damped norm. `radial_enclosure` handles both signs of the numerator and the all-zero denominator. `centre_bounds` intersects with the profile bound. `centre_refines` checks nesting after the intersection.
+* [SignedBands.lean](TriOctagon/SignedBands.lean) proves `Band.cancellation`, the exact difference between averaging the unsigned upper bounds and taking the upper bound after signed averaging. `Band.collective` and `Band.refinement` check the inequalities in both resolutions. `pair_identity` writes population variance as the sum over ordered pairs divided by 2m², counting both orientations of each pair. The exact diagonal vanishes.
+
+`TriOctagon.Speed.full_variance` combines these results. For any finite population of eight-centre blocks, an upper variance bound below a reference certifies decrease. A lower bound above it certifies increase. An overlapping interval leaves the sign undecided. These proofs do not replay the historical runs or certify the reported counts of successful tests.

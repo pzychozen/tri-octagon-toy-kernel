@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 146** means Lean proves the stated mathematical result under the recorded premises.
+- **Exact · 150** means Lean proves the stated mathematical result under the recorded premises.
 - **Part · 0** identifies the narrower result shown in the row.
-- **Pending · 90** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Pending · 86** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -348,7 +348,7 @@ exchange · v0.1
 | [ROUTE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/03_account.tex#L75) | Pending | Exact regional work balance includes source/loading work outside the diagnostic ball as well as boundary flux and native jumps. |  — |
 | [ROUTE-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/04_launch.tex#L22) | Pending | The full cut-distance criterion includes cuts inside source support, where no positive support-distance delay follows. |  — |
 | [ROUTE-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/04_launch.tex#L68) | Pending | Receiving can be positive before nearest-carrier arrival or eligible outward diagnostic-cut passage. |  — |
-| [ROUTE-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/05_separation.tex#L66) | Pending | Every inherited carrier circle is separated from each central opening and its individual convex enclosure by more than 0.0594 times host width. |  — |
+| [ROUTE-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/05_separation.tex#L66) | Exact | Every inherited carrier circle is separated from each central opening and its individual convex enclosure by more than 0.0594 times host width. | [`OpeningClearance.separator_bound`](TriOctagon/OpeningClearance.lean#L59), [`OpeningClearance.hull_envelope`](TriOctagon/OpeningClearance.lean#L134), [`OpeningClearance.certified_ratio`](TriOctagon/OpeningClearance.lean#L44), [`OpeningClearance.opening_clearance`](TriOctagon/OpeningClearance.lean#L165) Positive widths. Uniform separation beyond 0.0594 times width for each opening and its own convex hull. |
 
 ## [WT · Spatial Observation and Causal Transport with Storage](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/main.tex)
 
@@ -514,7 +514,7 @@ srg · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [EARLY-03-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT/publication/v0.1/SRG_SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT_v0.1.tex#L118) | Pending | The observed-path decomposition separates impulse magnitude, signed alignment and damping; saved scalar-variance reductions have a finite population scope. |  — |
+| [EARLY-03-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT/publication/v0.1/SRG_SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT_v0.1.tex#L118) | Exact | The observed-path decomposition separates impulse magnitude, signed alignment and damping; saved scalar-variance reductions have a finite population scope. | [`SpeedAccount.square_balance`](TriOctagon/SpeedAccount.lean#L43), [`SpeedAccount.stable_loss`](TriOctagon/SpeedAccount.lean#L49), [`SpeedAccount.speed_balance`](TriOctagon/SpeedAccount.lean#L79), [`SpeedAccount.eight_centres`](TriOctagon/SpeedAccount.lean#L91), [`SpeedAccount.variance_identity`](TriOctagon/SpeedAccount.lean#L100) Realized path, signed alignment, damping and finite-population decomposition. Saved counts are empirical evidence. |
 
 ## [EARLY-04 · Finite-Step Collective-Speed Bounds I](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM04_FINITE_STEP_COLLECTIVE_SPEED_BOUNDS/publication/v0.1/SRG_SIM04_COMPONENT_PROFILE_BOUNDS_v0.1.tex)
 
@@ -522,7 +522,7 @@ srg · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [EARLY-04-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM04_FINITE_STEP_COLLECTIVE_SPEED_BOUNDS/publication/v0.1/SRG_SIM04_COMPONENT_PROFILE_BOUNDS_v0.1.tex#L78) | Pending | The component-profile hierarchy tightens finite-step bounds while retaining projection and cancellation slack. |  — |
+| [EARLY-04-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM04_FINITE_STEP_COLLECTIVE_SPEED_BOUNDS/publication/v0.1/SRG_SIM04_COMPONENT_PROFILE_BOUNDS_v0.1.tex#L78) | Exact | The component-profile hierarchy tightens finite-step bounds while retaining projection and cancellation slack. | [`Uncross.uncross`](TriOctagon/Uncross.lean#L32), [`SpeedProfile.component_bound`](TriOctagon/SpeedProfile.lean#L55), [`SpeedProfile.profile_bound`](TriOctagon/SpeedProfile.lean#L80), [`SpeedProfile.short_chain`](TriOctagon/SpeedProfile.lean#L107), [`SpeedChain.source_chain`](TriOctagon/SpeedChain.lean#L82) Complete component-profile chain including the weighted three-coordinate ordering and stated source bounds. |
 
 ## [EARLY-05 · Finite-Step Collective-Speed Bounds II](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM05_SIGNED_RADIAL_CANCELLATION_BOUNDS/publication/v0.1/SRG_SIM05_SIGNED_RADIAL_INTERVALS_v0.1.tex)
 
@@ -530,7 +530,7 @@ srg · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [EARLY-05-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM05_SIGNED_RADIAL_CANCELLATION_BOUNDS/publication/v0.1/SRG_SIM05_SIGNED_RADIAL_INTERVALS_v0.1.tex#L164) | Pending | Signed radial enclosures exploit collective cancellation and supply separate sufficient decrease/increase conditions. |  — |
+| [EARLY-05-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM05_SIGNED_RADIAL_CANCELLATION_BOUNDS/publication/v0.1/SRG_SIM05_SIGNED_RADIAL_INTERVALS_v0.1.tex#L164) | Exact | Signed radial enclosures exploit collective cancellation and supply separate sufficient decrease/increase conditions. | [`Radial.numerator_bounds`](TriOctagon/Radial.lean#L82), [`SignedBands.cancellation`](TriOctagon/SignedBands.lean#L58), [`SignedBands.collective`](TriOctagon/SignedBands.lean#L65), [`SignedBands.refinement`](TriOctagon/SignedBands.lean#L75), [`SpeedEnvelope.radial_enclosure`](TriOctagon/SpeedEnvelope.lean#L113), [`SpeedEnvelope.centre_refines`](TriOctagon/SpeedEnvelope.lean#L144), [`SpeedEnvelope.block_enclosure`](TriOctagon/SpeedEnvelope.lean#L158), [`SpeedEnvelope.full_variance`](TriOctagon/SpeedEnvelope.lean#L164) Nested signed bounds for one and four segments. Population tests leave an overlap undecided. |
 
 ## [PAIR-I · Paired-Gap Geometry and Toroidal Observation Maps](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_GAP_GEOMETRY_OBSERVATION/publication/v0.1.1/manuscript.tex)
 

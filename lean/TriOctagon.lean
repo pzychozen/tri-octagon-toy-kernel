@@ -116,3 +116,12 @@ public import TriOctagon.Throat
 public import TriOctagon.ContactThreshold
 public import TriOctagon.ChiralStep
 public import TriOctagon.ChiralDomains
+public import TriOctagon.SpeedAccount
+public import TriOctagon.Damping
+public import TriOctagon.Uncross
+public import TriOctagon.SpeedProfile
+public import TriOctagon.SpeedChain
+public import TriOctagon.SignedBands
+public import TriOctagon.Radial
+public import TriOctagon.SpeedEnvelope
+public import TriOctagon.OpeningClearance

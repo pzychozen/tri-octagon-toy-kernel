@@ -44,6 +44,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Ring modes and PHASE returns | [Return bounds](RETURNS.md) | The regular sector and three-step remainder tests have different hypotheses. |
 | Oriented oscillators | [Phase bridges](PHASE.md) | The adopted clock convention fixes the sign. A local primitive requires symmetric cross-partials. |
 | Central sections, contact and chirality | [Section guide](CENTRAL.md) | The sign tests use the two stated domains. The trajectory certificate has a separate entry. |
+| Carrier clearance | [Six openings](OPENING.md) | The bound applies to each opening and its own convex hull at every positive width. |
 
 ## Reproduce the checks
 
