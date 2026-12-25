@@ -1,8 +1,29 @@
 # Theorem index
 
-Lean checked **384 named public theorems in 21 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **426 named public theorems in 25 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
+
+## Attachment · 18
+
+- [`TriOctagon.Attachment.decode_add`](TriOctagon/Attachment.lean#L29)
+- [`TriOctagon.Attachment.decode_sub`](TriOctagon/Attachment.lean#L33)
+- [`TriOctagon.Attachment.decode_scale`](TriOctagon/Attachment.lean#L37)
+- [`TriOctagon.Attachment.quarter_turn`](TriOctagon/Attachment.lean#L40)
+- [`TriOctagon.Attachment.quarter_twice`](TriOctagon/Attachment.lean#L45)
+- [`TriOctagon.Attachment.area_compatible`](TriOctagon/Attachment.lean#L51)
+- [`TriOctagon.Attachment.transport_commutes`](TriOctagon/Attachment.lean#L57)
+- [`TriOctagon.Attachment.transport_inner`](TriOctagon/Attachment.lean#L62)
+- [`TriOctagon.Attachment.transport_onto`](TriOctagon/Attachment.lean#L68)
+- [`TriOctagon.Attachment.read_embed`](TriOctagon/Attachment.lean#L91)
+- [`TriOctagon.Attachment.embed_read`](TriOctagon/Attachment.lean#L95)
+- [`TriOctagon.Attachment.dimensions`](TriOctagon/Attachment.lean#L111)
+- [`TriOctagon.Attachment.inner_sum`](TriOctagon/Attachment.lean#L116)
+- [`TriOctagon.Attachment.turn_identity`](TriOctagon/Attachment.lean#L137)
+- [`TriOctagon.Attachment.pre_identity`](TriOctagon/Attachment.lean#L146)
+- [`TriOctagon.Attachment.step_identity`](TriOctagon/Attachment.lean#L161)
+- [`TriOctagon.Attachment.conjugacy`](TriOctagon/Attachment.lean#L167)
+- [`TriOctagon.Attachment.iterates`](TriOctagon/Attachment.lean#L171)
 
 ## Bound · 9
 
@@ -112,6 +133,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Crystal.registration_height`](TriOctagon/Crystal.lean#L248)
 - [`TriOctagon.Crystal.height_separation`](TriOctagon/Crystal.lean#L253)
 
+## Envelope · 8
+
+- [`TriOctagon.Lens.default_miss`](TriOctagon/Envelope.lean#L15)
+- [`TriOctagon.Lens.attained`](TriOctagon/Envelope.lean#L33)
+- [`TriOctagon.Lens.staged_limit`](TriOctagon/Envelope.lean#L38)
+- [`TriOctagon.Lens.constant_limit`](TriOctagon/Envelope.lean#L54)
+- [`TriOctagon.Lens.committed_limit`](TriOctagon/Envelope.lean#L65)
+- [`TriOctagon.Lens.persistent_example`](TriOctagon/Envelope.lean#L71)
+- [`TriOctagon.Lens.pure_read`](TriOctagon/Envelope.lean#L83)
+- [`TriOctagon.Lens.no_read_advance`](TriOctagon/Envelope.lean#L88)
+
 ## Graph · 9
 
 - [`TriOctagon.Graph.lap_total`](TriOctagon/Graph.lean#L15)
@@ -123,6 +155,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Graph.involution`](TriOctagon/Graph.lean#L56)
 - [`TriOctagon.Graph.experimental_gain`](TriOctagon/Graph.lean#L61)
 - [`TriOctagon.Graph.nonlinear_witness`](TriOctagon/Graph.lean#L65)
+
+## Harmonics · 5
+
+- [`TriOctagon.Harmonics.local_field`](TriOctagon/Harmonics.lean#L17)
+- [`TriOctagon.Harmonics.kick_order`](TriOctagon/Harmonics.lean#L21)
+- [`TriOctagon.Harmonics.historical_difference`](TriOctagon/Harmonics.lean#L36)
+- [`TriOctagon.Harmonics.amplitude_only`](TriOctagon/Harmonics.lean#L44)
+- [`TriOctagon.Harmonics.ordered_native`](TriOctagon/Harmonics.lean#L47)
 
 ## Lens · 21
 
@@ -450,3 +490,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.encode_turns`](TriOctagon/Transport.lean#L230)
 - [`TriOctagon.Shell.transport_tangent`](TriOctagon/Transport.lean#L239)
 - [`TriOctagon.Shell.projected_rotation`](TriOctagon/Transport.lean#L248)
+
+## ZeroStratum · 11
+
+- [`TriOctagon.Coherence.cis_unit`](TriOctagon/ZeroStratum.lean#L16)
+- [`TriOctagon.Coherence.cis_sub`](TriOctagon/ZeroStratum.lean#L17)
+- [`TriOctagon.Coherence.pair_phase`](TriOctagon/ZeroStratum.lean#L23)
+- [`TriOctagon.Coherence.pair_gram`](TriOctagon/ZeroStratum.lean#L30)
+- [`TriOctagon.Coherence.entry_kick`](TriOctagon/ZeroStratum.lean#L52)
+- [`TriOctagon.Coherence.gram_regular`](TriOctagon/ZeroStratum.lean#L58)
+- [`TriOctagon.Coherence.identical_input`](TriOctagon/ZeroStratum.lean#L71)
+- [`TriOctagon.Coherence.phase_arg`](TriOctagon/ZeroStratum.lean#L73)
+- [`TriOctagon.Coherence.kicks_at_zero`](TriOctagon/ZeroStratum.lean#L77)
+- [`TriOctagon.Coherence.zero_entries`](TriOctagon/ZeroStratum.lean#L104)
+- [`TriOctagon.Coherence.zero_exception`](TriOctagon/ZeroStratum.lean#L115)

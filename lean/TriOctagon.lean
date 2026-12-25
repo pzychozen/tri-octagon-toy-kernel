@@ -21,3 +21,7 @@ public import TriOctagon.Lens
 public import TriOctagon.Scaffold
 public import TriOctagon.Response
 public import TriOctagon.Product
+public import TriOctagon.Attachment
+public import TriOctagon.Envelope
+public import TriOctagon.ZeroStratum
+public import TriOctagon.Harmonics

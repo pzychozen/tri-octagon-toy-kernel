@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+See [further proofs](FOLLOWUP.md) for the extension from the original modules to full claim statements, including the zero-channel counterexample.
+
 [Theorems by module](THEOREMS.md) · [Paper and claim register](COVERAGE.md) · [Automated checks](https://github.com/pzychozen/tri-octagon-toy-kernel/actions/workflows/lean.yml) · [Run the Lab](../README.md)
 
 Start with the fold. [`principal_closure`](TriOctagon/Shell.lean) selects $\pi/3$ from the reversed stacked-flat start. [`weld_iff`](TriOctagon/Shell.lean) tells you exactly when two of the 24 material corners coincide. The result has 18 distinct vertices, 21 edges, three faces and two nine-edge rims.
