@@ -61,6 +61,7 @@ const measures={
  'Ray distance':[['ray_deg','Degrees',palette[2]]], 'Identity':[['identity_state','ID',palette[1]],['cycle_stage','Stage',palette[0]]]
 }
 function notice(msg){
+  if(!$('labClosed').hidden)return
   $('notice').textContent=msg;$('notice').hidden=false
   clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('notice').hidden=true,6500)
 }
@@ -78,6 +79,7 @@ async function api(url,data,retry=true){
 window.addEventListener("unhandledrejection",event=>notice(event.reason.message))
 let atlasModule
 function tab(name,flowView,link){
+  if(!$('labClosed').hidden)return
   if(name!=='atlas')atlasModule?.pause()
   if(name!=='observe')pause()
   if(name!=='observations')obs.pause()
@@ -278,7 +280,8 @@ $('play').onclick=()=>{
   if(index>=+$('time').max)seek(0)
   $('play').textContent='Ⅱ';previous=performance.now();playing=true;requestAnimationFrame(animate)
 }
-new ResizeObserver(()=>render()).observe(space)
+const spaceObserver=new ResizeObserver(render)
+spaceObserver.observe(space)
 
 function card(r){
   const p=r.params
@@ -481,8 +484,19 @@ $('submitScan').onclick=()=>start(scan)
 $('about').onclick=()=>$('guide').showModal()
 $('close').onclick=()=>$('guide').close()
 $('exit').onclick=async()=>{
-  await api('api/exit',{})
-  document.body.innerHTML='<main><section class="panel workspace" style="grid-column:1/-1"><h1>Lab closed</h1><p>The local server has stopped. Your runs are saved. You can close this tab.</p></section></main>'
+  $('exit').disabled=true
+  try{
+    await api('api/exit',{})
+  }catch(error){
+    $('exit').disabled=false
+    notice(error.message)
+    return
+  }
+  // Pause every workspace before hiding it. Queued callbacks still own their elements.
+  spaceObserver.disconnect()
+  tab('labClosed')
+  clearTimeout(toastTimer)
+  $('notice').hidden=$('activity').hidden=document.querySelector('header').hidden=true
 }
 async function main(){
   init=await api('api/init');tools=init.catalog

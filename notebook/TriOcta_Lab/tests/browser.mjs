@@ -67,7 +67,39 @@ try{
   const click=selector=>evaluate('document.querySelector('+JSON.stringify(selector)+').click()')
   const change=(selector,value)=>evaluate('document.querySelector("'+selector+'").value="'+value+'";document.querySelector("'+selector+'").dispatchEvent(new Event("change",{bubbles:true}))')
   const label=selector=>evaluate('document.querySelector("'+selector+'").textContent')
-  if(mode==='atlas'){
+  // Opt in with a dedicated server. This mode really does shut it down.
+  if(mode==='quit'||mode==='quit-cube'){
+    await evaluate(`window.quitErrors=[]
+      window.addEventListener('error',e=>quitErrors.push(e.message))
+      window.addEventListener('unhandledrejection',e=>quitErrors.push(String(e.reason)))
+      const realFetch=window.fetch
+      window.fetch=(url,...args)=>{
+        if(url!='/api/exit')return realFetch(url,...args)
+        window.fetch=realFetch
+        return Promise.resolve(Response.json({error:'Finish or cancel the current run before quitting.'},{status:400}))
+      }`)
+    await click('#exit')
+    await until("document.querySelector('#notice').textContent.includes('Finish or cancel')")
+    assert(await evaluate("!document.querySelector('#exit').disabled&&!document.querySelector('#observe').hidden"))
+    if(mode==='quit-cube'){
+      await click('#cubeJump')
+      await until("!!document.querySelector('#cuTwist')")
+      await click('#cuTwist')
+      await until("parseFloat(document.querySelector('#cuAngle').textContent)>1")
+    }else{
+      await click('#play')
+      await until("+document.querySelector('#time').value>100")
+    }
+    await click('#exit')
+    await until("document.body.innerText.includes('Lab closed')")
+    await evaluate("location.hash='atlas-clock-return'")
+    await resize(910,760)
+    await sleep(400)
+    assert.deepEqual(JSON.parse(await evaluate('JSON.stringify(quitErrors)')),[])
+    assert(await evaluate("document.querySelector('#play').textContent==='▶'&&document.querySelectorAll('main:not([hidden])').length===1"))
+    assert(await evaluate("document.body.innerText.includes('Lab closed')"))
+    console.log('Quit and refused quit passed',mode)
+  }else if(mode==='atlas'){
     await click('[data-tab=atlas]')
     await until("document.querySelector('#maStats')?.textContent.includes('Crystal scale')")
     const study=id=>click('[data-study="'+id+'"]')
