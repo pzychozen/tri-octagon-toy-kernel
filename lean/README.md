@@ -68,6 +68,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Circular source field | [Curl and dipole](DIPOLE.md) | The axial field, the disk identity and the uniform fifth-order remainder. |
 | Ridge closure | [Facet completeness](RIDGE.md) | Supporting sides, dual pivots and finite incidence checks. |
 | Finite radial sources | [Energy and motion](RADIALPROFILE.md) | Exact mutual energy for separated supports and its time derivative. |
+| Native potential | [Positive fixed profiles](LOCALDESCENT.md) | Local descent under the two strict spectral tests. |
 
 ## Reproduce the checks
 

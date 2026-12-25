@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2187 named public theorems in 198 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2250 named public theorems in 203 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1362,6 +1362,84 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NewtonKernel.derivative_bound`](TriOctagon/NewtonKernel.lean#L102)
 - [`TriOctagon.NewtonKernel.project`](TriOctagon/NewtonKernel.lean#L117)
 - [`TriOctagon.NewtonKernel.first_bound`](TriOctagon/NewtonKernel.lean#L123)
+
+## NormalDescent · 15
+
+- [`TriOctagon.NormalForms.compact_directions`](TriOctagon/NormalDescent.lean#L17)
+- [`TriOctagon.NormalForms.strict_limit`](TriOctagon/NormalDescent.lean#L20)
+- [`TriOctagon.NormalForms.continuous_stage`](TriOctagon/NormalDescent.lean#L41)
+- [`TriOctagon.NormalForms.open_regular`](TriOctagon/NormalDescent.lean#L47)
+- [`TriOctagon.NormalForms.base_regular`](TriOctagon/NormalDescent.lean#L54)
+- [`TriOctagon.NormalForms.uniform_gap`](TriOctagon/NormalDescent.lean#L60)
+- [`TriOctagon.NormalForms.slice_drop`](TriOctagon/NormalDescent.lean#L74)
+- [`TriOctagon.NormalForms.base_fixed`](TriOctagon/NormalDescent.lean#L109)
+- [`TriOctagon.NormalForms.circle_fixed`](TriOctagon/NormalDescent.lean#L113)
+- [`TriOctagon.NormalForms.potential_rotate`](TriOctagon/NormalDescent.lean#L118)
+- [`TriOctagon.NormalForms.regular_rotate`](TriOctagon/NormalDescent.lean#L122)
+- [`TriOctagon.NormalForms.anchored`](TriOctagon/NormalDescent.lean#L131)
+- [`TriOctagon.NormalForms.slice_circle`](TriOctagon/NormalDescent.lean#L144)
+- [`TriOctagon.NormalForms.continuous_slice`](TriOctagon/NormalDescent.lean#L152)
+- [`TriOctagon.NormalForms.local_descent`](TriOctagon/NormalDescent.lean#L162)
+
+## NormalForms · 16
+
+- [`TriOctagon.NormalForms.sum3`](TriOctagon/NormalForms.lean#L29)
+- [`TriOctagon.NormalForms.symmetric`](TriOctagon/NormalForms.lean#L40)
+- [`TriOctagon.NormalForms.act`](TriOctagon/NormalForms.lean#L47)
+- [`TriOctagon.NormalForms.stationary`](TriOctagon/NormalForms.lean#L51)
+- [`TriOctagon.NormalForms.diagonal_balance`](TriOctagon/NormalForms.lean#L56)
+- [`TriOctagon.NormalForms.selfadjoint`](TriOctagon/NormalForms.lean#L74)
+- [`TriOctagon.NormalForms.parseval`](TriOctagon/NormalForms.lean#L81)
+- [`TriOctagon.NormalForms.coord_act`](TriOctagon/NormalForms.lean#L90)
+- [`TriOctagon.NormalForms.some_coord`](TriOctagon/NormalForms.lean#L95)
+- [`TriOctagon.NormalForms.energy_modes`](TriOctagon/NormalForms.lean#L102)
+- [`TriOctagon.NormalForms.spectral_drop`](TriOctagon/NormalForms.lean#L110)
+- [`TriOctagon.NormalForms.phase_bound`](TriOctagon/NormalForms.lean#L137)
+- [`TriOctagon.NormalForms.phase_kernel`](TriOctagon/NormalForms.lean#L172)
+- [`TriOctagon.NormalForms.radial_drop`](TriOctagon/NormalForms.lean#L184)
+- [`TriOctagon.NormalForms.phase_drop`](TriOctagon/NormalForms.lean#L191)
+- [`TriOctagon.NormalForms.phase_shift`](TriOctagon/NormalForms.lean#L208)
+
+## NormalSecants · 12
+
+- [`TriOctagon.NormalForms.specialized`](TriOctagon/NormalSecants.lean#L25)
+- [`TriOctagon.NormalForms.gap_zero`](TriOctagon/NormalSecants.lean#L35)
+- [`TriOctagon.NormalForms.continuous_gap`](TriOctagon/NormalSecants.lean#L38)
+- [`TriOctagon.NormalForms.point_apply`](TriOctagon/NormalSecants.lean#L42)
+- [`TriOctagon.NormalForms.graph_secant`](TriOctagon/NormalSecants.lean#L46)
+- [`TriOctagon.NormalForms.site_secant`](TriOctagon/NormalSecants.lean#L56)
+- [`TriOctagon.NormalForms.potential_secant`](TriOctagon/NormalSecants.lean#L69)
+- [`TriOctagon.NormalForms.first_zero`](TriOctagon/NormalSecants.lean#L85)
+- [`TriOctagon.NormalForms.continuous_point`](TriOctagon/NormalSecants.lean#L88)
+- [`TriOctagon.NormalForms.continuous_first`](TriOctagon/NormalSecants.lean#L92)
+- [`TriOctagon.NormalForms.pre_secant`](TriOctagon/NormalSecants.lean#L101)
+- [`TriOctagon.NormalForms.stage_base`](TriOctagon/NormalSecants.lean#L115)
+
+## NormalSpectrum · 5
+
+- [`TriOctagon.NormalForms.response`](TriOctagon/NormalSpectrum.lean#L16)
+- [`TriOctagon.NormalForms.eigvec_ne`](TriOctagon/NormalSpectrum.lean#L23)
+- [`TriOctagon.NormalForms.stable_from_spectrum`](TriOctagon/NormalSpectrum.lean#L31)
+- [`TriOctagon.NormalForms.circle_iff`](TriOctagon/NormalSpectrum.lean#L58)
+- [`TriOctagon.NormalForms.spectral_descent`](TriOctagon/NormalSpectrum.lean#L68)
+
+## NormalSpin · 15
+
+- [`TriOctagon.NormalForms.base_ne`](TriOctagon/NormalSpin.lean#L34)
+- [`TriOctagon.NormalForms.point_zero`](TriOctagon/NormalSpin.lean#L38)
+- [`TriOctagon.NormalForms.pair_secant`](TriOctagon/NormalSpin.lean#L40)
+- [`TriOctagon.NormalForms.kick_secant`](TriOctagon/NormalSpin.lean#L53)
+- [`TriOctagon.NormalForms.sine`](TriOctagon/NormalSpin.lean#L58)
+- [`TriOctagon.NormalForms.spin_exp`](TriOctagon/NormalSpin.lean#L63)
+- [`TriOctagon.NormalForms.second_secant`](TriOctagon/NormalSpin.lean#L79)
+- [`TriOctagon.NormalForms.full_secant`](TriOctagon/NormalSpin.lean#L86)
+- [`TriOctagon.NormalForms.continuous_crosses`](TriOctagon/NormalSpin.lean#L92)
+- [`TriOctagon.NormalForms.continuous_second`](TriOctagon/NormalSpin.lean#L104)
+- [`TriOctagon.NormalForms.continuous_full`](TriOctagon/NormalSpin.lean#L119)
+- [`TriOctagon.NormalForms.crosses_zero`](TriOctagon/NormalSpin.lean#L125)
+- [`TriOctagon.NormalForms.speed_zero`](TriOctagon/NormalSpin.lean#L135)
+- [`TriOctagon.NormalForms.real_full`](TriOctagon/NormalSpin.lean#L144)
+- [`TriOctagon.NormalForms.imag_full`](TriOctagon/NormalSpin.lean#L148)
 
 ## OpeningClearance · 12
 

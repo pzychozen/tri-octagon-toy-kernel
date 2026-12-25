@@ -198,3 +198,8 @@ public import TriOctagon.RadialKernel
 public import TriOctagon.RadialMean
 public import TriOctagon.RadialPair
 public import TriOctagon.CrossEnergy
+public import TriOctagon.NormalForms
+public import TriOctagon.NormalSecants
+public import TriOctagon.NormalSpin
+public import TriOctagon.NormalDescent
+public import TriOctagon.NormalSpectrum
