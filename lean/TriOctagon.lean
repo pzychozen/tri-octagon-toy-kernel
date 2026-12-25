@@ -286,3 +286,12 @@ public import TriOctagon.ExchangeData
 public import TriOctagon.ExchangeFrame
 public import TriOctagon.ExchangeWork
 public import TriOctagon.PassiveContract
+public import TriOctagon.StripJet
+public import TriOctagon.StripGraph
+public import TriOctagon.StripGraphProof
+public import TriOctagon.StripNewton
+public import TriOctagon.StripFix
+public import TriOctagon.StripCase
+public import TriOctagon.StripEndpoint
+public import TriOctagon.StripPath
+public import TriOctagon.StripLift

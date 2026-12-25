@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2904 named public theorems in 286 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2998 named public theorems in 295 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -3283,6 +3283,107 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Strip.transformed`](TriOctagon/Strip.lean#L111)
 - [`TriOctagon.Strip.defect`](TriOctagon/Strip.lean#L121)
 
+## StripCase · 9
+
+- [`TriOctagon.StripCase.convertBox`](TriOctagon/StripCase.lean#L32)
+- [`TriOctagon.StripCase.Seed.params`](TriOctagon/StripCase.lean#L44)
+- [`TriOctagon.StripCase.host_pos`](TriOctagon/StripCase.lean#L62)
+- [`TriOctagon.StripCase.plane`](TriOctagon/StripCase.lean#L65)
+- [`TriOctagon.StripCase.positive`](TriOctagon/StripCase.lean#L71)
+- [`TriOctagon.StripCase.denom_ne`](TriOctagon/StripCase.lean#L79)
+- [`TriOctagon.StripCase.cycle`](TriOctagon/StripCase.lean#L85)
+- [`TriOctagon.StripCase.derivative`](TriOctagon/StripCase.lean#L90)
+- [`TriOctagon.StripCase.paper_cycle`](TriOctagon/StripCase.lean#L97)
+
+## StripEndpoint · 8
+
+- [`TriOctagon.StripEndpoint.test`](TriOctagon/StripEndpoint.lean#L39)
+- [`TriOctagon.StripEndpoint.member`](TriOctagon/StripEndpoint.lean#L45)
+- [`TriOctagon.StripEndpoint.strict`](TriOctagon/StripEndpoint.lean#L52)
+- [`TriOctagon.StripEndpoint.bounds`](TriOctagon/StripEndpoint.lean#L62)
+- [`TriOctagon.StripEndpoint.enclosure`](TriOctagon/StripEndpoint.lean#L74)
+- [`TriOctagon.StripEndpoint.error`](TriOctagon/StripEndpoint.lean#L87)
+- [`TriOctagon.StripEndpoint.endpoint_inside`](TriOctagon/StripEndpoint.lean#L109)
+- [`TriOctagon.StripEndpoint.endpoint_identification`](TriOctagon/StripEndpoint.lean#L117)
+
+## StripFix · 11
+
+- [`TriOctagon.StripNewton.center_mem`](TriOctagon/StripFix.lean#L23)
+- [`TriOctagon.StripNewton.Parameters.fullInput`](TriOctagon/StripFix.lean#L29)
+- [`TriOctagon.StripNewton.Parameters.center_box`](TriOctagon/StripFix.lean#L33)
+- [`TriOctagon.StripNewton.Parameters.center_bound`](TriOctagon/StripFix.lean#L49)
+- [`TriOctagon.StripNewton.reflect_derivative`](TriOctagon/StripFix.lean#L70)
+- [`TriOctagon.StripNewton.Parameters.update_bound`](TriOctagon/StripFix.lean#L78)
+- [`TriOctagon.StripNewton.Parameters.lip`](TriOctagon/StripFix.lean#L92)
+- [`TriOctagon.StripNewton.Parameters.self`](TriOctagon/StripFix.lean#L98)
+- [`TriOctagon.StripNewton.Parameters.fixed_iff`](TriOctagon/StripFix.lean#L106)
+- [`TriOctagon.StripNewton.Parameters.unique`](TriOctagon/StripFix.lean#L120)
+- [`TriOctagon.StripNewton.Parameters.existsUnique`](TriOctagon/StripFix.lean#L126)
+
+## StripGraph · 2
+
+- [`TriOctagon.StripGraph.nonsingular`](TriOctagon/StripGraph.lean#L78)
+- [`TriOctagon.StripGraph.checked`](TriOctagon/StripGraph.lean#L82)
+
+## StripGraphProof · 24
+
+- [`TriOctagon.StripGraph.basis_bound`](TriOctagon/StripGraphProof.lean#L21)
+- [`TriOctagon.StripGraph.Input.real`](TriOctagon/StripGraphProof.lean#L53)
+- [`TriOctagon.StripGraph.Input.imag`](TriOctagon/StripGraphProof.lean#L65)
+- [`TriOctagon.StripGraph.Input.coeff`](TriOctagon/StripGraphProof.lean#L70)
+- [`TriOctagon.StripGraph.Input.real_pre`](TriOctagon/StripGraphProof.lean#L77)
+- [`TriOctagon.StripGraph.Input.imag_pre`](TriOctagon/StripGraphProof.lean#L87)
+- [`TriOctagon.StripGraph.Input.radius`](TriOctagon/StripGraphProof.lean#L97)
+- [`TriOctagon.StripGraph.Input.nonzero`](TriOctagon/StripGraphProof.lean#L102)
+- [`TriOctagon.StripGraph.Input.live`](TriOctagon/StripGraphProof.lean#L107)
+- [`TriOctagon.StripGraph.Input.wedge_bound`](TriOctagon/StripGraphProof.lean#L110)
+- [`TriOctagon.StripGraph.Input.harmonic`](TriOctagon/StripGraphProof.lean#L120)
+- [`TriOctagon.StripGraph.Input.kick`](TriOctagon/StripGraphProof.lean#L127)
+- [`TriOctagon.StripGraph.Input.turn_re`](TriOctagon/StripGraphProof.lean#L131)
+- [`TriOctagon.StripGraph.Input.turn_im`](TriOctagon/StripGraphProof.lean#L137)
+- [`TriOctagon.StripGraph.dot_bound`](TriOctagon/StripGraphProof.lean#L143)
+- [`TriOctagon.StripGraph.Input.anc_re`](TriOctagon/StripGraphProof.lean#L149)
+- [`TriOctagon.StripGraph.Input.anc_im`](TriOctagon/StripGraphProof.lean#L156)
+- [`TriOctagon.StripGraph.Input.denom`](TriOctagon/StripGraphProof.lean#L160)
+- [`TriOctagon.StripGraph.Input.out_re`](TriOctagon/StripGraphProof.lean#L165)
+- [`TriOctagon.StripGraph.Input.out_im`](TriOctagon/StripGraphProof.lean#L174)
+- [`TriOctagon.StripGraph.Input.row`](TriOctagon/StripGraphProof.lean#L183)
+- [`TriOctagon.StripGraph.within_sound`](TriOctagon/StripGraphProof.lean#L192)
+- [`TriOctagon.StripGraph.Input.derivative_box`](TriOctagon/StripGraphProof.lean#L201)
+- [`TriOctagon.StripGraph.Input.attraction`](TriOctagon/StripGraphProof.lean#L221)
+
+## StripJet · 12
+
+- [`TriOctagon.StripJet.positive_of`](TriOctagon/StripJet.lean#L50)
+- [`TriOctagon.StripJet.small_of`](TriOctagon/StripJet.lean#L53)
+- [`TriOctagon.StripJet.constant`](TriOctagon/StripJet.lean#L60)
+- [`TriOctagon.StripJet.variable_bound`](TriOctagon/StripJet.lean#L64)
+- [`TriOctagon.StripJet.Enc.congr`](TriOctagon/StripJet.lean#L73)
+- [`TriOctagon.StripJet.Enc.add`](TriOctagon/StripJet.lean#L80)
+- [`TriOctagon.StripJet.Enc.sub`](TriOctagon/StripJet.lean#L89)
+- [`TriOctagon.StripJet.Enc.mul`](TriOctagon/StripJet.lean#L98)
+- [`TriOctagon.StripJet.Enc.inv`](TriOctagon/StripJet.lean#L107)
+- [`TriOctagon.StripJet.Enc.sqrt`](TriOctagon/StripJet.lean#L117)
+- [`TriOctagon.StripJet.Enc.sin`](TriOctagon/StripJet.lean#L129)
+- [`TriOctagon.StripJet.Enc.cos`](TriOctagon/StripJet.lean#L139)
+
+## StripLift · 14
+
+- [`TriOctagon.StripLift.read_decode`](TriOctagon/StripLift.lean#L20)
+- [`TriOctagon.StripLift.decode_read`](TriOctagon/StripLift.lean#L23)
+- [`TriOctagon.StripLift.link`](TriOctagon/StripLift.lean#L32)
+- [`TriOctagon.StripLift.smooth`](TriOctagon/StripLift.lean#L39)
+- [`TriOctagon.StripLift.open_regular`](TriOctagon/StripLift.lean#L54)
+- [`TriOctagon.StripLift.valid`](TriOctagon/StripLift.lean#L63)
+- [`TriOctagon.StripLift.control`](TriOctagon/StripLift.lean#L76)
+- [`TriOctagon.StripLift.local_step`](TriOctagon/StripLift.lean#L82)
+- [`TriOctagon.StripLift.trap`](TriOctagon/StripLift.lean#L95)
+- [`TriOctagon.StripLift.native_convergence`](TriOctagon/StripLift.lean#L151)
+- [`TriOctagon.StripLift.parity`](TriOctagon/StripLift.lean#L168)
+- [`TriOctagon.StripLift.stable`](TriOctagon/StripLift.lean#L183)
+- [`TriOctagon.StripLift.strip`](TriOctagon/StripLift.lean#L188)
+- [`TriOctagon.StripLift.connected_strip`](TriOctagon/StripLift.lean#L198)
+
 ## StripLimit · 8
 
 - [`TriOctagon.Strip.Held.estimate`](TriOctagon/StripLimit.lean#L12)
@@ -3293,6 +3394,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Strip.involution`](TriOctagon/StripLimit.lean#L110)
 - [`TriOctagon.Strip.twice`](TriOctagon/StripLimit.lean#L118)
 - [`TriOctagon.Strip.local_attraction`](TriOctagon/StripLimit.lean#L144)
+
+## StripNewton · 9
+
+- [`TriOctagon.StripNewton.defect_rows`](TriOctagon/StripNewton.lean#L26)
+- [`TriOctagon.StripNewton.center_check`](TriOctagon/StripNewton.lean#L41)
+- [`TriOctagon.StripNewton.slope_box`](TriOctagon/StripNewton.lean#L51)
+- [`TriOctagon.StripNewton.defect_box`](TriOctagon/StripNewton.lean#L63)
+- [`TriOctagon.StripNewton.defect_norm`](TriOctagon/StripNewton.lean#L71)
+- [`TriOctagon.StripNewton.injective`](TriOctagon/StripNewton.lean#L78)
+- [`TriOctagon.StripNewton.center_in`](TriOctagon/StripNewton.lean#L90)
+- [`TriOctagon.StripNewton.chart_in`](TriOctagon/StripNewton.lean#L93)
+- [`TriOctagon.StripNewton.cover`](TriOctagon/StripNewton.lean#L102)
+
+## StripPath · 5
+
+- [`TriOctagon.StripPath.inside`](TriOctagon/StripPath.lean#L16)
+- [`TriOctagon.StripPath.no_exit`](TriOctagon/StripPath.lean#L24)
+- [`TriOctagon.StripPath.connected`](TriOctagon/StripPath.lean#L38)
+- [`TriOctagon.StripPath.varies`](TriOctagon/StripPath.lean#L53)
+- [`TriOctagon.StripPath.graph`](TriOctagon/StripPath.lean#L77)
 
 ## Switch · 21
 

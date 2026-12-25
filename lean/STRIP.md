@@ -1,0 +1,22 @@
+# The alternating branch on the endpoint strip
+
+[ABC, §§6–7](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex#L365) · [M2 and M3 inputs](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/sources) · [Derivative receipt](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/data/ENDPOINT_STABILITY_STRIP.json)
+
+Run `lake build TriOctagon.StripLift` here. The direct proof covers \(4999/10^6\le\mu\le1/200\). The theorem `StripLift.strip` gives a continuous family of exchanged roots in this interval. Each yields a primitive full-state two-cycle. Its actual two-step quotient derivative in the paper's basis has norm below 0.9601. For all sufficiently nearby initial states, the two native subsequences converge to the two points rotated by a **single** unit complex factor. That factor may depend on the initial state.
+
+## Precise inputs
+
+[StripCase](TriOctagon/StripCase.lean) takes the host and larger compression eigenvalue as real inputs in the exact dyadic enclosures from `m2_accepted_certificate.json`, fields `integer_interval_certificate.krawczyk_image` and `critical_data.m1`. These are `Seed u m`. The proof works for **every** such pair. Selection of the M2 host by the host equation and of the eigenvalue by the compression calculation are inherited separately. `Alternating.paper` fixes the exact three wells, \(\epsilon=1/20\), \(g=1/5\) and \(\lambda=(1+1/m)/9+\mu\).
+
+## Calculation in Lean
+
+- [StripJet](TriOctagon/StripJet.lean), [StripGraph](TriOctagon/StripGraph.lean) and [StripGraphProof](TriOctagon/StripGraphProof.lean) enclose values and Fréchet derivatives of the native quotient on a common sup ball. Scalar intervals round outward at scale \(10^{30}\). Positivity and trigonometric argument checks guard each operation. A normalized wedge and the sine triple-angle identity handle argument cuts. `Input.derivative_box` proves the 25 entries fit `Strip.D`, discharging the derivative input of [the previous similarity argument](ALTERNATING.md).
+- [StripNewton](TriOctagon/StripNewton.lean) and [StripFix](TriOctagon/StripFix.lean) work in the original five slice coordinates. The new auxiliary map \(N(z)=z-A(H\widehat F(z)-z)\) contracts by at most \(1/4\) on the closed ball of radius \(35/10^6\) around the rational `c`. Eight overlapping or touching parameter enclosures check the center displacement at most \(26/10^6\). Thus the ball maps strictly into itself. Injectivity of the rational preconditioner follows from the defect bound. `Parameters.existsUnique` proves existence and uniqueness **inside this ball** for each fixed parameter. The native recurrence never applies this auxiliary map.
+- [StripEndpoint](TriOctagon/StripEndpoint.lean) separately checks the residual of a second rational center at exactly \(1/200\), giving distance at most \(3/10^6\) from the root. `endpoint_inside` proves strict inclusion in the exact `values.exact_receipts.Up` of `m3_accepted_support.json`, rescaled to denominator \(2^{306}\). `endpoint_identification` uses inherited M3 uniqueness in that rectangle.
+- [StripPath](TriOctagon/StripPath.lean) proves continuity of the new graph and excludes boundary roots. [StripLift](TriOctagon/StripLift.lean) builds a local trapping set from the transformed derivative and transfers geometric decay through the slice to summable phase increments. `parity` gives positive critical projection for the selected sign pattern.
+
+## Scope
+
+For ABC-03, `StripLift.connected_strip` takes only `Seed`, continuity and exchange of the proposed branch over this strip, and the M3 identification premise that every two-step fixed point in `Up` equals that branch's endpoint. The intermediate value theorem rules out its departure from the checked ball. No derivative or root enclosure of the proposed branch is required.
+
+For ABC-01 this supplies an independent continuous **terminal segment** and endpoint test. It leaves open the earlier connection to M2, the 128 divided-equation certificates and smooth continuation over the full positive interval. The calculation supplies neither a uniform basin nor the 301-step entrance for Paper G.
