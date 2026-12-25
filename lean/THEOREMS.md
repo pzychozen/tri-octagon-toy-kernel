@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2855 named public theorems in 280 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2894 named public theorems in 285 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1144,6 +1144,51 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Equivariance.unique_attachment`](TriOctagon/Equivariance.lean#L209)
 - [`TriOctagon.Equivariance.all_words`](TriOctagon/Equivariance.lean#L263)
 
+## ExchangeData · 5
+
+- [`TriOctagon.PeriodicExchange.spread_ae`](TriOctagon/ExchangeData.lean#L28)
+- [`TriOctagon.PeriodicExchange.spread_adjoint`](TriOctagon/ExchangeData.lean#L35)
+- [`TriOctagon.PeriodicExchange.tent_reading`](TriOctagon/ExchangeData.lean#L54)
+- [`TriOctagon.PeriodicExchange.chiral_value`](TriOctagon/ExchangeData.lean#L75)
+- [`TriOctagon.PeriodicExchange.circle_exchange`](TriOctagon/ExchangeData.lean#L87)
+
+## ExchangeFrame · 9
+
+- [`TriOctagon.PeriodicExchange.mix_left`](TriOctagon/ExchangeFrame.lean#L18)
+- [`TriOctagon.PeriodicExchange.mix_right`](TriOctagon/ExchangeFrame.lean#L23)
+- [`TriOctagon.PeriodicExchange.mix_sq`](TriOctagon/ExchangeFrame.lean#L28)
+- [`TriOctagon.PeriodicExchange.unpack`](TriOctagon/ExchangeFrame.lean#L41)
+- [`TriOctagon.PeriodicExchange.repack`](TriOctagon/ExchangeFrame.lean#L47)
+- [`TriOctagon.PeriodicExchange.prepared_norm`](TriOctagon/ExchangeFrame.lean#L57)
+- [`TriOctagon.PeriodicExchange.storage_eq`](TriOctagon/ExchangeFrame.lean#L67)
+- [`TriOctagon.PeriodicExchange.matched_storage`](TriOctagon/ExchangeFrame.lean#L73)
+- [`TriOctagon.PeriodicExchange.prepared_feedback`](TriOctagon/ExchangeFrame.lean#L86)
+
+## ExchangePorts · 11
+
+- [`TriOctagon.PeriodicExchange.work_core`](TriOctagon/ExchangePorts.lean#L40)
+- [`TriOctagon.PeriodicExchange.work_load`](TriOctagon/ExchangePorts.lean#L44)
+- [`TriOctagon.PeriodicExchange.work_inject`](TriOctagon/ExchangePorts.lean#L48)
+- [`TriOctagon.PeriodicExchange.drive_deriv`](TriOctagon/ExchangePorts.lean#L63)
+- [`TriOctagon.PeriodicExchange.receiver_eq`](TriOctagon/ExchangePorts.lean#L78)
+- [`TriOctagon.PeriodicExchange.source_eq`](TriOctagon/ExchangePorts.lean#L81)
+- [`TriOctagon.PeriodicExchange.receiver_work`](TriOctagon/ExchangePorts.lean#L86)
+- [`TriOctagon.PeriodicExchange.source_work`](TriOctagon/ExchangePorts.lean#L91)
+- [`TriOctagon.PeriodicExchange.port`](TriOctagon/ExchangePorts.lean#L101)
+- [`TriOctagon.PeriodicExchange.feedback_eq`](TriOctagon/ExchangePorts.lean#L104)
+- [`TriOctagon.PeriodicExchange.global_exchange`](TriOctagon/ExchangePorts.lean#L112)
+
+## ExchangeWork · 8
+
+- [`TriOctagon.PeriodicExchange.site_deriv`](TriOctagon/ExchangeWork.lean#L22)
+- [`TriOctagon.PeriodicExchange.site_C1`](TriOctagon/ExchangeWork.lean#L30)
+- [`TriOctagon.PeriodicExchange.sites_C1`](TriOctagon/ExchangeWork.lean#L40)
+- [`TriOctagon.PeriodicExchange.stocks`](TriOctagon/ExchangeWork.lean#L48)
+- [`TriOctagon.PeriodicExchange.work_derivative`](TriOctagon/ExchangeWork.lean#L62)
+- [`TriOctagon.PeriodicExchange.integrated`](TriOctagon/ExchangeWork.lean#L84)
+- [`TriOctagon.PeriodicExchange.reverse_time`](TriOctagon/ExchangeWork.lean#L110)
+- [`TriOctagon.PeriodicExchange.dependence_both`](TriOctagon/ExchangeWork.lean#L123)
+
 ## ExteriorField · 21
 
 - [`TriOctagon.ExteriorField.direction`](TriOctagon/ExteriorField.lean#L21)
@@ -2161,6 +2206,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Patches.ordered_pair`](TriOctagon/Patches.lean#L65)
 - [`TriOctagon.Patches.normal_words`](TriOctagon/Patches.lean#L73)
 - [`TriOctagon.Patches.regular`](TriOctagon/Patches.lean#L77)
+
+## PeriodicExchange · 6
+
+- [`TriOctagon.PeriodicExchange.slide_ae`](TriOctagon/PeriodicExchange.lean#L27)
+- [`TriOctagon.PeriodicExchange.slide_add`](TriOctagon/PeriodicExchange.lean#L31)
+- [`TriOctagon.PeriodicExchange.slide_zero`](TriOctagon/PeriodicExchange.lean#L44)
+- [`TriOctagon.PeriodicExchange.moving`](TriOctagon/PeriodicExchange.lean#L58)
+- [`TriOctagon.PeriodicExchange.free_pair`](TriOctagon/PeriodicExchange.lean#L77)
+- [`TriOctagon.PeriodicExchange.free_group`](TriOctagon/PeriodicExchange.lean#L98)
 
 ## Placement · 7
 

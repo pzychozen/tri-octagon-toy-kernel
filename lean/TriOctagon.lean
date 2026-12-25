@@ -280,3 +280,8 @@ public import TriOctagon.PulseCheck
 public import TriOctagon.SwitchTape
 public import TriOctagon.Bindings
 public import TriOctagon.DecayLaw
+public import TriOctagon.PeriodicExchange
+public import TriOctagon.ExchangePorts
+public import TriOctagon.ExchangeData
+public import TriOctagon.ExchangeFrame
+public import TriOctagon.ExchangeWork
