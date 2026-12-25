@@ -477,3 +477,14 @@ public import TriOctagon.CarrierSwitch
 public import TriOctagon.TrialSwitch
 public import TriOctagon.LoopScope
 public import TriOctagon.TowerRow
+public import TriOctagon.PhaseModes
+public import TriOctagon.PhaseAmplitude
+public import TriOctagon.PhaseBlend
+public import TriOctagon.PhaseDifferential
+public import TriOctagon.PhasePath
+public import TriOctagon.PhaseFinite
+public import TriOctagon.PhaseSlice
+public import TriOctagon.PhaseCoefficient
+public import TriOctagon.PhaseJoint
+public import TriOctagon.PhaseArctan
+public import TriOctagon.PhaseQuotient

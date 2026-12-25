@@ -26,4 +26,6 @@ The last row is a common outer enclosure. The five actual images occupy a smalle
 4. [TubeCheck](TriOctagon/TubeCheck.lean) uses kernel reduction for 25 derivative segments of 32 frames each, ten value segments for the center and ten for launch entry. The launch pass starts at frame one and its first segment contains 79 updates. [TubeJoin](TriOctagon/TubeJoin.lean) validates every handoff. The derivative pass carries the original two tangent directions through each boundary. [TubeJet](TriOctagon/TubeJet.lean) checks Newton square-root candidates by the exact integer inequalities.
 5. [TubeBounds](TriOctagon/TubeBounds.lean) proves both strict inward tests and the contraction inequalities. [TubeAttraction](TriOctagon/TubeAttraction.lean) identifies block iteration with the original schedule and lifts convergence to Cartesian space.
 
+6. [TubeOrbit](TriOctagon/TubeOrbit.lean) proves that for each fixed offset j, the states of all five launches at times 800n + j converge to frame j of the same periodic response. This also covers the motion between block boundaries.
+
 The result is local. It neither classifies other initial conditions nor establishes a least period or bit-for-bit reproduction of a floating-point run.
