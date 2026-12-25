@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3335 named public theorems in 339 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3377 named public theorems in 345 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1703,6 +1703,66 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Flip.crossing`](TriOctagon/Flip.lean#L12)
 - [`TriOctagon.Flip.onset`](TriOctagon/Flip.lean#L30)
 - [`TriOctagon.Flip.small`](TriOctagon/Flip.lean#L85)
+
+## FlipArithmetic · 11
+
+- [`TriOctagon.FlipArithmetic.sound`](TriOctagon/FlipArithmetic.lean#L58)
+- [`TriOctagon.FlipArithmetic.bound`](TriOctagon/FlipArithmetic.lean#L90)
+- [`TriOctagon.FlipArithmetic.val_add`](TriOctagon/FlipArithmetic.lean#L99)
+- [`TriOctagon.FlipArithmetic.val_sub`](TriOctagon/FlipArithmetic.lean#L100)
+- [`TriOctagon.FlipArithmetic.val_mul`](TriOctagon/FlipArithmetic.lean#L101)
+- [`TriOctagon.FlipArithmetic.val_div`](TriOctagon/FlipArithmetic.lean#L102)
+- [`TriOctagon.FlipArithmetic.val_nat`](TriOctagon/FlipArithmetic.lean#L104)
+- [`TriOctagon.FlipArithmetic.val_zero`](TriOctagon/FlipArithmetic.lean#L107)
+- [`TriOctagon.FlipArithmetic.val_one`](TriOctagon/FlipArithmetic.lean#L108)
+- [`TriOctagon.FlipArithmetic.val_neg`](TriOctagon/FlipArithmetic.lean#L109)
+- [`TriOctagon.FlipArithmetic.val_coord`](TriOctagon/FlipArithmetic.lean#L112)
+
+## FlipBlock · 5
+
+- [`TriOctagon.FlipJet.val_sqrt`](TriOctagon/FlipBlock.lean#L11)
+- [`TriOctagon.FlipJet.eigensystem`](TriOctagon/FlipBlock.lean#L31)
+- [`TriOctagon.FlipJet.basis_real`](TriOctagon/FlipBlock.lean#L58)
+- [`TriOctagon.FlipJet.pos`](TriOctagon/FlipBlock.lean#L67)
+- [`TriOctagon.FlipJet.compression`](TriOctagon/FlipBlock.lean#L76)
+
+## FlipHost · 9
+
+- [`TriOctagon.FlipJet.host_iff`](TriOctagon/FlipHost.lean#L20)
+- [`TriOctagon.FlipJet.endpoints`](TriOctagon/FlipHost.lean#L24)
+- [`TriOctagon.FlipJet.real_d`](TriOctagon/FlipHost.lean#L32)
+- [`TriOctagon.FlipJet.aligned_diff`](TriOctagon/FlipHost.lean#L45)
+- [`TriOctagon.FlipJet.aligned_mono`](TriOctagon/FlipHost.lean#L51)
+- [`TriOctagon.FlipJet.aligned_compare`](TriOctagon/FlipHost.lean#L65)
+- [`TriOctagon.FlipJet.unique_host`](TriOctagon/FlipHost.lean#L84)
+- [`TriOctagon.FlipJet.host_model`](TriOctagon/FlipHost.lean#L108)
+- [`TriOctagon.FlipJet.pinned`](TriOctagon/FlipHost.lean#L121)
+
+## FlipJet · 4
+
+- [`TriOctagon.FlipJet.radial`](TriOctagon/FlipJet.lean#L95)
+- [`TriOctagon.FlipJet.spectrum`](TriOctagon/FlipJet.lean#L98)
+- [`TriOctagon.FlipJet.coefficient`](TriOctagon/FlipJet.lean#L103)
+- [`TriOctagon.FlipJet.readouts`](TriOctagon/FlipJet.lean#L108)
+
+## FlipResult · 11
+
+- [`TriOctagon.FlipJet.coefficient_real`](TriOctagon/FlipResult.lean#L11)
+- [`TriOctagon.FlipJet.signals`](TriOctagon/FlipResult.lean#L22)
+- [`TriOctagon.FlipJet.order`](TriOctagon/FlipResult.lean#L28)
+- [`TriOctagon.FlipJet.crossing`](TriOctagon/FlipResult.lean#L35)
+- [`TriOctagon.FlipJet.d_bounds`](TriOctagon/FlipResult.lean#L45)
+- [`TriOctagon.FlipJet.g_val`](TriOctagon/FlipResult.lean#L51)
+- [`TriOctagon.FlipJet.slave_total`](TriOctagon/FlipResult.lean#L53)
+- [`TriOctagon.FlipJet.slaving`](TriOctagon/FlipResult.lean#L63)
+- [`TriOctagon.FlipJet.quadratic`](TriOctagon/FlipResult.lean#L86)
+- [`TriOctagon.FlipJet.radial_spectrum`](TriOctagon/FlipResult.lean#L105)
+- [`TriOctagon.FlipJet.reduced`](TriOctagon/FlipResult.lean#L117)
+
+## FlipTerminal · 2
+
+- [`TriOctagon.FlipJet.parameters`](TriOctagon/FlipTerminal.lean#L12)
+- [`TriOctagon.FlipJet.terminal`](TriOctagon/FlipTerminal.lean#L28)
 
 ## Floquet · 9
 

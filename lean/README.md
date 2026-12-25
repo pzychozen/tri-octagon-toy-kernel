@@ -98,6 +98,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Fourier entrance | [Step 301 and its tail](ENTRANCE.md) | Actual last update and convergence conditional on the preceding box. |
 | Angular limit | [Quotient estimates](ANGLE_RATIO.md) | Slow factor, uniform denominator bound and convergence of every fixed derivative order. |
 | GM01 | [Mass calibration](MASSTEST.md) | A one-step obstruction to fixed shell mass and a test of the response law. |
+| M2 | [Critical host and formal jet](M2JET.md) | Aligned host, critical crossing, cubic coefficient and independent terminal branch. |
 
 ## Reproduce the checks
 

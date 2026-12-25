@@ -339,3 +339,9 @@ public import TriOctagon.D1Ray
 public import TriOctagon.D1Uniform
 public import TriOctagon.D1Correspondence
 public import TriOctagon.D1Orders
+public import TriOctagon.FlipArithmetic
+public import TriOctagon.FlipJet
+public import TriOctagon.FlipResult
+public import TriOctagon.FlipBlock
+public import TriOctagon.FlipHost
+public import TriOctagon.FlipTerminal
