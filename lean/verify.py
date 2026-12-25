@@ -242,8 +242,8 @@ LINKS = {
     "EARLY-02-01": ("Exact", "RepeatedDrive.tested RepeatedDrive.mean_table RepeatedDrive.renewed PulseCheck.saved PulseCheck.no_match PulseCheck.pulse", "Finite saved population. All 32 per-center restart comparisons exceed 15× and all 1,400 same-phase comparisons differ in their bits. File extraction and the earlier RNG checkpoint remain external."),
     "GM01:INH-04": ("Part", "Attachment.transport_commutes Retarded.adjoint_formula MassShell.correspondence Accounting.product_for_mass Accounting.calibration", "Separate transport and mass-shell identities with nonunique intensity calibration. Interpretation and physical route assignment are outside these identities."),
     "GM01:EXT-02": ("Part", "FrozenFields.radial_laws Accounting.virtual_work Accounting.match_mass", "Static equations under the scalar inverse premise, virtual work and a test of passive versus inertial mass. The physical laws and identification with source mass remain choices."),
-    "GM03:GM03-09": ("Part", "Stores.nonneutral Accounting.gains Accounting.store_ambiguity Accounting.uncoupled", "A signed store cannot in general be replaced by its energy at fixed current state. The wider carrier and preparation question remains open."),
-    "GM05:C21": ("Part", "LoopLift.launch_cost LoopWork.signed_cost Accounting.donor Accounting.blind", "Any conserved two-term launch needs an equal donor decrease. Cost alone loses the sign. The physical donor and autonomous receiving-state law remain unspecified."),
+    "GM03:GM03-09": ("Part", "Bindings.freeze Bindings.passive Bindings.rescale Bindings.no_energy_decoder Accounting.store_ambiguity", "Passive and moving-average obstructions, and nonunique absolute calibration for a whole gain history. This does not identify every inherited carrier law."),
+    "GM05:C21": ("Part", "LoopWork.signed_cost Accounting.donor Bindings.donors Bindings.receiver", "Nonunique nonnegative donor assignments and receiving extensions for fixed passive data. Constitutive laws and their physical interpretation stay open."),
 }
 
 

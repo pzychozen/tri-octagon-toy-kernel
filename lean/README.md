@@ -86,6 +86,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Storage and readout | [Calibration and signed ambiguity](ACCOUNTING.md) | What a mass, energy or launch cost can determine. |
 | Saved population | [Restart pulses](PULSES.md) | All four restarts by label and all 1,400 tested comparisons. |
 | Carried signs | [Recorded switch tape](SWITCHES.md) | Sequential signs and 1,600 supplied random inputs. |
+| Calibration and passive data | [Whole histories and nonuniqueness](BINDINGS.md) | Switching, observation, donor and receiving laws. |
 
 ## Reproduce the checks
 

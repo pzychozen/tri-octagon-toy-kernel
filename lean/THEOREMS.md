@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2841 named public theorems in 278 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2847 named public theorems in 279 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -320,6 +320,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Benchmark.doubled_transverse`](TriOctagon/Benchmark.lean#L143)
 - [`TriOctagon.Benchmark.gravity_sign`](TriOctagon/Benchmark.lean#L148)
 - [`TriOctagon.Benchmark.identified`](TriOctagon/Benchmark.lean#L156)
+
+## Bindings · 6
+
+- [`TriOctagon.Bindings.freeze`](TriOctagon/Bindings.lean#L16)
+- [`TriOctagon.Bindings.passive`](TriOctagon/Bindings.lean#L32)
+- [`TriOctagon.Bindings.rescale`](TriOctagon/Bindings.lean#L50)
+- [`TriOctagon.Bindings.no_energy_decoder`](TriOctagon/Bindings.lean#L60)
+- [`TriOctagon.Bindings.donors`](TriOctagon/Bindings.lean#L74)
+- [`TriOctagon.Bindings.receiver`](TriOctagon/Bindings.lean#L94)
 
 ## Bloch · 7
 
