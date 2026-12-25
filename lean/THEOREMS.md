@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3439 named public theorems in 355 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3447 named public theorems in 356 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -500,6 +500,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Cadence.indexed`](TriOctagon/Cadence.lean#L74)
 - [`TriOctagon.Cadence.witness`](TriOctagon/Cadence.lean#L85)
 - [`TriOctagon.Cadence.small`](TriOctagon/Cadence.lean#L97)
+
+## Calibration · 8
+
+- [`TriOctagon.Calibration.row`](TriOctagon/Calibration.lean#L38)
+- [`TriOctagon.Calibration.ratios`](TriOctagon/Calibration.lean#L44)
+- [`TriOctagon.Calibration.orbit`](TriOctagon/Calibration.lean#L51)
+- [`TriOctagon.Calibration.preserves`](TriOctagon/Calibration.lean#L69)
+- [`TriOctagon.Calibration.complete`](TriOctagon/Calibration.lean#L75)
+- [`TriOctagon.Calibration.identifies`](TriOctagon/Calibration.lean#L83)
+- [`TriOctagon.Calibration.blind`](TriOctagon/Calibration.lean#L106)
+- [`TriOctagon.Calibration.instability`](TriOctagon/Calibration.lean#L110)
 
 ## Capacity · 9
 
