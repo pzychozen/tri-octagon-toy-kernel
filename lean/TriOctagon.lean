@@ -273,3 +273,5 @@ public import TriOctagon.AngularExchange
 public import TriOctagon.AngularMajorant
 public import TriOctagon.AngularChart
 public import TriOctagon.Resonance
+public import TriOctagon.EarlyMotion
+public import TriOctagon.RepeatedDrive

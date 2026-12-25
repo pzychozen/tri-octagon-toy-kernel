@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2794 named public theorems in 273 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2819 named public theorems in 275 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1000,6 +1000,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ResponseDrift.ray_factor`](TriOctagon/DriftScaling.lean#L42)
 - [`TriOctagon.ResponseDrift.flat_even`](TriOctagon/DriftScaling.lean#L47)
 - [`TriOctagon.ResponseDrift.cubic_ray`](TriOctagon/DriftScaling.lean#L67)
+
+## EarlyMotion · 17
+
+- [`TriOctagon.EarlyMotion.unread`](TriOctagon/EarlyMotion.lean#L23)
+- [`TriOctagon.EarlyMotion.written`](TriOctagon/EarlyMotion.lean#L31)
+- [`TriOctagon.EarlyMotion.current`](TriOctagon/EarlyMotion.lean#L45)
+- [`TriOctagon.EarlyMotion.damping`](TriOctagon/EarlyMotion.lean#L51)
+- [`TriOctagon.EarlyMotion.carriedA`](TriOctagon/EarlyMotion.lean#L73)
+- [`TriOctagon.EarlyMotion.gate`](TriOctagon/EarlyMotion.lean#L91)
+- [`TriOctagon.EarlyMotion.closed`](TriOctagon/EarlyMotion.lean#L96)
+- [`TriOctagon.EarlyMotion.switched`](TriOctagon/EarlyMotion.lean#L101)
+- [`TriOctagon.EarlyMotion.centres`](TriOctagon/EarlyMotion.lean#L126)
+- [`TriOctagon.EarlyMotion.carried`](TriOctagon/EarlyMotion.lean#L136)
+- [`TriOctagon.EarlyMotion.stored`](TriOctagon/EarlyMotion.lean#L145)
+- [`TriOctagon.EarlyMotion.discrepancy`](TriOctagon/EarlyMotion.lean#L150)
+- [`TriOctagon.EarlyMotion.fixed_offsets`](TriOctagon/EarlyMotion.lean#L158)
+- [`TriOctagon.EarlyMotion.representatives`](TriOctagon/EarlyMotion.lean#L161)
+- [`TriOctagon.EarlyMotion.actual_work`](TriOctagon/EarlyMotion.lean#L179)
+- [`TriOctagon.EarlyMotion.kick_bound`](TriOctagon/EarlyMotion.lean#L188)
+- [`TriOctagon.EarlyMotion.next_centre`](TriOctagon/EarlyMotion.lean#L204)
 
 ## Embedding · 17
 
@@ -2514,6 +2534,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.limit_point`](TriOctagon/Relaxation.lean#L31)
 - [`TriOctagon.NPC.relaxation`](TriOctagon/Relaxation.lean#L41)
 - [`TriOctagon.NPC.no_nontrivial_return`](TriOctagon/Relaxation.lean#L55)
+
+## RepeatedDrive · 8
+
+- [`TriOctagon.RepeatedDrive.mean_table`](TriOctagon/RepeatedDrive.lean#L33)
+- [`TriOctagon.RepeatedDrive.trends`](TriOctagon/RepeatedDrive.lean#L39)
+- [`TriOctagon.RepeatedDrive.renewed`](TriOctagon/RepeatedDrive.lean#L46)
+- [`TriOctagon.RepeatedDrive.tested`](TriOctagon/RepeatedDrive.lean#L57)
+- [`TriOctagon.RepeatedDrive.separated`](TriOctagon/RepeatedDrive.lean#L79)
+- [`TriOctagon.RepeatedDrive.no_tested_repeat`](TriOctagon/RepeatedDrive.lean#L84)
+- [`TriOctagon.RepeatedDrive.restart_control`](TriOctagon/RepeatedDrive.lean#L94)
+- [`TriOctagon.RepeatedDrive.matched_boundaries`](TriOctagon/RepeatedDrive.lean#L109)
 
 ## Residual · 4
 

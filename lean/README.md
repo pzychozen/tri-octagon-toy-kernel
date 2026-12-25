@@ -82,6 +82,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Historical comparison | [Matched dynamics](HISTORICAL.md) and [axial accounting](AXIAL_LEDGER.md) | Recurrence equivalence and the seven-term identity. |
 | Passive loop tables | [Saved-value checks](LOOPTABLES.md) | Exact rounding, reported differences and comparison tolerances. |
 | Signed angle | [Paper F](ANGULAR.md) and [resonances](RESONANCE.md) | Native finite iterates, limiting hypotheses and exact resonance endpoints. |
+| Early motion | [Carried state](EARLY_MOTION.md) and [repeated drive](SIM02.md) | Sequential reads, velocity and the scope of the saved comparisons. |
 
 ## Reproduce the checks
 
