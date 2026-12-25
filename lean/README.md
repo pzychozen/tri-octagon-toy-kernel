@@ -75,6 +75,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Frozen sources | [Static field equations](STATICFIELD.md) | Current, Fourier projection, exterior laws and the scalar inverse premise. |
 | CA04 | [Return-map bounds](CA04.md) | Two rectangles, a common fixed point and five entry enclosures. |
 | Aligned and chiral states | [Response and drift](DRIFTCHECKS.md) | Uniform aligned profile, coefficient orientation and small-step orders. |
+| Reciprocal exchange | [Global mild dynamics](MILD.md) | Two-sided flow and energy in an isometric frame. |
 
 ## Reproduce the checks
 

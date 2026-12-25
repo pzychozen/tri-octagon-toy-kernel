@@ -221,6 +221,7 @@ LINKS = {
     "RD-03": ("Exact", "ResponseDrift.generator ResponseDrift.raw_normalized DriftScaling.scales DriftScaling.nonzero_limits", "Small-step orders at fixed distinct coefficients on the stated local branches with the inherited analytic selected quotient and positive generator value."),
     "RD-04": ("Exact", "SelectedAdvance.radial_fixed SelectedAdvance.conjugate_step SelectedAdvance.conjugate_rate SelectedAdvance.distinct_states SelectedAdvance.nonselection", "Native conjugate and aligned witnesses at identical parameters given the selected nonzero relative equilibrium. An assigned aligned response cannot select the realized advance."),
     "DRIFT-01": ("Part", "TwistBalance.finite_balance TwistBalance.generator_balance TwistBalance.lowerJet_coefficient DriftScaling.flat_even DriftScaling.cubic_ray SelectedAdvance.conjugate_rate", "Native balance, lower-jet cubic coefficient and conjugation. The analytic branch and identification of the source jets remain premises."),
+    "RX-01": ("Part", "EnergyFlow.cap_bound GlobalEnergy.global_solution Mild.existence Mild.conserved SkewPort.coupling SkewPort.dependence", "Global two-sided mild solution, energy and dependence for isometric free evolution with reciprocal bounded linear and bilinear feedback. Concrete periodic translation, profile operators and strong-preparation regularity remain."),
 }
 
 

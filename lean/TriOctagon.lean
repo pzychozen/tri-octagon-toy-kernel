@@ -237,3 +237,7 @@ public import TriOctagon.DriftScaling
 public import TriOctagon.TwistBalance
 public import TriOctagon.MatchedBranches
 public import TriOctagon.AlignedBranch
+public import TriOctagon.EnergyFlow
+public import TriOctagon.GlobalEnergy
+public import TriOctagon.Mild
+public import TriOctagon.SkewPort

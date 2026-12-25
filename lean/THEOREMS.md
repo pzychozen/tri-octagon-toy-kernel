@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2555 named public theorems in 237 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2574 named public theorems in 241 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -849,6 +849,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Enclose.small`](TriOctagon/Enclose.lean#L104)
 - [`TriOctagon.Enclose.Covers.advance`](TriOctagon/Enclose.lean#L112)
 
+## EnergyFlow · 5
+
+- [`TriOctagon.EnergyFlow.cap_eq`](TriOctagon/EnergyFlow.lean#L19)
+- [`TriOctagon.EnergyFlow.cap_norm`](TriOctagon/EnergyFlow.lean#L21)
+- [`TriOctagon.EnergyFlow.cap_bound`](TriOctagon/EnergyFlow.lean#L26)
+- [`TriOctagon.EnergyFlow.truncation`](TriOctagon/EnergyFlow.lean#L72)
+- [`TriOctagon.EnergyFlow.zero_work`](TriOctagon/EnergyFlow.lean#L81)
+
 ## EntryTail · 3
 
 - [`TriOctagon.EntryTail.nine`](TriOctagon/EntryTail.lean#L13)
@@ -1073,6 +1081,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fusion.reciprocal`](TriOctagon/Fusion.lean#L161)
 - [`TriOctagon.Fusion.locality`](TriOctagon/Fusion.lean#L170)
 - [`TriOctagon.Fusion.return_visible`](TriOctagon/Fusion.lean#L183)
+
+## GlobalEnergy · 4
+
+- [`TriOctagon.EnergyFlow.energy`](TriOctagon/GlobalEnergy.lean#L17)
+- [`TriOctagon.EnergyFlow.uniqueness`](TriOctagon/GlobalEnergy.lean#L28)
+- [`TriOctagon.EnergyFlow.interval_solution`](TriOctagon/GlobalEnergy.lean#L38)
+- [`TriOctagon.EnergyFlow.global_solution`](TriOctagon/GlobalEnergy.lean#L58)
 
 ## Graph · 9
 
@@ -1352,6 +1367,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Metrics.to_symmetric`](TriOctagon/Metrics.lean#L39)
 - [`TriOctagon.Metrics.spectral_coordinates`](TriOctagon/Metrics.lean#L50)
 - [`TriOctagon.Metrics.criterion`](TriOctagon/Metrics.lean#L62)
+
+## Mild · 5
+
+- [`TriOctagon.Mild.law`](TriOctagon/Mild.lean#L29)
+- [`TriOctagon.Mild.rewind`](TriOctagon/Mild.lean#L53)
+- [`TriOctagon.Mild.derivative`](TriOctagon/Mild.lean#L63)
+- [`TriOctagon.Mild.existence`](TriOctagon/Mild.lean#L73)
+- [`TriOctagon.Mild.conserved`](TriOctagon/Mild.lean#L101)
 
 ## MomentLaw · 10
 
@@ -2572,6 +2595,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SignedGrid.break_zero`](TriOctagon/SignedGrid.lean#L330)
 - [`TriOctagon.SignedGrid.perturbations`](TriOctagon/SignedGrid.lean#L336)
 - [`TriOctagon.SignedGrid.gain_order`](TriOctagon/SignedGrid.lean#L346)
+
+## SkewPort · 5
+
+- [`TriOctagon.Mild.port_estimate`](TriOctagon/SkewPort.lean#L17)
+- [`TriOctagon.Mild.skew_port`](TriOctagon/SkewPort.lean#L30)
+- [`TriOctagon.Mild.paired`](TriOctagon/SkewPort.lean#L48)
+- [`TriOctagon.Mild.coupling`](TriOctagon/SkewPort.lean#L55)
+- [`TriOctagon.Mild.dependence`](TriOctagon/SkewPort.lean#L62)
 
 ## SmallRotor · 6
 

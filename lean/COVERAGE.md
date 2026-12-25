@@ -3,8 +3,8 @@
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
 - **Exact · 201** means Lean proves the stated mathematical result under the recorded premises.
-- **Part · 5** identifies the narrower result shown in the row.
-- **Pending · 30** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Part · 6** identifies the narrower result shown in the row.
+- **Pending · 29** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -291,7 +291,7 @@ exchange · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [RX-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/wellposed.tex#L4) | Pending | The exchange-only candidate has global forward and backward mild evolution conserving matched total trial storage. |  — |
+| [RX-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/wellposed.tex#L4) | Part | The exchange-only candidate has global forward and backward mild evolution conserving matched total trial storage. | [`EnergyFlow.cap_bound`](TriOctagon/EnergyFlow.lean#L26), [`GlobalEnergy.global_solution`](TriOctagon/GlobalEnergy.lean#L58), [`Mild.existence`](TriOctagon/Mild.lean#L73), [`Mild.conserved`](TriOctagon/Mild.lean#L101), [`SkewPort.coupling`](TriOctagon/SkewPort.lean#L55), [`SkewPort.dependence`](TriOctagon/SkewPort.lean#L62) Global two-sided mild solution, energy and dependence for isometric free evolution with reciprocal bounded linear and bilinear feedback. Concrete periodic translation, profile operators and strong-preparation regularity remain. |
 | [RX-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/capacity.tex#L4) | Exact | The conserved complex bilinear invariant imposes an all-time net native extraction ceiling. | [`Capacity.bilinear`](TriOctagon/Capacity.lean#L82), [`Capacity.floor_bound`](TriOctagon/Capacity.lean#L20), [`Capacity.ceiling`](TriOctagon/Capacity.lean#L108) For all times of a global native exchange solution in the frame ending in the kernel axis. Ceiling on net native extraction. |
 | [RX-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/hybrid.tex#L30) | Exact | The native-first hybrid changes total trial storage by exactly the native baseline increment and recovers native sampling at zero coupling. | [`Cadence.one`](TriOctagon/Cadence.lean#L19), [`Cadence.still`](TriOctagon/Cadence.lean#L58), [`Cadence.decoupled`](TriOctagon/Cadence.lean#L45) Assumes the inherited conserving exchange flow. Zero couplings give fixed core, free translation group and constant receiver between jumps. |
 
