@@ -19,4 +19,4 @@ Run `lake build TriOctagon.StripLift` here. The direct proof covers \(4999/10^6\
 
 For ABC-03, `StripLift.connected_strip` takes only `Seed`, continuity and exchange of the proposed branch over this strip, and the M3 identification premise that every two-step fixed point in `Up` equals that branch's endpoint. The intermediate value theorem rules out its departure from the checked ball. No derivative or root enclosure of the proposed branch is required.
 
-For ABC-01 this supplies an independent continuous **terminal segment** and endpoint test. It leaves open the earlier connection to M2, the 128 divided-equation certificates and smooth continuation over the full positive interval. The calculation supplies neither a uniform basin nor the 301-step entrance for Paper G.
+For ABC-01 this supplies an independent continuous **terminal segment** and endpoint test. The [full nonlinear continuation](ABCGRAPH.md) now uses that endpoint and specifies the remaining inputs on all 128 patches. The separate [Fourier entrance](FLIGHT.md) checks the path through update 301 for Paper G.

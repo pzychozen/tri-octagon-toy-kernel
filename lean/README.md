@@ -105,6 +105,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Fourier trajectory | [All 300 steps](FLIGHT.md) and [critical data](CRITICAL.md) | From the exact input through the trapping region and the limiting two-cycle. |
 | Flow bounds | [Full trapping region](TRAP.md) and [finite-time access](STRONG_LAUNCH.md) | Two-step contraction on U+ and the strong empty-launch trajectory. |
 | Native credit and recovery | [Same path](TRANSFER.md) | Debit, gain and the concentration window in the continuous exchange. |
+| Nonlinear branch | [M2 to M3](ABCGRAPH.md) | A normalized onset, 128 local patches and the independent terminal root. |
 
 ## Reproduce the checks
 

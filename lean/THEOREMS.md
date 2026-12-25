@@ -1,8 +1,187 @@
 # Theorem index
 
-Lean checked **3635 named public theorems in 384 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3757 named public theorems in 403 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
+
+## ABCAnalytic · 5
+
+- [`TriOctagon.ABC.t_smooth`](TriOctagon/ABCAnalytic.lean#L15)
+- [`TriOctagon.ABC.chart_smooth`](TriOctagon/ABCAnalytic.lean#L19)
+- [`TriOctagon.ABC.residual_smooth`](TriOctagon/ABCAnalytic.lean#L34)
+- [`TriOctagon.ABC.analytic`](TriOctagon/ABCAnalytic.lean#L59)
+- [`TriOctagon.ABC.smooth`](TriOctagon/ABCAnalytic.lean#L77)
+
+## ABCAtZero · 0
+
+
+## ABCBox · 9
+
+- [`TriOctagon.ABC.mid_mem`](TriOctagon/ABCBox.lean#L27)
+- [`TriOctagon.ABC.nearby`](TriOctagon/ABCBox.lean#L32)
+- [`TriOctagon.ABC.center_mem`](TriOctagon/ABCBox.lean#L38)
+- [`TriOctagon.ABC.motion`](TriOctagon/ABCBox.lean#L40)
+- [`TriOctagon.ABC.lip`](TriOctagon/ABCBox.lean#L54)
+- [`TriOctagon.ABC.interior`](TriOctagon/ABCBox.lean#L72)
+- [`TriOctagon.ABC.unique`](TriOctagon/ABCBox.lean#L78)
+- [`TriOctagon.ABC.exists_inside`](TriOctagon/ABCBox.lean#L84)
+- [`TriOctagon.ABC.refine_target`](TriOctagon/ABCBox.lean#L103)
+
+## ABCChart · 10
+
+- [`TriOctagon.ABC.projection_chart`](TriOctagon/ABCChart.lean#L36)
+- [`TriOctagon.ABC.equivalent`](TriOctagon/ABCChart.lean#L42)
+- [`TriOctagon.ABC.nu_bound`](TriOctagon/ABCChart.lean#L52)
+- [`TriOctagon.ABC.nu_pos`](TriOctagon/ABCChart.lean#L57)
+- [`TriOctagon.ABC.included`](TriOctagon/ABCChart.lean#L60)
+- [`TriOctagon.ABC.oriented`](TriOctagon/ABCChart.lean#L62)
+- [`TriOctagon.ABC.collapsed`](TriOctagon/ABCChart.lean#L70)
+- [`TriOctagon.ABC.continuous`](TriOctagon/ABCChart.lean#L74)
+- [`TriOctagon.ABC.refined_onset`](TriOctagon/ABCChart.lean#L89)
+- [`TriOctagon.ABC.refined_end`](TriOctagon/ABCChart.lean#L96)
+
+## ABCConnection · 5
+
+- [`TriOctagon.ABC.selected`](TriOctagon/ABCConnection.lean#L20)
+- [`TriOctagon.ABC.normalized_limit`](TriOctagon/ABCConnection.lean#L30)
+- [`TriOctagon.ABC.identify_local`](TriOctagon/ABCConnection.lean#L40)
+- [`TriOctagon.ABC.connection`](TriOctagon/ABCConnection.lean#L67)
+- [`TriOctagon.ABC.pinned`](TriOctagon/ABCConnection.lean#L75)
+
+## ABCEnd · 5
+
+- [`TriOctagon.ABC.checked`](TriOctagon/ABCEnd.lean#L27)
+- [`TriOctagon.ABC.final_unscale`](TriOctagon/ABCEnd.lean#L32)
+- [`TriOctagon.ABC.reconstruction`](TriOctagon/ABCEnd.lean#L43)
+- [`TriOctagon.ABC.containment`](TriOctagon/ABCEnd.lean#L59)
+- [`TriOctagon.ABC.endpoint`](TriOctagon/ABCEnd.lean#L73)
+
+## ABCFrame · 0
+
+
+## ABCGerm · 7
+
+- [`TriOctagon.ABC.jet_test`](TriOctagon/ABCGerm.lean#L18)
+- [`TriOctagon.ABC.projection_cubic`](TriOctagon/ABCGerm.lean#L23)
+- [`TriOctagon.ABC.jet_scale`](TriOctagon/ABCGerm.lean#L30)
+- [`TriOctagon.ABC.jet_distance`](TriOctagon/ABCGerm.lean#L36)
+- [`TriOctagon.ABC.jet_inside`](TriOctagon/ABCGerm.lean#L46)
+- [`TriOctagon.ABC.anchor`](TriOctagon/ABCGerm.lean#L49)
+- [`TriOctagon.ABC.identify_normalized`](TriOctagon/ABCGerm.lean#L57)
+
+## ABCGlue · 10
+
+- [`TriOctagon.ABC.final_node`](TriOctagon/ABCGlue.lean#L19)
+- [`TriOctagon.ABC.node_le`](TriOctagon/ABCGlue.lean#L21)
+- [`TriOctagon.ABC.neighbor`](TriOctagon/ABCGlue.lean#L25)
+- [`TriOctagon.ABC.union_step`](TriOctagon/ABCGlue.lean#L35)
+- [`TriOctagon.ABC.covered`](TriOctagon/ABCGlue.lean#L39)
+- [`TriOctagon.ABC.within`](TriOctagon/ABCGlue.lean#L51)
+- [`TriOctagon.ABC.patch_values`](TriOctagon/ABCGlue.lean#L58)
+- [`TriOctagon.ABC.graph`](TriOctagon/ABCGlue.lean#L69)
+- [`TriOctagon.ABC.graph_unique`](TriOctagon/ABCGlue.lean#L98)
+- [`TriOctagon.ABC.graph_bounds`](TriOctagon/ABCGlue.lean#L106)
+
+## ABCImplicit · 2
+
+- [`TriOctagon.ABC.nonsingular`](TriOctagon/ABCImplicit.lean#L15)
+- [`TriOctagon.ABC.extend`](TriOctagon/ABCImplicit.lean#L22)
+
+## ABCInverse · 6
+
+- [`TriOctagon.ABC.units_pos`](TriOctagon/ABCInverse.lean#L21)
+- [`TriOctagon.ABC.unwrapped`](TriOctagon/ABCInverse.lean#L23)
+- [`TriOctagon.ABC.inverse_nu`](TriOctagon/ABCInverse.lean#L27)
+- [`TriOctagon.ABC.chart_inverse`](TriOctagon/ABCInverse.lean#L30)
+- [`TriOctagon.ABC.transverse_chart`](TriOctagon/ABCInverse.lean#L43)
+- [`TriOctagon.ABC.inverse_chart`](TriOctagon/ABCInverse.lean#L49)
+
+## ABCLive · 6
+
+- [`TriOctagon.ABC.host_gt`](TriOctagon/ABCLive.lean#L16)
+- [`TriOctagon.ABC.real_bound`](TriOctagon/ABCLive.lean#L21)
+- [`TriOctagon.ABC.positive_input`](TriOctagon/ABCLive.lean#L33)
+- [`TriOctagon.ABC.positive_outputs`](TriOctagon/ABCLive.lean#L44)
+- [`TriOctagon.ABC.live_of_outputs`](TriOctagon/ABCLive.lean#L58)
+- [`TriOctagon.ABC.exchanged`](TriOctagon/ABCLive.lean#L69)
+
+## ABCMixed · 21
+
+- [`TriOctagon.ABC.Aff.const`](TriOctagon/ABCMixed.lean#L20)
+- [`TriOctagon.ABC.Aff.coord`](TriOctagon/ABCMixed.lean#L24)
+- [`TriOctagon.ABC.Aff.add`](TriOctagon/ABCMixed.lean#L34)
+- [`TriOctagon.ABC.Aff.sub`](TriOctagon/ABCMixed.lean#L44)
+- [`TriOctagon.ABC.Aff.neg`](TriOctagon/ABCMixed.lean#L54)
+- [`TriOctagon.ABC.Aff.left`](TriOctagon/ABCMixed.lean#L64)
+- [`TriOctagon.ABC.Aff.right`](TriOctagon/ABCMixed.lean#L74)
+- [`TriOctagon.ABC.Aff.div`](TriOctagon/ABCMixed.lean#L84)
+- [`TriOctagon.ABC.Aff.dot`](TriOctagon/ABCMixed.lean#L87)
+- [`TriOctagon.ABC.aff_re`](TriOctagon/ABCMixed.lean#L91)
+- [`TriOctagon.ABC.aff_im`](TriOctagon/ABCMixed.lean#L96)
+- [`TriOctagon.ABC.im_linear`](TriOctagon/ABCMixed.lean#L105)
+- [`TriOctagon.ABC.angle_linear`](TriOctagon/ABCMixed.lean#L106)
+- [`TriOctagon.ABC.imag_linear`](TriOctagon/ABCMixed.lean#L107)
+- [`TriOctagon.ABC.gauge_linear`](TriOctagon/ABCMixed.lean#L108)
+- [`TriOctagon.ABC.aff_angle`](TriOctagon/ABCMixed.lean#L110)
+- [`TriOctagon.ABC.aff_real`](TriOctagon/ABCMixed.lean#L115)
+- [`TriOctagon.ABC.aff_imag`](TriOctagon/ABCMixed.lean#L119)
+- [`TriOctagon.ABC.aff_gauge`](TriOctagon/ABCMixed.lean#L124)
+- [`TriOctagon.ABC.aff_gauged`](TriOctagon/ABCMixed.lean#L130)
+- [`TriOctagon.ABC.mixed_exact`](TriOctagon/ABCMixed.lean#L135)
+
+## ABCOnset · 10
+
+- [`TriOctagon.ABC.m2_coord`](TriOctagon/ABCOnset.lean#L16)
+- [`TriOctagon.ABC.half_identity`](TriOctagon/ABCOnset.lean#L19)
+- [`TriOctagon.ABC.real_zero`](TriOctagon/ABCOnset.lean#L27)
+- [`TriOctagon.ABC.m2_source`](TriOctagon/ABCOnset.lean#L34)
+- [`TriOctagon.ABC.gains`](TriOctagon/ABCOnset.lean#L37)
+- [`TriOctagon.ABC.solved`](TriOctagon/ABCOnset.lean#L41)
+- [`TriOctagon.ABC.anchored`](TriOctagon/ABCOnset.lean#L63)
+- [`TriOctagon.ABC.from_right`](TriOctagon/ABCOnset.lean#L66)
+- [`TriOctagon.ABC.removable`](TriOctagon/ABCOnset.lean#L73)
+- [`TriOctagon.ABC.leading`](TriOctagon/ABCOnset.lean#L90)
+
+## ABCReal · 8
+
+- [`TriOctagon.ABC.scale_pos`](TriOctagon/ABCReal.lean#L15)
+- [`TriOctagon.ABC.displacement`](TriOctagon/ABCReal.lean#L19)
+- [`TriOctagon.ABC.Pass.midpoint`](TriOctagon/ABCReal.lean#L35)
+- [`TriOctagon.ABC.Pass.variation`](TriOctagon/ABCReal.lean#L40)
+- [`TriOctagon.ABC.Refined.error`](TriOctagon/ABCReal.lean#L44)
+- [`TriOctagon.ABC.Near.distance`](TriOctagon/ABCReal.lean#L50)
+- [`TriOctagon.ABC.Pass.defect_bound`](TriOctagon/ABCReal.lean#L61)
+- [`TriOctagon.ABC.Pass.regular`](TriOctagon/ABCReal.lean#L74)
+
+## ABCRecords · 0
+
+
+## ABCSmooth · 6
+
+- [`TriOctagon.ABC.pair_smooth`](TriOctagon/ABCSmooth.lean#L18)
+- [`TriOctagon.ABC.F_smooth`](TriOctagon/ABCSmooth.lean#L33)
+- [`TriOctagon.ABC.quotient_smooth`](TriOctagon/ABCSmooth.lean#L48)
+- [`TriOctagon.ABC.smooth_slice`](TriOctagon/ABCSmooth.lean#L65)
+- [`TriOctagon.ABC.smooth_proj`](TriOctagon/ABCSmooth.lean#L75)
+- [`TriOctagon.ABC.q_smooth`](TriOctagon/ABCSmooth.lean#L79)
+
+## ABCTerminal · 8
+
+- [`TriOctagon.ABC.fits_last`](TriOctagon/ABCTerminal.lean#L38)
+- [`TriOctagon.ABC.contains`](TriOctagon/ABCTerminal.lean#L40)
+- [`TriOctagon.ABC.fits_domain`](TriOctagon/ABCTerminal.lean#L54)
+- [`TriOctagon.ABC.invert_estimate`](TriOctagon/ABCTerminal.lean#L64)
+- [`TriOctagon.ABC.terminal_root`](TriOctagon/ABCTerminal.lean#L88)
+- [`TriOctagon.ABC.join_terminal`](TriOctagon/ABCTerminal.lean#L103)
+- [`TriOctagon.ABC.repaired`](TriOctagon/ABCTerminal.lean#L120)
+- [`TriOctagon.ABC.terminal_strip`](TriOctagon/ABCTerminal.lean#L134)
+
+## ABCTests · 4
+
+- [`TriOctagon.ABC.pass`](TriOctagon/ABCTests.lean#L31)
+- [`TriOctagon.ABC.adjacent`](TriOctagon/ABCTests.lean#L52)
+- [`TriOctagon.ABC.onset_pass`](TriOctagon/ABCTests.lean#L54)
+- [`TriOctagon.ABC.endpoint_pass`](TriOctagon/ABCTests.lean#L55)
 
 ## Access · 8
 
