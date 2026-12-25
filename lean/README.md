@@ -56,6 +56,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Periodic transport | [Carrier work](CARRIERWORK.md) and [two cuts](CUTS.md) | The registered cut signs and the carrier energy bound use explicitly stated solution regularity. |
 | Empty and preloaded transport | [Preload and return](PRELOAD.md) | The witness uses initial carrier stock. The incoming return is measured before projection. |
 | Finite history windows | [Retarded observation](WT.md) | The adjoint uses future shifts and retains the prehistory contribution to work. |
+| Loop measurements | [Disk and contour bounds](LOOPBOUNDS.md) | Newton Hessian, rim circulation, area averaging and the assumptions behind the sign tests. |
 
 ## Reproduce the checks
 

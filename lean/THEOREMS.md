@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1787 named public theorems in 153 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1837 named public theorems in 161 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -389,6 +389,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Central.sample_pair`](TriOctagon/ContactThreshold.lean#L106)
 - [`TriOctagon.Central.clock_contacts`](TriOctagon/ContactThreshold.lean#L120)
 
+## Contour · 6
+
+- [`TriOctagon.Contour.periodic`](TriOctagon/Contour.lean#L24)
+- [`TriOctagon.Contour.quadrature`](TriOctagon/Contour.lean#L37)
+- [`TriOctagon.Contour.normalize`](TriOctagon/Contour.lean#L53)
+- [`TriOctagon.Contour.fraction`](TriOctagon/Contour.lean#L64)
+- [`TriOctagon.Contour.resolution`](TriOctagon/Contour.lean#L77)
+- [`TriOctagon.Contour.sample_sign`](TriOctagon/Contour.lean#L98)
+
 ## Contraction · 7
 
 - [`TriOctagon.Contraction.conjugate`](TriOctagon/Contraction.lean#L16)
@@ -584,6 +593,31 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Direction.direction_length`](TriOctagon/Direction.lean#L99)
 - [`TriOctagon.Direction.middle_test`](TriOctagon/Direction.lean#L111)
 
+## DiskAverage · 5
+
+- [`TriOctagon.DiskAverage.taylor`](TriOctagon/DiskAverage.lean#L45)
+- [`TriOctagon.DiskAverage.centered`](TriOctagon/DiskAverage.lean#L58)
+- [`TriOctagon.DiskAverage.row_bound`](TriOctagon/DiskAverage.lean#L78)
+- [`TriOctagon.DiskAverage.disk_bound`](TriOctagon/DiskAverage.lean#L98)
+- [`TriOctagon.DiskAverage.average_bound`](TriOctagon/DiskAverage.lean#L122)
+
+## DiskBundle · 4
+
+- [`TriOctagon.DiskBundle.center`](TriOctagon/DiskBundle.lean#L37)
+- [`TriOctagon.DiskBundle.tangent`](TriOctagon/DiskBundle.lean#L60)
+- [`TriOctagon.DiskBundle.field_bound`](TriOctagon/DiskBundle.lean#L83)
+- [`TriOctagon.DiskBundle.estimate`](TriOctagon/DiskBundle.lean#L90)
+
+## DiskSource · 7
+
+- [`TriOctagon.DiskSource.row_size`](TriOctagon/DiskSource.lean#L25)
+- [`TriOctagon.DiskSource.size`](TriOctagon/DiskSource.lean#L34)
+- [`TriOctagon.DiskSource.under`](TriOctagon/DiskSource.lean#L50)
+- [`TriOctagon.DiskSource.disk_rate`](TriOctagon/DiskSource.lean#L69)
+- [`TriOctagon.DiskSource.curve_size`](TriOctagon/DiskSource.lean#L117)
+- [`TriOctagon.DiskSource.disk_derivatives`](TriOctagon/DiskSource.lean#L125)
+- [`TriOctagon.DiskSource.disk_curvature`](TriOctagon/DiskSource.lean#L146)
+
 ## Embedding · 17
 
 - [`TriOctagon.Shell.bary_sum`](TriOctagon/Embedding.lean#L26)
@@ -760,6 +794,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.GravityBox.unique_pair`](TriOctagon/GravityBox.lean#L74)
 - [`TriOctagon.GravityBox.three_roots`](TriOctagon/GravityBox.lean#L96)
 
+## Green · 4
+
+- [`TriOctagon.Green.radial_rate`](TriOctagon/Green.lean#L57)
+- [`TriOctagon.Green.angular_rate`](TriOctagon/Green.lean#L65)
+- [`TriOctagon.Green.turn`](TriOctagon/Green.lean#L74)
+- [`TriOctagon.Green.stokes`](TriOctagon/Green.lean#L84)
+
 ## GridInverse · 15
 
 - [`TriOctagon.Grid.singleton`](TriOctagon/GridInverse.lean#L36)
@@ -835,6 +876,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.summable_prestageSq`](TriOctagon/Increments.lean#L39)
 - [`TriOctagon.NPC.summable_increment_sq`](TriOctagon/Increments.lean#L46)
 - [`TriOctagon.NPC.increments`](TriOctagon/Increments.lean#L54)
+
+## KernBound · 5
+
+- [`TriOctagon.KernBound.positive`](TriOctagon/KernBound.lean#L17)
+- [`TriOctagon.KernBound.cauchy`](TriOctagon/KernBound.lean#L21)
+- [`TriOctagon.KernBound.transverse`](TriOctagon/KernBound.lean#L28)
+- [`TriOctagon.KernBound.diagonal`](TriOctagon/KernBound.lean#L74)
+- [`TriOctagon.KernBound.bilinear`](TriOctagon/KernBound.lean#L86)
 
 ## Klein · 9
 
@@ -1094,6 +1143,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.rotor_chord`](TriOctagon/NestedLimit.lean#L71)
 - [`TriOctagon.Bearings.bearing_estimate`](TriOctagon/NestedLimit.lean#L77)
 - [`TriOctagon.Bearings.bearing_limit`](TriOctagon/NestedLimit.lean#L91)
+
+## NewtonKernel · 11
+
+- [`TriOctagon.NewtonKernel.unit_sq`](TriOctagon/NewtonKernel.lean#L25)
+- [`TriOctagon.NewtonKernel.d_dot`](TriOctagon/NewtonKernel.lean#L37)
+- [`TriOctagon.NewtonKernel.inverse_rate`](TriOctagon/NewtonKernel.lean#L41)
+- [`TriOctagon.NewtonKernel.newton_rate`](TriOctagon/NewtonKernel.lean#L54)
+- [`TriOctagon.NewtonKernel.hessian_rate`](TriOctagon/NewtonKernel.lean#L58)
+- [`TriOctagon.NewtonKernel.first_rate`](TriOctagon/NewtonKernel.lean#L65)
+- [`TriOctagon.NewtonKernel.second_rate`](TriOctagon/NewtonKernel.lean#L74)
+- [`TriOctagon.NewtonKernel.bound`](TriOctagon/NewtonKernel.lean#L91)
+- [`TriOctagon.NewtonKernel.derivative_bound`](TriOctagon/NewtonKernel.lean#L102)
+- [`TriOctagon.NewtonKernel.project`](TriOctagon/NewtonKernel.lean#L117)
+- [`TriOctagon.NewtonKernel.first_bound`](TriOctagon/NewtonKernel.lean#L123)
 
 ## OpeningClearance · 12
 
@@ -1462,6 +1525,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Receiver.early`](TriOctagon/Receiver.lean#L79)
 - [`TriOctagon.Receiver.plateau`](TriOctagon/Receiver.lean#L85)
 - [`TriOctagon.Receiver.bounds`](TriOctagon/Receiver.lean#L99)
+
+## ReceiverBound · 8
+
+- [`TriOctagon.ReceiverBound.weight_eq`](TriOctagon/ReceiverBound.lean#L21)
+- [`TriOctagon.ReceiverBound.weight_ratio`](TriOctagon/ReceiverBound.lean#L27)
+- [`TriOctagon.ReceiverBound.shape`](TriOctagon/ReceiverBound.lean#L31)
+- [`TriOctagon.ReceiverBound.normalize`](TriOctagon/ReceiverBound.lean#L52)
+- [`TriOctagon.ReceiverBound.rational`](TriOctagon/ReceiverBound.lean#L64)
+- [`TriOctagon.ReceiverBound.positive`](TriOctagon/ReceiverBound.lean#L81)
+- [`TriOctagon.ReceiverBound.budget`](TriOctagon/ReceiverBound.lean#L86)
+- [`TriOctagon.ReceiverBound.sign`](TriOctagon/ReceiverBound.lean#L101)
 
 ## Reciprocal · 20
 

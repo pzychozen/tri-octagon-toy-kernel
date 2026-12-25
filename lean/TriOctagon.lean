@@ -153,3 +153,11 @@ public import TriOctagon.TimeSlices
 public import TriOctagon.Retarded
 public import TriOctagon.Prehistory
 public import TriOctagon.TangentRead
+public import TriOctagon.KernBound
+public import TriOctagon.NewtonKernel
+public import TriOctagon.Green
+public import TriOctagon.DiskAverage
+public import TriOctagon.DiskSource
+public import TriOctagon.DiskBundle
+public import TriOctagon.ReceiverBound
+public import TriOctagon.Contour
