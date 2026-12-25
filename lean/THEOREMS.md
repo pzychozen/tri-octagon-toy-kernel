@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2828 named public theorems in 276 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2834 named public theorems in 277 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2299,6 +2299,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.aligned_exists`](TriOctagon/Profile.lean#L70)
 - [`TriOctagon.NPC.aligned_compare`](TriOctagon/Profile.lean#L82)
 - [`TriOctagon.NPC.unique_profile`](TriOctagon/Profile.lean#L97)
+
+## PulseCheck · 6
+
+- [`TriOctagon.PulseCheck.pointwise`](TriOctagon/PulseCheck.lean#L129)
+- [`TriOctagon.PulseCheck.saved`](TriOctagon/PulseCheck.lean#L144)
+- [`TriOctagon.PulseCheck.no_match`](TriOctagon/PulseCheck.lean#L150)
+- [`TriOctagon.PulseCheck.raw`](TriOctagon/PulseCheck.lean#L157)
+- [`TriOctagon.PulseCheck.scaled`](TriOctagon/PulseCheck.lean#L164)
+- [`TriOctagon.PulseCheck.pulse`](TriOctagon/PulseCheck.lean#L176)
 
 ## Quotient · 10
 

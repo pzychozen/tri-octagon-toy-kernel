@@ -84,6 +84,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Signed angle | [Paper F](ANGULAR.md) and [resonances](RESONANCE.md) | Native finite iterates, limiting hypotheses and exact resonance endpoints. |
 | Early motion | [Carried state](EARLY_MOTION.md) and [repeated drive](SIM02.md) | Sequential reads, velocity and the scope of the saved comparisons. |
 | Storage and readout | [Calibration and signed ambiguity](ACCOUNTING.md) | What a mass, energy or launch cost can determine. |
+| Saved population | [Restart pulses](PULSES.md) | All four restarts by label and all 1,400 tested comparisons. |
 
 ## Reproduce the checks
 

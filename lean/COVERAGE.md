@@ -2,8 +2,8 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 204** means Lean proves the stated mathematical result under the recorded premises.
-- **Part · 25** identifies the narrower result shown in the row.
+- **Exact · 205** means Lean proves the stated mathematical result under the recorded premises.
+- **Part · 24** identifies the narrower result shown in the row.
 - **Pending · 7** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
@@ -506,7 +506,7 @@ srg · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [EARLY-02-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM02_REPEATED_DRIVE_AND_RETAINED_STATE/publication/v0.1/SRG_SIM02_REPEATED_DRIVING_AND_RETAINED_STATE_v0.1.tex#L162) | Part | Repeated driving renews speed pulses on the saved population without reproducing the tested same-phase labelled state. | [`RepeatedDrive.mean_table`](TriOctagon/RepeatedDrive.lean#L33), [`RepeatedDrive.trends`](TriOctagon/RepeatedDrive.lean#L39), [`RepeatedDrive.renewed`](TriOctagon/RepeatedDrive.lean#L46), [`RepeatedDrive.no_tested_repeat`](TriOctagon/RepeatedDrive.lean#L84), [`RepeatedDrive.restart_control`](TriOctagon/RepeatedDrive.lean#L94), [`RepeatedDrive.matched_boundaries`](TriOctagon/RepeatedDrive.lean#L109) Exact checks on saved pulse statistics and separation bounds for the tested pairs. The population, random checkpoint and source reductions have not been reconstructed in Lean. |
+| [EARLY-02-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM02_REPEATED_DRIVE_AND_RETAINED_STATE/publication/v0.1/SRG_SIM02_REPEATED_DRIVING_AND_RETAINED_STATE_v0.1.tex#L162) | Exact | Repeated driving renews speed pulses on the saved population without reproducing the tested same-phase labelled state. | [`RepeatedDrive.tested`](TriOctagon/RepeatedDrive.lean#L57), [`RepeatedDrive.mean_table`](TriOctagon/RepeatedDrive.lean#L33), [`RepeatedDrive.renewed`](TriOctagon/RepeatedDrive.lean#L46), [`PulseCheck.saved`](TriOctagon/PulseCheck.lean#L144), [`PulseCheck.no_match`](TriOctagon/PulseCheck.lean#L150), [`PulseCheck.pulse`](TriOctagon/PulseCheck.lean#L176) Finite saved population. All 32 per-center restart comparisons exceed 15× and all 1,400 same-phase comparisons differ in their bits. File extraction and the earlier RNG checkpoint remain external. |
 
 ## [EARLY-03 · Driving, Geometry, and Response Alignment](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT/publication/v0.1/SRG_SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT_v0.1.tex)
 
