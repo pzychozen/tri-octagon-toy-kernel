@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **4043 named public theorems in 443 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **4109 named public theorems in 452 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -3071,6 +3071,51 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NeutralDecay.algebraic_rate`](TriOctagon/NeutralDecay.lean#L119)
 - [`TriOctagon.NeutralDecay.attraction`](TriOctagon/NeutralDecay.lean#L131)
 
+## NewtonFields · 7
+
+- [`TriOctagon.NewtonProof.decay`](TriOctagon/NewtonFields.lean#L14)
+- [`TriOctagon.NewtonProof.gravity_iff`](TriOctagon/NewtonFields.lean#L48)
+- [`TriOctagon.NewtonProof.magnetic_solution`](TriOctagon/NewtonFields.lean#L62)
+- [`TriOctagon.NewtonProof.Magnetic.curl_eq`](TriOctagon/NewtonFields.lean#L76)
+- [`TriOctagon.NewtonProof.magnetic_iff`](TriOctagon/NewtonFields.lean#L90)
+- [`TriOctagon.NewtonProof.sum_cloud`](TriOctagon/NewtonFields.lean#L103)
+- [`TriOctagon.NewtonProof.ensemble_iff`](TriOctagon/NewtonFields.lean#L114)
+
+## NewtonFlux · 13
+
+- [`TriOctagon.NewtonProof.den_sq`](TriOctagon/NewtonFlux.lean#L22)
+- [`TriOctagon.NewtonProof.den_pos`](TriOctagon/NewtonFlux.lean#L25)
+- [`TriOctagon.NewtonProof.den_cont`](TriOctagon/NewtonFlux.lean#L28)
+- [`TriOctagon.NewtonProof.soft_cont`](TriOctagon/NewtonFlux.lean#L32)
+- [`TriOctagon.NewtonProof.second_cont`](TriOctagon/NewtonFlux.lean#L35)
+- [`TriOctagon.NewtonProof.den_rate`](TriOctagon/NewtonFlux.lean#L41)
+- [`TriOctagon.NewtonProof.soft_rate`](TriOctagon/NewtonFlux.lean#L52)
+- [`TriOctagon.NewtonProof.slope_rate`](TriOctagon/NewtonFlux.lean#L60)
+- [`TriOctagon.NewtonProof.trace_second`](TriOctagon/NewtonFlux.lean#L70)
+- [`TriOctagon.NewtonProof.support_vanishes`](TriOctagon/NewtonFlux.lean#L79)
+- [`TriOctagon.NewtonProof.compact_mul`](TriOctagon/NewtonFlux.lean#L87)
+- [`TriOctagon.NewtonProof.parts_twice`](TriOctagon/NewtonFlux.lean#L91)
+- [`TriOctagon.NewtonProof.green`](TriOctagon/NewtonFlux.lean#L121)
+
+## NewtonFourier · 7
+
+- [`TriOctagon.WindowMode.quadrature`](TriOctagon/NewtonFourier.lean#L27)
+- [`TriOctagon.WindowMode.window_quadrature`](TriOctagon/NewtonFourier.lean#L39)
+- [`TriOctagon.WindowMode.plane_limit`](TriOctagon/NewtonFourier.lean#L51)
+- [`TriOctagon.WindowMode.transverse`](TriOctagon/NewtonFourier.lean#L69)
+- [`TriOctagon.WindowMode.window_exists`](TriOctagon/NewtonFourier.lean#L88)
+- [`TriOctagon.WindowMode.potential`](TriOctagon/NewtonFourier.lean#L97)
+- [`TriOctagon.WindowMode.constraints`](TriOctagon/NewtonFourier.lean#L104)
+
+## NewtonInverse · 6
+
+- [`TriOctagon.NewtonProof.scaled_source`](TriOctagon/NewtonInverse.lean#L14)
+- [`TriOctagon.NewtonProof.rescale`](TriOctagon/NewtonInverse.lean#L25)
+- [`TriOctagon.NewtonProof.source_limit`](TriOctagon/NewtonInverse.lean#L41)
+- [`TriOctagon.NewtonProof.potential_limit`](TriOctagon/NewtonInverse.lean#L64)
+- [`TriOctagon.NewtonProof.poisson`](TriOctagon/NewtonInverse.lean#L89)
+- [`TriOctagon.NewtonProof.scalarInverse`](TriOctagon/NewtonInverse.lean#L96)
+
 ## NewtonKernel · 11
 
 - [`TriOctagon.NewtonKernel.unit_sq`](TriOctagon/NewtonKernel.lean#L25)
@@ -3084,6 +3129,54 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NewtonKernel.derivative_bound`](TriOctagon/NewtonKernel.lean#L102)
 - [`TriOctagon.NewtonKernel.project`](TriOctagon/NewtonKernel.lean#L117)
 - [`TriOctagon.NewtonKernel.first_bound`](TriOctagon/NewtonKernel.lean#L123)
+
+## NewtonMass · 5
+
+- [`TriOctagon.NewtonProof.primitive_rate`](TriOctagon/NewtonMass.lean#L20)
+- [`TriOctagon.NewtonProof.primitive_limit`](TriOctagon/NewtonMass.lean#L32)
+- [`TriOctagon.NewtonProof.radial_mass`](TriOctagon/NewtonMass.lean#L45)
+- [`TriOctagon.NewtonProof.euclidean`](TriOctagon/NewtonMass.lean#L53)
+- [`TriOctagon.NewtonProof.Q_mass`](TriOctagon/NewtonMass.lean#L58)
+
+## NewtonModes · 6
+
+- [`TriOctagon.WindowMode.mode_shift`](TriOctagon/NewtonModes.lean#L15)
+- [`TriOctagon.WindowMode.mode_d`](TriOctagon/NewtonModes.lean#L19)
+- [`TriOctagon.WindowMode.mode_curl`](TriOctagon/NewtonModes.lean#L35)
+- [`TriOctagon.WindowMode.mode_curl_curl`](TriOctagon/NewtonModes.lean#L48)
+- [`TriOctagon.WindowMode.lap_field`](TriOctagon/NewtonModes.lean#L55)
+- [`TriOctagon.WindowMode.mode_field`](TriOctagon/NewtonModes.lean#L68)
+
+## NewtonSmooth · 7
+
+- [`TriOctagon.NewtonProof.sup_le`](TriOctagon/NewtonSmooth.lean#L15)
+- [`TriOctagon.NewtonProof.kernel_local`](TriOctagon/NewtonSmooth.lean#L19)
+- [`TriOctagon.NewtonProof.existsIntegral`](TriOctagon/NewtonSmooth.lean#L30)
+- [`TriOctagon.NewtonProof.smooth`](TriOctagon/NewtonSmooth.lean#L34)
+- [`TriOctagon.NewtonProof.derivative`](TriOctagon/NewtonSmooth.lean#L37)
+- [`TriOctagon.NewtonProof.lap_cloud`](TriOctagon/NewtonSmooth.lean#L48)
+- [`TriOctagon.NewtonProof.lap_move`](TriOctagon/NewtonSmooth.lean#L52)
+
+## NewtonWave · 10
+
+- [`TriOctagon.WindowMode.wave_smooth`](TriOctagon/NewtonWave.lean#L20)
+- [`TriOctagon.WindowMode.wave_d`](TriOctagon/NewtonWave.lean#L24)
+- [`TriOctagon.WindowMode.test_cloud`](TriOctagon/NewtonWave.lean#L33)
+- [`TriOctagon.WindowMode.test_d`](TriOctagon/NewtonWave.lean#L39)
+- [`TriOctagon.WindowMode.product`](TriOctagon/NewtonWave.lean#L55)
+- [`TriOctagon.WindowMode.W_d`](TriOctagon/NewtonWave.lean#L59)
+- [`TriOctagon.WindowMode.W_shift`](TriOctagon/NewtonWave.lean#L79)
+- [`TriOctagon.WindowMode.W_dd`](TriOctagon/NewtonWave.lean#L83)
+- [`TriOctagon.WindowMode.W_lap`](TriOctagon/NewtonWave.lean#L90)
+- [`TriOctagon.WindowMode.W_compact`](TriOctagon/NewtonWave.lean#L98)
+
+## NewtonWindow · 5
+
+- [`TriOctagon.WindowMode.uniform_bound`](TriOctagon/NewtonWindow.lean#L22)
+- [`TriOctagon.WindowMode.start`](TriOctagon/NewtonWindow.lean#L31)
+- [`TriOctagon.WindowMode.step`](TriOctagon/NewtonWindow.lean#L54)
+- [`TriOctagon.WindowMode.down`](TriOctagon/NewtonWindow.lean#L75)
+- [`TriOctagon.WindowMode.converge`](TriOctagon/NewtonWindow.lean#L80)
 
 ## NormalDescent · 15
 

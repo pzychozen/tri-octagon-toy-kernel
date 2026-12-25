@@ -10,11 +10,11 @@
 * `ExteriorField.dipole` differentiates that vector potential to recover the dipole field exactly throughout the exterior. `lap_g`, `coulomb`, `div_b` and `curl_b` check the vacuum equations there. `FrozenFields.gravity_decay` and `FrozenFields.magnetic_decay` establish spatial decay in all directions.
 * `FrozenFields.field_energy` integrates \(m_1\Phi_2-\mu_1\cdot B_2\) over the first body's profile. Under strict separation it equals the finite pair energy proved in [the radial reduction](RADIALPROFILE.md).
 
-## Conditional all-space result
+## All-space all-space result
 
-`FrozenFields.ScalarInverse` records the scalar Newton operator assumptions for smooth compact densities. The defining integral exists, is smooth, commutes with first derivatives of the source and satisfies \(\Delta Nf=-4\pi f\). These analytic properties across the singularity remain premises.
+`FrozenFields.ScalarInverse` records the scalar Newton operator assumptions for smooth compact densities. The defining integral exists, is smooth, commutes with first derivatives of the source and satisfies \(\Delta Nf=-4\pi f\). The [Newton inverse](NEWTON.md) now proves all these properties, including at the singularity.
 
-Given that scalar interface, `FrozenFields.gravity`, `vector_poisson`, `coulomb`, `gauss` and `no_free_current` derive the field equations, with `radial_laws` specializing to the same potentials at every point, including inside the body. This deduction assumes no magnetic equations. The construction of this scalar inverse remains open. All results belong to the added static correspondence and leave the native recurrence unchanged.
+Given that scalar interface, `FrozenFields.gravity`, `vector_poisson`, `coulomb`, `gauss` and `no_free_current` derive the field equations, with `radial_laws` specializing to the same potentials at every point, including inside the body. This deduction assumes no magnetic equations. [NewtonFields](TriOctagon/NewtonFields.lean) supplies this scalar interface and characterizes the full decaying solution. The [window limit](WINDOWMODE.md) obtains its nonzero Fourier modes. All results belong to the added static correspondence and leave the native recurrence unchanged.
 
 ## Uniqueness on all of space
 

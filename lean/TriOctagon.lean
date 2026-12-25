@@ -443,3 +443,12 @@ public import TriOctagon.M2Taylor
 public import TriOctagon.M2Variation
 public import TriOctagon.ABCRoot
 public import TriOctagon.ABCClose
+public import TriOctagon.NewtonSmooth
+public import TriOctagon.NewtonMass
+public import TriOctagon.NewtonFlux
+public import TriOctagon.NewtonInverse
+public import TriOctagon.NewtonFields
+public import TriOctagon.NewtonWave
+public import TriOctagon.NewtonWindow
+public import TriOctagon.NewtonModes
+public import TriOctagon.NewtonFourier

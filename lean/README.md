@@ -110,6 +110,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Complete RETURN schedule | [800 updates](RETURN.md) | Recompute the two derivative rows, center defect and five Cartesian entries in Lean. |
 | Native critical expansion | [M2 series](M2SERIES.md) | Taylor remainders and the actual normalized residual at onset. |
 | Observation history | [Two sample lists](HISTORY_ROWS.md) | Clock and cache initialization, seven axial diagnostics and the atlas receipts. |
+| Smooth static fields | [Newton inverse](NEWTON.md) · [Fourier modes](WINDOWMODE.md) | Existence, uniqueness and the nonzero spatial frequency formula. |
 
 ## Reproduce the checks
 
