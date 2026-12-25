@@ -58,6 +58,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Finite history windows | [Retarded observation](WT.md) | The adjoint uses future shifts and retains the prehistory contribution to work. |
 | Loop measurements | [Disk and contour bounds](LOOPBOUNDS.md) | Newton Hessian, rim circulation, area averaging and the assumptions behind the sign tests. |
 | Weak carrier balance | [Spatial traces](TRACES.md) | Absolute continuity, endpoint powers and the local work equation with time-dependent tests. |
+| Receiver geometry | [Point probes and routes](PROBES.md) | The 84 sites, WT paths and steady limit of the delayed vector observation. |
+| Native launch | [Finite-distance sign](NATIVE_RIM.md) | Three actual source centers and weights, translation, averaging and reversal. |
 
 ## Reproduce the checks
 

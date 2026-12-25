@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1858 named public theorems in 163 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1894 named public theorems in 168 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -211,6 +211,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Product.unique_output`](TriOctagon/Bridge.lean#L135)
 - [`TriOctagon.Product.lens_output`](TriOctagon/Bridge.lean#L157)
 - [`TriOctagon.Product.fixed_handoff`](TriOctagon/Bridge.lean#L165)
+
+## BrokenPaths · 7
+
+- [`TriOctagon.BrokenPaths.next`](TriOctagon/BrokenPaths.lean#L22)
+- [`TriOctagon.BrokenPaths.concatenate`](TriOctagon/BrokenPaths.lean#L24)
+- [`TriOctagon.BrokenPaths.endpoint`](TriOctagon/BrokenPaths.lean#L33)
+- [`TriOctagon.BrokenPaths.elbow_height`](TriOctagon/BrokenPaths.lean#L38)
+- [`TriOctagon.BrokenPaths.halfspace`](TriOctagon/BrokenPaths.lean#L56)
+- [`TriOctagon.BrokenPaths.separate`](TriOctagon/BrokenPaths.lean#L62)
+- [`TriOctagon.BrokenPaths.nonplanar`](TriOctagon/BrokenPaths.lean#L73)
 
 ## Budget · 13
 
@@ -1133,6 +1143,29 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Native.graph_only`](TriOctagon/Native.lean#L123)
 - [`TriOctagon.Native.overshoot`](TriOctagon/Native.lean#L130)
 
+## NativeDisk · 8
+
+- [`TriOctagon.NativeDisk.units`](TriOctagon/NativeDisk.lean#L27)
+- [`TriOctagon.NativeDisk.axes`](TriOctagon/NativeDisk.lean#L29)
+- [`TriOctagon.NativeDisk.weight_sum`](TriOctagon/NativeDisk.lean#L34)
+- [`TriOctagon.NativeDisk.aggregate`](TriOctagon/NativeDisk.lean#L37)
+- [`TriOctagon.NativeDisk.axial`](TriOctagon/NativeDisk.lean#L42)
+- [`TriOctagon.NativeDisk.central_sum`](TriOctagon/NativeDisk.lean#L53)
+- [`TriOctagon.NativeDisk.distance`](TriOctagon/NativeDisk.lean#L66)
+- [`TriOctagon.NativeDisk.one`](TriOctagon/NativeDisk.lean#L72)
+
+## NativeRim · 9
+
+- [`TriOctagon.NativeRim.speed`](TriOctagon/NativeRim.lean#L23)
+- [`TriOctagon.NativeRim.clearance`](TriOctagon/NativeRim.lean#L46)
+- [`TriOctagon.NativeRim.bundle`](TriOctagon/NativeRim.lean#L62)
+- [`TriOctagon.NativeRim.point_error`](TriOctagon/NativeRim.lean#L79)
+- [`TriOctagon.NativeRim.three_terms`](TriOctagon/NativeRim.lean#L96)
+- [`TriOctagon.NativeRim.reversal`](TriOctagon/NativeRim.lean#L110)
+- [`TriOctagon.NativeRim.measure`](TriOctagon/NativeRim.lean#L119)
+- [`TriOctagon.NativeRim.signed`](TriOctagon/NativeRim.lean#L141)
+- [`TriOctagon.NativeRim.sampled`](TriOctagon/NativeRim.lean#L153)
+
 ## Neighbors · 12
 
 - [`TriOctagon.Neighbors.distance_derivative`](TriOctagon/Neighbors.lean#L31)
@@ -1428,6 +1461,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Preload.elapsed`](TriOctagon/Preload.lean#L153)
 - [`TriOctagon.Preload.early_forcing`](TriOctagon/Preload.lean#L163)
 - [`TriOctagon.Preload.return_energy`](TriOctagon/Preload.lean#L176)
+
+## ProbePaths · 7
+
+- [`TriOctagon.ProbePaths.arc_rate`](TriOctagon/ProbePaths.lean#L19)
+- [`TriOctagon.ProbePaths.unit_direction`](TriOctagon/ProbePaths.lean#L29)
+- [`TriOctagon.ProbePaths.steady`](TriOctagon/ProbePaths.lean#L43)
+- [`TriOctagon.ProbePaths.restore`](TriOctagon/ProbePaths.lean#L59)
+- [`TriOctagon.ProbePaths.bearings`](TriOctagon/ProbePaths.lean#L69)
+- [`TriOctagon.ProbePaths.overlap`](TriOctagon/ProbePaths.lean#L96)
+- [`TriOctagon.ProbePaths.sites`](TriOctagon/ProbePaths.lean#L99)
 
 ## Product · 13
 
@@ -2235,6 +2278,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fusion.separate`](TriOctagon/Tower.lean#L135)
 - [`TriOctagon.Fusion.tower_stage`](TriOctagon/Tower.lean#L157)
 - [`TriOctagon.Fusion.universe_stage`](TriOctagon/Tower.lean#L167)
+
+## Translation · 5
+
+- [`TriOctagon.Translation.extend`](TriOctagon/Translation.lean#L19)
+- [`TriOctagon.Translation.shift`](TriOctagon/Translation.lean#L29)
+- [`TriOctagon.Translation.vertical`](TriOctagon/Translation.lean#L36)
+- [`TriOctagon.Translation.translated`](TriOctagon/Translation.lean#L39)
+- [`TriOctagon.Translation.centered`](TriOctagon/Translation.lean#L69)
 
 ## Transport · 34
 

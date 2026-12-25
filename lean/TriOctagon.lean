@@ -163,3 +163,8 @@ public import TriOctagon.ReceiverBound
 public import TriOctagon.Contour
 public import TriOctagon.ArcTraces
 public import TriOctagon.WeakWork
+public import TriOctagon.ProbePaths
+public import TriOctagon.BrokenPaths
+public import TriOctagon.Translation
+public import TriOctagon.NativeDisk
+public import TriOctagon.NativeRim
