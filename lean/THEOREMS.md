@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3151 named public theorems in 313 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3208 named public theorems in 321 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -552,6 +552,47 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CellBounds.code`](TriOctagon/CellBounds.lean#L109)
 - [`TriOctagon.CellBounds.codes`](TriOctagon/CellBounds.lean#L112)
 
+## ChannelBalance · 9
+
+- [`TriOctagon.Driven.Channel.cut_ae`](TriOctagon/ChannelBalance.lean#L25)
+- [`TriOctagon.Driven.Channel.cut_inner`](TriOctagon/ChannelBalance.lean#L29)
+- [`TriOctagon.Driven.Channel.cut_energy`](TriOctagon/ChannelBalance.lean#L43)
+- [`TriOctagon.Driven.Channel.cut_all`](TriOctagon/ChannelBalance.lean#L48)
+- [`TriOctagon.Driven.Channel.residual`](TriOctagon/ChannelBalance.lean#L53)
+- [`TriOctagon.Driven.Channel.pending_work`](TriOctagon/ChannelBalance.lean#L66)
+- [`TriOctagon.Driven.Channel.cut_continuous`](TriOctagon/ChannelBalance.lean#L87)
+- [`TriOctagon.Driven.Channel.pending_continuous`](TriOctagon/ChannelBalance.lean#L109)
+- [`TriOctagon.Driven.Channel.within_storage`](TriOctagon/ChannelBalance.lean#L121)
+
+## ChannelHistory · 4
+
+- [`TriOctagon.Driven.Channel.join_onto`](TriOctagon/ChannelHistory.lean#L48)
+- [`TriOctagon.Driven.Channel.charts_shift`](TriOctagon/ChannelHistory.lean#L58)
+- [`TriOctagon.Driven.Channel.startup`](TriOctagon/ChannelHistory.lean#L88)
+- [`TriOctagon.Driven.Channel.arrival`](TriOctagon/ChannelHistory.lean#L94)
+
+## ChannelMotion · 8
+
+- [`TriOctagon.Driven.Channel.motion_norm`](TriOctagon/ChannelMotion.lean#L25)
+- [`TriOctagon.Driven.Channel.motion_ae`](TriOctagon/ChannelMotion.lean#L28)
+- [`TriOctagon.Driven.Channel.motion_start`](TriOctagon/ChannelMotion.lean#L33)
+- [`TriOctagon.Driven.Channel.motion_end`](TriOctagon/ChannelMotion.lean#L47)
+- [`TriOctagon.Driven.Channel.motion_continuous`](TriOctagon/ChannelMotion.lean#L68)
+- [`TriOctagon.Driven.Channel.scheduled`](TriOctagon/ChannelMotion.lean#L85)
+- [`TriOctagon.Driven.Channel.characteristic`](TriOctagon/ChannelMotion.lean#L125)
+- [`TriOctagon.Driven.Channel.remains_in_line`](TriOctagon/ChannelMotion.lean#L142)
+
+## ChannelShift · 8
+
+- [`TriOctagon.Driven.Channel.separate`](TriOctagon/ChannelShift.lean#L45)
+- [`TriOctagon.Driven.Channel.shear`](TriOctagon/ChannelShift.lean#L53)
+- [`TriOctagon.Driven.Channel.translated`](TriOctagon/ChannelShift.lean#L63)
+- [`TriOctagon.Driven.Channel.translate_comp`](TriOctagon/ChannelShift.lean#L67)
+- [`TriOctagon.Driven.Channel.delayed`](TriOctagon/ChannelShift.lean#L75)
+- [`TriOctagon.Driven.Channel.pull`](TriOctagon/ChannelShift.lean#L91)
+- [`TriOctagon.Driven.Channel.partition`](TriOctagon/ChannelShift.lean#L109)
+- [`TriOctagon.Driven.Channel.allowed_iff`](TriOctagon/ChannelShift.lean#L130)
+
 ## ChiralDomains · 8
 
 - [`TriOctagon.Central.third_angles`](TriOctagon/ChiralDomains.lean#L53)
@@ -1078,6 +1119,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.DeckVariation.stable_orbit`](TriOctagon/DeckVariation.lean#L149)
 - [`TriOctagon.DeckVariation.unstable_orbit`](TriOctagon/DeckVariation.lean#L154)
 
+## DelayQueue · 6
+
+- [`TriOctagon.Driven.Delay.no_lookahead`](TriOctagon/DelayQueue.lean#L34)
+- [`TriOctagon.Driven.Delay.shift_inner`](TriOctagon/DelayQueue.lean#L38)
+- [`TriOctagon.Driven.Delay.advance_valid`](TriOctagon/DelayQueue.lean#L43)
+- [`TriOctagon.Driven.Delay.advance_work`](TriOctagon/DelayQueue.lean#L51)
+- [`TriOctagon.Driven.Delay.reassemble`](TriOctagon/DelayQueue.lean#L61)
+- [`TriOctagon.Driven.Delay.history_eq`](TriOctagon/DelayQueue.lean#L76)
+
 ## Delayed · 6
 
 - [`TriOctagon.Delayed.square`](TriOctagon/Delayed.lean#L18)
@@ -1201,6 +1251,28 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ResponseDrift.ray_factor`](TriOctagon/DriftScaling.lean#L42)
 - [`TriOctagon.ResponseDrift.flat_even`](TriOctagon/DriftScaling.lean#L47)
 - [`TriOctagon.ResponseDrift.cubic_ray`](TriOctagon/DriftScaling.lean#L67)
+
+## DrivenDynamics · 7
+
+- [`TriOctagon.Driven.Site.duhamel`](TriOctagon/DrivenDynamics.lean#L23)
+- [`TriOctagon.Driven.Site.regularity`](TriOctagon/DrivenDynamics.lean#L39)
+- [`TriOctagon.Driven.Site.work_to`](TriOctagon/DrivenDynamics.lean#L52)
+- [`TriOctagon.Driven.receiving_rhs`](TriOctagon/DrivenDynamics.lean#L79)
+- [`TriOctagon.Driven.receiving_ac`](TriOctagon/DrivenDynamics.lean#L96)
+- [`TriOctagon.Driven.sending_damping`](TriOctagon/DrivenDynamics.lean#L112)
+- [`TriOctagon.Driven.coupled`](TriOctagon/DrivenDynamics.lean#L146)
+
+## DrivenSite · 9
+
+- [`TriOctagon.Driven.Site.balance`](TriOctagon/DrivenSite.lean#L40)
+- [`TriOctagon.Driven.Site.regular`](TriOctagon/DrivenSite.lean#L48)
+- [`TriOctagon.Driven.Site.incoming_integrable`](TriOctagon/DrivenSite.lean#L69)
+- [`TriOctagon.Driven.Site.solve_exists`](TriOctagon/DrivenSite.lean#L86)
+- [`TriOctagon.Driven.Site.send_signal`](TriOctagon/DrivenSite.lean#L106)
+- [`TriOctagon.Driven.Site.exists_evolution`](TriOctagon/DrivenSite.lean#L121)
+- [`TriOctagon.Driven.Site.unique`](TriOctagon/DrivenSite.lean#L127)
+- [`TriOctagon.Driven.Site.trace_energy`](TriOctagon/DrivenSite.lean#L139)
+- [`TriOctagon.Driven.Site.endpoint_work`](TriOctagon/DrivenSite.lean#L143)
 
 ## EarlyMotion · 17
 
@@ -1332,6 +1404,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PeriodicExchange.storage_eq`](TriOctagon/ExchangeFrame.lean#L67)
 - [`TriOctagon.PeriodicExchange.matched_storage`](TriOctagon/ExchangeFrame.lean#L73)
 - [`TriOctagon.PeriodicExchange.prepared_feedback`](TriOctagon/ExchangeFrame.lean#L86)
+
+## ExchangeLink · 6
+
+- [`TriOctagon.Driven.step_exists`](TriOctagon/ExchangeLink.lean#L39)
+- [`TriOctagon.Driven.step_unique`](TriOctagon/ExchangeLink.lean#L46)
+- [`TriOctagon.Driven.step_matched`](TriOctagon/ExchangeLink.lean#L55)
+- [`TriOctagon.Driven.global_steps`](TriOctagon/ExchangeLink.lean#L68)
+- [`TriOctagon.Driven.conserved`](TriOctagon/ExchangeLink.lean#L83)
+- [`TriOctagon.Driven.histories`](TriOctagon/ExchangeLink.lean#L92)
 
 ## ExchangePorts · 11
 

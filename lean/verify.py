@@ -231,7 +231,7 @@ LINKS = {
     "ACCESS-01": ("Part", "LaunchLaw.radius LaunchLaw.power LaunchLaw.feedback_rate LaunchControl.rescaled LaunchControl.access Access.comparison", "The 1053/4096 threshold, coherent forcing and rescaled derivative estimate. Strong-path and concrete profile bounds still need to be linked to the full evolution."),
     "CAP-03": ("Part", "LaunchLaw.power LaunchLaw.derivative Concentration.certificate TransferWindow.measured TransferWindow.drift TransferWindow.transfer", "The launch and derivative bounds and 80/81 calculation are proved. The strong trajectory and external comparison estimates remain inputs."),
     "RECEIVE-01": ("Part", "LaunchControl.rescaled LaunchControl.access ReceivingEpisode.primitive_bound ReceivingEpisode.oscillator ReceivingEpisode.reference ReceivingEpisode.receiving ReceivingEpisode.recovery", "Registered drive bounds, quarter-capacity and 24/25 recovery with allocated intermediate stocks. Projected work, path linkage and strong estimates remain premises."),
-    "WT-03": ("Part", "Slab.path_ac Slab.work Slab.incoming Forced.clipped SlabExistence.forced SlabUnique.unique SlabUnique.delay SlabUnique.matched", "Existence, uniqueness and exact work on each forced interval for integrable inputs. The concrete characteristic histories, receiver and work matching across slabs remain open."),
+    "WT-03": ("Part", "DrivenSite.exists_evolution DrivenDynamics.duhamel DrivenDynamics.work_to DrivenDynamics.coupled ExchangeLink.histories ChannelHistory.arrival ChannelBalance.within_storage ChannelMotion.motion_continuous ChannelMotion.characteristic", "Coupled forced sites and variable-delay histories, including partial-slab work balance. The spatial registration, time isometry and clipping compatibility remain premises."),
     "HISTORY-01": ("Part", "Historical.matched Historical.changed_profile Historical.zero_angle PassiveContract.matched_runs PassiveContract.identifiable", "Matched raw trajectories under arbitrary passive observers, initialization criterion and identification of the wells. Production lineage and executable equivalence remain separate."),
     "KERNEL-01": ("Part", "AxialLedger.seven AxialLedger.prediction PassiveContract.erase PassiveContract.prediction_only PassiveContract.rejected_iff PassiveContract.supplied PassiveContract.false_parent", "Exact seven-term prediction and optional adjacent comparison. A zero area residual does not certify parentage. The 18 pinned tests passed separately. Full binary64 implementation equivalence remains outside Lean."),
     "GM06:C23": ("Exact", "LoopTables.all_fifteen LoopTables.reported_bounds LoopTables.coax_agreement LoopTables.native_agreement", "Exact rounding of all 15 reported controls from saved decimals and agreement checks against the other saved estimates. This is a finite transcription claim only."),
@@ -263,10 +263,15 @@ def parse():
     for path in paths:
         contents = path.read_text(encoding="utf-8")
         deps.update(re.findall(r"^(?:public )?import (Mathlib\.\S+)", contents, re.M))
-        namespace = None
+        # A module can open a nested namespace then return to the parent.
+        # Lean's audit checks all fully qualified names computed here.
+        namespaces = []
         for line, text in enumerate(contents.splitlines(), 1):
             if text.startswith("namespace "):
-                namespace = text.split()[1]
+                namespaces.append(text.split()[1])
+            elif namespaces and text.split() == ["end", namespaces[-1]]:
+                namespaces.pop()
+            namespace = ".".join(namespaces)
             if match := re.match(r"^(?:@\[.*?\] )?theorem ([^\s:(]+)", text):
                 key = f"{path.stem}.{match[1]}"
                 if key in named or not namespace or not namespace.startswith("TriOctagon."):

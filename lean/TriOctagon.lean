@@ -313,3 +313,11 @@ public import TriOctagon.LaunchLaw
 public import TriOctagon.LaunchControl
 public import TriOctagon.ReturnSurface
 public import TriOctagon.ReturnChart
+public import TriOctagon.DrivenSite
+public import TriOctagon.DelayQueue
+public import TriOctagon.ExchangeLink
+public import TriOctagon.DrivenDynamics
+public import TriOctagon.ChannelShift
+public import TriOctagon.ChannelHistory
+public import TriOctagon.ChannelBalance
+public import TriOctagon.ChannelMotion

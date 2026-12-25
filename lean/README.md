@@ -94,6 +94,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Chiral drift | [Joint analytic branch](TWISTED.md) | One shared neighborhood and division on the intersecting equality planes. |
 | Drive bounds | [Launch and feedback](LAUNCH.md) | General yaw, coherent power and the rescaled time derivative. |
 | Return dynamics | [Clipping and chart identities](CA04.md#connecting-the-certificate-to-the-printed-map) | Exact schedule for all repeated blocks. |
+| Driven transport | [Boundary histories](DRIVEN.md) | Coupled sites, delayed arrival and within-interval work. |
 
 ## Reproduce the checks
 
