@@ -95,6 +95,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Drive bounds | [Launch and feedback](LAUNCH.md) | General yaw, coherent power and the rescaled time derivative. |
 | Return dynamics | [Clipping and chart identities](CA04.md#connecting-the-certificate-to-the-printed-map) | Exact schedule for all repeated blocks. |
 | Driven transport | [Boundary histories](DRIVEN.md) | Coupled sites, delayed arrival and within-interval work. |
+| Fourier entrance | [Step 301 and its tail](ENTRANCE.md) | Actual last update and convergence conditional on the preceding box. |
 
 ## Reproduce the checks
 

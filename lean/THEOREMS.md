@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3208 named public theorems in 321 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3252 named public theorems in 326 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1336,6 +1336,65 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.EnergyFlow.cap_bound`](TriOctagon/EnergyFlow.lean#L26)
 - [`TriOctagon.EnergyFlow.truncation`](TriOctagon/EnergyFlow.lean#L72)
 - [`TriOctagon.EnergyFlow.zero_work`](TriOctagon/EnergyFlow.lean#L81)
+
+## EntranceBox · 10
+
+- [`TriOctagon.EntranceBox.bounds`](TriOctagon/EntranceBox.lean#L34)
+- [`TriOctagon.EntranceBox.rate_bound`](TriOctagon/EntranceBox.lean#L37)
+- [`TriOctagon.EntranceBox.rad_pos`](TriOctagon/EntranceBox.lean#L38)
+- [`TriOctagon.EntranceBox.Tight.root`](TriOctagon/EntranceBox.lean#L42)
+- [`TriOctagon.EntranceBox.Tight.coord`](TriOctagon/EntranceBox.lean#L50)
+- [`TriOctagon.EntranceBox.start`](TriOctagon/EntranceBox.lean#L55)
+- [`TriOctagon.EntranceBox.Near.mono`](TriOctagon/EntranceBox.lean#L63)
+- [`TriOctagon.EntranceBox.Near.dist_bound`](TriOctagon/EntranceBox.lean#L66)
+- [`TriOctagon.EntranceBox.Near.mem`](TriOctagon/EntranceBox.lean#L73)
+- [`TriOctagon.EntranceBox.Near.up`](TriOctagon/EntranceBox.lean#L86)
+
+## EntranceReadout · 9
+
+- [`TriOctagon.EntranceReadout.positive`](TriOctagon/EntranceReadout.lean#L17)
+- [`TriOctagon.EntranceReadout.first_pre`](TriOctagon/EntranceReadout.lean#L21)
+- [`TriOctagon.EntranceReadout.first_live`](TriOctagon/EntranceReadout.lean#L29)
+- [`TriOctagon.EntranceReadout.initial_step`](TriOctagon/EntranceReadout.lean#L36)
+- [`TriOctagon.EntranceReadout.initial_gauge`](TriOctagon/EntranceReadout.lean#L50)
+- [`TriOctagon.EntranceReadout.area_bound`](TriOctagon/EntranceReadout.lean#L72)
+- [`TriOctagon.EntranceReadout.signs`](TriOctagon/EntranceReadout.lean#L78)
+- [`TriOctagon.EntranceReadout.flips`](TriOctagon/EntranceReadout.lean#L91)
+- [`TriOctagon.EntranceReadout.repaired`](TriOctagon/EntranceReadout.lean#L108)
+
+## EntranceReceipt · 7
+
+- [`TriOctagon.EntranceReceipt.contained`](TriOctagon/EntranceReceipt.lean#L83)
+- [`TriOctagon.EntranceReceipt.margins`](TriOctagon/EntranceReceipt.lean#L91)
+- [`TriOctagon.EntranceReceipt.separation`](TriOctagon/EntranceReceipt.lean#L97)
+- [`TriOctagon.EntranceReceipt.weighted_rows`](TriOctagon/EntranceReceipt.lean#L107)
+- [`TriOctagon.EntranceReceipt.ratio`](TriOctagon/EntranceReceipt.lean#L112)
+- [`TriOctagon.EntranceReceipt.interior`](TriOctagon/EntranceReceipt.lean#L117)
+- [`TriOctagon.EntranceReceipt.fraction`](TriOctagon/EntranceReceipt.lean#L127)
+
+## EntranceSlope · 7
+
+- [`TriOctagon.EntranceBox.checked`](TriOctagon/EntranceSlope.lean#L15)
+- [`TriOctagon.EntranceBox.weighted`](TriOctagon/EntranceSlope.lean#L20)
+- [`TriOctagon.EntranceBox.pointwise`](TriOctagon/EntranceSlope.lean#L39)
+- [`TriOctagon.EntranceBox.along`](TriOctagon/EntranceSlope.lean#L49)
+- [`TriOctagon.EntranceBox.Near.turn`](TriOctagon/EntranceSlope.lean#L73)
+- [`TriOctagon.EntranceBox.shrink`](TriOctagon/EntranceSlope.lean#L83)
+- [`TriOctagon.EntranceBox.last_update`](TriOctagon/EntranceSlope.lean#L89)
+
+## EntranceTail · 11
+
+- [`TriOctagon.EntranceBox.decode_q`](TriOctagon/EntranceTail.lean#L16)
+- [`TriOctagon.EntranceBox.mirrored`](TriOctagon/EntranceTail.lean#L21)
+- [`TriOctagon.EntranceBox.safe_domain`](TriOctagon/EntranceTail.lean#L29)
+- [`TriOctagon.EntranceBox.safe.turn`](TriOctagon/EntranceTail.lean#L32)
+- [`TriOctagon.EntranceBox.AtPoint.advance`](TriOctagon/EntranceTail.lean#L43)
+- [`TriOctagon.EntranceBox.AtPoint.start`](TriOctagon/EntranceTail.lean#L53)
+- [`TriOctagon.EntranceBox.entry`](TriOctagon/EntranceTail.lean#L60)
+- [`TriOctagon.EntranceBox.advance_two`](TriOctagon/EntranceTail.lean#L70)
+- [`TriOctagon.EntranceBox.tail`](TriOctagon/EntranceTail.lean#L82)
+- [`TriOctagon.EntranceBox.enters_trap`](TriOctagon/EntranceTail.lean#L97)
+- [`TriOctagon.EntranceBox.capture`](TriOctagon/EntranceTail.lean#L123)
 
 ## EntryTail · 3
 

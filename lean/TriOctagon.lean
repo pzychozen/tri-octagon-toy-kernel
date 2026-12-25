@@ -321,3 +321,8 @@ public import TriOctagon.ChannelShift
 public import TriOctagon.ChannelHistory
 public import TriOctagon.ChannelBalance
 public import TriOctagon.ChannelMotion
+public import TriOctagon.EntranceSlope
+public import TriOctagon.EntranceTail
+public import TriOctagon.EntranceBox
+public import TriOctagon.EntranceReadout
+public import TriOctagon.EntranceReceipt
