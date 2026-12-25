@@ -93,6 +93,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Alternating attractor | [Terminal interval](STRIP.md) | Direct existence, derivative bounds and convergence to a single phase. |
 | Chiral drift | [Joint analytic branch](TWISTED.md) | One shared neighborhood and division on the intersecting equality planes. |
 | Drive bounds | [Launch and feedback](LAUNCH.md) | General yaw, coherent power and the rescaled time derivative. |
+| Return dynamics | [Clipping and chart identities](CA04.md#connecting-the-certificate-to-the-printed-map) | Exact schedule for all repeated blocks. |
 
 ## Reproduce the checks
 

@@ -311,3 +311,5 @@ public import TriOctagon.D1NoQuartic
 public import TriOctagon.D1Signs
 public import TriOctagon.LaunchLaw
 public import TriOctagon.LaunchControl
+public import TriOctagon.ReturnSurface
+public import TriOctagon.ReturnChart

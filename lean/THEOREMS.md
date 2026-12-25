@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3140 named public theorems in 311 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3151 named public theorems in 313 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2926,6 +2926,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ReturnBox.inward`](TriOctagon/ReturnBox.lean#L71)
 - [`TriOctagon.ReturnBox.attraction`](TriOctagon/ReturnBox.lean#L96)
 
+## ReturnChart · 6
+
+- [`TriOctagon.ReturnChart.circle`](TriOctagon/ReturnChart.lean#L19)
+- [`TriOctagon.ReturnChart.upper`](TriOctagon/ReturnChart.lean#L24)
+- [`TriOctagon.ReturnChart.resolve`](TriOctagon/ReturnChart.lean#L43)
+- [`TriOctagon.ReturnChart.norm_plane`](TriOctagon/ReturnChart.lean#L58)
+- [`TriOctagon.ReturnChart.half`](TriOctagon/ReturnChart.lean#L66)
+- [`TriOctagon.ReturnChart.coordinate_step`](TriOctagon/ReturnChart.lean#L88)
+
 ## ReturnData · 7
 
 - [`TriOctagon.ReturnData.small_test`](TriOctagon/ReturnData.lean#L25)
@@ -2935,6 +2944,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ReturnData.subset`](TriOctagon/ReturnData.lean#L48)
 - [`TriOctagon.ReturnData.entry`](TriOctagon/ReturnData.lean#L70)
 - [`TriOctagon.ReturnData.common_limit`](TriOctagon/ReturnData.lean#L82)
+
+## ReturnSurface · 5
+
+- [`TriOctagon.ReturnSurface.envelope2`](TriOctagon/ReturnSurface.lean#L16)
+- [`TriOctagon.ReturnSurface.envelope45`](TriOctagon/ReturnSurface.lean#L39)
+- [`TriOctagon.ReturnSurface.unclipped`](TriOctagon/ReturnSurface.lean#L55)
+- [`TriOctagon.ReturnSurface.surface`](TriOctagon/ReturnSurface.lean#L82)
+- [`TriOctagon.ReturnSurface.all_blocks`](TriOctagon/ReturnSurface.lean#L87)
 
 ## Returning · 15
 
