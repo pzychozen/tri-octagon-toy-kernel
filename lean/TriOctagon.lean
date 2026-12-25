@@ -488,3 +488,17 @@ public import TriOctagon.PhaseCoefficient
 public import TriOctagon.PhaseJoint
 public import TriOctagon.PhaseArctan
 public import TriOctagon.PhaseQuotient
+public import TriOctagon.M2Slide
+public import TriOctagon.M2Parity
+public import TriOctagon.M2Partials
+public import TriOctagon.M2Window
+public import TriOctagon.M2Projected
+public import TriOctagon.ABCParam
+public import TriOctagon.ABCRegular
+public import TriOctagon.ABCFull
+public import TriOctagon.ABCInvert
+public import TriOctagon.ABCImplicitLocal
+public import TriOctagon.ABCDivide
+public import TriOctagon.ABCStart
+public import TriOctagon.ABCPositive
+public import TriOctagon.ABCCycle

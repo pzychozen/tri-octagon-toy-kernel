@@ -116,6 +116,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Carrier comparisons | [What survives each switch](CARRIERSWITCH.md) | Equal energy with a different Fourier successor, WT port and PHASE domain. |
 | Source and receiver | [Response and ambiguity](RESPONSE.md) | Work, smooth force probes, passive histories and donor allocations. |
 | Phase sensitivity | [Every update and the limit](PHASEFINITE.md) | Finite native derivative and a separate conditional exchange of limits. |
+| Onset | [Local nonlinear branch](ONSET.md) | Joint smooth division, five-coordinate exchange and a separate scalar stability theorem. |
 
 ## Reproduce the checks
 

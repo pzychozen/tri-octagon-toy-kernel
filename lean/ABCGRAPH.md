@@ -1,5 +1,7 @@
 # ABC-01 · From the slaved onset to the repaired trap
 
+[The local five-coordinate branch](ONSET.md) now exists independently of all 128 patch records. [The divided centre](M2GERM.md) also has a right derivative in μ. The continuation to the remote endpoint is a separate question.
+
 [The connection theorem](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex#L365) concerns the selected alternating family with \(\epsilon=1/20\), \(g=1/5\), the paper's three wells and \(\lambda=(1+1/m_1)/9+\mu\). The critical data come from the exact M2 host. The host at \(\mu=0\) is the collapse point of this family. The alternating cycles have positive \(\mu\).
 
 **Status is partial.** [ABCClose](TriOctagon/ABCClose.lean) gives `ABC.certified` and `ABC.from_estimates`. Lean derives the full graph, its positive-parameter analyticity, its normalized onset limit and its M3 identity **provided that the primitive enclosures in `Raw u` hold**. All 128 tests and 127 joins have Lean proofs of their arithmetic. The remaining work is to prove that those primitive intervals enclose the values and derivatives of the actual divided residual. A successful branch test in the original software and a Lean proof of those enclosures are separate results.
