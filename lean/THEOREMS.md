@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3620 named public theorems in 380 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3635 named public theorems in 384 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -37,6 +37,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Accounting.uncoupled`](TriOctagon/Accounting.lean#L87)
 - [`TriOctagon.Accounting.donor`](TriOctagon/Accounting.lean#L97)
 - [`TriOctagon.Accounting.blind`](TriOctagon/Accounting.lean#L103)
+
+## ActualCredit · 3
+
+- [`TriOctagon.EmptyLaunch.Dial.at_ref`](TriOctagon/ActualCredit.lean#L22)
+- [`TriOctagon.EmptyLaunch.Dial.payment_bound`](TriOctagon/ActualCredit.lean#L30)
+- [`TriOctagon.EmptyLaunch.Dial.credit`](TriOctagon/ActualCredit.lean#L44)
 
 ## Aligned · 5
 
@@ -2275,6 +2281,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.LaunchControl.rescaled`](TriOctagon/LaunchControl.lean#L27)
 - [`TriOctagon.LaunchControl.access`](TriOctagon/LaunchControl.lean#L61)
 
+## LaunchDebit · 5
+
+- [`TriOctagon.EmptyLaunch.Setup.nonzero`](TriOctagon/LaunchDebit.lean#L16)
+- [`TriOctagon.EmptyLaunch.Setup.payment`](TriOctagon/LaunchDebit.lean#L35)
+- [`TriOctagon.EmptyLaunch.Setup.launch_slope`](TriOctagon/LaunchDebit.lean#L38)
+- [`TriOctagon.EmptyLaunch.Setup.load_deriv`](TriOctagon/LaunchDebit.lean#L44)
+- [`TriOctagon.EmptyLaunch.Setup.early`](TriOctagon/LaunchDebit.lean#L52)
+
 ## LaunchFlow · 14
 
 - [`TriOctagon.EmptyLaunch.Setup.runs`](TriOctagon/LaunchFlow.lean#L15)
@@ -4458,6 +4472,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fusion.separate`](TriOctagon/Tower.lean#L135)
 - [`TriOctagon.Fusion.tower_stage`](TriOctagon/Tower.lean#L157)
 - [`TriOctagon.Fusion.universe_stage`](TriOctagon/Tower.lean#L167)
+
+## TransferFlow · 4
+
+- [`TriOctagon.EmptyLaunch.Dial.ref_jet`](TriOctagon/TransferFlow.lean#L34)
+- [`TriOctagon.EmptyLaunch.Dial.ref_deriv`](TriOctagon/TransferFlow.lean#L47)
+- [`TriOctagon.EmptyLaunch.Dial.yload`](TriOctagon/TransferFlow.lean#L63)
+- [`TriOctagon.EmptyLaunch.Dial.drive_bound`](TriOctagon/TransferFlow.lean#L67)
+
+## TransferStock · 3
+
+- [`TriOctagon.EmptyLaunch.Dial.norm_split`](TriOctagon/TransferStock.lean#L18)
+- [`TriOctagon.EmptyLaunch.Dial.measured`](TriOctagon/TransferStock.lean#L59)
+- [`TriOctagon.EmptyLaunch.Dial.transfer`](TriOctagon/TransferStock.lean#L79)
 
 ## TransferWindow · 8
 

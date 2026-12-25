@@ -380,3 +380,7 @@ public import TriOctagon.OrbitSlope
 public import TriOctagon.ExchangeSlope
 public import TriOctagon.LaunchFlow
 public import TriOctagon.AccessFlow
+public import TriOctagon.TransferFlow
+public import TriOctagon.TransferStock
+public import TriOctagon.LaunchDebit
+public import TriOctagon.ActualCredit
