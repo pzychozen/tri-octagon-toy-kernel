@@ -73,6 +73,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Four-update certificate | [Z and the finite band](ZCONTACT.md) | Exact starting coordinates, all five readings and finite section tests. |
 | A–B outer envelope | [Chambers and event](OUTER.md) | Full support lists, transition and edge counts. |
 | Frozen sources | [Static field equations](STATICFIELD.md) | Current, Fourier projection, exterior laws and the scalar inverse premise. |
+| CA04 | [Return-map bounds](CA04.md) | Two rectangles, a common fixed point and five entry enclosures. |
 
 ## Reproduce the checks
 

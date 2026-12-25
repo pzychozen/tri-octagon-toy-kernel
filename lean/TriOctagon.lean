@@ -228,3 +228,5 @@ public import TriOctagon.TransverseMode
 public import TriOctagon.CurrentPotential
 public import TriOctagon.ExteriorField
 public import TriOctagon.FrozenFields
+public import TriOctagon.ReturnBox
+public import TriOctagon.ReturnData

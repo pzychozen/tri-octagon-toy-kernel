@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2496 named public theorems in 228 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2508 named public theorems in 230 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2249,6 +2249,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.History.delay`](TriOctagon/Retarded.lean#L100)
 - [`TriOctagon.History.entry_causal`](TriOctagon/Retarded.lean#L105)
 - [`TriOctagon.History.causal`](TriOctagon/Retarded.lean#L131)
+
+## ReturnBox · 5
+
+- [`TriOctagon.ReturnBox.interpolate`](TriOctagon/ReturnBox.lean#L27)
+- [`TriOctagon.ReturnBox.increment`](TriOctagon/ReturnBox.lean#L38)
+- [`TriOctagon.ReturnBox.metric`](TriOctagon/ReturnBox.lean#L58)
+- [`TriOctagon.ReturnBox.inward`](TriOctagon/ReturnBox.lean#L71)
+- [`TriOctagon.ReturnBox.attraction`](TriOctagon/ReturnBox.lean#L96)
+
+## ReturnData · 7
+
+- [`TriOctagon.ReturnData.small_test`](TriOctagon/ReturnData.lean#L25)
+- [`TriOctagon.ReturnData.small_weighted`](TriOctagon/ReturnData.lean#L28)
+- [`TriOctagon.ReturnData.large_test`](TriOctagon/ReturnData.lean#L40)
+- [`TriOctagon.ReturnData.large_weighted`](TriOctagon/ReturnData.lean#L43)
+- [`TriOctagon.ReturnData.subset`](TriOctagon/ReturnData.lean#L48)
+- [`TriOctagon.ReturnData.entry`](TriOctagon/ReturnData.lean#L70)
+- [`TriOctagon.ReturnData.common_limit`](TriOctagon/ReturnData.lean#L82)
 
 ## Returning · 15
 
