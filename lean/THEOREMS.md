@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2040 named public theorems in 182 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2071 named public theorems in 187 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -390,6 +390,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Clock.return_iff`](TriOctagon/Clock.lean#L78)
 - [`TriOctagon.Clock.shear_roots`](TriOctagon/Clock.lean#L92)
 
+## CloseBox · 10
+
+- [`TriOctagon.CloseBox.anchored`](TriOctagon/CloseBox.lean#L27)
+- [`TriOctagon.CloseBox.coeff`](TriOctagon/CloseBox.lean#L31)
+- [`TriOctagon.CloseBox.centered`](TriOctagon/CloseBox.lean#L35)
+- [`TriOctagon.CloseBox.onsite`](TriOctagon/CloseBox.lean#L46)
+- [`TriOctagon.CloseBox.pre_bound`](TriOctagon/CloseBox.lean#L55)
+- [`TriOctagon.CloseBox.usable`](TriOctagon/CloseBox.lean#L65)
+- [`TriOctagon.CloseBox.step`](TriOctagon/CloseBox.lean#L72)
+- [`TriOctagon.CloseBox.origin`](TriOctagon/CloseBox.lean#L90)
+- [`TriOctagon.CloseBox.around_bound`](TriOctagon/CloseBox.lean#L92)
+- [`TriOctagon.CloseBox.base`](TriOctagon/CloseBox.lean#L98)
+
 ## Coaxial · 8
 
 - [`TriOctagon.Coaxial.geometry`](TriOctagon/Coaxial.lean#L22)
@@ -428,6 +441,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.comparison`](TriOctagon/Comparison.lean#L46)
 - [`TriOctagon.NPC.profile_order`](TriOctagon/Comparison.lean#L55)
 - [`TriOctagon.NPC.profile_nonconstant`](TriOctagon/Comparison.lean#L76)
+
+## ConeEntry · 3
+
+- [`TriOctagon.ConeEntry.threshold`](TriOctagon/ConeEntry.lean#L16)
+- [`TriOctagon.ConeEntry.relative`](TriOctagon/ConeEntry.lean#L22)
+- [`TriOctagon.ConeEntry.inside`](TriOctagon/ConeEntry.lean#L49)
+
+## ConeExclusion · 5
+
+- [`TriOctagon.ConeExclusion.exact_tangent`](TriOctagon/ConeExclusion.lean#L13)
+- [`TriOctagon.ConeExclusion.rational_upper`](TriOctagon/ConeExclusion.lean#L21)
+- [`TriOctagon.ConeExclusion.separation`](TriOctagon/ConeExclusion.lean#L25)
+- [`TriOctagon.ConeExclusion.coords`](TriOctagon/ConeExclusion.lean#L35)
+- [`TriOctagon.ConeExclusion.outside`](TriOctagon/ConeExclusion.lean#L41)
 
 ## ContactThreshold · 7
 
@@ -703,6 +730,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Enclose.small`](TriOctagon/Enclose.lean#L104)
 - [`TriOctagon.Enclose.Covers.advance`](TriOctagon/Enclose.lean#L112)
 
+## EntryTail · 3
+
+- [`TriOctagon.EntryTail.nine`](TriOctagon/EntryTail.lean#L13)
+- [`TriOctagon.EntryTail.narrow`](TriOctagon/EntryTail.lean#L19)
+- [`TriOctagon.EntryTail.uniform`](TriOctagon/EntryTail.lean#L29)
+
 ## Envelope · 8
 
 - [`TriOctagon.Lens.default_miss`](TriOctagon/Envelope.lean#L15)
@@ -769,6 +802,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.FieldWork.magnetic_variation`](TriOctagon/FieldWork.lean#L149)
 - [`TriOctagon.FieldWork.magnetic_half`](TriOctagon/FieldWork.lean#L168)
 - [`TriOctagon.FieldWork.remove_self`](TriOctagon/FieldWork.lean#L193)
+
+## FirstEntry · 10
+
+- [`TriOctagon.FirstEntry.checked`](TriOctagon/FirstEntry.lean#L27)
+- [`TriOctagon.FirstEntry.product`](TriOctagon/FirstEntry.lean#L31)
+- [`TriOctagon.FirstEntry.reject`](TriOctagon/FirstEntry.lean#L35)
+- [`TriOctagon.FirstEntry.range`](TriOctagon/FirstEntry.lean#L47)
+- [`TriOctagon.FirstEntry.close`](TriOctagon/FirstEntry.lean#L60)
+- [`TriOctagon.FirstEntry.reverse`](TriOctagon/FirstEntry.lean#L72)
+- [`TriOctagon.FirstEntry.enter`](TriOctagon/FirstEntry.lean#L78)
+- [`TriOctagon.FirstEntry.through`](TriOctagon/FirstEntry.lean#L98)
+- [`TriOctagon.FirstEntry.first`](TriOctagon/FirstEntry.lean#L114)
+- [`TriOctagon.FirstEntry.early_turn`](TriOctagon/FirstEntry.lean#L122)
 
 ## Forces · 16
 

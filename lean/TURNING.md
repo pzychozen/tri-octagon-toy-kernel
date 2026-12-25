@@ -4,6 +4,8 @@
 
 For \(\Omega_0=(1+i,1+i,1-2i)\), the mean starts at \(1\). Keep \(\varepsilon=1/10,\ g=1/60,\ \lambda=1/300\) and \(k=(999/1000,1,1001/1000)\) throughout. [TurnTail.original](TriOctagon/TurnTail.lean) links the early turn to the nonvanishing prestages, strict admission at update 50 and quantitative convergence. Run `lake build TriOctagon.TurnTail` in the Lean directory.
 
+The [first-entry extension](FIRST_ENTRY.md) separately verifies update 41 on the full Lab perturbation box.
+
 ## TURN-01 · What actually moves?
 
 Write \(\Delta_n=m_{n+1}-m_n\) for the complex mean increment. [Turning.bounds](TriOctagon/Turning.lean) proves these closed intervals, with terminating decimals read as rationals.

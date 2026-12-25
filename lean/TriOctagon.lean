@@ -182,3 +182,8 @@ public import TriOctagon.TurnOpen
 public import TriOctagon.Capture
 public import TriOctagon.TailEstimate
 public import TriOctagon.TurnTail
+public import TriOctagon.CloseBox
+public import TriOctagon.ConeExclusion
+public import TriOctagon.ConeEntry
+public import TriOctagon.FirstEntry
+public import TriOctagon.EntryTail

@@ -64,6 +64,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Sampling | [Exact tangent samples](SAMPLING.md) | Inverse-distance wire derivatives and the 1,024-site sign certificate. |
 | Smooth sources | [Posed density](POSED_SOURCE.md) | Normalized radial profiles, mass and moment integrals of the adopted dictionary. |
 | Original turning trajectory | [Turn, capture and convergence](TURNING.md) | Certified mean increments, all 50 steps, a common cone and the tail estimate for nearby entrances. |
+| First entry | [The full perturbation box](FIRST_ENTRY.md) | First entry at 41 for all six coordinate perturbations up to 10⁻⁹, with the published tail still starting at 50. |
 
 ## Reproduce the checks
 
