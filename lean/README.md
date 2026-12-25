@@ -83,6 +83,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Passive loop tables | [Saved-value checks](LOOPTABLES.md) | Exact rounding, reported differences and comparison tolerances. |
 | Signed angle | [Paper F](ANGULAR.md) and [resonances](RESONANCE.md) | Native finite iterates, limiting hypotheses and exact resonance endpoints. |
 | Early motion | [Carried state](EARLY_MOTION.md) and [repeated drive](SIM02.md) | Sequential reads, velocity and the scope of the saved comparisons. |
+| Storage and readout | [Calibration and signed ambiguity](ACCOUNTING.md) | What a mass, energy or launch cost can determine. |
 
 ## Reproduce the checks
 
@@ -109,4 +110,4 @@ A theorem verifies its formal statement. Connecting a definition to a particular
 
 The [remaining claims](FRONTIERS.md) are grouped by the kind of work needed to settle them. The [claim register](COVERAGE.md) gives each source location and its latest proof status.
 
-The [turning trajectory](TURNING.md) now has its own Lean enclosure and convergence proof. Further steps include deriving response matrices directly from the differentiable native map on its regular chart and connecting local polynomials to those derivatives. The [alternating branch](../notebook/045_Science_Atlas/PAPERS.md#alternating-branch) still needs separate certified interval and continuation arguments.
+For one example of the distinction, [the alternating branch](ALTERNATING.md) lifts a regular exchanged quotient pair to a full two-cycle. Proving that a particular initial state reaches the branch still requires the 301-step entrance certificate. Proving continuation across the stated range requires checking the 128 intervals and their joins.

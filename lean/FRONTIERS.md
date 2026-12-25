@@ -1,35 +1,49 @@
-# What remains to be checked
+# What Lean has checked and what remains
 
-This is a reading guide to the 45 pending IDs after the first-entry and dipole proofs. The [live register](COVERAGE.md) records the current status of each one and links to the pinned primary sources. Search for the exact ID there. The groups below separate work that calls for another proof from work that calls for additional evidence or a modeling decision.
+Of the 45 claims in this pass, 13 now have exact coverage, 25 have partial proofs and 7 remain pending. Across all 236 claims the totals are **204 Exact, 25 Part and 7 Pending**. The [claim register](COVERAGE.md) links each ID to its source, proof declarations and scope. The [theorem index](THEOREMS.md) counts individual results, including supporting lemmas.
 
-## Mathematical work
+## Exact coverage in this pass
 
-| Claim IDs | What would close the gap |
+| Claim IDs | Result under the source premises |
 |---|---|
-| A-03, NPC-01 | Relate the actual derivative on a transverse chart to nonlinear attraction or local potential descent. Keep the sampled stability region qualified as numerical evidence. |
-| F-01, F-02, DRIFT-01, RD-01, RD-02, RD-03, RD-04 | Derive the angular coefficient, justify the limiting calculation and control the local branches uniformly. Check the signs with one orientation and distinguish the diagnostic of a prepared aligned state from drift on a chiral branch. |
-| G-02, G-03, ABC-01, ABC-02, ABC-03 | Prove the flip and the continuation of the quotient branch. Link the normalized 301-step entrance to the actual attracting cycle. The entrance estimate, attraction interval and continuation interval have separate scopes. |
-| OUTER-01, OUTER-02, OUTER-03, OUTER-04 | Certify the supporting planes and cyclic sides throughout both chambers and at the transition. Check adjacency on the actual ridges and prove completeness of the facet list. A list of facets seen at selected parameters cannot settle this. |
-| CZ-03, SRG-ATTR-03 | Check the four-update geometric enclosure on the original input box and the distinct 800-update return-map attraction certificate. Both require new bounds beyond the ones in [First entry](FIRST_ENTRY.md). |
-| RX-01, WT-03 | Construct the global mild evolutions under their respective coupling and boundary laws. Match the total storage identities to those solutions. [History observation](WT.md) and [weak carrier work](TRACES.md) give useful component results. |
-| CREDIT-01, CAP-03, ACCESS-01, RECEIVE-01 | Verify the complete evolution leading to each numerical threshold. The energy comparison must use the same preparation and the specified intermediate stock. [Algebraic capacity](EXCHANGE.md) alone cannot establish that an orbit attains it. |
-| GM01:COND-01, GM02:GM02-02 | Derive the static field solutions and the exact cross energies for finite radial sources. Keep the radial mass and moment profiles separate from the circulating line source. |
+| OUTER-02 | [Ridge closure](RIDGE.md) proves completeness when every true supporting side has its adjacent maximal facet in the list. |
+| OUTER-01, OUTER-03, OUTER-04 | [The closed A–B family](OUTER.md) has one interior transition. The facet counts are 56, 50 and 44. Six patches regroup, 38 label sets persist and no maximal facet has ten distinct vertices. |
+| CZ-03 | [Five observations](ZCONTACT.md) enclose the initial state and four native updates on the whole specified input box. Only the first update places the observation inside the band. |
+| NPC-01 | [Native potential](LOCALDESCENT.md) decreases locally off the admitted fixed circle under both strict normal stability tests. |
+| A-03 | [Transverse dynamics](FLOQUET.md) separates derivative tests from attraction, including a neutral counterexample. The sampled parameter region remains numerical evidence. |
+| F-01 | [Finite signed angle](ANGULAR.md) has the fourth-order sine coefficient on the specified phase-off branch. |
+| RD-03, RD-04 | [Drift](DRIFTCHECKS.md) has the stated small-step orders on the supplied branches. Aligned and conjugate chiral states can give different signed advances at the same parameters. |
+| ABC-02 | [Cycle lifting](ALTERNATING.md) gives a primitive two-cycle and its neutral common-phase family from a regular exchanged quotient pair. |
+| GM02:GM02-02 | [Finite radial profiles](RADIALPROFILE.md) give exact mutual energies and their time derivative for separated supports. |
+| GM06:C23 | [Saved control values](LOOPTABLES.md) give 15 checked roundings and 12 secondary comparisons. This verifies the table arithmetic at the recorded resolutions. The numerical integration was not rerun. |
 
-## Model choices and scope
+## Partial proofs and remaining premises
 
-| Claim IDs | What the existing mathematics leaves undecided |
+| Claim IDs | What would complete the link to the source |
 |---|---|
-| GM01:INH-04, GM01:EXT-02 | Identify each inherited channel and state which additional static field and mechanical laws are being assumed. The proposed source dictionary alone does not select them. |
-| GM01:OPEN-01, GM02:GM02-O1 | Physical source selection, calibration, carrier choice, clock, causal transport and validation remain open. A mathematical development can explore explicit choices while those questions remain open. |
-| GM03:GM03-09, GM05:C21 | The cited readouts and storage laws leave the proposed carrier, source donor and autonomous receiving response unspecified. A universal impossibility statement would be stronger than that documented gap. |
+| F-02, ATLAS-F-01 | [Angle limits](ANGULAR.md) and [all-degree resonances](RESONANCE.md) cover coefficient limits and the resonance interval. Derive the phase variation, uniform analytic charts and limiting denominator for the native map. |
+| G-02 | [Scalar onset](ALTERNATING.md) needs the native reduction and transverse estimates at the critical point. |
+| G-03 | [Capture](ALTERNATING.md) gives a limiting rotation once the quotient is trapped. Verify the 301-step entrance, trapping and contraction estimates. |
+| ABC-01, ABC-03 | [Continuation and attraction](ALTERNATING.md) require certificates for 128 intervals, their endpoint identifications and the native derivative enclosures across the final interval. |
+| RD-01, RD-02, DRIFT-01 | [The aligned branch](DRIFTCHECKS.md) is controlled. Establish the chiral inverse and regularity estimates, derive the analytic quotient and identify the source Taylor coefficients. |
+| SRG-ATTR-03 | [The CA04 return map](CA04.md) has a conditional attraction proof and five entry enclosures. Propagate the actual 800 updates to certify the map and those enclosures. |
+| RX-01 | [Global mild evolution](MILD.md) assumes an isometric free group and bounded feedback. Construct the periodic translation and profile operators and verify their regularity. |
+| WT-03 | [Forced intervals](SLABS.md) have existence, uniqueness and work identities for integrable inputs. Supply the actual histories, receiver evolution and matching of work across intervals. |
+| CREDIT-01, CAP-03, ACCESS-01, RECEIVE-01 | [Exchange bounds](EPISODES.md) use the specified stock denominators. Verify the strong trajectories, launches, operator bounds and comparisons for the concrete preparations. |
+| GM01:COND-01 | [Static fields](STATICFIELD.md) use a scalar Newton inverse for the interior laws. Construct that singular integral and prove all-space uniqueness. |
+| GM01:INH-04, GM01:EXT-02 | [Calibration and virtual work](ACCOUNTING.md) expose the extra choices in connecting native intensity, transport and physical source, passive and inertial masses. A physical assignment requires its own premises. |
+| GM03:GM03-09, GM05:C21 | [Signed storage and launch](ACCOUNTING.md) show what energy and cost alone lose. Identifying an actual carrier, donor and autonomous receiving law remains open. |
+| HISTORY-01, KERNEL-01 | [The matched polar law](HISTORICAL.md) and [seven-term identity](AXIAL_LEDGER.md) hold over ideal scalars. Documentary lineage, versioned binary64 behavior and the supplied-pair contract require separate checks. |
+| EARLY-01-01, EARLY-02-01 | [Sequential motion](EARLY_MOTION.md) takes draws as inputs. [The repeated-drive check](SIM02.md) uses recorded minima for 1,400 comparisons. Reconstructing the random checkpoint, trajectories and reductions would require additional evidence. |
 
-## Evidence and provenance
+## Pending evidence and model choices
 
-| Claim IDs | Appropriate check |
+| Claim IDs | Why these stay open |
 |---|---|
-| ORIG-01, HISTORY-01, SRG-ORIG-01, VOL-III-03, ATLAS-01, ATLAS-F-01 | Check the surviving texts, version history, assumptions and archived tables. Preserve any missing inputs or deferred comparisons. |
-| EARLY-01-01, EARLY-02-01, SRG-ATTR-03 | Replay the recorded populations, randomness, update order and initialization where available. For the return map, replay supplies separate evidence of entrance in addition to the mathematical attraction proof. |
-| KERNEL-01 | Audit the pinned binary64 implementation, version and supplied-pair contract. Lean identities over real numbers have a different scope. |
-| GM06:C23, GM06:C24 | Reconcile the numerical controls and provenance with the archived tables and computation. Analytic sign proofs address a different question. |
+| ORIG-01, SRG-ORIG-01 | The author's motivation and the historical operator lineage are documentary questions. |
+| VOL-III-03 | SIM06 and SIM07 have finite reconstruction scopes with missing trajectories or runtime details and explicitly deferred work. |
+| ATLAS-01 | The frozen census of 75 rows records a particular documentary checkpoint, including open interfaces. |
+| GM06:C24 | Provenance concerns the archive and how evidence is traced through it. |
+| GM01:OPEN-01, GM02:GM02-O1 | Source selection, calibration, a physical carrier and clock, causal transport, backreaction and empirical tests require further model choices or evidence. |
 
-SRG-ATTR-03 appears twice because it combines a local theorem and an assertion about saved states. No pending ID has been removed from the register.
+The pending entries retain their original source links. A new definition alone would leave these questions unanswered.

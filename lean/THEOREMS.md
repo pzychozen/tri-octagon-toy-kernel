@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2819 named public theorems in 275 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2828 named public theorems in 276 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -14,6 +14,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Access.amplitude`](TriOctagon/Access.lean#L136)
 - [`TriOctagon.Access.factor`](TriOctagon/Access.lean#L141)
 - [`TriOctagon.Access.access`](TriOctagon/Access.lean#L151)
+
+## Accounting · 9
+
+- [`TriOctagon.Accounting.product_for_mass`](TriOctagon/Accounting.lean#L15)
+- [`TriOctagon.Accounting.calibration`](TriOctagon/Accounting.lean#L31)
+- [`TriOctagon.Accounting.virtual_work`](TriOctagon/Accounting.lean#L40)
+- [`TriOctagon.Accounting.match_mass`](TriOctagon/Accounting.lean#L50)
+- [`TriOctagon.Accounting.gains`](TriOctagon/Accounting.lean#L68)
+- [`TriOctagon.Accounting.store_ambiguity`](TriOctagon/Accounting.lean#L75)
+- [`TriOctagon.Accounting.uncoupled`](TriOctagon/Accounting.lean#L87)
+- [`TriOctagon.Accounting.donor`](TriOctagon/Accounting.lean#L97)
+- [`TriOctagon.Accounting.blind`](TriOctagon/Accounting.lean#L103)
 
 ## Aligned · 5
 
