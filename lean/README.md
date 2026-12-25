@@ -87,6 +87,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Saved population | [Restart pulses](PULSES.md) | All four restarts by label and all 1,400 tested comparisons. |
 | Carried signs | [Recorded switch tape](SWITCHES.md) | Sequential signs and 1,600 supplied random inputs. |
 | Calibration and passive data | [Whole histories and nonuniqueness](BINDINGS.md) | Switching, observation, donor and receiving laws. |
+| Field uniqueness | [Decay and maximum principle](STATICFIELD.md#uniqueness-on-all-of-space) | Two smooth fields with matching divergence, curl and vanishing far limits coincide. |
 
 ## Reproduce the checks
 

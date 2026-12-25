@@ -14,4 +14,10 @@
 
 `FrozenFields.ScalarInverse` records the scalar Newton operator assumptions for smooth compact densities. The defining integral exists, is smooth, commutes with first derivatives of the source and satisfies \(\Delta Nf=-4\pi f\). These analytic properties across the singularity remain premises.
 
-Given that scalar interface, `FrozenFields.gravity`, `vector_poisson`, `coulomb`, `gauss` and `no_free_current` derive the field equations, with `radial_laws` specializing to the same potentials at every point, including inside the body. This deduction assumes no magnetic equations. Existence of the scalar inverse with these properties and uniqueness of the all-space solutions are outside the proof. All results belong to the added static correspondence and leave the native recurrence unchanged.
+Given that scalar interface, `FrozenFields.gravity`, `vector_poisson`, `coulomb`, `gauss` and `no_free_current` derive the field equations, with `radial_laws` specializing to the same potentials at every point, including inside the body. This deduction assumes no magnetic equations. The construction of this scalar inverse remains open. All results belong to the added static correspondence and leave the native recurrence unchanged.
+
+## Uniqueness on all of space
+
+[DecayLaw.lean](TriOctagon/DecayLaw.lean) proves uniqueness independently of the inverse assumption. Two smooth scalar potentials with the same Laplacian and vanishing far limits agree everywhere. Two smooth vector fields with the same curl, divergence and componentwise zero far limits also agree. This includes the interiors of the sources.
+
+Suppose a decaying harmonic difference is positive at some point. Its half-height superlevel set is compact. Add a sufficiently small positive multiple of the first coordinate squared. The perturbed function reaches its maximum in the interior of the set and has strictly positive Laplacian there. But restriction to each coordinate line at a maximum gives a nonpositive second derivative. This contradiction excludes a positive difference in either order. The vector proof applies the curl-of-curl identity before using scalar uniqueness componentwise.

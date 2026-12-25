@@ -279,3 +279,4 @@ public import TriOctagon.Accounting
 public import TriOctagon.PulseCheck
 public import TriOctagon.SwitchTape
 public import TriOctagon.Bindings
+public import TriOctagon.DecayLaw

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2847 named public theorems in 279 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2855 named public theorems in 280 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -879,6 +879,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 
 - [`TriOctagon.Decay.flux_zero`](TriOctagon/Decay.lean#L38)
 - [`TriOctagon.Decay.parts`](TriOctagon/Decay.lean#L79)
+
+## DecayLaw · 8
+
+- [`TriOctagon.DecayLaw.along`](TriOctagon/DecayLaw.lean#L14)
+- [`TriOctagon.DecayLaw.axis_max`](TriOctagon/DecayLaw.lean#L20)
+- [`TriOctagon.DecayLaw.smooth`](TriOctagon/DecayLaw.lean#L44)
+- [`TriOctagon.DecayLaw.bowl_lap`](TriOctagon/DecayLaw.lean#L46)
+- [`TriOctagon.DecayLaw.lap_add`](TriOctagon/DecayLaw.lean#L63)
+- [`TriOctagon.DecayLaw.ceiling`](TriOctagon/DecayLaw.lean#L72)
+- [`TriOctagon.DecayLaw.unique`](TriOctagon/DecayLaw.lean#L107)
+- [`TriOctagon.DecayLaw.magnetic`](TriOctagon/DecayLaw.lean#L122)
 
 ## DeckVariation · 15
 
