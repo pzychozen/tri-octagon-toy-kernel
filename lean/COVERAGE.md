@@ -3,8 +3,8 @@
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
 - **Exact · 212** means Lean proves the stated mathematical result under the recorded premises.
-- **Part · 17** identifies the narrower result shown in the row.
-- **Pending · 7** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Part · 19** identifies the narrower result shown in the row.
+- **Pending · 5** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -394,7 +394,7 @@ srg · v0.1.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [SRG-ORIG-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ORIGINS_FROM_GEOMETRY_TO_RECURSION/publication/v0.1.1/manuscript/SRG_ORIGINS_v0.1.1.tex#L339) | Pending | The operator lineage distinguishes geometry, chosen constants, fixed transfer, grid compression and moving-particle variants. |  — |
+| [SRG-ORIG-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ORIGINS_FROM_GEOMETRY_TO_RECURSION/publication/v0.1.1/manuscript/SRG_ORIGINS_v0.1.1.tex#L339) | Part | The operator lineage distinguishes geometry, chosen constants, fixed transfer, grid compression and moving-particle variants. | [`OperatorHistory.section_circle`](TriOctagon/OperatorHistory.lean#L19), [`OperatorHistory.mean_bound`](TriOctagon/OperatorHistory.lean#L105), [`OperatorHistory.same_motion`](TriOctagon/OperatorHistory.lean#L112), [`OperatorHistory.stencil`](TriOctagon/OperatorHistory.lean#L47), [`OperatorHistory.example_pair`](TriOctagon/OperatorHistory.lean#L69), [`OperatorHistory.swap_iff`](TriOctagon/OperatorHistory.lean#L91) Minor-circle identity, dependence on the incoming neighbor mean, full January grid example and March sector-swap criterion. Historical lineage is documentary. |
 
 ## [SRG-GEO · SRG Geometry: Local Response, Neighbor Exchange, and Compression](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_GEOMETRY_LOCAL_RESPONSE/publication/v0.1/manuscript/SRG_GEOMETRY_v0.1.tex)
 
@@ -634,7 +634,7 @@ software · v0.2
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [ATLAS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/completeness/v0.2/TRIOCTAGON_CURRENT_KERNEL_MATHEMATICAL_COMPLETENESS_REVIEW_v0.2.md#L139) | Pending | The frozen current-kernel census accounts for all 75 declared rows at its v0.2 documentary checkpoint, including explicitly open-by-definition interfaces and separately qualified execution evidence. |  — |
+| [ATLAS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/completeness/v0.2/TRIOCTAGON_CURRENT_KERNEL_MATHEMATICAL_COMPLETENESS_REVIEW_v0.2.md#L139) | Part | The frozen current-kernel census accounts for all 75 declared rows at its v0.2 documentary checkpoint, including explicitly open-by-definition interfaces and separately qualified execution evidence. | [`AtlasCensus.census`](TriOctagon/AtlasCensus.lean#L113), [`AtlasCensus.once`](TriOctagon/AtlasCensus.lean#L115), [`AtlasCensus.classes`](TriOctagon/AtlasCensus.lean#L117), [`AtlasCensus.dispositions`](TriOctagon/AtlasCensus.lean#L122), [`AtlasCensus.unresolved`](TriOctagon/AtlasCensus.lean#L127), [`AtlasCensus.depth`](TriOctagon/AtlasCensus.lean#L135) All 75 declared row IDs, classifications, coverage types and depth counts agree in the frozen table. Source extraction, review judgements and the two runtime caveats remain documentary. |
 
 ## [KERNEL · Scientific kernel public contract](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/kernel_physics/README.md)
 

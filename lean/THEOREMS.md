@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3425 named public theorems in 353 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3439 named public theorems in 355 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -255,6 +255,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ArcTraces.arc_ac`](TriOctagon/ArcTraces.lean#L100)
 - [`TriOctagon.ArcTraces.arc_ae`](TriOctagon/ArcTraces.lean#L105)
 - [`TriOctagon.ArcTraces.arc_integrated`](TriOctagon/ArcTraces.lean#L115)
+
+## AtlasCensus · 6
+
+- [`TriOctagon.AtlasCensus.census`](TriOctagon/AtlasCensus.lean#L113)
+- [`TriOctagon.AtlasCensus.once`](TriOctagon/AtlasCensus.lean#L115)
+- [`TriOctagon.AtlasCensus.classes`](TriOctagon/AtlasCensus.lean#L117)
+- [`TriOctagon.AtlasCensus.dispositions`](TriOctagon/AtlasCensus.lean#L122)
+- [`TriOctagon.AtlasCensus.unresolved`](TriOctagon/AtlasCensus.lean#L127)
+- [`TriOctagon.AtlasCensus.depth`](TriOctagon/AtlasCensus.lean#L135)
 
 ## Attachment · 18
 
@@ -2500,6 +2509,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Opening.physical_dist`](TriOctagon/OpeningClearance.lean#L146)
 - [`TriOctagon.Opening.pointwise`](TriOctagon/OpeningClearance.lean#L153)
 - [`TriOctagon.Opening.opening_clearance`](TriOctagon/OpeningClearance.lean#L165)
+
+## OperatorHistory · 8
+
+- [`TriOctagon.OperatorHistory.section_circle`](TriOctagon/OperatorHistory.lean#L19)
+- [`TriOctagon.OperatorHistory.stencil`](TriOctagon/OperatorHistory.lean#L47)
+- [`TriOctagon.OperatorHistory.precursor`](TriOctagon/OperatorHistory.lean#L51)
+- [`TriOctagon.OperatorHistory.inactive`](TriOctagon/OperatorHistory.lean#L58)
+- [`TriOctagon.OperatorHistory.example_pair`](TriOctagon/OperatorHistory.lean#L69)
+- [`TriOctagon.OperatorHistory.swap_iff`](TriOctagon/OperatorHistory.lean#L91)
+- [`TriOctagon.OperatorHistory.mean_bound`](TriOctagon/OperatorHistory.lean#L105)
+- [`TriOctagon.OperatorHistory.same_motion`](TriOctagon/OperatorHistory.lean#L112)
 
 ## Ordering · 9
 

@@ -244,6 +244,8 @@ LINKS = {
     "GM01:EXT-02": ("Part", "FrozenFields.radial_laws Accounting.virtual_work Accounting.match_mass MassTest.response MassTest.two_scales", "Static equations and virtual work with matched test masses. Distinct calibrations agree exactly for vanishing additional force at fixed exterior gradient. Physical field laws and source mass equality remain choices."),
     "GM03:GM03-09": ("Part", "Bindings.freeze Bindings.passive Bindings.rescale Bindings.no_energy_decoder Accounting.store_ambiguity", "Passive and moving-average obstructions, and nonunique absolute calibration for a whole gain history. This does not identify every inherited carrier law."),
     "GM05:C21": ("Part", "LoopWork.signed_cost Accounting.donor Bindings.donors Bindings.receiver", "Nonunique nonnegative donor assignments and receiving extensions for fixed passive data. Constitutive laws and their physical interpretation stay open."),
+    "ATLAS-01": ("Part", "AtlasCensus.census AtlasCensus.once AtlasCensus.classes AtlasCensus.dispositions AtlasCensus.unresolved AtlasCensus.depth", "All 75 declared row IDs, classifications, coverage types and depth counts agree in the frozen table. Source extraction, review judgements and the two runtime caveats remain documentary."),
+    "SRG-ORIG-01": ("Part", "OperatorHistory.section_circle OperatorHistory.mean_bound OperatorHistory.same_motion OperatorHistory.stencil OperatorHistory.example_pair OperatorHistory.swap_iff", "Minor-circle identity, dependence on the incoming neighbor mean, full January grid example and March sector-swap criterion. Historical lineage is documentary."),
 }
 
 

@@ -100,6 +100,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | GM01 | [Mass calibration](MASSTEST.md) | A one-step obstruction to fixed shell mass and a test of the response law. |
 | M2 | [Critical host and formal jet](M2JET.md) | Aligned host, critical crossing, cubic coefficient and independent terminal branch. |
 | Transport | [Global path and energy](TIME_CHART.md) | Spatial ports, time localization, two delay lines and exact storage at every forward time. |
+| Source records | [Historical operators and evidence](EVIDENCE.md) | The grid example, the 75-row census and separate checks for the saved records. |
 
 ## Reproduce the checks
 
