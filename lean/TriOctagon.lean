@@ -37,3 +37,6 @@ public import TriOctagon.Unfolding
 public import TriOctagon.GridInverse
 public import TriOctagon.GridRange
 public import TriOctagon.CrystalGroup
+public import TriOctagon.PositiveRay
+public import TriOctagon.Snapshot
+public import TriOctagon.MeasureRay

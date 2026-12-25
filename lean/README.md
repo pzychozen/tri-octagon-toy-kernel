@@ -22,6 +22,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Chirality, intensity, harmonic sampling, reciprocal pairs and signed grids | [Readouts](READOUTS.md) | Staged observations and committed historical averages are separate. |
 | Six-site linear response | [Response](RESPONSE.md) | The supplied linearization and chosen parameter interval matter. |
 | Product map and extraction | [Product](PRODUCT.md) | The left eigenfunctional condition is essential. |
+| Input strength, snapshot fibres and lens geometry | [Readout inverses](RAYS.md) | The positive ray uses fixed coefficients. The snapshot theorem works on arbitrary complex triads. |
 | Continuous clock and transverse threshold | [Clock guide](CLOCK.md) | These follow from a separate continuous field and its stated polynomial. |
 
 ## Reproduce the checks

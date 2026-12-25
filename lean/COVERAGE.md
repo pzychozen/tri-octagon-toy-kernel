@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 34** means Lean proves the stated mathematical result under the recorded premises.
+- **Exact · 40** means Lean proves the stated mathematical result under the recorded premises.
 - **Part · 0** identifies the narrower result shown in the row.
-- **Pending · 202** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Pending · 196** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -228,7 +228,7 @@ geometry · v0.1.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [MEASURE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1.1/measurement/manuscript.tex#L330) | Pending | At fixed nonzero extraction data the lens initializer retains only d/r, with positive scaling rays as fibers. |  — |
+| [MEASURE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1.1/measurement/manuscript.tex#L330) | Exact | At fixed nonzero extraction data the lens initializer retains only d/r, with positive scaling rays as fibers. | [`MeasureRay.derivative`](TriOctagon/MeasureRay.lean#L25), [`MeasureRay.gain_strict`](TriOctagon/MeasureRay.lean#L50), [`MeasureRay.equal_ratio`](TriOctagon/MeasureRay.lean#L65), [`MeasureRay.fixed_fibres`](TriOctagon/MeasureRay.lean#L81), [`MeasureRay.attainable`](TriOctagon/MeasureRay.lean#L95) Prescribed equal-radius lens gain on the closed ratio interval with fixed nonzero extraction. |
 
 ## [SPR · Strength-to-Pattern Conversion and Readout Identifiability](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex)
 
@@ -236,9 +236,9 @@ observation · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [SPR-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L135) | Pending | The signed raw output has a linear left inverse on the fixed positive input ray. |  — |
-| [SPR-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L147) | Pending | Normalized output coherence identifies a uniquely on that ray, including its separate exceptional chart point. |  — |
-| [SPR-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L175) | Pending | Two different positive inputs can give identical populations but opposite off-diagonal coherence. |  — |
+| [SPR-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L135) | Exact | The signed raw output has a linear left inverse on the fixed positive input ray. | [`PositiveRay.native_output`](TriOctagon/PositiveRay.lean#L49), [`PositiveRay.raw_inverse`](TriOctagon/PositiveRay.lean#L55) Signed values after one native update with specified settings and channel order. |
+| [SPR-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L147) | Exact | Normalized output coherence identifies a uniquely on that ray, including its separate exceptional chart point. | [`PositiveRay.normalized_coherence`](TriOctagon/PositiveRay.lean#L85), [`PositiveRay.coherence_inverse`](TriOctagon/PositiveRay.lean#L115), [`PositiveRay.exceptional`](TriOctagon/PositiveRay.lean#L95), [`PositiveRay.coherence_identifies`](TriOctagon/PositiveRay.lean#L126) Fixed positive ray including a = 5. |
+| [SPR-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L175) | Exact | Two different positive inputs can give identical populations but opposite off-diagonal coherence. | [`PositiveRay.population_ambiguity`](TriOctagon/PositiveRay.lean#L140) The input strengths 2 and sqrt(382/85) give AB entries of opposite sign. |
 
 ## [SGO · Information Retention Across Geometry-Attached Observations](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex)
 
@@ -246,8 +246,8 @@ observation · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [SGO-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex#L190) | Pending | Output intensity is globally injective along the positive SPR family even though area and axial readouts vanish. |  — |
-| [SGO-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex#L310) | Pending | The full mathematical snapshot retains (H,beta); its fibers are a sign pair when beta is nonzero, a common-phase circle for nonzero isotropic states, and a singleton at zero. |  — |
+| [SGO-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex#L190) | Exact | Output intensity is globally injective along the positive SPR family even though area and axial readouts vanish. | [`PositiveRay.output_intensity`](TriOctagon/PositiveRay.lean#L69), [`PositiveRay.intensity_difference`](TriOctagon/PositiveRay.lean#L155), [`PositiveRay.intensity_bijection`](TriOctagon/PositiveRay.lean#L173), [`PositiveRay.area_axial_zero`](TriOctagon/PositiveRay.lean#L78) Positive ray with the SPR settings. This is a one-dimensional inverse. |
+| [SGO-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex#L310) | Exact | The full mathematical snapshot retains (H,beta); its fibers are a sign pair when beta is nonzero, a common-phase circle for nonzero isotropic states, and a singleton at zero. | [`Snapshot.accounting`](TriOctagon/Snapshot.lean#L23), [`Snapshot.record_iff`](TriOctagon/Snapshot.lean#L39), [`Snapshot.sign_pair`](TriOctagon/Snapshot.lean#L59), [`Snapshot.nonzero_pair`](TriOctagon/Snapshot.lean#L81), [`Snapshot.phase_circle`](TriOctagon/Snapshot.lean#L91), [`Snapshot.singleton`](TriOctagon/Snapshot.lean#L100) Exact mathematical fields. The phase circle requires a nonzero state with zero complex bilinear square. |
 
 ## [SCC · SU(3), CP, and Chirality: A Mathematical Reassessment](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SU3_CP_CHIRALITY_REASSESSMENT/v0.1/source/SCC01_SU3_CP_CHIRALITY_REASSESSMENT_v0.1.tex)
 

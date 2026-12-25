@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **624 named public theorems in 37 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **657 named public theorems in 40 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -338,6 +338,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Lens.mirror_response`](TriOctagon/Lens.lean#L206)
 - [`TriOctagon.Lens.imaginary_witness`](TriOctagon/Lens.lean#L220)
 
+## MeasureRay · 8
+
+- [`TriOctagon.MeasureRay.derivative`](TriOctagon/MeasureRay.lean#L25)
+- [`TriOctagon.MeasureRay.area_strict`](TriOctagon/MeasureRay.lean#L32)
+- [`TriOctagon.MeasureRay.endpoints`](TriOctagon/MeasureRay.lean#L41)
+- [`TriOctagon.MeasureRay.gain_strict`](TriOctagon/MeasureRay.lean#L50)
+- [`TriOctagon.MeasureRay.ratio_valid`](TriOctagon/MeasureRay.lean#L62)
+- [`TriOctagon.MeasureRay.equal_ratio`](TriOctagon/MeasureRay.lean#L65)
+- [`TriOctagon.MeasureRay.fixed_fibres`](TriOctagon/MeasureRay.lean#L81)
+- [`TriOctagon.MeasureRay.attainable`](TriOctagon/MeasureRay.lean#L95)
+
 ## Meetings · 15
 
 - [`TriOctagon.Meetings.event_order`](TriOctagon/Meetings.lean#L26)
@@ -406,6 +417,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Scaffold.paperC`](TriOctagon/Placement.lean#L73)
 - [`TriOctagon.Scaffold.endpoints`](TriOctagon/Placement.lean#L88)
 - [`TriOctagon.Scaffold.host_gap`](TriOctagon/Placement.lean#L92)
+
+## PositiveRay · 17
+
+- [`TriOctagon.PositiveRay.prestage`](TriOctagon/PositiveRay.lean#L27)
+- [`TriOctagon.PositiveRay.native_output`](TriOctagon/PositiveRay.lean#L49)
+- [`TriOctagon.PositiveRay.raw_inverse`](TriOctagon/PositiveRay.lean#L55)
+- [`TriOctagon.PositiveRay.denominator`](TriOctagon/PositiveRay.lean#L61)
+- [`TriOctagon.PositiveRay.output_intensity`](TriOctagon/PositiveRay.lean#L69)
+- [`TriOctagon.PositiveRay.output_positive`](TriOctagon/PositiveRay.lean#L74)
+- [`TriOctagon.PositiveRay.area_axial_zero`](TriOctagon/PositiveRay.lean#L78)
+- [`TriOctagon.PositiveRay.normalized_coherence`](TriOctagon/PositiveRay.lean#L85)
+- [`TriOctagon.PositiveRay.exceptional`](TriOctagon/PositiveRay.lean#L95)
+- [`TriOctagon.PositiveRay.chart_eq`](TriOctagon/PositiveRay.lean#L109)
+- [`TriOctagon.PositiveRay.coherence_inverse`](TriOctagon/PositiveRay.lean#L115)
+- [`TriOctagon.PositiveRay.coherence_identifies`](TriOctagon/PositiveRay.lean#L126)
+- [`TriOctagon.PositiveRay.population_ambiguity`](TriOctagon/PositiveRay.lean#L140)
+- [`TriOctagon.PositiveRay.intensity_difference`](TriOctagon/PositiveRay.lean#L155)
+- [`TriOctagon.PositiveRay.intensity_strict`](TriOctagon/PositiveRay.lean#L160)
+- [`TriOctagon.PositiveRay.intensity_identifies`](TriOctagon/PositiveRay.lean#L168)
+- [`TriOctagon.PositiveRay.intensity_bijection`](TriOctagon/PositiveRay.lean#L173)
 
 ## Product · 13
 
@@ -625,6 +656,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SignedGrid.break_zero`](TriOctagon/SignedGrid.lean#L330)
 - [`TriOctagon.SignedGrid.perturbations`](TriOctagon/SignedGrid.lean#L336)
 - [`TriOctagon.SignedGrid.gain_order`](TriOctagon/SignedGrid.lean#L346)
+
+## Snapshot · 8
+
+- [`TriOctagon.Snapshot.accounting`](TriOctagon/Snapshot.lean#L23)
+- [`TriOctagon.Snapshot.phase_weight`](TriOctagon/Snapshot.lean#L29)
+- [`TriOctagon.Snapshot.record_iff`](TriOctagon/Snapshot.lean#L39)
+- [`TriOctagon.Snapshot.unit_record`](TriOctagon/Snapshot.lean#L54)
+- [`TriOctagon.Snapshot.sign_pair`](TriOctagon/Snapshot.lean#L59)
+- [`TriOctagon.Snapshot.nonzero_pair`](TriOctagon/Snapshot.lean#L81)
+- [`TriOctagon.Snapshot.phase_circle`](TriOctagon/Snapshot.lean#L91)
+- [`TriOctagon.Snapshot.singleton`](TriOctagon/Snapshot.lean#L100)
 
 ## Spectrum · 19
 

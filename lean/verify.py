@@ -49,6 +49,12 @@ LINKS = {
     "GM01:DED-02": ("Exact", "Readouts.axial_bound Readouts.sharp_example", "Sharp W bound in the adopted coordinates."),
     "GM01:DED-03": ("Exact", "Readouts.intensity_drift", "Counterexample at the specified wells."),
     "SRG-GRID-01": ("Exact", "GridInverse.residual_bound GridInverse.lower_bound GridInverse.bijective GridInverse.smooth GridInverse.smooth_inverse", "Every positive finite periodic shape, before compression."),
+    "SPR-01": ("Exact", "PositiveRay.native_output PositiveRay.raw_inverse", "Signed values after one native update with specified settings and channel order."),
+    "SPR-02": ("Exact", "PositiveRay.normalized_coherence PositiveRay.coherence_inverse PositiveRay.exceptional PositiveRay.coherence_identifies", "Fixed positive ray including a = 5."),
+    "SPR-03": ("Exact", "PositiveRay.population_ambiguity", "The input strengths 2 and sqrt(382/85) give AB entries of opposite sign."),
+    "SGO-01": ("Exact", "PositiveRay.output_intensity PositiveRay.intensity_difference PositiveRay.intensity_bijection PositiveRay.area_axial_zero", "Positive ray with the SPR settings. This is a one-dimensional inverse."),
+    "SGO-02": ("Exact", "Snapshot.accounting Snapshot.record_iff Snapshot.sign_pair Snapshot.nonzero_pair Snapshot.phase_circle Snapshot.singleton", "Exact mathematical fields. The phase circle requires a nonzero state with zero complex bilinear square."),
+    "MEASURE-01": ("Exact", "MeasureRay.derivative MeasureRay.gain_strict MeasureRay.equal_ratio MeasureRay.fixed_fibres MeasureRay.attainable", "Prescribed equal-radius lens gain on the closed ratio interval with fixed nonzero extraction."),
 }
 
 
