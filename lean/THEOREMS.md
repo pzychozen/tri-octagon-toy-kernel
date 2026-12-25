@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **926 named public theorems in 60 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **960 named public theorems in 64 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -263,6 +263,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CrystalGroup.complex_group`](TriOctagon/CrystalGroup.lean#L342)
 - [`TriOctagon.CrystalGroup.group_sizes`](TriOctagon/CrystalGroup.lean#L351)
 
+## Delayed · 6
+
+- [`TriOctagon.Delayed.square`](TriOctagon/Delayed.lean#L18)
+- [`TriOctagon.Delayed.onsite`](TriOctagon/Delayed.lean#L25)
+- [`TriOctagon.Delayed.affine`](TriOctagon/Delayed.lean#L35)
+- [`TriOctagon.Delayed.first_mean`](TriOctagon/Delayed.lean#L40)
+- [`TriOctagon.Delayed.first_independent`](TriOctagon/Delayed.lean#L45)
+- [`TriOctagon.Delayed.second_mean`](TriOctagon/Delayed.lean#L49)
+
 ## DigitInputs · 6
 
 - [`TriOctagon.Digits.series_summable`](TriOctagon/DigitInputs.lean#L54)
@@ -345,6 +354,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Equivariance.scalar_equivariant`](TriOctagon/Equivariance.lean#L193)
 - [`TriOctagon.Equivariance.unique_attachment`](TriOctagon/Equivariance.lean#L209)
 - [`TriOctagon.Equivariance.all_words`](TriOctagon/Equivariance.lean#L263)
+
+## FourierBox · 14
+
+- [`TriOctagon.FourierBox.native_path`](TriOctagon/FourierBox.lean#L37)
+- [`TriOctagon.FourierBox.normalized_pair`](TriOctagon/FourierBox.lean#L53)
+- [`TriOctagon.FourierBox.pair_formula`](TriOctagon/FourierBox.lean#L69)
+- [`TriOctagon.FourierBox.exchange`](TriOctagon/FourierBox.lean#L74)
+- [`TriOctagon.FourierBox.derivative`](TriOctagon/FourierBox.lean#L81)
+- [`TriOctagon.FourierBox.integrated`](TriOctagon/FourierBox.lean#L100)
+- [`TriOctagon.FourierBox.straight_load`](TriOctagon/FourierBox.lean#L131)
+- [`TriOctagon.FourierBox.unit_direction`](TriOctagon/FourierBox.lean#L137)
+- [`TriOctagon.FourierBox.limits`](TriOctagon/FourierBox.lean#L143)
+- [`TriOctagon.FourierBox.work_bound`](TriOctagon/FourierBox.lean#L202)
+- [`TriOctagon.FourierBox.strict`](TriOctagon/FourierBox.lean#L232)
+- [`TriOctagon.FourierBox.symmetric`](TriOctagon/FourierBox.lean#L244)
+- [`TriOctagon.FourierBox.unique_pair`](TriOctagon/FourierBox.lean#L259)
+- [`TriOctagon.FourierBox.positive_range`](TriOctagon/FourierBox.lean#L280)
 
 ## Graph · 9
 
@@ -511,6 +537,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Metrics.to_symmetric`](TriOctagon/Metrics.lean#L39)
 - [`TriOctagon.Metrics.spectral_coordinates`](TriOctagon/Metrics.lean#L50)
 - [`TriOctagon.Metrics.criterion`](TriOctagon/Metrics.lean#L62)
+
+## Monomial · 7
+
+- [`TriOctagon.Monomial.doubled`](TriOctagon/Monomial.lean#L21)
+- [`TriOctagon.Monomial.cubic_symmetry`](TriOctagon/Monomial.lean#L28)
+- [`TriOctagon.Monomial.entry_norm`](TriOctagon/Monomial.lean#L36)
+- [`TriOctagon.Monomial.row_norm`](TriOctagon/Monomial.lean#L50)
+- [`TriOctagon.Monomial.monomial`](TriOctagon/Monomial.lean#L57)
+- [`TriOctagon.Monomial.total_basis`](TriOctagon/Monomial.lean#L83)
+- [`TriOctagon.Monomial.coupled`](TriOctagon/Monomial.lean#L90)
 
 ## Native · 16
 
@@ -1028,6 +1064,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Symmetry.sync_mirror`](TriOctagon/Symmetry.lean#L70)
 - [`TriOctagon.Symmetry.iterate_mirror`](TriOctagon/Symmetry.lean#L79)
 - [`TriOctagon.Symmetry.no_imaginary_six`](TriOctagon/Symmetry.lean#L89)
+
+## Tilt · 7
+
+- [`TriOctagon.Tilt.frames`](TriOctagon/Tilt.lean#L20)
+- [`TriOctagon.Tilt.literal_direction`](TriOctagon/Tilt.lean#L28)
+- [`TriOctagon.Tilt.norm_middle`](TriOctagon/Tilt.lean#L35)
+- [`TriOctagon.Tilt.obstruction`](TriOctagon/Tilt.lean#L45)
+- [`TriOctagon.Tilt.orthogonal_iff`](TriOctagon/Tilt.lean#L59)
+- [`TriOctagon.Tilt.orthonormal_iff`](TriOctagon/Tilt.lean#L70)
+- [`TriOctagon.Tilt.gram_poly`](TriOctagon/Tilt.lean#L79)
 
 ## Transport · 34
 

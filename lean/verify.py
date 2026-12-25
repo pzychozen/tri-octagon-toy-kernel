@@ -85,6 +85,10 @@ LINKS = {
     "SRG-DIGIT-01": ("Exact", "Digits.permanent", "Raw decimal convolution coefficient at any fixed depth, before carry propagation."),
     "SRG-DIGIT-02": ("Exact", "PairShift.scaled_boost PairShift.step PairShift.determinant PairShift.bilinear PairShift.telescoping", "Overlapping pairs of positive contributions. The multiplicative scale may vary."),
     "SRG-DIGIT-03": ("Exact", "DigitInputs.zeta_bounds DigitInputs.prefixes Digits.unique_max Digits.canonical Digits.anchor Digits.reversal", "Certified initial digits with an all-depth tail bound. The canonical digit comparison assumes both digits positive."),
+    "SCC-01": ("Exact", "Tilt.frames Tilt.literal_direction Tilt.norm_middle Tilt.obstruction Tilt.orthonormal_iff Tilt.gram_poly", "In the adopted orthonormal frame for either transverse angle. The tilt obstruction vanishes precisely when sin ε = 0."),
+    "SCC-02": ("Exact", "Monomial.doubled Monomial.cubic_symmetry Monomial.entry_norm Monomial.monomial Monomial.coupled", "Phase off, nonzero onsite coefficient, with an additional common-phase and well-preserving restriction for nonzero graph coupling."),
+    "TURN-02": ("Exact", "Delayed.affine Delayed.first_independent Delayed.square Delayed.onsite Delayed.second_mean", "Fixed entrance, wells and onsite coefficient with synchronization disabled. The three coefficients are exact."),
+    "GM02:GM02-06": ("Exact", "GravityBox.unique_pair FourierBox.native_path FourierBox.normalized_pair FourierBox.integrated FourierBox.unit_direction FourierBox.limits FourierBox.straight_load FourierBox.unique_pair FourierBox.positive_range", "Gravity and Fourier boxes under the stated normalized loads. This does not prove numerical solver convergence."),
 }
 
 

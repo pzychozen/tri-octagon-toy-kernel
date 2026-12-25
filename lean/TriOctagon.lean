@@ -60,3 +60,7 @@ public import TriOctagon.Rays
 public import TriOctagon.DigitInputs
 public import TriOctagon.Digits
 public import TriOctagon.PairShift
+public import TriOctagon.Monomial
+public import TriOctagon.Tilt
+public import TriOctagon.Delayed
+public import TriOctagon.FourierBox
