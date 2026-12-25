@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2356 named public theorems in 216 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2433 named public theorems in 223 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1526,6 +1526,104 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.bundle_intertwine`](TriOctagon/Origins.lean#L105)
 - [`TriOctagon.Shell.bundle_isometry`](TriOctagon/Origins.lean#L109)
 - [`TriOctagon.Meetings.crossing_units`](TriOctagon/Origins.lean#L126)
+
+## OuterCases · 11
+
+- [`TriOctagon.OuterCases.validA`](TriOctagon/OuterCases.lean#L14)
+- [`TriOctagon.OuterCases.caseA`](TriOctagon/OuterCases.lean#L16)
+- [`TriOctagon.OuterCases.validC1`](TriOctagon/OuterCases.lean#L20)
+- [`TriOctagon.OuterCases.caseC1`](TriOctagon/OuterCases.lean#L22)
+- [`TriOctagon.OuterCases.validT`](TriOctagon/OuterCases.lean#L26)
+- [`TriOctagon.OuterCases.caseT`](TriOctagon/OuterCases.lean#L28)
+- [`TriOctagon.OuterCases.validC2`](TriOctagon/OuterCases.lean#L32)
+- [`TriOctagon.OuterCases.caseC2`](TriOctagon/OuterCases.lean#L34)
+- [`TriOctagon.OuterCases.validB`](TriOctagon/OuterCases.lean#L38)
+- [`TriOctagon.OuterCases.caseB`](TriOctagon/OuterCases.lean#L40)
+- [`TriOctagon.OuterCases.sizes`](TriOctagon/OuterCases.lean#L48)
+
+## OuterData · 10
+
+- [`TriOctagon.OuterData.supportA`](TriOctagon/OuterData.lean#L114)
+- [`TriOctagon.OuterData.closedA`](TriOctagon/OuterData.lean#L115)
+- [`TriOctagon.OuterData.supportB`](TriOctagon/OuterData.lean#L158)
+- [`TriOctagon.OuterData.closedB`](TriOctagon/OuterData.lean#L159)
+- [`TriOctagon.OuterData.supportC1`](TriOctagon/OuterData.lean#L262)
+- [`TriOctagon.OuterData.closedC1`](TriOctagon/OuterData.lean#L263)
+- [`TriOctagon.OuterData.supportC2`](TriOctagon/OuterData.lean#L360)
+- [`TriOctagon.OuterData.closedC2`](TriOctagon/OuterData.lean#L361)
+- [`TriOctagon.OuterData.supportT`](TriOctagon/OuterData.lean#L452)
+- [`TriOctagon.OuterData.closedT`](TriOctagon/OuterData.lean#L453)
+
+## OuterEnvelope · 24
+
+- [`TriOctagon.OuterEnvelope.ordering`](TriOctagon/OuterEnvelope.lean#L19)
+- [`TriOctagon.OuterEnvelope.dual`](TriOctagon/OuterEnvelope.lean#L25)
+- [`TriOctagon.OuterEnvelope.interpolate`](TriOctagon/OuterEnvelope.lean#L42)
+- [`TriOctagon.OuterEnvelope.direct_match`](TriOctagon/OuterEnvelope.lean#L58)
+- [`TriOctagon.OuterEnvelope.reduced_match`](TriOctagon/OuterEnvelope.lean#L61)
+- [`TriOctagon.OuterEnvelope.direct_eq`](TriOctagon/OuterEnvelope.lean#L66)
+- [`TriOctagon.OuterEnvelope.reduced_eq`](TriOctagon/OuterEnvelope.lean#L72)
+- [`TriOctagon.OuterEnvelope.physical`](TriOctagon/OuterEnvelope.lean#L87)
+- [`TriOctagon.OuterEnvelope.match_open`](TriOctagon/OuterEnvelope.lean#L99)
+- [`TriOctagon.OuterEnvelope.levels`](TriOctagon/OuterEnvelope.lean#L114)
+- [`TriOctagon.OuterEnvelope.first`](TriOctagon/OuterEnvelope.lean#L118)
+- [`TriOctagon.OuterEnvelope.last`](TriOctagon/OuterEnvelope.lean#L122)
+- [`TriOctagon.OuterEnvelope.event`](TriOctagon/OuterEnvelope.lean#L126)
+- [`TriOctagon.OuterEnvelope.left_endpoint`](TriOctagon/OuterEnvelope.lean#L135)
+- [`TriOctagon.OuterEnvelope.right_endpoint`](TriOctagon/OuterEnvelope.lean#L139)
+- [`TriOctagon.OuterEnvelope.transport`](TriOctagon/OuterEnvelope.lean#L143)
+- [`TriOctagon.OuterEnvelope.Realized.counts_eq`](TriOctagon/OuterEnvelope.lean#L180)
+- [`TriOctagon.OuterEnvelope.Realized.maximal`](TriOctagon/OuterEnvelope.lean#L185)
+- [`TriOctagon.OuterEnvelope.value_of_event`](TriOctagon/OuterEnvelope.lean#L203)
+- [`TriOctagon.OuterEnvelope.classification`](TriOctagon/OuterEnvelope.lean#L208)
+- [`TriOctagon.OuterEnvelope.recognized`](TriOctagon/OuterEnvelope.lean#L225)
+- [`TriOctagon.OuterEnvelope.no_ten`](TriOctagon/OuterEnvelope.lean#L235)
+- [`TriOctagon.OuterEnvelope.inventory_eq`](TriOctagon/OuterEnvelope.lean#L244)
+- [`TriOctagon.OuterEnvelope.unique_interior_partition`](TriOctagon/OuterEnvelope.lean#L261)
+
+## OuterInventory · 7
+
+- [`TriOctagon.OuterInventory.valid_ok`](TriOctagon/OuterInventory.lean#L29)
+- [`TriOctagon.OuterInventory.of_support`](TriOctagon/OuterInventory.lean#L38)
+- [`TriOctagon.OuterInventory.Inventory.distinct`](TriOctagon/OuterInventory.lean#L46)
+- [`TriOctagon.OuterInventory.Inventory.enumeration`](TriOctagon/OuterInventory.lean#L53)
+- [`TriOctagon.OuterInventory.Inventory.card`](TriOctagon/OuterInventory.lean#L77)
+- [`TriOctagon.OuterInventory.Inventory.size`](TriOctagon/OuterInventory.lean#L82)
+- [`TriOctagon.OuterInventory.Inventory.no_ten`](TriOctagon/OuterInventory.lean#L95)
+
+## OuterLines · 4
+
+- [`TriOctagon.OuterLines.bijective`](TriOctagon/OuterLines.lean#L18)
+- [`TriOctagon.OuterLines.coordinate`](TriOctagon/OuterLines.lean#L25)
+- [`TriOctagon.OuterLines.sphere`](TriOctagon/OuterLines.lean#L33)
+- [`TriOctagon.OuterLines.action`](TriOctagon/OuterLines.lean#L43)
+
+## OuterSigns · 11
+
+- [`TriOctagon.OuterSigns.zero_ok`](TriOctagon/OuterSigns.lean#L26)
+- [`TriOctagon.OuterSigns.pos_ok`](TriOctagon/OuterSigns.lean#L30)
+- [`TriOctagon.OuterSigns.plus_val`](TriOctagon/OuterSigns.lean#L57)
+- [`TriOctagon.OuterSigns.minus_val`](TriOctagon/OuterSigns.lean#L59)
+- [`TriOctagon.OuterSigns.times_val`](TriOctagon/OuterSigns.lean#L61)
+- [`TriOctagon.OuterSigns.prod_val`](TriOctagon/OuterSigns.lean#L64)
+- [`TriOctagon.OuterSigns.vanish_ok`](TriOctagon/OuterSigns.lean#L81)
+- [`TriOctagon.OuterSigns.strict_ok`](TriOctagon/OuterSigns.lean#L85)
+- [`TriOctagon.OuterSigns.residual_eq`](TriOctagon/OuterSigns.lean#L123)
+- [`TriOctagon.OuterSigns.plane_ok`](TriOctagon/OuterSigns.lean#L143)
+- [`TriOctagon.OuterSigns.support_ok`](TriOctagon/OuterSigns.lean#L166)
+
+## OuterTransition · 10
+
+- [`TriOctagon.OuterTransition.patches`](TriOctagon/OuterTransition.lean#L31)
+- [`TriOctagon.OuterTransition.regrouping`](TriOctagon/OuterTransition.lean#L51)
+- [`TriOctagon.OuterTransition.pair_iff`](TriOctagon/OuterTransition.lean#L59)
+- [`TriOctagon.OuterTransition.edge_iff`](TriOctagon/OuterTransition.lean#L69)
+- [`TriOctagon.OuterTransition.edge_counts`](TriOctagon/OuterTransition.lean#L95)
+- [`TriOctagon.OuterTransition.event_intersection`](TriOctagon/OuterTransition.lean#L100)
+- [`TriOctagon.OuterTransition.edge_intersection`](TriOctagon/OuterTransition.lean#L106)
+- [`TriOctagon.OuterTransition.fold_equation`](TriOctagon/OuterTransition.lean#L114)
+- [`TriOctagon.OuterTransition.surrounds`](TriOctagon/OuterTransition.lean#L133)
+- [`TriOctagon.OuterTransition.normalize`](TriOctagon/OuterTransition.lean#L162)
 
 ## Overlap · 20
 

@@ -211,6 +211,9 @@ LINKS = {
     "NPC-01": ("Exact", "NormalSpectrum.stable_from_spectrum NormalDescent.local_descent NormalSpectrum.spectral_descent", "Strict spectral tests at a positive fixed profile imply local potential descent for the full native step off the common-phase circle."),
     "A-03": ("Exact", "DeckVariation.normal_derivative DeckVariation.stable_orbit DeckVariation.unstable_orbit Floquet.complex_radius NeutralDecay.attraction NeutralDecay.algebraic_rate TransientWitness.neutral_comparison", "Ordered transverse real growth test for regular lifted periodic orbits and a neutral nonlinear counterexample. Complex radius identification is separate. The sampled region remains numerical evidence."),
     "CZ-03": ("Exact", "ZSeed.start ZStep.full_step ZClock.covers_chain ZRead.uniform ZTable.four_updates ZFaces.first ZContact.certificate", "Exact closed twelve-coordinate input box through four native updates. All five table rows, central-prism bounds and finite PLUS sections at zero twist with the fixed schedule."),
+    "OUTER-01": ("Exact", "OuterLines.coordinate OuterLines.bijective OuterTransition.surrounds OuterTransition.normalize OuterEnvelope.classification OuterEnvelope.inventory_eq OuterEnvelope.unique_interior_partition OuterCases.sizes", "Complete normalized supports of the closed A–B envelope with endpoint mergers and unique interior transition. Exact integer and radical signs cover the open chambers."),
+    "OUTER-03": ("Exact", "OuterTransition.patches OuterTransition.regrouping OuterTransition.fold_equation OuterTransition.edge_iff OuterTransition.edge_counts OuterTransition.event_intersection OuterTransition.edge_intersection", "Six patch replacements with 38 retained facet label sets, using the finite supports and their actual sides."),
+    "OUTER-04": ("Exact", "OuterEnvelope.classification OuterEnvelope.no_ten", "All maximal supports have fewer than ten distinct positions, including at the endpoints."),
 }
 
 

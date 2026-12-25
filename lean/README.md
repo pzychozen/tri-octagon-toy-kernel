@@ -71,6 +71,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Native potential | [Positive fixed profiles](LOCALDESCENT.md) | Local descent under the two strict spectral tests. |
 | Periodic orbits | [Transverse growth](FLOQUET.md) | Restricted native derivatives, decay and neutral examples. |
 | Four-update certificate | [Z and the finite band](ZCONTACT.md) | Exact starting coordinates, all five readings and finite section tests. |
+| A–B outer envelope | [Chambers and event](OUTER.md) | Full support lists, transition and edge counts. |
 
 ## Reproduce the checks
 

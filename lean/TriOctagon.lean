@@ -216,3 +216,10 @@ public import TriOctagon.ZTable
 public import TriOctagon.ZBand
 public import TriOctagon.ZFaces
 public import TriOctagon.ZContact
+public import TriOctagon.OuterSigns
+public import TriOctagon.OuterData
+public import TriOctagon.OuterInventory
+public import TriOctagon.OuterCases
+public import TriOctagon.OuterEnvelope
+public import TriOctagon.OuterLines
+public import TriOctagon.OuterTransition
