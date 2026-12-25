@@ -207,3 +207,12 @@ public import TriOctagon.Floquet
 public import TriOctagon.NeutralDecay
 public import TriOctagon.TransientWitness
 public import TriOctagon.DeckVariation
+public import TriOctagon.ZInterval
+public import TriOctagon.ZStep
+public import TriOctagon.ZSeed
+public import TriOctagon.ZClock
+public import TriOctagon.ZRead
+public import TriOctagon.ZTable
+public import TriOctagon.ZBand
+public import TriOctagon.ZFaces
+public import TriOctagon.ZContact

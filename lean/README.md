@@ -70,6 +70,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Finite radial sources | [Energy and motion](RADIALPROFILE.md) | Exact mutual energy for separated supports and its time derivative. |
 | Native potential | [Positive fixed profiles](LOCALDESCENT.md) | Local descent under the two strict spectral tests. |
 | Periodic orbits | [Transverse growth](FLOQUET.md) | Restricted native derivatives, decay and neutral examples. |
+| Four-update certificate | [Z and the finite band](ZCONTACT.md) | Exact starting coordinates, all five readings and finite section tests. |
 
 ## Reproduce the checks
 

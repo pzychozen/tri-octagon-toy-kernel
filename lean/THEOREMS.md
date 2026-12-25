@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2288 named public theorems in 207 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2356 named public theorems in 216 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2889,6 +2889,101 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Work.gravity_change`](TriOctagon/Work.lean#L129)
 - [`TriOctagon.Work.no_state_correction`](TriOctagon/Work.lean#L136)
 - [`TriOctagon.Work.native_potential_change`](TriOctagon/Work.lean#L156)
+
+## ZBand · 4
+
+- [`TriOctagon.ZBand.below`](TriOctagon/ZBand.lean#L34)
+- [`TriOctagon.ZBand.separate`](TriOctagon/ZBand.lean#L42)
+- [`TriOctagon.ZBand.slice_open`](TriOctagon/ZBand.lean#L56)
+- [`TriOctagon.ZBand.inside`](TriOctagon/ZBand.lean#L68)
+
+## ZClock · 4
+
+- [`TriOctagon.ZClock.guards`](TriOctagon/ZClock.lean#L17)
+- [`TriOctagon.ZClock.covers_chain`](TriOctagon/ZClock.lean#L19)
+- [`TriOctagon.ZClock.clock`](TriOctagon/ZClock.lean#L36)
+- [`TriOctagon.ZClock.directions`](TriOctagon/ZClock.lean#L51)
+
+## ZContact · 7
+
+- [`TriOctagon.ZContact.projection`](TriOctagon/ZContact.lean#L14)
+- [`TriOctagon.ZContact.exterior`](TriOctagon/ZContact.lean#L27)
+- [`TriOctagon.ZContact.second`](TriOctagon/ZContact.lean#L37)
+- [`TriOctagon.ZContact.third`](TriOctagon/ZContact.lean#L39)
+- [`TriOctagon.ZContact.fourth`](TriOctagon/ZContact.lean#L41)
+- [`TriOctagon.ZContact.prism`](TriOctagon/ZContact.lean#L47)
+- [`TriOctagon.ZContact.certificate`](TriOctagon/ZContact.lean#L63)
+
+## ZFaces · 6
+
+- [`TriOctagon.ZFaces.ray_bounds`](TriOctagon/ZFaces.lean#L18)
+- [`TriOctagon.ZFaces.corners`](TriOctagon/ZFaces.lean#L38)
+- [`TriOctagon.ZFaces.less`](TriOctagon/ZFaces.lean#L51)
+- [`TriOctagon.ZFaces.plane`](TriOctagon/ZFaces.lean#L56)
+- [`TriOctagon.ZFaces.determinant`](TriOctagon/ZFaces.lean#L59)
+- [`TriOctagon.ZFaces.first`](TriOctagon/ZFaces.lean#L63)
+
+## ZInterval · 9
+
+- [`TriOctagon.ZInterval.pow`](TriOctagon/ZInterval.lean#L21)
+- [`TriOctagon.ZInterval.negative`](TriOctagon/ZInterval.lean#L26)
+- [`TriOctagon.ZInterval.nearby`](TriOctagon/ZInterval.lean#L29)
+- [`TriOctagon.ZInterval.widen`](TriOctagon/ZInterval.lean#L35)
+- [`TriOctagon.ZInterval.sqrtBracket`](TriOctagon/ZInterval.lean#L41)
+- [`TriOctagon.ZInterval.radical`](TriOctagon/ZInterval.lean#L49)
+- [`TriOctagon.ZInterval.reciprocal`](TriOctagon/ZInterval.lean#L67)
+- [`TriOctagon.ZInterval.sinBound`](TriOctagon/ZInterval.lean#L91)
+- [`TriOctagon.ZInterval.cosBound`](TriOctagon/ZInterval.lean#L104)
+
+## ZRead · 4
+
+- [`TriOctagon.ZRead.norms`](TriOctagon/ZRead.lean#L37)
+- [`TriOctagon.ZRead.amplitude`](TriOctagon/ZRead.lean#L41)
+- [`TriOctagon.ZRead.readout`](TriOctagon/ZRead.lean#L53)
+- [`TriOctagon.ZRead.uniform`](TriOctagon/ZRead.lean#L63)
+
+## ZSeed · 25
+
+- [`TriOctagon.ZSeed.ct_bound`](TriOctagon/ZSeed.lean#L16)
+- [`TriOctagon.ZSeed.st_bound`](TriOctagon/ZSeed.lean#L23)
+- [`TriOctagon.ZSeed.decay_bound`](TriOctagon/ZSeed.lean#L30)
+- [`TriOctagon.ZSeed.sqrtTwo_bound`](TriOctagon/ZSeed.lean#L38)
+- [`TriOctagon.ZSeed.sqrtThree_bound`](TriOctagon/ZSeed.lean#L45)
+- [`TriOctagon.ZSeed.a_bound`](TriOctagon/ZSeed.lean#L52)
+- [`TriOctagon.ZSeed.h_bound`](TriOctagon/ZSeed.lean#L59)
+- [`TriOctagon.ZSeed.rad_bound`](TriOctagon/ZSeed.lean#L66)
+- [`TriOctagon.ZSeed.shift_bound`](TriOctagon/ZSeed.lean#L73)
+- [`TriOctagon.ZSeed.u_bound`](TriOctagon/ZSeed.lean#L80)
+- [`TriOctagon.ZSeed.v_bound`](TriOctagon/ZSeed.lean#L87)
+- [`TriOctagon.ZSeed.w_bound`](TriOctagon/ZSeed.lean#L94)
+- [`TriOctagon.ZSeed.bSq_bound`](TriOctagon/ZSeed.lean#L101)
+- [`TriOctagon.ZSeed.bPerp_bound`](TriOctagon/ZSeed.lean#L106)
+- [`TriOctagon.ZSeed.disc_bound`](TriOctagon/ZSeed.lean#L111)
+- [`TriOctagon.ZSeed.major_bound`](TriOctagon/ZSeed.lean#L118)
+- [`TriOctagon.ZSeed.invB_bound`](TriOctagon/ZSeed.lean#L125)
+- [`TriOctagon.ZSeed.invX_bound`](TriOctagon/ZSeed.lean#L130)
+- [`TriOctagon.ZSeed.invBoth_bound`](TriOctagon/ZSeed.lean#L135)
+- [`TriOctagon.ZSeed.x₀_bound`](TriOctagon/ZSeed.lean#L140)
+- [`TriOctagon.ZSeed.x₁_bound`](TriOctagon/ZSeed.lean#L145)
+- [`TriOctagon.ZSeed.y₀_bound`](TriOctagon/ZSeed.lean#L150)
+- [`TriOctagon.ZSeed.y₁_bound`](TriOctagon/ZSeed.lean#L155)
+- [`TriOctagon.ZSeed.y₂_bound`](TriOctagon/ZSeed.lean#L160)
+- [`TriOctagon.ZSeed.start`](TriOctagon/ZSeed.lean#L171)
+
+## ZStep · 5
+
+- [`TriOctagon.ZStep.interaction_bound`](TriOctagon/ZStep.lean#L33)
+- [`TriOctagon.ZStep.prestage`](TriOctagon/ZStep.lean#L61)
+- [`TriOctagon.ZStep.swing_bounds`](TriOctagon/ZStep.lean#L75)
+- [`TriOctagon.ZStep.small_kick`](TriOctagon/ZStep.lean#L83)
+- [`TriOctagon.ZStep.full_step`](TriOctagon/ZStep.lean#L92)
+
+## ZTable · 4
+
+- [`TriOctagon.ZTable.transfer`](TriOctagon/ZTable.lean#L24)
+- [`TriOctagon.ZTable.certificate`](TriOctagon/ZTable.lean#L38)
+- [`TriOctagon.ZTable.bounds`](TriOctagon/ZTable.lean#L46)
+- [`TriOctagon.ZTable.four_updates`](TriOctagon/ZTable.lean#L52)
 
 ## ZeroPort · 6
 
