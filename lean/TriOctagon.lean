@@ -262,3 +262,14 @@ public import TriOctagon.SlabUnique
 public import TriOctagon.Historical
 public import TriOctagon.AxialLedger
 public import TriOctagon.LoopTables
+public import TriOctagon.AngularFrame
+public import TriOctagon.AngularLift
+public import TriOctagon.AngularProjection
+public import TriOctagon.FiniteAngle
+public import TriOctagon.AngularSystem
+public import TriOctagon.AngularDecay
+public import TriOctagon.AngularLimit
+public import TriOctagon.AngularExchange
+public import TriOctagon.AngularMajorant
+public import TriOctagon.AngularChart
+public import TriOctagon.Resonance

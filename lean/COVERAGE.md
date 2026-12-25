@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 203** means Lean proves the stated mathematical result under the recorded premises.
-- **Part · 17** identifies the narrower result shown in the row.
-- **Pending · 16** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Exact · 204** means Lean proves the stated mathematical result under the recorded premises.
+- **Part · 19** identifies the narrower result shown in the row.
+- **Pending · 13** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -61,8 +61,8 @@ native · 0.2
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [F-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md#L270) | Pending | The finite-step signed angular coefficient has the h^4 sin(6 phi) form under the stated phase-off and branch hypotheses. |  — |
-| [F-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md#L673) | Pending | A uniform analytic linearization argument justifies the first-order phase-strength perturbation of the limiting channel angle. |  — |
+| [F-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md#L270) | Exact | The finite-step signed angular coefficient has the h^4 sin(6 phi) form under the stated phase-off and branch hypotheses. | [`AngularLift.orbit`](TriOctagon/AngularLift.lean#L96), [`AngularProjection.denominator`](TriOctagon/AngularProjection.lean#L39), [`AngularProjection.numerator`](TriOctagon/AngularProjection.lean#L44), [`AngularProjection.recurrence`](TriOctagon/AngularProjection.lean#L85), [`FiniteAngle.positive_projection`](TriOctagon/FiniteAngle.lean#L95), [`FiniteAngle.finite_angle`](TriOctagon/FiniteAngle.lean#L108) For every fixed update and angle, the actual phase-off native orbit has the signed fourth-order angular term on the positive-projection branch. |
+| [F-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md#L673) | Part | A uniform analytic linearization argument justifies the first-order phase-strength perturbation of the limiting channel angle. | [`AngularSystem.system`](TriOctagon/AngularSystem.lean#L46), [`AngularSystem.historical`](TriOctagon/AngularSystem.lean#L91), [`AngularLimit.coefficient_limit`](TriOctagon/AngularLimit.lean#L49), [`AngularLimit.variation_limit`](TriOctagon/AngularLimit.lean#L78), [`AngularExchange.perturbation`](TriOctagon/AngularExchange.lean#L46), [`AngularMajorant.uniform_chart`](TriOctagon/AngularMajorant.lean#L61), [`AngularChart.conjugacy`](TriOctagon/AngularChart.lean#L50) Coefficient limits and first variation with analytic chart estimates. Phase variation, the native uniform charts and the limiting angular denominator are not fully linked. |
 
 ## [G · Geometry-Attached Axial Observables, Period-Doubling, and Certified Entrance Capture](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex)
 
@@ -730,7 +730,7 @@ software · see source
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [ATLAS-F-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/supplements/supplement_f_transverse_theorem_chain/TRIOCTAGON_LANE1_SUPPLEMENT_F_TRANSVERSE_THEOREM_CHAIN_SOURCE_PACKET_v0.1.md#L9) | Pending | The supplement separates finite-step angular jets at lambda=0 from analytically justified limiting-angle statements, with a hypothesis ladder controlling gauge, contraction and nonresonance. |  — |
+| [ATLAS-F-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/supplements/supplement_f_transverse_theorem_chain/TRIOCTAGON_LANE1_SUPPLEMENT_F_TRANSVERSE_THEOREM_CHAIN_SOURCE_PACKET_v0.1.md#L9) | Part | The supplement separates finite-step angular jets at lambda=0 from analytically justified limiting-angle statements, with a hypothesis ladder controlling gauge, contraction and nonresonance. | [`FiniteAngle.finite_angle`](TriOctagon/FiniteAngle.lean#L108), [`Resonance.window`](TriOctagon/Resonance.lean#L22), [`Resonance.all_degrees`](TriOctagon/Resonance.lean#L50), [`Resonance.clear`](TriOctagon/Resonance.lean#L95), [`Resonance.boundaries`](TriOctagon/Resonance.lean#L105), [`Resonance.historical`](TriOctagon/Resonance.lean#L113), [`AngularChart.low_degrees`](TriOctagon/AngularChart.lean#L31), [`AngularChart.high_degree`](TriOctagon/AngularChart.lean#L12) Finite-angle theorem and exact all-degree nonresonance component with two endpoint witnesses. The uniform analytic argument retains the F-02 premises. |
 
 ## [HS01 · Historical simulation 1: Three-point recursive attractor](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/02_three_points.tex)
 

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2722 named public theorems in 262 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2794 named public theorems in 273 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -67,6 +67,79 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Alternating.repaired`](TriOctagon/AlternatingLimit.lean#L197)
 - [`TriOctagon.Alternating.reflected`](TriOctagon/AlternatingLimit.lean#L207)
 
+## AngularChart · 3
+
+- [`TriOctagon.Angular.high_degree`](TriOctagon/AngularChart.lean#L12)
+- [`TriOctagon.Angular.low_degrees`](TriOctagon/AngularChart.lean#L31)
+- [`TriOctagon.Angular.conjugacy`](TriOctagon/AngularChart.lean#L50)
+
+## AngularDecay · 4
+
+- [`TriOctagon.Angular.vanish`](TriOctagon/AngularDecay.lean#L12)
+- [`TriOctagon.Angular.decay`](TriOctagon/AngularDecay.lean#L38)
+- [`TriOctagon.Angular.z_decay`](TriOctagon/AngularDecay.lean#L76)
+- [`TriOctagon.Angular.variation_decay`](TriOctagon/AngularDecay.lean#L81)
+
+## AngularExchange · 4
+
+- [`TriOctagon.Angular.exchange`](TriOctagon/AngularExchange.lean#L13)
+- [`TriOctagon.Angular.fourth`](TriOctagon/AngularExchange.lean#L26)
+- [`TriOctagon.Angular.first_order`](TriOctagon/AngularExchange.lean#L35)
+- [`TriOctagon.Angular.perturbation`](TriOctagon/AngularExchange.lean#L46)
+
+## AngularFrame · 6
+
+- [`TriOctagon.Angular.ksq`](TriOctagon/AngularFrame.lean#L18)
+- [`TriOctagon.Angular.root_cubic`](TriOctagon/AngularFrame.lean#L34)
+- [`TriOctagon.Angular.table`](TriOctagon/AngularFrame.lean#L52)
+- [`TriOctagon.Angular.plane`](TriOctagon/AngularFrame.lean#L60)
+- [`TriOctagon.Angular.spin_perp`](TriOctagon/AngularFrame.lean#L71)
+- [`TriOctagon.Angular.spin_q`](TriOctagon/AngularFrame.lean#L85)
+
+## AngularLift · 6
+
+- [`TriOctagon.Angular.norm_identity`](TriOctagon/AngularLift.lean#L45)
+- [`TriOctagon.Angular.re_prod`](TriOctagon/AngularLift.lean#L52)
+- [`TriOctagon.Angular.im_prod`](TriOctagon/AngularLift.lean#L59)
+- [`TriOctagon.Angular.mean_state`](TriOctagon/AngularLift.lean#L71)
+- [`TriOctagon.Angular.state_step`](TriOctagon/AngularLift.lean#L81)
+- [`TriOctagon.Angular.orbit`](TriOctagon/AngularLift.lean#L96)
+
+## AngularLimit · 12
+
+- [`TriOctagon.Angular.R_sub`](TriOctagon/AngularLimit.lean#L16)
+- [`TriOctagon.Angular.T_sub`](TriOctagon/AngularLimit.lean#L18)
+- [`TriOctagon.Angular.L_sub`](TriOctagon/AngularLimit.lean#L20)
+- [`TriOctagon.Angular.Ps_sub`](TriOctagon/AngularLimit.lean#L22)
+- [`TriOctagon.Angular.Ls_sub`](TriOctagon/AngularLimit.lean#L24)
+- [`TriOctagon.Angular.accumulated_step`](TriOctagon/AngularLimit.lean#L29)
+- [`TriOctagon.Angular.coefficient_sum`](TriOctagon/AngularLimit.lean#L33)
+- [`TriOctagon.Angular.accumulated_limit`](TriOctagon/AngularLimit.lean#L42)
+- [`TriOctagon.Angular.coefficient_limit`](TriOctagon/AngularLimit.lean#L49)
+- [`TriOctagon.Angular.correction_step`](TriOctagon/AngularLimit.lean#L62)
+- [`TriOctagon.Angular.variation_sum`](TriOctagon/AngularLimit.lean#L68)
+- [`TriOctagon.Angular.variation_limit`](TriOctagon/AngularLimit.lean#L78)
+
+## AngularMajorant · 5
+
+- [`TriOctagon.Angular.chart_decay`](TriOctagon/AngularMajorant.lean#L29)
+- [`TriOctagon.Angular.inverse_lip`](TriOctagon/AngularMajorant.lean#L38)
+- [`TriOctagon.Angular.majorant`](TriOctagon/AngularMajorant.lean#L46)
+- [`TriOctagon.Angular.uniform_chart`](TriOctagon/AngularMajorant.lean#L61)
+- [`TriOctagon.Angular.paper_majorant`](TriOctagon/AngularMajorant.lean#L92)
+
+## AngularProjection · 9
+
+- [`TriOctagon.Angular.triple_plane`](TriOctagon/AngularProjection.lean#L21)
+- [`TriOctagon.Angular.measure_plane`](TriOctagon/AngularProjection.lean#L27)
+- [`TriOctagon.Angular.denominator`](TriOctagon/AngularProjection.lean#L39)
+- [`TriOctagon.Angular.numerator`](TriOctagon/AngularProjection.lean#L44)
+- [`TriOctagon.Angular.exact_angle`](TriOctagon/AngularProjection.lean#L50)
+- [`TriOctagon.Angular.lift_zero`](TriOctagon/AngularProjection.lean#L64)
+- [`TriOctagon.Angular.leading`](TriOctagon/AngularProjection.lean#L70)
+- [`TriOctagon.Angular.base_denominator`](TriOctagon/AngularProjection.lean#L79)
+- [`TriOctagon.Angular.recurrence`](TriOctagon/AngularProjection.lean#L85)
+
 ## AngularResidual · 5
 
 - [`TriOctagon.AngularResidual.angle`](TriOctagon/AngularResidual.lean#L22)
@@ -74,6 +147,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.AngularResidual.three`](TriOctagon/AngularResidual.lean#L74)
 - [`TriOctagon.AngularResidual.full`](TriOctagon/AngularResidual.lean#L78)
 - [`TriOctagon.AngularResidual.budget`](TriOctagon/AngularResidual.lean#L93)
+
+## AngularSystem · 6
+
+- [`TriOctagon.Angular.z_initial`](TriOctagon/AngularSystem.lean#L43)
+- [`TriOctagon.Angular.system`](TriOctagon/AngularSystem.lean#L46)
+- [`TriOctagon.Angular.increment`](TriOctagon/AngularSystem.lean#L53)
+- [`TriOctagon.Angular.range_bounds`](TriOctagon/AngularSystem.lean#L67)
+- [`TriOctagon.Angular.left_inverse`](TriOctagon/AngularSystem.lean#L74)
+- [`TriOctagon.Angular.historical`](TriOctagon/AngularSystem.lean#L91)
 
 ## AngularWindow · 6
 
@@ -1074,6 +1156,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.FieldWork.magnetic_variation`](TriOctagon/FieldWork.lean#L149)
 - [`TriOctagon.FieldWork.magnetic_half`](TriOctagon/FieldWork.lean#L168)
 - [`TriOctagon.FieldWork.remove_self`](TriOctagon/FieldWork.lean#L193)
+
+## FiniteAngle · 9
+
+- [`TriOctagon.Angular.smooth_prod`](TriOctagon/FiniteAngle.lean#L22)
+- [`TriOctagon.Angular.smooth_next`](TriOctagon/FiniteAngle.lean#L31)
+- [`TriOctagon.Angular.smooth`](TriOctagon/FiniteAngle.lean#L40)
+- [`TriOctagon.Angular.smooth_H`](TriOctagon/FiniteAngle.lean#L49)
+- [`TriOctagon.Angular.smooth_K`](TriOctagon/FiniteAngle.lean#L55)
+- [`TriOctagon.Angular.atan_remainder`](TriOctagon/FiniteAngle.lean#L61)
+- [`TriOctagon.Angular.angle_remainder`](TriOctagon/FiniteAngle.lean#L74)
+- [`TriOctagon.Angular.positive_projection`](TriOctagon/FiniteAngle.lean#L95)
+- [`TriOctagon.Angular.finite_angle`](TriOctagon/FiniteAngle.lean#L108)
 
 ## FirstEntry · 10
 
@@ -2427,6 +2521,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.stays`](TriOctagon/Residual.lean#L23)
 - [`TriOctagon.NPC.coeff_uniform`](TriOctagon/Residual.lean#L30)
 - [`TriOctagon.NPC.residual_limit`](TriOctagon/Residual.lean#L39)
+
+## Resonance · 8
+
+- [`TriOctagon.Resonance.window`](TriOctagon/Resonance.lean#L22)
+- [`TriOctagon.Resonance.powers`](TriOctagon/Resonance.lean#L26)
+- [`TriOctagon.Resonance.pure`](TriOctagon/Resonance.lean#L29)
+- [`TriOctagon.Resonance.mixed`](TriOctagon/Resonance.lean#L39)
+- [`TriOctagon.Resonance.all_degrees`](TriOctagon/Resonance.lean#L50)
+- [`TriOctagon.Resonance.clear`](TriOctagon/Resonance.lean#L95)
+- [`TriOctagon.Resonance.boundaries`](TriOctagon/Resonance.lean#L105)
+- [`TriOctagon.Resonance.historical`](TriOctagon/Resonance.lean#L113)
 
 ## Response · 19
 

@@ -81,6 +81,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Transport | [Forced intervals](SLABS.md) | Absolute continuity, energy, first exit and uniqueness. |
 | Historical comparison | [Matched dynamics](HISTORICAL.md) and [axial accounting](AXIAL_LEDGER.md) | Recurrence equivalence and the seven-term identity. |
 | Passive loop tables | [Saved-value checks](LOOPTABLES.md) | Exact rounding, reported differences and comparison tolerances. |
+| Signed angle | [Paper F](ANGULAR.md) and [resonances](RESONANCE.md) | Native finite iterates, limiting hypotheses and exact resonance endpoints. |
 
 ## Reproduce the checks
 
