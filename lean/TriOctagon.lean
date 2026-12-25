@@ -86,3 +86,8 @@ public import TriOctagon.CellBounds
 public import TriOctagon.Saturation
 public import TriOctagon.LoopLift
 public import TriOctagon.Ports
+public import TriOctagon.Foundation
+public import TriOctagon.Motion
+public import TriOctagon.LocalMixing
+public import TriOctagon.Masks
+public import TriOctagon.RingEstimate

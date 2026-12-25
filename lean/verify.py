@@ -115,6 +115,15 @@ LINKS = {
     "GM05:C14": ("Exact", "LoopLift.offset LoopLift.reverse LoopLift.changed_offset", "An unchanged common offset survives source reversal. The energy difference for an imposed offset change includes a cross term."),
     "GM06:C03": ("Exact", "Ports.placement Ports.centre_injective", "Adopted radius, actual displaced centre and body translation at positive width. The coaxial test has a separate placement."),
     "GM06:C19": ("Exact", "Ports.projector Ports.same_samples Ports.rotated_projector Equivariance.rank_two Ports.centre_injective", "Scalar samples on one vector recover its body plane only. The three displaced loops need not sample the same vector."),
+    "SRG-I-01": ("Exact", "Foundation.roots Foundation.missing Foundation.continuum Foundation.unique", "All real branches of the implicit successor. Includes the positive threshold cases with absent or nonunique successors."),
+    "SRG-I-02": ("Exact", "Foundation.exchange Foundation.quarter_turn Foundation.printed_operators", "Fixed linear substage. The quarter turn also requires the cross block to vanish."),
+    "VOL-I-01": ("Exact", "Motion.loss_nonneg Motion.balance Motion.post_toggle", "Eight sequentially realized kicks and their compression losses, conditional on the realized displacements and post-toggle bits."),
+    "VOL-I-02": ("Exact", "Motion.seam Motion.negative_reading Motion.false_alarm Motion.missed_seam Motion.repeated_zero", "Exact detector counterexamples and a state-carrying fold for the supplied restarting labels. Callback chronology is documentary."),
+    "VOL-II-01": ("Exact", "LocalMixing.minimum_six LocalMixing.six_complete", "Five distinct internal neighbors excluding self. A component of six forces the full non-self list."),
+    "VOL-II-02": ("Exact", "LocalMixing.normalize_step LocalMixing.within LocalMixing.seed_interval", "Positive unclipped normalized step with the stated weights."),
+    "VOL-II-03": ("Exact", "LocalMixing.infinity_uniform", "Exact uniform amplitudes on a group closed under the outgoing neighbor lists."),
+    "SRG-ATTR-01": ("Exact", "Masks.reflection Masks.exact_centroid Masks.zero_drive", "Exact inversion pairing. An empty selection has no centroid."),
+    "SRG-RING-01": ("Exact", "RingEstimate.trace_spectrum RingEstimate.pairing RingEstimate.finite_error RingEstimate.limit", "From the displayed nonzero spectrum at exponent 3/2. Includes the even midpoint and a finite harmonic-number bound."),
 }
 
 

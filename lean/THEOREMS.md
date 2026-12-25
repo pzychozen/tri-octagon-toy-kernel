@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1154 named public theorems in 86 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1188 named public theorems in 91 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -445,6 +445,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Equivariance.unique_attachment`](TriOctagon/Equivariance.lean#L209)
 - [`TriOctagon.Equivariance.all_words`](TriOctagon/Equivariance.lean#L263)
 
+## Foundation · 9
+
+- [`TriOctagon.Foundation.phi_sq`](TriOctagon/Foundation.lean#L18)
+- [`TriOctagon.Foundation.phi_pos`](TriOctagon/Foundation.lean#L22)
+- [`TriOctagon.Foundation.roots`](TriOctagon/Foundation.lean#L33)
+- [`TriOctagon.Foundation.missing`](TriOctagon/Foundation.lean#L49)
+- [`TriOctagon.Foundation.continuum`](TriOctagon/Foundation.lean#L58)
+- [`TriOctagon.Foundation.unique`](TriOctagon/Foundation.lean#L62)
+- [`TriOctagon.Foundation.exchange`](TriOctagon/Foundation.lean#L74)
+- [`TriOctagon.Foundation.quarter_turn`](TriOctagon/Foundation.lean#L83)
+- [`TriOctagon.Foundation.printed_operators`](TriOctagon/Foundation.lean#L97)
+
 ## FourierBox · 14
 
 - [`TriOctagon.FourierBox.native_path`](TriOctagon/FourierBox.lean#L37)
@@ -570,6 +582,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Lens.mirror_response`](TriOctagon/Lens.lean#L206)
 - [`TriOctagon.Lens.imaginary_witness`](TriOctagon/Lens.lean#L220)
 
+## LocalMixing · 6
+
+- [`TriOctagon.LocalMixing.minimum_six`](TriOctagon/LocalMixing.lean#L20)
+- [`TriOctagon.LocalMixing.six_complete`](TriOctagon/LocalMixing.lean#L27)
+- [`TriOctagon.LocalMixing.normalize_step`](TriOctagon/LocalMixing.lean#L46)
+- [`TriOctagon.LocalMixing.within`](TriOctagon/LocalMixing.lean#L61)
+- [`TriOctagon.LocalMixing.seed_interval`](TriOctagon/LocalMixing.lean#L76)
+- [`TriOctagon.LocalMixing.infinity_uniform`](TriOctagon/LocalMixing.lean#L94)
+
 ## LoopLift · 16
 
 - [`TriOctagon.Loops.horizontal`](TriOctagon/LoopLift.lean#L23)
@@ -603,6 +624,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Magnetic.identical_pair`](TriOctagon/Magnetic.lean#L112)
 - [`TriOctagon.Magnetic.angular_difference`](TriOctagon/Magnetic.lean#L123)
 - [`TriOctagon.Magnetic.no_common_correction`](TriOctagon/Magnetic.lean#L133)
+
+## Masks · 3
+
+- [`TriOctagon.Masks.reflection`](TriOctagon/Masks.lean#L19)
+- [`TriOctagon.Masks.exact_centroid`](TriOctagon/Masks.lean#L22)
+- [`TriOctagon.Masks.zero_drive`](TriOctagon/Masks.lean#L45)
 
 ## MassShell · 11
 
@@ -677,6 +704,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Monomial.monomial`](TriOctagon/Monomial.lean#L57)
 - [`TriOctagon.Monomial.total_basis`](TriOctagon/Monomial.lean#L83)
 - [`TriOctagon.Monomial.coupled`](TriOctagon/Monomial.lean#L90)
+
+## Motion · 8
+
+- [`TriOctagon.Motion.loss_nonneg`](TriOctagon/Motion.lean#L23)
+- [`TriOctagon.Motion.balance`](TriOctagon/Motion.lean#L43)
+- [`TriOctagon.Motion.post_toggle`](TriOctagon/Motion.lean#L54)
+- [`TriOctagon.Motion.seam`](TriOctagon/Motion.lean#L64)
+- [`TriOctagon.Motion.negative_reading`](TriOctagon/Motion.lean#L68)
+- [`TriOctagon.Motion.false_alarm`](TriOctagon/Motion.lean#L75)
+- [`TriOctagon.Motion.missed_seam`](TriOctagon/Motion.lean#L81)
+- [`TriOctagon.Motion.repeated_zero`](TriOctagon/Motion.lean#L91)
 
 ## NPC · 12
 
@@ -1059,6 +1097,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 ## RetainedImage · 1
 
 - [`TriOctagon.NPC.joint_span`](TriOctagon/RetainedImage.lean#L32)
+
+## RingEstimate · 8
+
+- [`TriOctagon.RingEstimate.sine_excess`](TriOctagon/RingEstimate.lean#L15)
+- [`TriOctagon.RingEstimate.mode_bound`](TriOctagon/RingEstimate.lean#L46)
+- [`TriOctagon.RingEstimate.tail`](TriOctagon/RingEstimate.lean#L83)
+- [`TriOctagon.RingEstimate.pairing`](TriOctagon/RingEstimate.lean#L109)
+- [`TriOctagon.RingEstimate.finite_error`](TriOctagon/RingEstimate.lean#L139)
+- [`TriOctagon.RingEstimate.harmonic_le`](TriOctagon/RingEstimate.lean#L155)
+- [`TriOctagon.RingEstimate.limit`](TriOctagon/RingEstimate.lean#L181)
+- [`TriOctagon.RingEstimate.trace_spectrum`](TriOctagon/RingEstimate.lean#L205)
 
 ## Saturation · 15
 

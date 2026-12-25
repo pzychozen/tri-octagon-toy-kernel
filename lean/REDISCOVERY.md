@@ -1,0 +1,39 @@
+# SRG source equations and simulation reconstructions
+
+The source families below use different states and update rules. Each module follows its linked manuscript. These results concern exact mathematics. Historical files, callback chronology and numerical endpoints have separate evidence requirements.
+
+## SRG I
+
+[Foundation.lean](TriOctagon/Foundation.lean) uses `TriOctagon.Foundation`.
+
+* [SRG-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L337). `roots` gives the complete real solution set of y = Cₜ(y+b). The lower branch consists of every y < t when b = 0. The upper candidate φb exists exactly when φ²b ≥ t. The union is valid for every real threshold. `missing`, `continuum` and `unique` specialize the positive-threshold cases.
+* [SRG-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L871). `exchange` and `quarter_turn` distinguish the two symmetries of the fixed-geometry linear substage on an arbitrary real vector space. Exchange requires equal diagonal blocks. A commuting quarter turn additionally requires a zero cross block. `printed_operators` reduces equality of the printed blocks to W = I on the space in question. This leaves the later schedules, compression and positional updates outside the claim.
+
+## Simulation Reconstruction Volume I
+
+[Motion.lean](TriOctagon/Motion.lean) uses `TriOctagon.Motion`.
+
+* [VOL-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L247). `loss_nonneg` checks the componentwise RPCO denominator. `balance` proves the exact eight-body kinetic difference as the signed drive term plus half the squared kicks less total compression loss. The theorem works for each realized array of kicks, so varying mixed-state centroids during the sweep are allowed. `post_toggle` specializes to the signed source term with supplied displacements, gain, drive and post-toggle bits. It does not regenerate the random draws.
+* [VOL-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L287). `seam` gives the integer-period displacement correction. `negative_reading`, `false_alarm` and `missed_seam` establish explicit errors of the unsigned modulo diagnostic on three-dimensional vectors. `repeated_zero` illustrates the carried-state fold for the supplied label subsequence 199, 0, 0. The [recorded restart](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L111) is documentary evidence. The fold does not certify the logs or recover a historical GUI sequence.
+
+## Simulation Reconstruction Volume II
+
+[LocalMixing.lean](TriOctagon/LocalMixing.lean) uses `TriOctagon.LocalMixing` and the exact clip parameters from [Plateaus.lean](TriOctagon/Plateaus.lean).
+
+* [VOL-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L386). `minimum_six` and `six_complete` prove that a nonempty group closed under five distinct non-self selections per member has at least six members. Equality forces every non-self selection, totaling 30.
+* [VOL-II-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L394). `normalize_step` cancels the positive gain and common offset on the unclipped branch. `seed_interval` keeps every outgoing normalized value inside any common incoming interval. Taking the extrema as endpoints applies to arbitrary sequences of eligible rows and passes.
+* [VOL-II-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L417). `infinity_uniform` gives both outgoing amplitudes for every member under the internal normalized-neighbor hypothesis. The gains and cross coefficient are common parameters of the pass. The result requires rechecking closure after positions change.
+
+## Attractor dynamics
+
+[Masks.lean](TriOctagon/Masks.lean) uses `TriOctagon.Masks` for [SRG-ATTR-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L129). The complex plane represents the two grid coordinates. `exact_centroid` works for every common strict threshold, including a percentile. Inversion pairing cancels all selected positions. A nonempty selection yields the origin and the empty selection yields `none`. `zero_drive` checks the all-zero threshold case. No result assumes that a floating-point percentile calculation keeps exact pairs.
+
+## Quantum ring trace
+
+[RingEstimate.lean](TriOctagon/RingEstimate.lean) proves [SRG-RING-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_QUANTUM_RING_SPECTRAL_CORRESPONDENCE/publication/v0.1/SRG_QUANTUM_RING_v0.1.tex#L288) over the manuscript's explicit Laplacian spectrum. `trace_spectrum` identifies the sum over all nonzero frequencies with the cube of the inverse square root per mode. `pairing` pairs k with N−k and counts the even midpoint once.
+
+For L > 0 and N ≥ 3, set M = ⌊(N−1)/2⌋, Hₘ = ∑ₖ₌₁ᵐ1/k and δ = 1 for even N or 0 otherwise. `sine_excess`, `mode_bound`, `tail` and `finite_error` prove the absolute error is at most
+
+$$L^3\left(\frac{\pi^2 H_M}{64 N^2} + \frac{1}{8\pi^3 M^2} + \frac{\delta}{8 N^3}\right).$$
+
+`limit` proves convergence to L³ζ(3)/(4π³), using Hₘ ≤ m to show the bound tends to zero. The positive series definition of ζ(3) is shared with [the decimal contribution proof](DIGITS.md). The proof starts from the stated eigenvalues and focuses on the exponent 3/2. It does not derive the eigenbasis or cover the general-p extension.

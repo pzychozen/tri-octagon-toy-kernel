@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 100** means Lean proves the stated mathematical result under the recorded premises.
+- **Exact · 109** means Lean proves the stated mathematical result under the recorded premises.
 - **Part · 0** identifies the narrower result shown in the row.
-- **Pending · 136** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Pending · 127** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -385,8 +385,8 @@ srg · v0.1.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [SRG-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L337) | Pending | The implicit scalar successor problem has a complete branch classification, including missing and nonunique successors. |  — |
-| [SRG-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L871) | Pending | Sector exchange and quarter-turn commutation require distinct operator conditions. |  — |
+| [SRG-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L337) | Exact | The implicit scalar successor problem has a complete branch classification, including missing and nonunique successors. | [`Foundation.roots`](TriOctagon/Foundation.lean#L33), [`Foundation.missing`](TriOctagon/Foundation.lean#L49), [`Foundation.continuum`](TriOctagon/Foundation.lean#L58), [`Foundation.unique`](TriOctagon/Foundation.lean#L62) All real branches of the implicit successor. Includes the positive threshold cases with absent or nonunique successors. |
+| [SRG-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L871) | Exact | Sector exchange and quarter-turn commutation require distinct operator conditions. | [`Foundation.exchange`](TriOctagon/Foundation.lean#L74), [`Foundation.quarter_turn`](TriOctagon/Foundation.lean#L83), [`Foundation.printed_operators`](TriOctagon/Foundation.lean#L97) Fixed linear substage. The quarter turn also requires the cross block to vanish. |
 
 ## [SRG-ORIG · SRG Origins: From Geometry to Recursive Operators](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ORIGINS_FROM_GEOMETRY_TO_RECURSION/publication/v0.1.1/manuscript/SRG_ORIGINS_v0.1.1.tex)
 
@@ -451,7 +451,7 @@ srg · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [SRG-RING-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_QUANTUM_RING_SPECTRAL_CORRESPONDENCE/publication/v0.1/SRG_QUANTUM_RING_v0.1.tex#L288) | Pending | The zero-excluded inverse-three-halves discrete Laplacian trace converges to L^3 zeta(3)/(4 pi^3), with explicit finite-size bounds. |  — |
+| [SRG-RING-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_QUANTUM_RING_SPECTRAL_CORRESPONDENCE/publication/v0.1/SRG_QUANTUM_RING_v0.1.tex#L288) | Exact | The zero-excluded inverse-three-halves discrete Laplacian trace converges to L^3 zeta(3)/(4 pi^3), with explicit finite-size bounds. | [`RingEstimate.trace_spectrum`](TriOctagon/RingEstimate.lean#L205), [`RingEstimate.pairing`](TriOctagon/RingEstimate.lean#L109), [`RingEstimate.finite_error`](TriOctagon/RingEstimate.lean#L139), [`RingEstimate.limit`](TriOctagon/RingEstimate.lean#L181) From the displayed nonzero spectrum at exponent 3/2. Includes the even midpoint and a finite harmonic-number bound. |
 
 ## [SRG-ATTR · SRG Attractor Dynamics](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex)
 
@@ -459,7 +459,7 @@ srg · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [SRG-ATTR-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L129) | Pending | An exact inversion-paired nonempty selected mask has centroid zero; an empty mask has undefined centroid. |  — |
+| [SRG-ATTR-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L129) | Exact | An exact inversion-paired nonempty selected mask has centroid zero; an empty mask has undefined centroid. | [`Masks.reflection`](TriOctagon/Masks.lean#L19), [`Masks.exact_centroid`](TriOctagon/Masks.lean#L22), [`Masks.zero_drive`](TriOctagon/Masks.lean#L45) Exact inversion pairing. An empty selection has no centroid. |
 | [SRG-ATTR-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L204) | Pending | Each admitted exact-real fading-drive trajectory converges to a point on the attracting circle, with possible retained angular dependence on its entrance. |  — |
 | [SRG-ATTR-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L466) | Pending | At alpha=1/32 the complete 800-update return map has the certified local attracting fixed point; indexed saved states enter its certified region. |  — |
 
@@ -469,8 +469,8 @@ srg · v0.1.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [VOL-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L247) | Pending | The reconstructed motion has an exact drive-damping bookkeeping identity on the specified sequential algorithm. |  — |
-| [VOL-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L287) | Pending | The unsigned-modulo displacement detector confounds seam crossings with motion; original callback frame labels may restart while state continues. |  — |
+| [VOL-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L247) | Exact | The reconstructed motion has an exact drive-damping bookkeeping identity on the specified sequential algorithm. | [`Motion.loss_nonneg`](TriOctagon/Motion.lean#L23), [`Motion.balance`](TriOctagon/Motion.lean#L43), [`Motion.post_toggle`](TriOctagon/Motion.lean#L54) Eight sequentially realized kicks and their compression losses, conditional on the realized displacements and post-toggle bits. |
+| [VOL-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L287) | Exact | The unsigned-modulo displacement detector confounds seam crossings with motion; original callback frame labels may restart while state continues. | [`Motion.seam`](TriOctagon/Motion.lean#L64), [`Motion.negative_reading`](TriOctagon/Motion.lean#L68), [`Motion.false_alarm`](TriOctagon/Motion.lean#L75), [`Motion.missed_seam`](TriOctagon/Motion.lean#L81), [`Motion.repeated_zero`](TriOctagon/Motion.lean#L91) Exact detector counterexamples and a state-carrying fold for the supplied restarting labels. Callback chronology is documentary. |
 
 ## [VOL-II · SRG Simulation Reconstruction — Volume II](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex)
 
@@ -478,9 +478,9 @@ srg · v0.1.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [VOL-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L386) | Pending | An isolated component selecting five distinct non-self neighbors needs at least six points. |  — |
-| [VOL-II-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L394) | Pending | Under the stated positive unclipped assumptions, the normalized Seed Explorer amplitude interval cannot expand. |  — |
-| [VOL-II-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L417) | Pending | Infinity preserves exact within-group amplitude uniformity when the specified outgoing neighbor selections stay inside the group. |  — |
+| [VOL-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L386) | Exact | An isolated component selecting five distinct non-self neighbors needs at least six points. | [`LocalMixing.minimum_six`](TriOctagon/LocalMixing.lean#L20), [`LocalMixing.six_complete`](TriOctagon/LocalMixing.lean#L27) Five distinct internal neighbors excluding self. A component of six forces the full non-self list. |
+| [VOL-II-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L394) | Exact | Under the stated positive unclipped assumptions, the normalized Seed Explorer amplitude interval cannot expand. | [`LocalMixing.normalize_step`](TriOctagon/LocalMixing.lean#L46), [`LocalMixing.within`](TriOctagon/LocalMixing.lean#L61), [`LocalMixing.seed_interval`](TriOctagon/LocalMixing.lean#L76) Positive unclipped normalized step with the stated weights. |
+| [VOL-II-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L417) | Exact | Infinity preserves exact within-group amplitude uniformity when the specified outgoing neighbor selections stay inside the group. | [`LocalMixing.infinity_uniform`](TriOctagon/LocalMixing.lean#L94) Exact uniform amplitudes on a group closed under the outgoing neighbor lists. |
 
 ## [VOL-III · SRG Simulation Reconstruction — Volume III](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/manuscript.tex)
 
