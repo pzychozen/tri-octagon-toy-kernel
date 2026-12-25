@@ -21,4 +21,12 @@ $$
 
 [Helicity](TriOctagon/Helicity.lean) multiplies the two factors in the recorded order. It proves unitarity for any real angles, derives the left identity from a normalized right eigenvector and specializes to the fixed fraction 61/250. For nonzero A, one-step reduction at every input is equivalent to the left identity. The first coordinate vector fails that test at the prescribed angles.
 
-The projector gauge, construction of the Fourier shifts from $RZC$ and numerical guards remain outside these statements. The count advances the fixed SRG transfer only. Native dynamics and physical interpretations of helicity are separate.
+## From the four stages to the three shifts
+
+[Bridge.lean](TriOctagon/Bridge.lean) now proves the shift premises directly from the [adopted operator forms](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/FINAL_MATHEMATICAL_BRIDGE/publication/v0.1/SRG_FINAL_MATHEMATICAL_BRIDGE_v0.1.md#L93). In `factor` the order is RPCO, flip, TGMO and REFU. Each core operator applies one gain to the balanced component and another to its complement. The channel phase uses the inverse primitive third root. The proof applies to arbitrary inputs in the stated helicity-major order.
+
+`normalized_cycle` gives the three shifts on the normalized basis. `expand` decomposes any input, so `channel_cube` establishes $A^3=rq^2c^2 I$ on **all** channel vectors. `fixed_handoff` combines these results with the helicity theorem. `right_inverse` and `injection` also check the explicit map back into six coordinates along a normalized eigenvector.
+
+For the [lens preparation](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/FINAL_MATHEMATICAL_BRIDGE/publication/v0.1/SRG_FINAL_MATHEMATICAL_BRIDGE_v0.1.md#L73), `lens_output` proves uniqueness under the declared area budget, equal coherent channels and nonnegative common gain. With zero incident field, the prepared output is unique even though many gain values can give it.
+
+The projector gauge and numerical guards remain outside these statements. The count advances the fixed SRG transfer only. Native dynamics and physical interpretations of helicity are separate.

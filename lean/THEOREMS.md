@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **960 named public theorems in 64 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1043 named public theorems in 71 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -136,6 +136,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Gate.triple_tangency`](TriOctagon/Boundary.lean#L253)
 - [`TriOctagon.Gate.triple_crossing`](TriOctagon/Boundary.lean#L260)
 
+## Bridge · 16
+
+- [`TriOctagon.Product.primitive`](TriOctagon/Bridge.lean#L16)
+- [`TriOctagon.Product.root_sum`](TriOctagon/Bridge.lean#L19)
+- [`TriOctagon.Product.core_actions`](TriOctagon/Bridge.lean#L40)
+- [`TriOctagon.Product.shift_actions`](TriOctagon/Bridge.lean#L49)
+- [`TriOctagon.Product.cycle`](TriOctagon/Bridge.lean#L56)
+- [`TriOctagon.Product.normalized_cycle`](TriOctagon/Bridge.lean#L63)
+- [`TriOctagon.Product.expand`](TriOctagon/Bridge.lean#L70)
+- [`TriOctagon.Product.channel_cube`](TriOctagon/Bridge.lean#L79)
+- [`TriOctagon.Product.factor`](TriOctagon/Bridge.lean#L95)
+- [`TriOctagon.Product.right_inverse`](TriOctagon/Bridge.lean#L106)
+- [`TriOctagon.Product.injection`](TriOctagon/Bridge.lean#L109)
+- [`TriOctagon.Product.balance_norm`](TriOctagon/Bridge.lean#L125)
+- [`TriOctagon.Product.preparation_power`](TriOctagon/Bridge.lean#L128)
+- [`TriOctagon.Product.unique_output`](TriOctagon/Bridge.lean#L135)
+- [`TriOctagon.Product.lens_output`](TriOctagon/Bridge.lean#L157)
+- [`TriOctagon.Product.fixed_handoff`](TriOctagon/Bridge.lean#L165)
+
 ## Budget · 13
 
 - [`TriOctagon.Budget.mismatch`](TriOctagon/Budget.lean#L27)
@@ -151,6 +170,28 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Budget.increment_square`](TriOctagon/Budget.lean#L103)
 - [`TriOctagon.Budget.circulation`](TriOctagon/Budget.lean#L119)
 - [`TriOctagon.Budget.distinct_from_area`](TriOctagon/Budget.lean#L123)
+
+## CircleLens · 19
+
+- [`TriOctagon.CircleLens.h_derivative`](TriOctagon/CircleLens.lean#L28)
+- [`TriOctagon.CircleLens.h_positive`](TriOctagon/CircleLens.lean#L33)
+- [`TriOctagon.CircleLens.shape_derivative`](TriOctagon/CircleLens.lean#L44)
+- [`TriOctagon.CircleLens.J_derivative`](TriOctagon/CircleLens.lean#L51)
+- [`TriOctagon.CircleLens.J_increasing`](TriOctagon/CircleLens.lean#L59)
+- [`TriOctagon.CircleLens.quotient`](TriOctagon/CircleLens.lean#L70)
+- [`TriOctagon.CircleLens.recovery`](TriOctagon/CircleLens.lean#L76)
+- [`TriOctagon.CircleLens.joint_inverse`](TriOctagon/CircleLens.lean#L80)
+- [`TriOctagon.CircleLens.rigid_placement`](TriOctagon/CircleLens.lean#L91)
+- [`TriOctagon.CircleLens.tangent_data`](TriOctagon/CircleLens.lean#L111)
+- [`TriOctagon.CircleLens.coincident_data`](TriOctagon/CircleLens.lean#L114)
+- [`TriOctagon.CircleLens.sin_ratio`](TriOctagon/CircleLens.lean#L122)
+- [`TriOctagon.CircleLens.shape_h`](TriOctagon/CircleLens.lean#L132)
+- [`TriOctagon.CircleLens.condition_eq`](TriOctagon/CircleLens.lean#L151)
+- [`TriOctagon.CircleLens.tangent_condition`](TriOctagon/CircleLens.lean#L162)
+- [`TriOctagon.CircleLens.coincidence_condition`](TriOctagon/CircleLens.lean#L169)
+- [`TriOctagon.CircleLens.jacobian_identity`](TriOctagon/CircleLens.lean#L195)
+- [`TriOctagon.CircleLens.jacobian_positive`](TriOctagon/CircleLens.lean#L207)
+- [`TriOctagon.CircleLens.endpoint_jacobians`](TriOctagon/CircleLens.lean#L214)
 
 ## Clock · 8
 
@@ -271,6 +312,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Delayed.first_mean`](TriOctagon/Delayed.lean#L40)
 - [`TriOctagon.Delayed.first_independent`](TriOctagon/Delayed.lean#L45)
 - [`TriOctagon.Delayed.second_mean`](TriOctagon/Delayed.lean#L49)
+
+## Dictionary · 8
+
+- [`TriOctagon.NPC.signed_agree`](TriOctagon/Dictionary.lean#L35)
+- [`TriOctagon.NPC.signed_sufficient`](TriOctagon/Dictionary.lean#L47)
+- [`TriOctagon.NPC.real_agree`](TriOctagon/Dictionary.lean#L55)
+- [`TriOctagon.NPC.reals_sufficient`](TriOctagon/Dictionary.lean#L75)
+- [`TriOctagon.NPC.single_fails`](TriOctagon/Dictionary.lean#L116)
+- [`TriOctagon.NPC.signed_minimum`](TriOctagon/Dictionary.lean#L139)
+- [`TriOctagon.NPC.real_missing`](TriOctagon/Dictionary.lean#L161)
+- [`TriOctagon.NPC.real_minimum`](TriOctagon/Dictionary.lean#L181)
 
 ## DigitInputs · 6
 
@@ -548,6 +600,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Monomial.total_basis`](TriOctagon/Monomial.lean#L83)
 - [`TriOctagon.Monomial.coupled`](TriOctagon/Monomial.lean#L90)
 
+## NPC · 12
+
+- [`TriOctagon.NPC.act_eq`](TriOctagon/NPC.lean#L31)
+- [`TriOctagon.NPC.sandwich_raw`](TriOctagon/NPC.lean#L46)
+- [`TriOctagon.NPC.recover_keep`](TriOctagon/NPC.lean#L63)
+- [`TriOctagon.NPC.extract_raw`](TriOctagon/NPC.lean#L66)
+- [`TriOctagon.NPC.advance_keep`](TriOctagon/NPC.lean#L71)
+- [`TriOctagon.NPC.autonomous`](TriOctagon/NPC.lean#L77)
+- [`TriOctagon.NPC.retained_closed`](TriOctagon/NPC.lean#L80)
+- [`TriOctagon.NPC.all_steps`](TriOctagon/NPC.lean#L87)
+- [`TriOctagon.NPC.edge_formula`](TriOctagon/NPC.lean#L106)
+- [`TriOctagon.NPC.matched`](TriOctagon/NPC.lean#L112)
+- [`TriOctagon.NPC.trace_formula`](TriOctagon/NPC.lean#L121)
+- [`TriOctagon.NPC.retention`](TriOctagon/NPC.lean#L137)
+
 ## Native · 16
 
 - [`TriOctagon.Native.deterministic_specialization`](TriOctagon/Native.lean#L47)
@@ -763,6 +830,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Readouts.intensity_drift`](TriOctagon/Readouts.lean#L277)
 - [`TriOctagon.Readouts.signed_return`](TriOctagon/Readouts.lean#L288)
 
+## RealClosure · 10
+
+- [`TriOctagon.NPC.flip_raw`](TriOctagon/RealClosure.lean#L16)
+- [`TriOctagon.NPC.flip_pre`](TriOctagon/RealClosure.lean#L19)
+- [`TriOctagon.NPC.flip_step`](TriOctagon/RealClosure.lean#L23)
+- [`TriOctagon.NPC.flip_real`](TriOctagon/RealClosure.lean#L33)
+- [`TriOctagon.NPC.minor`](TriOctagon/RealClosure.lean#L38)
+- [`TriOctagon.NPC.real_fibres`](TriOctagon/RealClosure.lean#L44)
+- [`TriOctagon.NPC.real_closed`](TriOctagon/RealClosure.lean#L71)
+- [`TriOctagon.NPC.real_diagonal`](TriOctagon/RealClosure.lean#L86)
+- [`TriOctagon.NPC.real_symmetric`](TriOctagon/RealClosure.lean#L90)
+- [`TriOctagon.NPC.real_energy`](TriOctagon/RealClosure.lean#L94)
+
 ## Reciprocal · 20
 
 - [`TriOctagon.Readouts.Reciprocal.den_pos`](TriOctagon/Reciprocal.lean#L33)
@@ -785,6 +865,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Readouts.Reciprocal.split_diameter`](TriOctagon/Reciprocal.lean#L254)
 - [`TriOctagon.Readouts.Reciprocal.carried_pair`](TriOctagon/Reciprocal.lean#L256)
 - [`TriOctagon.Readouts.Reciprocal.layer_product`](TriOctagon/Reciprocal.lean#L265)
+
+## Recirc · 17
+
+- [`TriOctagon.Recirc.density_period`](TriOctagon/Recirc.lean#L37)
+- [`TriOctagon.Recirc.shifted_stock`](TriOctagon/Recirc.lean#L42)
+- [`TriOctagon.Recirc.Loop.one_turn`](TriOctagon/Recirc.lean#L62)
+- [`TriOctagon.Recirc.Loop.recur`](TriOctagon/Recirc.lean#L64)
+- [`TriOctagon.Recirc.Loop.fields_recur`](TriOctagon/Recirc.lean#L76)
+- [`TriOctagon.Recirc.Loop.stocks`](TriOctagon/Recirc.lean#L81)
+- [`TriOctagon.Recirc.Loop.cut_plus`](TriOctagon/Recirc.lean#L90)
+- [`TriOctagon.Recirc.Loop.cut_minus`](TriOctagon/Recirc.lean#L100)
+- [`TriOctagon.Recirc.Loop.throughput`](TriOctagon/Recirc.lean#L108)
+- [`TriOctagon.Recirc.Loop.energy_eq`](TriOctagon/Recirc.lean#L129)
+- [`TriOctagon.Recirc.Loop.current_eq`](TriOctagon/Recirc.lean#L136)
+- [`TriOctagon.Recirc.Loop.field_throughput`](TriOctagon/Recirc.lean#L142)
+- [`TriOctagon.Recirc.Loop.repeated`](TriOctagon/Recirc.lean#L157)
+- [`TriOctagon.Recirc.Loop.depletion`](TriOctagon/Recirc.lean#L177)
+- [`TriOctagon.Recirc.return_ratio`](TriOctagon/Recirc.lean#L195)
+- [`TriOctagon.Recirc.deficit_split`](TriOctagon/Recirc.lean#L202)
+- [`TriOctagon.Recirc.two_ledgers`](TriOctagon/Recirc.lean#L211)
 
 ## Reconstruction · 16
 
@@ -826,6 +926,10 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Response.unique_crossing`](TriOctagon/Response.lean#L208)
 - [`TriOctagon.Response.sign_window`](TriOctagon/Response.lean#L225)
 - [`TriOctagon.Response.bracket_fixed`](TriOctagon/Response.lean#L252)
+
+## RetainedImage · 1
+
+- [`TriOctagon.NPC.joint_span`](TriOctagon/RetainedImage.lean#L32)
 
 ## Scaffold · 8
 

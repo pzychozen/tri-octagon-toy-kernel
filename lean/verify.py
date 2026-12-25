@@ -89,6 +89,17 @@ LINKS = {
     "SCC-02": ("Exact", "Monomial.doubled Monomial.cubic_symmetry Monomial.entry_norm Monomial.monomial Monomial.coupled", "Phase off, nonzero onsite coefficient, with an additional common-phase and well-preserving restriction for nonzero graph coupling."),
     "TURN-02": ("Exact", "Delayed.affine Delayed.first_independent Delayed.square Delayed.onsite Delayed.second_mean", "Fixed entrance, wells and onsite coefficient with synchronization disabled. The three coefficients are exact."),
     "GM02:GM02-06": ("Exact", "GravityBox.unique_pair FourierBox.native_path FourierBox.normalized_pair FourierBox.integrated FourierBox.unit_direction FourierBox.limits FourierBox.straight_load FourierBox.unique_pair FourierBox.positive_range", "Gravity and Fourier boxes under the stated normalized loads. This does not prove numerical solver convergence."),
+    "SRG-BRIDGE-01": ("Exact", "Bridge.balance_norm Bridge.preparation_power Bridge.unique_output Bridge.lens_output", "Area budget on squared norm with a common nonnegative amplitude. Zero incident input gives a unique output, not a unique gain."),
+    "SRG-BRIDGE-02": ("Exact", "Bridge.primitive Bridge.core_actions Bridge.shift_actions Bridge.factor Bridge.normalized_cycle Bridge.expand Bridge.channel_cube", "Ordered factorization in helicity-major coordinates from the adopted channel and helicity factors."),
+    "SRG-BRIDGE-03": ("Exact", "Helicity.fixed_reduction Bridge.right_inverse Bridge.injection Bridge.fixed_handoff", "Normalized eigenvector of the fixed helicity factor. Extraction intertwines the linear dynamics at every step."),
+    "LENS-01": ("Exact", "CircleLens.J_increasing CircleLens.joint_inverse CircleLens.rigid_placement", "For positive radius and positive half-angle up to coincidence. Starts at the perimeter and area formulas."),
+    "LENS-02": ("Exact", "CircleLens.tangent_data CircleLens.coincident_data CircleLens.jacobian_identity CircleLens.jacobian_positive CircleLens.endpoint_jacobians CircleLens.tangent_condition CircleLens.coincidence_condition", "Distinct one-sided limits of relative angle sensitivity. Coincidence remains identifiable."),
+    "RECIRC-01": ("Exact", "Recirc.one_turn Recirc.recur Recirc.fields_recur Recirc.stocks", "Periodic translated characteristic profiles during a source-off interval."),
+    "RECIRC-02": ("Exact", "Recirc.cut_plus Recirc.cut_minus Recirc.throughput Recirc.field_throughput Recirc.repeated", "Oriented and gross cut integrals for the declared continuous representatives."),
+    "RECIRC-03": ("Exact", "Recirc.return_ratio Recirc.deficit_split Recirc.two_ledgers", "Two admissible ledgers with identical return deficit and different diversion."),
+    "NPC-03": ("Exact", "RetainedImage.joint_span NPC.recover_keep NPC.advance_keep NPC.retained_closed NPC.all_steps", "Three intensities and two signed areas at the fixed tuple. The joint arcsine span characterizes the admitted image."),
+    "NPC-04": ("Exact", "NPC.matched NPC.trace_formula NPC.retention", "At each admitted state, including all matched edge energies."),
+    "NPC-05": ("Exact", "RealClosure.real_fibres RealClosure.real_closed RealClosure.real_energy Dictionary.single_fails Dictionary.signed_minimum Dictionary.real_minimum", "Raw off-diagonal component dictionary with the three intensities already known."),
 }
 
 

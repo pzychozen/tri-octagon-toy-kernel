@@ -64,3 +64,10 @@ public import TriOctagon.Monomial
 public import TriOctagon.Tilt
 public import TriOctagon.Delayed
 public import TriOctagon.FourierBox
+public import TriOctagon.Bridge
+public import TriOctagon.CircleLens
+public import TriOctagon.Recirc
+public import TriOctagon.NPC
+public import TriOctagon.RealClosure
+public import TriOctagon.Dictionary
+public import TriOctagon.RetainedImage
