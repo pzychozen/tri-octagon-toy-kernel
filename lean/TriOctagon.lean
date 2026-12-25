@@ -169,3 +169,6 @@ public import TriOctagon.Translation
 public import TriOctagon.NativeDisk
 public import TriOctagon.NativeRim
 public import TriOctagon.StaticLoad
+public import TriOctagon.WireRate
+public import TriOctagon.Sampling
+public import TriOctagon.PosedSource

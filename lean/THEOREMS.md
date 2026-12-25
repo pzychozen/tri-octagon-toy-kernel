@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1910 named public theorems in 169 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1947 named public theorems in 172 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1407,6 +1407,28 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Loops.blind`](TriOctagon/Ports.lean#L99)
 - [`TriOctagon.Loops.no_decoder`](TriOctagon/Ports.lean#L122)
 
+## PosedSource · 19
+
+- [`TriOctagon.PosedSource.bump_smooth`](TriOctagon/PosedSource.lean#L44)
+- [`TriOctagon.PosedSource.bump_outside`](TriOctagon/PosedSource.lean#L48)
+- [`TriOctagon.PosedSource.bump_integral`](TriOctagon/PosedSource.lean#L51)
+- [`TriOctagon.PosedSource.profile_integrable`](TriOctagon/PosedSource.lean#L74)
+- [`TriOctagon.PosedSource.translated`](TriOctagon/PosedSource.lean#L77)
+- [`TriOctagon.PosedSource.signed_center`](TriOctagon/PosedSource.lean#L92)
+- [`TriOctagon.PosedSource.barycenter`](TriOctagon/PosedSource.lean#L99)
+- [`TriOctagon.PosedSource.radial_pose`](TriOctagon/PosedSource.lean#L123)
+- [`TriOctagon.PosedSource.density_nonnegative`](TriOctagon/PosedSource.lean#L128)
+- [`TriOctagon.PosedSource.support`](TriOctagon/PosedSource.lean#L135)
+- [`TriOctagon.PosedSource.regular`](TriOctagon/PosedSource.lean#L139)
+- [`TriOctagon.PosedSource.integrable`](TriOctagon/PosedSource.lean#L143)
+- [`TriOctagon.PosedSource.stored`](TriOctagon/PosedSource.lean#L146)
+- [`TriOctagon.PosedSource.components`](TriOctagon/PosedSource.lean#L150)
+- [`TriOctagon.PosedSource.mass_positive`](TriOctagon/PosedSource.lean#L157)
+- [`TriOctagon.PosedSource.mirror_density`](TriOctagon/PosedSource.lean#L168)
+- [`TriOctagon.PosedSource.ensemble`](TriOctagon/PosedSource.lean#L175)
+- [`TriOctagon.PosedSource.ensemble_smooth`](TriOctagon/PosedSource.lean#L180)
+- [`TriOctagon.PosedSource.fixed_pair`](TriOctagon/PosedSource.lean#L185)
+
 ## PositiveRay · 17
 
 - [`TriOctagon.PositiveRay.prestage`](TriOctagon/PositiveRay.lean#L27)
@@ -1754,6 +1776,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.RingEstimate.harmonic_le`](TriOctagon/RingEstimate.lean#L155)
 - [`TriOctagon.RingEstimate.limit`](TriOctagon/RingEstimate.lean#L181)
 - [`TriOctagon.RingEstimate.trace_spectrum`](TriOctagon/RingEstimate.lean#L205)
+
+## Sampling · 8
+
+- [`TriOctagon.Sampling.clearance`](TriOctagon/Sampling.lean#L40)
+- [`TriOctagon.Sampling.rates`](TriOctagon/Sampling.lean#L46)
+- [`TriOctagon.Sampling.curvature`](TriOctagon/Sampling.lean#L65)
+- [`TriOctagon.Sampling.within`](TriOctagon/Sampling.lean#L81)
+- [`TriOctagon.Sampling.closed`](TriOctagon/Sampling.lean#L93)
+- [`TriOctagon.Sampling.certificate`](TriOctagon/Sampling.lean#L100)
+- [`TriOctagon.Sampling.reassemble`](TriOctagon/Sampling.lean#L126)
+- [`TriOctagon.Sampling.tolerance`](TriOctagon/Sampling.lean#L131)
 
 ## Saturation · 15
 
@@ -2380,6 +2413,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.WeakWork.tested_diff`](TriOctagon/WeakWork.lean#L120)
 - [`TriOctagon.WeakWork.weak_derivative`](TriOctagon/WeakWork.lean#L148)
 - [`TriOctagon.WeakWork.distributional`](TriOctagon/WeakWork.lean#L172)
+
+## WireRate · 10
+
+- [`TriOctagon.WireRate.unitT`](TriOctagon/WireRate.lean#L21)
+- [`TriOctagon.WireRate.ray_rate`](TriOctagon/WireRate.lean#L25)
+- [`TriOctagon.WireRate.tangent_rate`](TriOctagon/WireRate.lean#L33)
+- [`TriOctagon.WireRate.velocity`](TriOctagon/WireRate.lean#L41)
+- [`TriOctagon.WireRate.K_rate`](TriOctagon/WireRate.lean#L51)
+- [`TriOctagon.WireRate.D_rate`](TriOctagon/WireRate.lean#L60)
+- [`TriOctagon.WireRate.slopes`](TriOctagon/WireRate.lean#L80)
+- [`TriOctagon.WireRate.gradient_bound`](TriOctagon/WireRate.lean#L96)
+- [`TriOctagon.WireRate.hessian_bound`](TriOctagon/WireRate.lean#L106)
+- [`TriOctagon.WireRate.bounds`](TriOctagon/WireRate.lean#L121)
 
 ## Work · 14
 

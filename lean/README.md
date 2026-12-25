@@ -61,6 +61,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Receiver geometry | [Point probes and routes](PROBES.md) | The 84 sites, WT paths and steady limit of the delayed vector observation. |
 | Native launch | [Finite-distance sign](NATIVE_RIM.md) | Three actual source centers and weights, translation, averaging and reversal. |
 | Fixed centers | [Static load](STATIC_LOAD.md) | Native increments, pair work and a matched switch-off with the proposed stores. |
+| Sampling | [Exact tangent samples](SAMPLING.md) | Inverse-distance wire derivatives and the 1,024-site sign certificate. |
+| Smooth sources | [Posed density](POSED_SOURCE.md) | Normalized radial profiles, mass and moment integrals of the adopted dictionary. |
 
 ## Reproduce the checks
 
