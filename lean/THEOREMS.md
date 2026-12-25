@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1243 named public theorems in 95 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1315 named public theorems in 103 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -477,6 +477,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Equivariance.unique_attachment`](TriOctagon/Equivariance.lean#L209)
 - [`TriOctagon.Equivariance.all_words`](TriOctagon/Equivariance.lean#L263)
 
+## FadingDrive · 6
+
+- [`TriOctagon.Fading.drive_bound`](TriOctagon/FadingDrive.lean#L30)
+- [`TriOctagon.Fading.summable_envelope`](TriOctagon/FadingDrive.lean#L56)
+- [`TriOctagon.Fading.scale_length`](TriOctagon/FadingDrive.lean#L65)
+- [`TriOctagon.Fading.torque_le`](TriOctagon/FadingDrive.lean#L73)
+- [`TriOctagon.Fading.delta_le`](TriOctagon/FadingDrive.lean#L80)
+- [`TriOctagon.Fading.delta_fades`](TriOctagon/FadingDrive.lean#L92)
+
+## FadingLimit · 8
+
+- [`TriOctagon.Fading.off_axis`](TriOctagon/FadingLimit.lean#L19)
+- [`TriOctagon.Fading.on_orbit`](TriOctagon/FadingLimit.lean#L27)
+- [`TriOctagon.Fading.radial_step`](TriOctagon/FadingLimit.lean#L47)
+- [`TriOctagon.Fading.angular_step`](TriOctagon/FadingLimit.lean#L61)
+- [`TriOctagon.Fading.endpoint`](TriOctagon/FadingLimit.lean#L92)
+- [`TriOctagon.Fading.radius_pos`](TriOctagon/FadingLimit.lean#L119)
+- [`TriOctagon.Fading.zero_drive_fixed`](TriOctagon/FadingLimit.lean#L121)
+- [`TriOctagon.Fading.distinct_endpoints`](TriOctagon/FadingLimit.lean#L135)
+
 ## Foundation · 9
 
 - [`TriOctagon.Foundation.phi_sq`](TriOctagon/Foundation.lean#L18)
@@ -806,6 +826,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.bearing_estimate`](TriOctagon/NestedLimit.lean#L77)
 - [`TriOctagon.Bearings.bearing_limit`](TriOctagon/NestedLimit.lean#L91)
 
+## Origins · 12
+
+- [`TriOctagon.Shell.octagon_bound`](TriOctagon/Origins.lean#L18)
+- [`TriOctagon.Shell.centered_radius`](TriOctagon/Origins.lean#L29)
+- [`TriOctagon.Shell.radius_expression`](TriOctagon/Origins.lean#L37)
+- [`TriOctagon.Shell.centered_encloses`](TriOctagon/Origins.lean#L42)
+- [`TriOctagon.Shell.enclosure_bound`](TriOctagon/Origins.lean#L48)
+- [`TriOctagon.Shell.unique_enclosure`](TriOctagon/Origins.lean#L62)
+- [`TriOctagon.Shell.J_decode`](TriOctagon/Origins.lean#L76)
+- [`TriOctagon.Shell.J_skew`](TriOctagon/Origins.lean#L83)
+- [`TriOctagon.Shell.J_square`](TriOctagon/Origins.lean#L87)
+- [`TriOctagon.Shell.bundle_intertwine`](TriOctagon/Origins.lean#L105)
+- [`TriOctagon.Shell.bundle_isometry`](TriOctagon/Origins.lean#L109)
+- [`TriOctagon.Meetings.crossing_units`](TriOctagon/Origins.lean#L126)
+
 ## Overlap · 20
 
 - [`TriOctagon.Bearings.admitted_arc`](TriOctagon/Overlap.lean#L19)
@@ -1088,6 +1123,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.increment_unit`](TriOctagon/Reconstruction.lean#L198)
 - [`TriOctagon.Bearings.lifted_update`](TriOctagon/Reconstruction.lean#L201)
 - [`TriOctagon.Bearings.history`](TriOctagon/Reconstruction.lean#L214)
+
+## Registration · 9
+
+- [`TriOctagon.CrystalGroup.positive_radius`](TriOctagon/Registration.lean#L15)
+- [`TriOctagon.CrystalGroup.upper_parameters`](TriOctagon/Registration.lean#L18)
+- [`TriOctagon.CrystalGroup.upper_target`](TriOctagon/Registration.lean#L28)
+- [`TriOctagon.CrystalGroup.lower_target`](TriOctagon/Registration.lean#L34)
+- [`TriOctagon.CrystalGroup.lower_on_edge`](TriOctagon/Registration.lean#L48)
+- [`TriOctagon.CrystalGroup.lower_injective`](TriOctagon/Registration.lean#L59)
+- [`TriOctagon.CrystalGroup.alpha_cos`](TriOctagon/Registration.lean#L67)
+- [`TriOctagon.CrystalGroup.contraction`](TriOctagon/Registration.lean#L75)
+- [`TriOctagon.CrystalGroup.rebuild_upper`](TriOctagon/Registration.lean#L83)
 
 ## Relaxation · 5
 
@@ -1450,6 +1497,55 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Tilt.orthogonal_iff`](TriOctagon/Tilt.lean#L59)
 - [`TriOctagon.Tilt.orthonormal_iff`](TriOctagon/Tilt.lean#L70)
 - [`TriOctagon.Tilt.gram_poly`](TriOctagon/Tilt.lean#L79)
+
+## Toroid · 12
+
+- [`TriOctagon.Toroid.polar_iff`](TriOctagon/Toroid.lean#L20)
+- [`TriOctagon.Toroid.image_iff`](TriOctagon/Toroid.lean#L43)
+- [`TriOctagon.Toroid.circles_iff`](TriOctagon/Toroid.lean#L56)
+- [`TriOctagon.Toroid.image_branches`](TriOctagon/Toroid.lean#L76)
+- [`TriOctagon.Toroid.intersection_iff`](TriOctagon/Toroid.lean#L103)
+- [`TriOctagon.Toroid.inside`](TriOctagon/Toroid.lean#L135)
+- [`TriOctagon.Toroid.spindle_margin`](TriOctagon/Toroid.lean#L141)
+- [`TriOctagon.Toroid.spindle_containment`](TriOctagon/Toroid.lean#L152)
+- [`TriOctagon.Toroid.sheet_formula`](TriOctagon/Toroid.lean#L160)
+- [`TriOctagon.Toroid.negative_sheet`](TriOctagon/Toroid.lean#L179)
+- [`TriOctagon.Toroid.image_in_body`](TriOctagon/Toroid.lean#L185)
+- [`TriOctagon.Toroid.horn_intersection`](TriOctagon/Toroid.lean#L192)
+
+## ToroidRigid · 6
+
+- [`TriOctagon.Toroid.exp_split`](TriOctagon/ToroidRigid.lean#L15)
+- [`TriOctagon.Toroid.exp_distinct`](TriOctagon/ToroidRigid.lean#L18)
+- [`TriOctagon.Toroid.dominant`](TriOctagon/ToroidRigid.lean#L25)
+- [`TriOctagon.Toroid.flat_intensity`](TriOctagon/ToroidRigid.lean#L59)
+- [`TriOctagon.Toroid.rigid_constant`](TriOctagon/ToroidRigid.lean#L100)
+- [`TriOctagon.Toroid.rigid_zero`](TriOctagon/ToroidRigid.lean#L141)
+
+## ToroidSamples · 7
+
+- [`TriOctagon.Toroid.intensity`](TriOctagon/ToroidSamples.lean#L22)
+- [`TriOctagon.Toroid.special_recovery`](TriOctagon/ToroidSamples.lean#L33)
+- [`TriOctagon.Toroid.phase_difference`](TriOctagon/ToroidSamples.lean#L42)
+- [`TriOctagon.Toroid.determinant_identity`](TriOctagon/ToroidSamples.lean#L51)
+- [`TriOctagon.Toroid.known_phase`](TriOctagon/ToroidSamples.lean#L63)
+- [`TriOctagon.Toroid.injective_iff`](TriOctagon/ToroidSamples.lean#L79)
+- [`TriOctagon.Toroid.distinct_mod_pi`](TriOctagon/ToroidSamples.lean#L96)
+
+## TorusMap · 12
+
+- [`TriOctagon.Fading.sq`](TriOctagon/TorusMap.lean#L27)
+- [`TriOctagon.Fading.length_sq`](TriOctagon/TorusMap.lean#L31)
+- [`TriOctagon.Fading.radial_le`](TriOctagon/TorusMap.lean#L33)
+- [`TriOctagon.Fading.unit`](TriOctagon/TorusMap.lean#L37)
+- [`TriOctagon.Fading.rebuild`](TriOctagon/TorusMap.lean#L40)
+- [`TriOctagon.Fading.scaled_dir`](TriOctagon/TorusMap.lean#L43)
+- [`TriOctagon.Fading.mer_make`](TriOctagon/TorusMap.lean#L48)
+- [`TriOctagon.Fading.tube_bounds`](TriOctagon/TorusMap.lean#L51)
+- [`TriOctagon.Fading.remap_props`](TriOctagon/TorusMap.lean#L62)
+- [`TriOctagon.Fading.dir_distance`](TriOctagon/TorusMap.lean#L80)
+- [`TriOctagon.Fading.limit_circle`](TriOctagon/TorusMap.lean#L86)
+- [`TriOctagon.Fading.contraction`](TriOctagon/TorusMap.lean#L112)
 
 ## Transport · 34
 

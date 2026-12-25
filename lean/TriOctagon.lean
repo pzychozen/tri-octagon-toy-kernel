@@ -95,3 +95,11 @@ public import TriOctagon.Switch
 public import TriOctagon.Direction
 public import TriOctagon.Spatial
 public import TriOctagon.Benchmark
+public import TriOctagon.Origins
+public import TriOctagon.Registration
+public import TriOctagon.Toroid
+public import TriOctagon.ToroidSamples
+public import TriOctagon.ToroidRigid
+public import TriOctagon.TorusMap
+public import TriOctagon.FadingDrive
+public import TriOctagon.FadingLimit

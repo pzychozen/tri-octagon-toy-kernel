@@ -39,6 +39,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Three carrier loops | [Source and sampling](LOOPS.md) | The native step supplies an axial readout. Loading the carriers requires an explicit impulse. |
 | SRG equations, simulations and spectral sum | [Reconstruction guide](REDISCOVERY.md) | Fixed linear symmetries, carried state, local mixing, inversion masks and a finite ring error bound. |
 | Loaded directions and matched copies | [Switch-off experiment](SWITCH.md) | The four benchmark roots use signed rational brackets. A neutral response loses scale information. |
+| Enclosing ball, tangent frames and toroidal images | [Geometry guide](GEOMETRY3.md) | The toroidal chart can include an interior sheet. Known-phase sampling recovers three intensity coefficients. |
 
 ## Reproduce the checks
 

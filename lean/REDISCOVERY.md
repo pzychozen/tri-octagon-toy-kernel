@@ -37,3 +37,13 @@ For L > 0 and N ≥ 3, set M = ⌊(N−1)/2⌋, Hₘ = ∑ₖ₌₁ᵐ1/k and δ
 $$L^3\left(\frac{\pi^2 H_M}{64 N^2} + \frac{1}{8\pi^3 M^2} + \frac{\delta}{8 N^3}\right).$$
 
 `limit` proves convergence to L³ζ(3)/(4π³), using Hₘ ≤ m to show the bound tends to zero. The positive series definition of ζ(3) is shared with [the decimal contribution proof](DIGITS.md). The proof starts from the stated eigenvalues and focuses on the exponent 3/2. It does not derive the eigenbasis or cover the general-p extension.
+
+## The advancing attractor clock
+
+[SRG-ATTR-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L204) concerns one complete real trajectory with an advancing clock. The starting condition is that the first pre-remap position lies off the cylindrical axis. The Lean proof uses a contraction of the meridional coordinates directly. It avoids choosing a branch for the azimuth.
+
+* [TorusMap.lean](TriOctagon/TorusMap.lean) stores the horizontal coordinates as one complex number and the height as a real. In the meridian w = z + iρ the remap is the exchange of the two coordinates of w/|w|, scaled by one half and translated by i. `dir_distance` controls the change of unit direction. `limit_circle` checks the exact radius (3+√3)/4 and height √(√3/2)/2. `contraction` bounds the meridional distance to this target by 4/5 times its input distance whenever |w| ≥ 2/5.
+* [FadingDrive.lean](TriOctagon/FadingDrive.lean) includes all four drive terms, the cyclic cross product, the clipping denominator offset and the Euler step. `delta_le` and `delta_fades` give the uniform and summable bounds on actual increments.
+* [FadingLimit.lean](TriOctagon/FadingLimit.lean) proves `Fading.endpoint` for every real α. `on_orbit` and `off_axis` keep the remap regular after admission. `radial_step` implies summability of the radial errors. `angular_step` bounds the chord distance between successive unit azimuths by a summable sequence. The horizontal direction thus converges, as does the full state. At α = 0, `zero_drive_fixed` and `distinct_endpoints` show that distinct directions on the circle survive unchanged.
+
+This proof concerns the limit point. It does not certify the degree of a lifted phase map, the historical producer or the separate 800-update returning-clock certificate.

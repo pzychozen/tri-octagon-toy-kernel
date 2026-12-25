@@ -135,6 +135,14 @@ LINKS = {
     "GM03:GM03-10": ("Exact", "Switch.matched Switch.rejects", "A matched switch-off mismatch contradicts the stated feedback rule with identical reached native states."),
     "GM03:MR01": ("Exact", "Direction.recover_middle", "First multiplier from the middle amplitude on the admitted path."),
     "GM03:MR02": ("Exact", "Direction.middle_test", "Necessary middle-channel test for the second update along the registered direction."),
+    "ORIG-02": ("Exact", "Origins.octagon_bound Origins.centered_radius Origins.radius_expression Origins.centered_encloses Origins.enclosure_bound Origins.unique_enclosure", "Filled faces at positive width. Balanced seam endpoints bound every ball and force the center in the equality case."),
+    "ORIG-03": ("Exact", "Origins.crossing_units", "Whole A chord versus the unit-width addition at each end in B."),
+    "BRIDGE-I-01": ("Exact", "Origins.J_skew Origins.J_square Origins.bundle_isometry Origins.bundle_intertwine", "Oriented fixed tangent frames and the real norm of the three-coordinate complex input."),
+    "CRYSTAL-01": ("Exact", "Registration.upper_parameters Registration.upper_target Registration.lower_target Registration.lower_injective Registration.lower_on_edge Registration.alpha_cos Registration.contraction Registration.rebuild_upper", "The width-one upper registration leaves a lower parameter. The cosine formula uses the additional lower-edge rule."),
+    "TOROID-01": ("Exact", "Toroid.intersection_iff Toroid.horn_intersection Toroid.spindle_margin Toroid.spindle_containment Toroid.image_in_body Toroid.negative_sheet", "Full chart images including both signed meridians. The spindle body has a separate containment criterion."),
+    "TOROID-02": ("Exact", "ToroidSamples.intensity ToroidSamples.special_recovery ToroidSamples.determinant_identity ToroidSamples.known_phase ToroidSamples.injective_iff ToroidSamples.distinct_mod_pi", "Recovery of three intensity coefficients for phases distinct modulo pi. No uniqueness of the complex amplitude pair."),
+    "TOROID-03": ("Exact", "ToroidRigid.exp_distinct ToroidRigid.dominant ToroidRigid.flat_intensity ToroidRigid.rigid_constant ToroidRigid.rigid_zero", "Rigid rotation over an interval under the finite Gaussian ring family hypotheses."),
+    "SRG-ATTR-02": ("Exact", "FadingLimit.endpoint FadingLimit.zero_drive_fixed FadingLimit.distinct_endpoints", "Exact-real fading drive with admissible first remap. Distinct limiting points already occur at zero drive."),
 }
 
 
