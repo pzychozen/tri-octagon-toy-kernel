@@ -248,3 +248,10 @@ public import TriOctagon.Strip
 public import TriOctagon.StripLimit
 public import TriOctagon.BranchChart
 public import TriOctagon.Flip
+public import TriOctagon.Episode
+public import TriOctagon.AngularResidual
+public import TriOctagon.Access
+public import TriOctagon.NativeCredit
+public import TriOctagon.Concentration
+public import TriOctagon.ReceivingEpisode
+public import TriOctagon.TransferWindow

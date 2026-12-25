@@ -77,6 +77,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Aligned and chiral states | [Response and drift](DRIFTCHECKS.md) | Uniform aligned profile, coefficient orientation and small-step orders. |
 | Reciprocal exchange | [Global mild dynamics](MILD.md) | Two-sided flow and energy in an isometric frame. |
 | Alternating states | [Cycle lifting and attraction](ALTERNATING.md) | Native phase limits, branch joins and endpoint derivative bounds. |
+| Exchange episodes | [Capacity and recovery](EPISODES.md) | Conditional finite-time thresholds and separate stock denominators. |
 
 ## Reproduce the checks
 

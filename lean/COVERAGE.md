@@ -3,8 +3,8 @@
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
 - **Exact · 202** means Lean proves the stated mathematical result under the recorded premises.
-- **Part · 10** identifies the narrower result shown in the row.
-- **Pending · 24** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Part · 14** identifies the narrower result shown in the row.
+- **Pending · 20** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -301,7 +301,7 @@ exchange · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [CREDIT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SAME_TRAJECTORY_NATIVE_CREDIT/publication/v0.1/manuscript/theorem.tex#L23) | Pending | One unchanged solution has initial native debit and later strict total native credit under the sufficient finite-coupling regime. |  — |
+| [CREDIT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SAME_TRAJECTORY_NATIVE_CREDIT/publication/v0.1/manuscript/theorem.tex#L23) | Part | One unchanged solution has initial native debit and later strict total native credit under the sufficient finite-coupling regime. | [`Episode.compare`](TriOctagon/Episode.lean#L24), [`AngularResidual.budget`](TriOctagon/AngularResidual.lean#L93), [`NativeCredit.witness`](TriOctagon/NativeCredit.lean#L38), [`NativeCredit.launch`](TriOctagon/NativeCredit.lean#L55), [`TransferWindow.coefficients`](TriOctagon/TransferWindow.lean#L162), [`TransferWindow.same_path`](TriOctagon/TransferWindow.lean#L179) Initial debit and subsequent native credit along one strong path given the profile, drive, launch and propagation estimates. |
 
 ## [CAP · Recoverable Transfer and Projection Capacity](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/main.tex)
 
@@ -311,7 +311,7 @@ exchange · v0.1
 | --- | --- | --- | --- |
 | [CAP-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/projection.tex#L20) | Exact | The projection invariant sharpens the all-time native extraction ceiling. | [`Capacity.real_form`](TriOctagon/Capacity.lean#L92), [`Capacity.projection`](TriOctagon/Capacity.lean#L97), [`Capacity.ceiling`](TriOctagon/Capacity.lean#L108) Conservation of the signed Hermitian form in the fixed kernel frame implies the joint ceiling for positive storage scale. |
 | [CAP-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/projection.tex#L74) | Exact | The exact minimum on the feasible common native invariant level is max(&#124;Z&#124;,j). | [`Capacity.floor_bound`](TriOctagon/Capacity.lean#L20), [`Capacity.half_angle`](TriOctagon/Capacity.lean#L30), [`Capacity.feasible`](TriOctagon/Capacity.lean#L60), [`Capacity.attained`](TriOctagon/Capacity.lean#L41), [`Capacity.least`](TriOctagon/Capacity.lean#L68) Full common level in complex dimension three. Algebraic minimizers need not lie on a particular exchange trajectory. |
-| [CAP-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/transfer.tex#L46) | Pending | The specified episode attains receiver concentration and net recovery of at least 80/81 of the stated intermediate transferred stock. |  — |
+| [CAP-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/transfer.tex#L46) | Part | The specified episode attains receiver concentration and net recovery of at least 80/81 of the stated intermediate transferred stock. | [`Concentration.certificate`](TriOctagon/Concentration.lean#L119), [`TransferWindow.measured`](TriOctagon/TransferWindow.lean#L84), [`TransferWindow.drift`](TriOctagon/TransferWindow.lean#L87), [`TransferWindow.transfer`](TriOctagon/TransferWindow.lean#L143) Receiver concentration and 80/81 net recovery using the same intermediate stock, with the strong trajectory and comparison estimates supplied. |
 
 ## [ACCESS · Finite-Time Access to Native Projection Capacity](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_FINITE_CAPACITY_ACCESS/publication/v0.1/manuscript/main.tex)
 
@@ -319,7 +319,7 @@ exchange · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [ACCESS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_FINITE_CAPACITY_ACCESS/publication/v0.1/manuscript/theorem.tex#L8) | Pending | At t=1/nu the combined carrier-plus-receiver stock exceeds 1053/4096 of joint capacity. |  — |
+| [ACCESS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_FINITE_CAPACITY_ACCESS/publication/v0.1/manuscript/theorem.tex#L8) | Part | At t=1/nu the combined carrier-plus-receiver stock exceeds 1053/4096 of joint capacity. | [`Access.coarse`](TriOctagon/Access.lean#L87), [`Access.comparison`](TriOctagon/Access.lean#L107), [`Access.factor`](TriOctagon/Access.lean#L141), [`Access.access`](TriOctagon/Access.lean#L151) The 1053/4096 threshold follows from finite polynomial bounds on the normalized dynamics. The concrete preparation and operator estimates remain premises. |
 
 ## [RECEIVE · Capacity-Sized Receiving and Native Recovery](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_CAPACITY_RECEIVING_RECOVERY/publication/v0.1/manuscript/main.tex)
 
@@ -327,7 +327,7 @@ exchange · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [RECEIVE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_CAPACITY_RECEIVING_RECOVERY/publication/v0.1/manuscript/theorem.tex#L31) | Pending | The same episode has receiver storage above one quarter of joint capacity and later net native recovery above 24/25 relative to each specified intermediate external stock. |  — |
+| [RECEIVE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_CAPACITY_RECEIVING_RECOVERY/publication/v0.1/manuscript/theorem.tex#L31) | Part | The same episode has receiver storage above one quarter of joint capacity and later net native recovery above 24/25 relative to each specified intermediate external stock. | [`ReceivingEpisode.primitive_bound`](TriOctagon/ReceivingEpisode.lean#L33), [`ReceivingEpisode.oscillator`](TriOctagon/ReceivingEpisode.lean#L120), [`ReceivingEpisode.reference`](TriOctagon/ReceivingEpisode.lean#L141), [`ReceivingEpisode.receiving`](TriOctagon/ReceivingEpisode.lean#L186), [`ReceivingEpisode.recovery`](TriOctagon/ReceivingEpisode.lean#L213) Quarter-capacity and 24/25 recovery bounds using the two stated stocks. The normalized oscillator and projected work and error estimates remain premises. |
 
 ## [CADENCE · Native Stepping and Exchange Cadence](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/manuscript/main.tex)
 

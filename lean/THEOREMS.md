@@ -1,8 +1,19 @@
 # Theorem index
 
-Lean checked **2643 named public theorems in 248 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2690 named public theorems in 255 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
+
+## Access · 8
+
+- [`TriOctagon.Access.drive`](TriOctagon/Access.lean#L41)
+- [`TriOctagon.Access.state`](TriOctagon/Access.lean#L50)
+- [`TriOctagon.Access.error`](TriOctagon/Access.lean#L64)
+- [`TriOctagon.Access.coarse`](TriOctagon/Access.lean#L87)
+- [`TriOctagon.Access.comparison`](TriOctagon/Access.lean#L107)
+- [`TriOctagon.Access.amplitude`](TriOctagon/Access.lean#L136)
+- [`TriOctagon.Access.factor`](TriOctagon/Access.lean#L141)
+- [`TriOctagon.Access.access`](TriOctagon/Access.lean#L151)
 
 ## Aligned · 5
 
@@ -55,6 +66,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Alternating.Trap.at_entry`](TriOctagon/AlternatingLimit.lean#L180)
 - [`TriOctagon.Alternating.repaired`](TriOctagon/AlternatingLimit.lean#L197)
 - [`TriOctagon.Alternating.reflected`](TriOctagon/AlternatingLimit.lean#L207)
+
+## AngularResidual · 5
+
+- [`TriOctagon.AngularResidual.angle`](TriOctagon/AngularResidual.lean#L22)
+- [`TriOctagon.AngularResidual.quadratic`](TriOctagon/AngularResidual.lean#L63)
+- [`TriOctagon.AngularResidual.three`](TriOctagon/AngularResidual.lean#L74)
+- [`TriOctagon.AngularResidual.full`](TriOctagon/AngularResidual.lean#L78)
+- [`TriOctagon.AngularResidual.budget`](TriOctagon/AngularResidual.lean#L93)
 
 ## AngularWindow · 6
 
@@ -538,6 +557,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.profile_order`](TriOctagon/Comparison.lean#L55)
 - [`TriOctagon.NPC.profile_nonconstant`](TriOctagon/Comparison.lean#L76)
 
+## Concentration · 8
+
+- [`TriOctagon.Concentration.projected`](TriOctagon/Concentration.lean#L27)
+- [`TriOctagon.Concentration.norm_slot`](TriOctagon/Concentration.lean#L32)
+- [`TriOctagon.Concentration.tolerance`](TriOctagon/Concentration.lean#L43)
+- [`TriOctagon.Concentration.uniform`](TriOctagon/Concentration.lean#L56)
+- [`TriOctagon.Concentration.ratios`](TriOctagon/Concentration.lean#L67)
+- [`TriOctagon.Concentration.decomposition`](TriOctagon/Concentration.lean#L110)
+- [`TriOctagon.Concentration.net`](TriOctagon/Concentration.lean#L115)
+- [`TriOctagon.Concentration.certificate`](TriOctagon/Concentration.lean#L119)
+
 ## ConeEntry · 3
 
 - [`TriOctagon.ConeEntry.threshold`](TriOctagon/ConeEntry.lean#L16)
@@ -936,6 +966,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Lens.persistent_example`](TriOctagon/Envelope.lean#L71)
 - [`TriOctagon.Lens.pure_read`](TriOctagon/Envelope.lean#L83)
 - [`TriOctagon.Lens.no_read_advance`](TriOctagon/Envelope.lean#L88)
+
+## Episode · 4
+
+- [`TriOctagon.Episode.compare`](TriOctagon/Episode.lean#L24)
+- [`TriOctagon.Episode.forced`](TriOctagon/Episode.lean#L56)
+- [`TriOctagon.Episode.cancellation`](TriOctagon/Episode.lean#L65)
+- [`TriOctagon.Episode.cos_bound`](TriOctagon/Episode.lean#L70)
 
 ## Equivariance · 21
 
@@ -1525,6 +1562,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Native.uniform_fixed`](TriOctagon/Native.lean#L113)
 - [`TriOctagon.Native.graph_only`](TriOctagon/Native.lean#L123)
 - [`TriOctagon.Native.overshoot`](TriOctagon/Native.lean#L130)
+
+## NativeCredit · 5
+
+- [`TriOctagon.NativeCredit.allocation`](TriOctagon/NativeCredit.lean#L22)
+- [`TriOctagon.NativeCredit.witness`](TriOctagon/NativeCredit.lean#L38)
+- [`TriOctagon.NativeCredit.launch`](TriOctagon/NativeCredit.lean#L55)
+- [`TriOctagon.NativeCredit.credit`](TriOctagon/NativeCredit.lean#L61)
+- [`TriOctagon.NativeCredit.same_path`](TriOctagon/NativeCredit.lean#L80)
 
 ## NativeDisk · 8
 
@@ -2239,6 +2284,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ReceiverBound.positive`](TriOctagon/ReceiverBound.lean#L81)
 - [`TriOctagon.ReceiverBound.budget`](TriOctagon/ReceiverBound.lean#L86)
 - [`TriOctagon.ReceiverBound.sign`](TriOctagon/ReceiverBound.lean#L101)
+
+## ReceivingEpisode · 9
+
+- [`TriOctagon.ReceivingEpisode.primitive_rate`](TriOctagon/ReceivingEpisode.lean#L25)
+- [`TriOctagon.ReceivingEpisode.primitive_bound`](TriOctagon/ReceivingEpisode.lean#L33)
+- [`TriOctagon.ReceivingEpisode.uniform`](TriOctagon/ReceivingEpisode.lean#L70)
+- [`TriOctagon.ReceivingEpisode.regime`](TriOctagon/ReceivingEpisode.lean#L94)
+- [`TriOctagon.ReceivingEpisode.oscillator`](TriOctagon/ReceivingEpisode.lean#L120)
+- [`TriOctagon.ReceivingEpisode.reference`](TriOctagon/ReceivingEpisode.lean#L141)
+- [`TriOctagon.ReceivingEpisode.error`](TriOctagon/ReceivingEpisode.lean#L180)
+- [`TriOctagon.ReceivingEpisode.receiving`](TriOctagon/ReceivingEpisode.lean#L186)
+- [`TriOctagon.ReceivingEpisode.recovery`](TriOctagon/ReceivingEpisode.lean#L213)
 
 ## Reciprocal · 20
 
@@ -3104,6 +3161,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fusion.separate`](TriOctagon/Tower.lean#L135)
 - [`TriOctagon.Fusion.tower_stage`](TriOctagon/Tower.lean#L157)
 - [`TriOctagon.Fusion.universe_stage`](TriOctagon/Tower.lean#L167)
+
+## TransferWindow · 8
+
+- [`TriOctagon.TransferWindow.positive`](TriOctagon/TransferWindow.lean#L63)
+- [`TriOctagon.TransferWindow.external`](TriOctagon/TransferWindow.lean#L71)
+- [`TriOctagon.TransferWindow.measured`](TriOctagon/TransferWindow.lean#L84)
+- [`TriOctagon.TransferWindow.drift`](TriOctagon/TransferWindow.lean#L87)
+- [`TriOctagon.TransferWindow.credit`](TriOctagon/TransferWindow.lean#L129)
+- [`TriOctagon.TransferWindow.transfer`](TriOctagon/TransferWindow.lean#L143)
+- [`TriOctagon.TransferWindow.coefficients`](TriOctagon/TransferWindow.lean#L162)
+- [`TriOctagon.TransferWindow.same_path`](TriOctagon/TransferWindow.lean#L179)
 
 ## TransientWitness · 3
 
