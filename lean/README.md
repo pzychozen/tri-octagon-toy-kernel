@@ -115,11 +115,11 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Inherited results | [Triads, routes and orbits](INHERITED.md) | Screened radii and metric, pulse retiming and the single mass-shell criterion. |
 | Carrier comparisons | [What survives each switch](CARRIERSWITCH.md) | Equal energy with a different Fourier successor, WT port and PHASE domain. |
 | Source and receiver | [Response and ambiguity](RESPONSE.md) | Work, smooth force probes, passive histories and donor allocations. |
-| Phase sensitivity | [Every update and the limit](PHASEFINITE.md) | Finite native derivative and a separate conditional exchange of limits. |
+| Phase sensitivity | [Finite updates](PHASEFINITE.md) and [the limiting angle](PHASEUNIFORM.md) | Direct native scaling, convergence of direction and uniform perturbation estimates. |
 | Onset | [Local nonlinear branch](ONSET.md) | Joint smooth division, five-coordinate exchange and a separate scalar stability theorem. |
 | Supercritical flip | [Native attraction](ATTRACTION.md) | The attracting pair, common phase, signed readouts and actual two-step multiplier. |
 | Nonlinear continuation | [Full connection theorem](TriOctagon/ABCCompleted.lean) | Midpoint values, parameter derivatives and state Jacobians on the original domains. |
-| Observer tests | [Historical comparisons](HISTORY_TESTS.md) | Clock rounding, recovery from signed areas and powers, and the frozen census. |
+| Observer tests | [Historical comparisons](HISTORY_TESTS.md) | Clock rounding, hidden EMA sign, binary64 cancellation, Tower II and the frozen census. |
 | Static response and switches | [Carrier and source tests](SOURCE_TESTS.md) | Mechanical response under prescribed laws and witnesses for the missing donor and feedback rules. |
 
 ## Reproduce the checks

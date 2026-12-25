@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **4793 named public theorems in 574 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **4982 named public theorems in 604 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1033,6 +1033,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.AreaFibre.channel_power`](TriOctagon/AreaForecast.lean#L75)
 - [`TriOctagon.AreaFibre.repeat_gap`](TriOctagon/AreaForecast.lean#L81)
 - [`TriOctagon.AreaFibre.no_forecast`](TriOctagon/AreaForecast.lean#L86)
+
+## AreaResidual · 1
+
+- [`TriOctagon.AreaRounding.survives`](TriOctagon/AreaResidual.lean#L54)
+
+## AreaRounding · 3
+
+- [`TriOctagon.AreaRounding.sweep`](TriOctagon/AreaRounding.lean#L48)
+- [`TriOctagon.AreaRounding.area_value`](TriOctagon/AreaRounding.lean#L65)
+- [`TriOctagon.AreaRounding.collapse`](TriOctagon/AreaRounding.lean#L75)
 
 ## AtlasCensus · 6
 
@@ -3059,6 +3069,30 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Historical.changed_profile`](TriOctagon/Historical.lean#L73)
 - [`TriOctagon.Historical.zero_angle`](TriOctagon/Historical.lean#L84)
 
+## HistoryChart · 5
+
+- [`TriOctagon.HistoryChart.zero`](TriOctagon/HistoryChart.lean#L22)
+- [`TriOctagon.HistoryChart.balanced`](TriOctagon/HistoryChart.lean#L24)
+- [`TriOctagon.HistoryChart.coordinates_injective`](TriOctagon/HistoryChart.lean#L29)
+- [`TriOctagon.HistoryChart.fibre`](TriOctagon/HistoryChart.lean#L43)
+- [`TriOctagon.HistoryChart.of_raw`](TriOctagon/HistoryChart.lean#L49)
+
+## HistoryContrast · 4
+
+- [`TriOctagon.HistoryChart.same_series`](TriOctagon/HistoryContrast.lean#L16)
+- [`TriOctagon.HistoryChart.impulses`](TriOctagon/HistoryContrast.lean#L28)
+- [`TriOctagon.HistoryChart.opposite`](TriOctagon/HistoryContrast.lean#L43)
+- [`TriOctagon.HistoryChart.no_decoder`](TriOctagon/HistoryContrast.lean#L61)
+
+## HistoryRay · 6
+
+- [`TriOctagon.HistoryChart.range`](TriOctagon/HistoryRay.lean#L18)
+- [`TriOctagon.HistoryChart.invariant`](TriOctagon/HistoryRay.lean#L21)
+- [`TriOctagon.HistoryChart.positive_step`](TriOctagon/HistoryRay.lean#L34)
+- [`TriOctagon.HistoryChart.aligned`](TriOctagon/HistoryRay.lean#L42)
+- [`TriOctagon.HistoryChart.remains`](TriOctagon/HistoryRay.lean#L56)
+- [`TriOctagon.HistoryChart.orbit`](TriOctagon/HistoryRay.lean#L63)
+
 ## HistoryRows · 6
 
 - [`TriOctagon.HistoryRows.read_new`](TriOctagon/HistoryRows.lean#L61)
@@ -4479,6 +4513,240 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PhaseResponse.OddJ.mul`](TriOctagon/PhaseRemainder.lean#L134)
 - [`TriOctagon.PhaseResponse.OddJ.scale`](TriOctagon/PhaseRemainder.lean#L141)
 - [`TriOctagon.PhaseResponse.OddJ.product`](TriOctagon/PhaseRemainder.lean#L145)
+
+## PhaseScale · 6
+
+- [`TriOctagon.PhaseScale.b0`](TriOctagon/PhaseScale.lean#L59)
+- [`TriOctagon.PhaseScale.sinc_zero`](TriOctagon/PhaseScale.lean#L62)
+- [`TriOctagon.PhaseScale.B_zeroed`](TriOctagon/PhaseScale.lean#L65)
+- [`TriOctagon.PhaseScale.radius_zeroed`](TriOctagon/PhaseScale.lean#L69)
+- [`TriOctagon.PhaseScale.at_zeroed`](TriOctagon/PhaseScale.lean#L73)
+- [`TriOctagon.PhaseScale.project_origin`](TriOctagon/PhaseScale.lean#L91)
+
+## PhaseScaleAnalytic · 4
+
+- [`TriOctagon.PhaseScale.read_continuous`](TriOctagon/PhaseScaleAnalytic.lean#L16)
+- [`TriOctagon.PhaseScale.resolvent_smooth`](TriOctagon/PhaseScaleAnalytic.lean#L46)
+- [`TriOctagon.PhaseScale.formula`](TriOctagon/PhaseScaleAnalytic.lean#L52)
+- [`TriOctagon.PhaseScale.joint_analytic`](TriOctagon/PhaseScaleAnalytic.lean#L66)
+
+## PhaseScaleBound · 6
+
+- [`TriOctagon.PhaseScale.ds_identity`](TriOctagon/PhaseScaleBound.lean#L21)
+- [`TriOctagon.PhaseScale.decomposition`](TriOctagon/PhaseScaleBound.lean#L26)
+- [`TriOctagon.PhaseScale.weight`](TriOctagon/PhaseScaleBound.lean#L38)
+- [`TriOctagon.PhaseScale.row_cont`](TriOctagon/PhaseScaleBound.lean#L45)
+- [`TriOctagon.PhaseScale.bound`](TriOctagon/PhaseScaleBound.lean#L56)
+- [`TriOctagon.PhaseScale.stable`](TriOctagon/PhaseScaleBound.lean#L70)
+
+## PhaseScaleCurry · 4
+
+- [`TriOctagon.PhaseScale.restriction`](TriOctagon/PhaseScaleCurry.lean#L20)
+- [`TriOctagon.PhaseScale.compact_uniform`](TriOctagon/PhaseScaleCurry.lean#L28)
+- [`TriOctagon.PhaseScale.locally_uniform_derivative`](TriOctagon/PhaseScaleCurry.lean#L50)
+- [`TriOctagon.PhaseScale.holomorphic_section`](TriOctagon/PhaseScaleCurry.lean#L74)
+
+## PhaseScaleDirection · 4
+
+- [`TriOctagon.PhaseScale.dot_pos`](TriOctagon/PhaseScaleDirection.lean#L17)
+- [`TriOctagon.PhaseScale.direction_unit`](TriOctagon/PhaseScaleDirection.lean#L27)
+- [`TriOctagon.PhaseScale.direction_scaled`](TriOctagon/PhaseScaleDirection.lean#L35)
+- [`TriOctagon.PhaseScale.Tube.direction_limit`](TriOctagon/PhaseScaleDirection.lean#L43)
+
+## PhaseScaleDisk · 4
+
+- [`TriOctagon.PhaseScale.local_disk`](TriOctagon/PhaseScaleDisk.lean#L20)
+- [`TriOctagon.PhaseScale.Disk.restrict`](TriOctagon/PhaseScaleDisk.lean#L79)
+- [`TriOctagon.PhaseScale.uniform_disk`](TriOctagon/PhaseScaleDisk.lean#L88)
+- [`TriOctagon.PhaseScale.base_disk`](TriOctagon/PhaseScaleDisk.lean#L114)
+
+## PhaseScaleFactor · 3
+
+- [`TriOctagon.PhaseScale.synchronization`](TriOctagon/PhaseScaleFactor.lean#L15)
+- [`TriOctagon.PhaseScale.all_modes`](TriOctagon/PhaseScaleFactor.lean#L32)
+- [`TriOctagon.PhaseScale.finite_factor`](TriOctagon/PhaseScaleFactor.lean#L51)
+
+## PhaseScaleFrame · 3
+
+- [`TriOctagon.PhaseScale.obs_smooth`](TriOctagon/PhaseScaleFrame.lean#L23)
+- [`TriOctagon.PhaseScale.frame_compact`](TriOctagon/PhaseScaleFrame.lean#L40)
+- [`TriOctagon.PhaseScale.near`](TriOctagon/PhaseScaleFrame.lean#L62)
+
+## PhaseScaleJet · 4
+
+- [`TriOctagon.PhaseScale.Low.pre`](TriOctagon/PhaseScaleJet.lean#L24)
+- [`TriOctagon.PhaseScale.Low.args`](TriOctagon/PhaseScaleJet.lean#L55)
+- [`TriOctagon.PhaseScale.Low.kick`](TriOctagon/PhaseScaleJet.lean#L59)
+- [`TriOctagon.PhaseScale.Low.sync`](TriOctagon/PhaseScaleJet.lean#L82)
+
+## PhaseScaleJoint · 6
+
+- [`TriOctagon.PhaseScale.Family.symmetric`](TriOctagon/PhaseScaleJoint.lean#L21)
+- [`TriOctagon.PhaseScale.Family.lower`](TriOctagon/PhaseScaleJoint.lean#L30)
+- [`TriOctagon.PhaseScale.Family.bounded`](TriOctagon/PhaseScaleJoint.lean#L59)
+- [`TriOctagon.PhaseScale.Family.sixth`](TriOctagon/PhaseScaleJoint.lean#L70)
+- [`TriOctagon.PhaseScale.Family.quadratic`](TriOctagon/PhaseScaleJoint.lean#L80)
+- [`TriOctagon.PhaseScale.joint_expansion`](TriOctagon/PhaseScaleJoint.lean#L115)
+
+## PhaseScaleLaw · 5
+
+- [`TriOctagon.PhaseScale.Family.harmonic`](TriOctagon/PhaseScaleLaw.lean#L17)
+- [`TriOctagon.PhaseScale.anchor_sine`](TriOctagon/PhaseScaleLaw.lean#L39)
+- [`TriOctagon.PhaseScale.Family.factor`](TriOctagon/PhaseScaleLaw.lean#L42)
+- [`TriOctagon.PhaseScale.phase_law`](TriOctagon/PhaseScaleLaw.lean#L58)
+- [`TriOctagon.PhaseScale.Tube.oriented`](TriOctagon/PhaseScaleLaw.lean#L91)
+
+## PhaseScaleLimit · 2
+
+- [`TriOctagon.PhaseScale.of_disk`](TriOctagon/PhaseScaleLimit.lean#L32)
+- [`TriOctagon.PhaseScale.native_limit`](TriOctagon/PhaseScaleLimit.lean#L56)
+
+## PhaseScaleMatch · 6
+
+- [`TriOctagon.PhaseScale.measure_rotation`](TriOctagon/PhaseScaleMatch.lean#L13)
+- [`TriOctagon.PhaseScale.RealInput.projection`](TriOctagon/PhaseScaleMatch.lean#L23)
+- [`TriOctagon.PhaseScale.RealInput.readout`](TriOctagon/PhaseScaleMatch.lean#L34)
+- [`TriOctagon.PhaseScale.decode_enter`](TriOctagon/PhaseScaleMatch.lean#L41)
+- [`TriOctagon.PhaseScale.Tube.real_path`](TriOctagon/PhaseScaleMatch.lean#L45)
+- [`TriOctagon.PhaseScale.Tube.real_angle`](TriOctagon/PhaseScaleMatch.lean#L72)
+
+## PhaseScaleModes · 2
+
+- [`TriOctagon.PhaseScale.product`](TriOctagon/PhaseScaleModes.lean#L30)
+- [`TriOctagon.PhaseScale.turn_shape`](TriOctagon/PhaseScaleModes.lean#L59)
+
+## PhaseScaleOrder · 6
+
+- [`TriOctagon.PhaseScale.finite_low`](TriOctagon/PhaseScaleOrder.lean#L16)
+- [`TriOctagon.PhaseScale.Low.projection`](TriOctagon/PhaseScaleOrder.lean#L34)
+- [`TriOctagon.PhaseScale.Low.cross`](TriOctagon/PhaseScaleOrder.lean#L45)
+- [`TriOctagon.PhaseScale.vanish`](TriOctagon/PhaseScaleOrder.lean#L67)
+- [`TriOctagon.PhaseScale.lower_limit`](TriOctagon/PhaseScaleOrder.lean#L82)
+- [`TriOctagon.PhaseScale.parity`](TriOctagon/PhaseScaleOrder.lean#L115)
+
+## PhaseScaleReal · 34
+
+- [`TriOctagon.PhaseScale.Fixed.ofReal`](TriOctagon/PhaseScaleReal.lean#L18)
+- [`TriOctagon.PhaseScale.Fixed.nat`](TriOctagon/PhaseScaleReal.lean#L19)
+- [`TriOctagon.PhaseScale.Fixed.zero`](TriOctagon/PhaseScaleReal.lean#L20)
+- [`TriOctagon.PhaseScale.Fixed.one`](TriOctagon/PhaseScaleReal.lean#L21)
+- [`TriOctagon.PhaseScale.Fixed.mk`](TriOctagon/PhaseScaleReal.lean#L23)
+- [`TriOctagon.PhaseScale.Fixed.eq`](TriOctagon/PhaseScaleReal.lean#L24)
+- [`TriOctagon.PhaseScale.Fixed.imag`](TriOctagon/PhaseScaleReal.lean#L25)
+- [`TriOctagon.PhaseScale.Fixed.add`](TriOctagon/PhaseScaleReal.lean#L27)
+- [`TriOctagon.PhaseScale.Fixed.sub`](TriOctagon/PhaseScaleReal.lean#L29)
+- [`TriOctagon.PhaseScale.Fixed.neg`](TriOctagon/PhaseScaleReal.lean#L31)
+- [`TriOctagon.PhaseScale.Fixed.mul`](TriOctagon/PhaseScaleReal.lean#L33)
+- [`TriOctagon.PhaseScale.Fixed.pow`](TriOctagon/PhaseScaleReal.lean#L35)
+- [`TriOctagon.PhaseScale.Fixed.div`](TriOctagon/PhaseScaleReal.lean#L37)
+- [`TriOctagon.PhaseScale.Fixed.cos`](TriOctagon/PhaseScaleReal.lean#L40)
+- [`TriOctagon.PhaseScale.Fixed.sin`](TriOctagon/PhaseScaleReal.lean#L42)
+- [`TriOctagon.PhaseScale.Fixed.sincR`](TriOctagon/PhaseScaleReal.lean#L44)
+- [`TriOctagon.PhaseScale.Fixed.totalR`](TriOctagon/PhaseScaleReal.lean#L50)
+- [`TriOctagon.PhaseScale.Fixed.pairX`](TriOctagon/PhaseScaleReal.lean#L52)
+- [`TriOctagon.PhaseScale.Fixed.pairY`](TriOctagon/PhaseScaleReal.lean#L54)
+- [`TriOctagon.PhaseScale.Fixed.pairNorm`](TriOctagon/PhaseScaleReal.lean#L56)
+- [`TriOctagon.PhaseScale.Fixed.four`](TriOctagon/PhaseScaleReal.lean#L61)
+- [`TriOctagon.PhaseScale.Fixed.three`](TriOctagon/PhaseScaleReal.lean#L62)
+- [`TriOctagon.PhaseScale.Fixed.nine`](TriOctagon/PhaseScaleReal.lean#L63)
+- [`TriOctagon.PhaseScale.RealInput.start`](TriOctagon/PhaseScaleReal.lean#L77)
+- [`TriOctagon.PhaseScale.RealInput.mult`](TriOctagon/PhaseScaleReal.lean#L81)
+- [`TriOctagon.PhaseScale.RealInput.scalar`](TriOctagon/PhaseScaleReal.lean#L83)
+- [`TriOctagon.PhaseScale.RealInput.re`](TriOctagon/PhaseScaleReal.lean#L86)
+- [`TriOctagon.PhaseScale.RealInput.im`](TriOctagon/PhaseScaleReal.lean#L88)
+- [`TriOctagon.PhaseScale.RealInput.rad`](TriOctagon/PhaseScaleReal.lean#L90)
+- [`TriOctagon.PhaseScale.RealInput.area`](TriOctagon/PhaseScaleReal.lean#L92)
+- [`TriOctagon.PhaseScale.RealInput.pair`](TriOctagon/PhaseScaleReal.lean#L94)
+- [`TriOctagon.PhaseScale.RealInput.common`](TriOctagon/PhaseScaleReal.lean#L96)
+- [`TriOctagon.PhaseScale.RealInput.delta`](TriOctagon/PhaseScaleReal.lean#L98)
+- [`TriOctagon.PhaseScale.RealInput.next`](TriOctagon/PhaseScaleReal.lean#L100)
+
+## PhaseScaleSmooth · 20
+
+- [`TriOctagon.PhaseScale.arg_smooth`](TriOctagon/PhaseScaleSmooth.lean#L16)
+- [`TriOctagon.PhaseScale.root_smooth`](TriOctagon/PhaseScaleSmooth.lean#L22)
+- [`TriOctagon.PhaseScale.cA`](TriOctagon/PhaseScaleSmooth.lean#L25)
+- [`TriOctagon.PhaseScale.cv`](TriOctagon/PhaseScaleSmooth.lean#L28)
+- [`TriOctagon.PhaseScale.ct`](TriOctagon/PhaseScaleSmooth.lean#L31)
+- [`TriOctagon.PhaseScale.cz`](TriOctagon/PhaseScaleSmooth.lean#L32)
+- [`TriOctagon.PhaseScale.cb`](TriOctagon/PhaseScaleSmooth.lean#L34)
+- [`TriOctagon.PhaseScale.cs`](TriOctagon/PhaseScaleSmooth.lean#L35)
+- [`TriOctagon.PhaseScale.cB`](TriOctagon/PhaseScaleSmooth.lean#L38)
+- [`TriOctagon.PhaseScale.cC`](TriOctagon/PhaseScaleSmooth.lean#L41)
+- [`TriOctagon.PhaseScale.cr`](TriOctagon/PhaseScaleSmooth.lean#L45)
+- [`TriOctagon.PhaseScale.cw`](TriOctagon/PhaseScaleSmooth.lean#L55)
+- [`TriOctagon.PhaseScale.ch`](TriOctagon/PhaseScaleSmooth.lean#L62)
+- [`TriOctagon.PhaseScale.cd`](TriOctagon/PhaseScaleSmooth.lean#L65)
+- [`TriOctagon.PhaseScale.cc`](TriOctagon/PhaseScaleSmooth.lean#L69)
+- [`TriOctagon.PhaseScale.sn`](TriOctagon/PhaseScaleSmooth.lean#L71)
+- [`TriOctagon.PhaseScale.sc`](TriOctagon/PhaseScaleSmooth.lean#L73)
+- [`TriOctagon.PhaseScale.smooth`](TriOctagon/PhaseScaleSmooth.lean#L76)
+- [`TriOctagon.PhaseScale.denominator`](TriOctagon/PhaseScaleSmooth.lean#L83)
+- [`TriOctagon.PhaseScale.observe_smooth`](TriOctagon/PhaseScaleSmooth.lean#L87)
+
+## PhaseScaleStep · 13
+
+- [`TriOctagon.PhaseScale.square`](TriOctagon/PhaseScaleStep.lean#L17)
+- [`TriOctagon.PhaseScale.sinc_id`](TriOctagon/PhaseScaleStep.lean#L22)
+- [`TriOctagon.PhaseScale.RealInput.pre`](TriOctagon/PhaseScaleStep.lean#L29)
+- [`TriOctagon.PhaseScale.RealInput.pre_x`](TriOctagon/PhaseScaleStep.lean#L37)
+- [`TriOctagon.PhaseScale.RealInput.pre_y`](TriOctagon/PhaseScaleStep.lean#L41)
+- [`TriOctagon.PhaseScale.RealInput.pre_r`](TriOctagon/PhaseScaleStep.lean#L45)
+- [`TriOctagon.PhaseScale.RealInput.regular`](TriOctagon/PhaseScaleStep.lean#L49)
+- [`TriOctagon.PhaseScale.RealInput.sin_pair`](TriOctagon/PhaseScaleStep.lean#L55)
+- [`TriOctagon.PhaseScale.RealInput.paired`](TriOctagon/PhaseScaleStep.lean#L62)
+- [`TriOctagon.PhaseScale.RealInput.kick`](TriOctagon/PhaseScaleStep.lean#L69)
+- [`TriOctagon.PhaseScale.RealInput.unit`](TriOctagon/PhaseScaleStep.lean#L79)
+- [`TriOctagon.PhaseScale.shifted`](TriOctagon/PhaseScaleStep.lean#L85)
+- [`TriOctagon.PhaseScale.RealInput.transport`](TriOctagon/PhaseScaleStep.lean#L96)
+
+## PhaseScaleTaylor · 5
+
+- [`TriOctagon.PhaseScale.next_drop`](TriOctagon/PhaseScaleTaylor.lean#L18)
+- [`TriOctagon.PhaseScale.drop_coefficient`](TriOctagon/PhaseScaleTaylor.lean#L21)
+- [`TriOctagon.PhaseScale.drop_bound`](TriOctagon/PhaseScaleTaylor.lean#L27)
+- [`TriOctagon.PhaseScale.expansion`](TriOctagon/PhaseScaleTaylor.lean#L48)
+- [`TriOctagon.PhaseScale.symmetric_bound`](TriOctagon/PhaseScaleTaylor.lean#L57)
+
+## PhaseScaleTrig · 3
+
+- [`TriOctagon.PhaseScale.small`](TriOctagon/PhaseScaleTrig.lean#L17)
+- [`TriOctagon.PhaseScale.cosine`](TriOctagon/PhaseScaleTrig.lean#L21)
+- [`TriOctagon.PhaseScale.sine`](TriOctagon/PhaseScaleTrig.lean#L43)
+
+## PhaseScaleTube · 7
+
+- [`TriOctagon.PhaseScale.advance`](TriOctagon/PhaseScaleTube.lean#L35)
+- [`TriOctagon.PhaseScale.Tube.inside`](TriOctagon/PhaseScaleTube.lean#L46)
+- [`TriOctagon.PhaseScale.Tube.decreases`](TriOctagon/PhaseScaleTube.lean#L50)
+- [`TriOctagon.PhaseScale.Tube.stays`](TriOctagon/PhaseScaleTube.lean#L61)
+- [`TriOctagon.PhaseScale.Tube.decays`](TriOctagon/PhaseScaleTube.lean#L67)
+- [`TriOctagon.PhaseScale.Tube.increment`](TriOctagon/PhaseScaleTube.lean#L81)
+- [`TriOctagon.PhaseScale.Tube.regular`](TriOctagon/PhaseScaleTube.lean#L88)
+
+## PhaseScaleUniform · 3
+
+- [`TriOctagon.PhaseScale.Tube.Covers.analytic`](TriOctagon/PhaseScaleUniform.lean#L23)
+- [`TriOctagon.PhaseScale.compact_band`](TriOctagon/PhaseScaleUniform.lean#L41)
+- [`TriOctagon.PhaseScale.Family.analytic`](TriOctagon/PhaseScaleUniform.lean#L59)
+
+## PhaseScaleVector · 6
+
+- [`TriOctagon.PhaseScale.continuous_factored`](TriOctagon/PhaseScaleVector.lean#L21)
+- [`TriOctagon.PhaseScale.dot_project`](TriOctagon/PhaseScaleVector.lean#L27)
+- [`TriOctagon.PhaseScale.factored_plane`](TriOctagon/PhaseScaleVector.lean#L31)
+- [`TriOctagon.PhaseScale.RealInput.chirality`](TriOctagon/PhaseScaleVector.lean#L35)
+- [`TriOctagon.PhaseScale.Tube.factored_path`](TriOctagon/PhaseScaleVector.lean#L55)
+- [`TriOctagon.PhaseScale.Tube.converges`](TriOctagon/PhaseScaleVector.lean#L75)
+
+## PhaseScaleWindow · 6
+
+- [`TriOctagon.PhaseScale.Tube.Covers.regular`](TriOctagon/PhaseScaleWindow.lean#L24)
+- [`TriOctagon.PhaseScale.Tube.Covers.parameter`](TriOctagon/PhaseScaleWindow.lean#L28)
+- [`TriOctagon.PhaseScale.Tube.Covers.seed`](TriOctagon/PhaseScaleWindow.lean#L33)
+- [`TriOctagon.PhaseScale.Tube.Covers.read_real`](TriOctagon/PhaseScaleWindow.lean#L44)
+- [`TriOctagon.PhaseScale.Tube.Covers.agrees`](TriOctagon/PhaseScaleWindow.lean#L50)
+- [`TriOctagon.PhaseScale.Tube.Covers.limit`](TriOctagon/PhaseScaleWindow.lean#L59)
 
 ## PhaseSlice · 6
 
@@ -6079,6 +6347,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.TowerRow.band`](TriOctagon/TowerRow.lean#L59)
 - [`TriOctagon.TowerRow.index_iff`](TriOctagon/TowerRow.lean#L64)
 - [`TriOctagon.TowerRow.boundary`](TriOctagon/TowerRow.lean#L74)
+
+## TowerZeta · 8
+
+- [`TriOctagon.TowerRow.normalizer_pos`](TriOctagon/TowerZeta.lean#L21)
+- [`TriOctagon.TowerRow.exact_guard`](TriOctagon/TowerZeta.lean#L26)
+- [`TriOctagon.TowerRow.missed`](TriOctagon/TowerZeta.lean#L32)
+- [`TriOctagon.TowerRow.positive`](TriOctagon/TowerZeta.lean#L43)
+- [`TriOctagon.TowerRow.band_readout`](TriOctagon/TowerZeta.lean#L46)
+- [`TriOctagon.TowerRow.pole`](TriOctagon/TowerZeta.lean#L50)
+- [`TriOctagon.TowerRow.below`](TriOctagon/TowerZeta.lean#L56)
+- [`TriOctagon.TowerRow.static_limit`](TriOctagon/TowerZeta.lean#L79)
 
 ## TransferFlow · 4
 

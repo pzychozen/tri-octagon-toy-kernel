@@ -23,4 +23,4 @@ Here zₙ uses the scaled coordinates of AngularSystem. In particular `first_ste
 
 The one-insertion theorem and the coefficient recurrence have different scopes. By themselves they leave open the transport of all earlier insertions by the native state. The analytic exchange in `exchange` is conditional on matching finite coefficients and derivatives, holomorphy and locally uniform convergence on a common complex neighborhood. Establishing these hypotheses for the full maps, including the scaled chart and the angular denominator, is separate from checking (54). No claim about finite-amplitude basin selection follows from this calculation.
 
-[Full finite response](PHASEFINITE.md) now propagates all insertions directly. It derives the iterated limit and gives an alternative to assuming the matching and convergence of derivative coefficients.
+[Full finite response](PHASEFINITE.md) propagates all insertions directly. [The limiting-angle proof](PHASEUNIFORM.md) then derives the analytic estimates from the native update and keeps the exact sine factor on the symmetry axes.

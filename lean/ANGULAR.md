@@ -30,6 +30,6 @@ The coefficient limit at zero phase strength follows from the finite proof above
 - [AngularExchange](TriOctagon/AngularExchange.lean) proves `fourth` for the fourth derivative in h and `perturbation` for the first derivative in phase strength. Both require locally uniform convergence of holomorphic families on common complex neighborhoods in their respective variables. The latter conclusion includes an O(|λ|²) remainder. Pointwise convergence on the real axis alone would be insufficient.
 - [AngularMajorant](TriOctagon/AngularMajorant.lean) and [AngularChart](TriOctagon/AngularChart.lean) prove the high-degree denominator bound (D1), the uniform low-degree bound for a finite continuous family on a nonresonant compact set, (D2), the arithmetic in (D3), and uniform convergence plus the conjugacy equation for the normalized iterates. `Chart` lists the transformed-map estimates used for that last argument. Its d is N + 1.
 
-### What remains for the full limiting-angle theorem
+### The full limiting-angle theorem
 
-[Phase response](PHASERESPONSE.md) derives the finite insertion and the coefficient recurrence (54). The full joint expansion (61) still needs uniform control of the nonlinear native coordinate changes and the holomorphic convergence hypotheses through arbitrarily many updates.
+[Phase response](PHASERESPONSE.md) derives the finite insertion and the coefficient recurrence (54). [The native scaling proof](PHASEUNIFORM.md) gives the full joint expansion (61) by establishing common analytic bounds for all update counts.

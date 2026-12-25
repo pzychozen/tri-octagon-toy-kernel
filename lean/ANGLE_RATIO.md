@@ -8,4 +8,4 @@
 2. Suppose the two normalized errors satisfy this estimate throughout a common domain with M ≤ 1/4 and 0 ≤ q < 1. If the limits obey |N| ≤ 1/4 and |D − 1| ≤ 1/4, then |D| ≥ 3/4 and every approximating denominator has modulus ≥ 1/2.
 3. The quotient error is at most 3 M qʲ. This gives uniform convergence. For holomorphic approximants on an open complex parameter domain, every fixed order of derivatives converges locally uniformly there.
 
-The constants are sufficient bounds for this proof. Establishing the small chart for the particular map, its two scaled remainder estimates, the extension through zero and the passage from this quotient to the paper's phase increments remain separate obligations. See [the angular estimates](ANGULAR.md).
+The constants suffice for the quotient argument. [The native proof](PHASEUNIFORM.md) constructs a scaled chart and obtains the angular estimates directly, including at zero by analytic extension.
