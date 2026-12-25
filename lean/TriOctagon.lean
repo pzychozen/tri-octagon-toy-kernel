@@ -630,3 +630,12 @@ public import TriOctagon.OriginsFinitePart
 public import TriOctagon.OriginsReflection
 public import TriOctagon.OriginsRemoval
 public import TriOctagon.OriginsSweep
+public import TriOctagon.AxialError
+public import TriOctagon.AxialExists
+public import TriOctagon.AxialGrid
+public import TriOctagon.AxialMargin
+public import TriOctagon.AxialProgram
+public import TriOctagon.AxialRecenter
+public import TriOctagon.AxialReverse
+public import TriOctagon.AxialUnique
+public import TriOctagon.AxialUnit

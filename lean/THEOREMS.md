@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5142 named public theorems in 630 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5190 named public theorems in 639 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1174,6 +1174,32 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.AxialChecks.congruent`](TriOctagon/AxialChecks.lean#L81)
 - [`TriOctagon.AxialChecks.budget`](TriOctagon/AxialChecks.lean#L87)
 
+## AxialError · 6
+
+- [`TriOctagon.AxialGrid.half_step`](TriOctagon/AxialError.lean#L19)
+- [`TriOctagon.AxialGrid.Rounds.bound`](TriOctagon/AxialError.lean#L38)
+- [`TriOctagon.AxialGrid.final_zero`](TriOctagon/AxialError.lean#L63)
+- [`TriOctagon.AxialGrid.error`](TriOctagon/AxialError.lean#L66)
+- [`TriOctagon.AxialGrid.orientation`](TriOctagon/AxialError.lean#L79)
+- [`TriOctagon.AxialGrid.area_error`](TriOctagon/AxialError.lean#L85)
+
+## AxialExists · 3
+
+- [`TriOctagon.AxialGrid.nearest_point`](TriOctagon/AxialExists.lean#L11)
+- [`TriOctagon.AxialGrid.exists_rounds`](TriOctagon/AxialExists.lean#L40)
+- [`TriOctagon.AxialGrid.binary_grid`](TriOctagon/AxialExists.lean#L44)
+
+## AxialGrid · 8
+
+- [`TriOctagon.AxialGrid.Rounds.fixed`](TriOctagon/AxialGrid.lean#L24)
+- [`TriOctagon.AxialGrid.Rounds.zero`](TriOctagon/AxialGrid.lean#L28)
+- [`TriOctagon.AxialGrid.Rounds.ordered`](TriOctagon/AxialGrid.lean#L31)
+- [`TriOctagon.AxialGrid.integral`](TriOctagon/AxialGrid.lean#L41)
+- [`TriOctagon.AxialGrid.spacing`](TriOctagon/AxialGrid.lean#L45)
+- [`TriOctagon.AxialGrid.Rounds.distinct`](TriOctagon/AxialGrid.lean#L55)
+- [`TriOctagon.AxialGrid.Rounds.cancel`](TriOctagon/AxialGrid.lean#L73)
+- [`TriOctagon.AxialGrid.Rounds.sign`](TriOctagon/AxialGrid.lean#L77)
+
 ## AxialLedger · 9
 
 - [`TriOctagon.AxialLedger.lap_left`](TriOctagon/AxialLedger.lean#L24)
@@ -1185,6 +1211,55 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.AxialLedger.seven`](TriOctagon/AxialLedger.lean#L90)
 - [`TriOctagon.AxialLedger.linear`](TriOctagon/AxialLedger.lean#L99)
 - [`TriOctagon.AxialLedger.prediction`](TriOctagon/AxialLedger.lean#L103)
+
+## AxialMargin · 3
+
+- [`TriOctagon.AxialGrid.onsite`](TriOctagon/AxialMargin.lean#L13)
+- [`TriOctagon.AxialGrid.sum_error`](TriOctagon/AxialMargin.lean#L34)
+- [`TriOctagon.AxialGrid.reliable`](TriOctagon/AxialMargin.lean#L54)
+
+## AxialProgram · 10
+
+- [`TriOctagon.AxialProgram.diag_left`](TriOctagon/AxialProgram.lean#L17)
+- [`TriOctagon.AxialProgram.diag_right`](TriOctagon/AxialProgram.lean#L20)
+- [`TriOctagon.AxialProgram.L_dot`](TriOctagon/AxialProgram.lean#L23)
+- [`TriOctagon.AxialProgram.L_left`](TriOctagon/AxialProgram.lean#L34)
+- [`TriOctagon.AxialProgram.L_right`](TriOctagon/AxialProgram.lean#L38)
+- [`TriOctagon.AxialProgram.prestage`](TriOctagon/AxialProgram.lean#L49)
+- [`TriOctagon.AxialProgram.multiply_left`](TriOctagon/AxialProgram.lean#L57)
+- [`TriOctagon.AxialProgram.multiply_right`](TriOctagon/AxialProgram.lean#L63)
+- [`TriOctagon.AxialProgram.congruence`](TriOctagon/AxialProgram.lean#L70)
+- [`TriOctagon.AxialProgram.predict`](TriOctagon/AxialProgram.lean#L92)
+
+## AxialRecenter · 5
+
+- [`TriOctagon.AxialGrid.safe_sub`](TriOctagon/AxialRecenter.lean#L32)
+- [`TriOctagon.AxialGrid.determinant`](TriOctagon/AxialRecenter.lean#L44)
+- [`TriOctagon.AxialGrid.sign_certificate`](TriOctagon/AxialRecenter.lean#L49)
+- [`TriOctagon.AxialGrid.bounded_inputs`](TriOctagon/AxialRecenter.lean#L59)
+- [`TriOctagon.AxialGrid.recovered`](TriOctagon/AxialRecenter.lean#L69)
+
+## AxialReverse · 6
+
+- [`TriOctagon.AxialGrid.exact_inputs`](TriOctagon/AxialReverse.lean#L19)
+- [`TriOctagon.AxialGrid.true_sum`](TriOctagon/AxialReverse.lean#L33)
+- [`TriOctagon.AxialGrid.component1`](TriOctagon/AxialReverse.lean#L36)
+- [`TriOctagon.AxialGrid.component2`](TriOctagon/AxialReverse.lean#L50)
+- [`TriOctagon.AxialGrid.component3`](TriOctagon/AxialReverse.lean#L64)
+- [`TriOctagon.AxialGrid.reversal`](TriOctagon/AxialReverse.lean#L81)
+
+## AxialUnique · 4
+
+- [`TriOctagon.AxialProgram.sample_amplitude`](TriOctagon/AxialUnique.lean#L17)
+- [`TriOctagon.AxialProgram.sample_phase`](TriOctagon/AxialUnique.lean#L26)
+- [`TriOctagon.AxialProgram.identify`](TriOctagon/AxialUnique.lean#L49)
+- [`TriOctagon.AxialProgram.unique`](TriOctagon/AxialUnique.lean#L79)
+
+## AxialUnit · 3
+
+- [`TriOctagon.AxialGrid.available`](TriOctagon/AxialUnit.lean#L15)
+- [`TriOctagon.AxialGrid.above`](TriOctagon/AxialUnit.lean#L18)
+- [`TriOctagon.AxialGrid.strict_cell`](TriOctagon/AxialUnit.lean#L40)
 
 ## Balance · 6
 

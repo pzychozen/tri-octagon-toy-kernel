@@ -123,7 +123,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Observer tests | [Historical comparisons](HISTORY_TESTS.md) | Clock rounding, hidden EMA sign, binary64 cancellation, Tower II and the frozen census. |
 | Static response and switches | [Carrier and source tests](SOURCE_TESTS.md) | Mechanical response under prescribed laws and witnesses for the missing donor and feedback rules. |
 
-The latest partial-claim guides cover [phase registration and historical comparisons](COMPARISON.md) and [the geometry and finite parts in SRG Origins](ORIGINS_NEXT.md).
+The latest partial-claim guides cover [phase registration and historical comparisons](COMPARISON.md), [axial source terms and sign reversal](AXIAL_PROGRAM.md) and [the geometry and finite parts in SRG Origins](ORIGINS_NEXT.md).
 
 ## Reproduce the checks
 
