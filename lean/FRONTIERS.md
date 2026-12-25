@@ -1,43 +1,32 @@
 # What Lean has checked and what remains
 
-This pass started with [25 partial and seven pending claims](https://github.com/pzychozen/tri-octagon-toy-kernel/blob/1fd95b914f76543a067d9ef117362eb43b90e808/lean/COVERAGE.md). Eight partial claims now have exact coverage, 17 remain partial and two previously pending claims gained narrower mathematical proofs. Across all 236 claims the totals are **212 Exact, 19 Part and 5 Pending**.
+This review follows the [19 partial claims](https://github.com/pzychozen/tri-octagon-toy-kernel/blob/f1e69e23f4441f8ba25c322ce97e910461cf5f84/lean/COVERAGE.md) from the [previous review](https://github.com/pzychozen/tri-octagon-toy-kernel/blob/f1e69e23f4441f8ba25c322ce97e910461cf5f84/lean/FRONTIERS.md). Nine gained exact coverage and ten gained additional proofs. Across 236 claims in 94 indexed papers, the [register](COVERAGE.md) now lists **221 Exact, 10 Part and 5 Pending**. The five pending rows were outside this pass. The [theorem index](THEOREMS.md) includes supporting lemmas. Exact coverage refers to the claim under its stated premises.
 
-The [claim register](COVERAGE.md) gives the primary sources and the scope of each result. The [theorem index](THEOREMS.md) counts supporting lemmas as well as main theorems. Every ID from the starting set appears once below. Exact coverage applies to the stated result under its recorded premises. It does not certify an entire paper, a simulation runtime or an empirical interpretation.
+## The two ends of the alternating branch
+
+Near onset, every sufficiently small positive μ admits a locally attracting alternating pair. At μ = 1/200 the exact Fourier start reaches the trapping region at update 301. Both statements stand independently of the 128-interval calculation. Neither result bounds the distance from onset over which the local argument works. The open question is whether one branch connects these endpoints throughout the interval.
 
 ## Exact coverage added
 
 | Claim IDs | Result |
 |---|---|
-| EARLY-01-01 | [SIM01](SWITCHES.md) reproduces the eight-label switch decisions at all 201 states and all 14 toggles from the recorded gains and draws. The random stream and floating-point motion are external inputs. |
-| EARLY-02-01 | [SIM02](PULSES.md) checks the individual speed inequalities at all 32 center/restart pairs and shows that all 1,400 corresponding bit-word comparisons differ. The result is finite and uses the recorded preparation. |
-| ABC-03 | [Terminal attraction](STRIP.md) establishes a unique exchanged root in the stated domain, a local derivative bound and native lifting on 0.004999 ≤ μ ≤ 0.005. [The host calculation](M2JET.md) supplies a second direct construction of the terminal segment. The connection back to onset belongs to ABC-01. |
-| RD-01 | [The two branches](TWISTED.md) exist analytically on one local neighborhood for the full step interval, including the normalized generator endpoint. |
-| RD-02, DRIFT-01 | [The native expansion](TWISTED.md) derives the cubic coefficient with a uniform fifth-order remainder, conjugate reversal and coincidence of the selected rate and normalized response signs and zeros. The neighborhood is qualitative. |
-| RX-01 | [Periodic exchange](CIRCLE_EXCHANGE.md) gives global two-sided mild evolution on the energy space with the actual profiles and work balances. Stronger spatial regularity is separate. |
-| WT-03 | [Transport](TIME_CHART.md) constructs the time and spatial maps and a unique continuous forward mild path with total storage constant at every nonnegative time. It assumes prepared data and the stated measured geometry and clearance. |
+| G-03 | [From the Fourier start](FLIGHT.md), Lean encloses 300 native updates, proves [entry at 301](ENTRANCE.md) and convergence to one constant rotation of the full two-cycle. [The full trap](TRAP.md) has a weighted two-step contraction bound of 4789/5000. Entry at 301 suffices without a claim of earliest entry. |
+| G-02 | [The local branch](ONSET.md) solves all five quotient equations. [Attraction](ATTRACTION.md) lifts to the native states with one limiting phase. The two-step multiplier is 1 − 4σμ + O(μ²). The signed readouts reverse and the limit of ∣W∣/√μ lies strictly between 25.000075367 and 25.000075368 in the stated normalization. |
+| ACCESS-01, CREDIT-01 | Under the stated preparation, rate and damping hypotheses, [the launch](STRONG_LAUNCH.md) exceeds 1053/4096 of joint capacity outside the native system at time 1/ν. [The same solution](TRANSFER.md) shows early debit and later strict total native credit. |
+| CAP-03, RECEIVE-01 | [Concentration and recovery](TRANSFER.md) reach at least 80/81 of the specified transferred stock. In [the receiving episode](RECEIVING.md), receiver storage exceeds one quarter of joint capacity and later net recovery exceeds 24/25 of each specified intermediate external stock. |
+| SRG-ATTR-03 | [The full 800-update return](RETURN.md) at α = 1/32 contracts on the two original rectangles. Five specified starts enter after one block. Convergence holds at every fixed phase of the repeating schedule. Minimal period and global capture remain separate questions. |
+| GM01:COND-01 | [The Newton inverse](NEWTON.md) for smooth compact sources and [the windowed Fourier formula](WINDOWMODE.md) at nonzero frequency complete the static field results. The expanding windows avoid assuming absolute integrability of the potential. |
+| GM01:INH-04 | [Inherited mathematics](INHERITED.md) covers screened radii, the response metric, storage and travel in declared channels and the conditional collinear mass-shell criterion. The premises specify the channels and the scope of the triad model. |
 
-## Partially covered
+## Partial coverage extended
 
-| Claim IDs | What is proved and what is missing |
+| Claim IDs | Checked result and remaining obligation |
 |---|---|
-| F-02, ATLAS-F-01 | [Angle limits](ANGULAR.md), [resonances](RESONANCE.md) and [quotient estimates](ANGLE_RATIO.md) handle coefficient limits, denominators and derivatives under common analytic bounds. Construct the native charts, scaled remainder bounds and phase-increment link. |
-| G-02 | [The M2 calculation](M2JET.md) proves the unique host and a strictly positive formal cubic coefficient. Identify that jet with the analytic native quotient and justify the center-manifold remainder bounds. |
-| G-03 | [Entrance](ENTRANCE.md) proves the step from 300 to 301 and subsequent convergence from the saved box. Certify the preceding trajectory, its gauge and the tighter saved M2 inputs. |
-| ABC-01 | [The terminal strip](STRIP.md) is continuous. The earlier 128 continuation certificates and their joins remain. |
-| HISTORY-01, KERNEL-01 | [The observer protocol](PROTOCOL.md) proves exact-real comparisons and a counterexample to inferring parentage from a zero residual. A separate executable test suite does not prove general program or floating-point equivalence. |
-| SRG-ATTR-03 | [The CA04 schedule](CA04.md) stays unclipped over every block. Carry the chart, residual and derivative bounds through the 800 updates and certify the five entries. |
-| CREDIT-01, CAP-03, ACCESS-01, RECEIVE-01 | [Registered launch bounds](LAUNCH.md) control the drive and its derivative. Connect the strong trajectories, profile estimates and comparison paths to the concrete work measurements. |
-| GM01:COND-01 | [Static fields](STATICFIELD.md) include uniqueness with decay. Construct the singular scalar potential and justify the interior equations without assuming the inverse. |
-| GM01:INH-04, GM01:EXT-02 | [Mass calibration](MASSTEST.md) proves a fixed-product obstruction on a native step and a test-body equivalence. Route selection, physical field laws and the identification of the three masses remain model choices. |
-| GM03:GM03-09, GM05:C21 | [Storage and donor tests](BINDINGS.md) rule out specific identifications and show nonuniqueness. They cannot exclude every possible carrier or interface. |
-| SRG-ORIG-01 | [Operator comparisons](EVIDENCE.md) separate the sampled circle, neighbor update, two grid compressors and sector symmetry. Historical lineage remains documentary. |
-| ATLAS-01 | [The census](EVIDENCE.md) accounts for every frozen ID, class and disposition. The review judgments and runtime qualifications remain documentary. |
-
-## Pending evidence and open physical questions
-
-| Claim IDs | Limits |
-|---|---|
-| ORIG-01 | [The retrospective](EVIDENCE.md) records the author's motivation. Subsequent geometry cannot prove that history. |
-| VOL-III-03 | [The archived evidence](EVIDENCE.md) passes file checks. The accepted finite scopes, missing original trajectories and runtime environments, R3 status and deferred study remain historical qualifications. |
-| GM06:C24 | [The provenance audit](GM06_RECORDS.md) checks files, source references and navigation. These checks are separate from scientific proof. |
-| GM01:OPEN-01, GM02:GM02-O1 | [The calibration inverse problem](CALIBRATION.md) shows when one extra work measurement would resolve the common scale. It supplies no independent measurements, physical carrier, clock, causal field dynamics or adoption of a backreaction law. |
+| ABC-01 | [Continuation](ABCGRAPH.md) verifies the 128 patch tests and 127 joins, derives continuity at roots and identifies the normalized onset and terminal root under three families of bounds. Still required on each patch are the midpoint residual, the parameter derivative at the center over the interval and the state derivative throughout the ball and interval, all derived directly from the nonlinear expressions. |
+| F-02, ATLAS-F-01 | [Phase insertion](PHASERESPONSE.md) and [finite response](PHASEFINITE.md) treat every finite horizon and the limiting coefficient. Exchanging the parameter derivative with the infinite-time limit still requires common holomorphic charts and uniform scaled estimates for the native recurrence. |
+| HISTORY-01, KERNEL-01 | [Observation histories](HISTORY_ROWS.md) include initialization, cache rules and all seven exact snapshot diagnostics. The proofs use model recurrences and supplied observations. Production version history, runtime behavior and floating-point equivalence require separate evidence. |
+| ATLAS-01 | [The atlas checks](HISTORY_ROWS.md) reconcile 75 rows, 347 references and 138 recorded statuses. [Record comparison](EVIDENCE.md) checks the transcription against the pinned files. Historical execution and the two Windows runtime caveats remain qualifications. |
+| SRG-ORIG-01 | [Operator history](EVIDENCE.md) separates chosen constants, static reindexing, state guards and update order. The historical lineage and the author's motivations remain documentary. |
+| GM01:EXT-02 | [Mechanical response](RESPONSE.md) covers smooth force probes, virtual work and the ambiguity in calibration. Identifying physical masses and selecting a mechanical response law require independent input. |
+| GM03:GM03-09 | [Carrier comparisons](CARRIERSWITCH.md) test PHASE, WT and RX and exhibit equal energy with different native successors. These tests cover the specified switches. They leave open the choice of a complete carrier and its physical interpretation. |
+| GM05:C21 | [Source and receiver](RESPONSE.md) gives distinct allocations at fixed cost and accounts, and indistinguishable passive histories. The missing donor and autonomous receiving dynamics remain design questions. |

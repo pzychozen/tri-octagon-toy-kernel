@@ -95,7 +95,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Drive bounds | [Launch and feedback](LAUNCH.md) | General yaw, coherent power and the rescaled time derivative. |
 | Return dynamics | [Clipping and chart identities](CA04.md#connecting-the-certificate-to-the-printed-map) | Exact schedule for all repeated blocks. |
 | Driven transport | [Boundary histories](DRIVEN.md) | Coupled sites, delayed arrival and within-interval work. |
-| Fourier entrance | [Step 301 and its tail](ENTRANCE.md) | Actual last update and convergence conditional on the preceding box. |
+| Fourier entrance | [Step 301 and its tail](ENTRANCE.md) | Final update and convergence from the enclosure proved in [the trajectory proof](FLIGHT.md). |
 | Angular limit | [Quotient estimates](ANGLE_RATIO.md) | Slow factor, uniform denominator bound and convergence of every fixed derivative order. |
 | GM01 | [Mass calibration](MASSTEST.md) | A one-step obstruction to fixed shell mass and a test of the response law. |
 | M2 | [Critical host and formal jet](M2JET.md) | Aligned host, critical crossing, cubic coefficient and independent terminal branch. |
@@ -105,7 +105,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Fourier trajectory | [All 300 steps](FLIGHT.md) and [critical data](CRITICAL.md) | From the exact input through the trapping region and the limiting two-cycle. |
 | Flow bounds | [Full trapping region](TRAP.md) and [finite-time access](STRONG_LAUNCH.md) | Two-step contraction on U+ and the strong empty-launch trajectory. |
 | Native credit and recovery | [Same path](TRANSFER.md) | Debit, gain and the concentration window in the continuous exchange. |
-| Nonlinear branch | [M2 to M3](ABCGRAPH.md) | A normalized onset, 128 local patches and the independent terminal root. |
+| Nonlinear branch | [M2 to M3](ABCGRAPH.md) | Conditional continuation across 128 patches, with independent local and endpoint proofs. |
 | Receiver recovery | [Receiving episode](RECEIVING.md) | A single solution supplies all three measurement times and the stock comparisons. |
 | Complete RETURN schedule | [800 updates](RETURN.md) | Recompute the two derivative rows, center defect and five Cartesian entries in Lean. |
 | Native critical expansion | [M2 series](M2SERIES.md) | Taylor remainders and the actual normalized residual at onset. |
@@ -142,6 +142,6 @@ A theorem verifies its formal statement. Connecting a definition to a particular
 
 ## Continuing the formalization
 
-The [proof progress and open questions](FRONTIERS.md) cover the latest 32 claims. The [claim register](COVERAGE.md) gives each source location and proof status. [Separate record checks](EVIDENCE.md) compare the source tables and saved evidence with the pinned physics tree.
+The [proof progress and open questions](FRONTIERS.md) cover all 19 claims that began this pass with partial proofs. The [claim register](COVERAGE.md) gives each source location and proof status. [Separate record checks](EVIDENCE.md) compare the source tables and saved evidence with the pinned physics tree.
 
-For example, [the terminal branch](STRIP.md) is locally attracting. [The entrance proof](ENTRANCE.md) verifies the last update and convergence from the step-300 enclosure. The earlier trajectory still needs certification. Continuation from the critical point requires the earlier 128 intervals and their joins.
+[The Fourier trajectory](FLIGHT.md) reaches the trapping region at update 301. [The onset proof](ATTRACTION.md) establishes local attraction for sufficiently small positive μ. Joining onset to [the terminal branch](STRIP.md) still requires [three families of nonlinear bounds](ABCGRAPH.md) over 128 intervals.
