@@ -64,8 +64,8 @@ LINKS = {
     "SRG-EQUAL-01": ("Exact", "Splitting.active_equal Splitting.all_active", "Common frequencies, common input amplitude, all rows active."),
     "SRG-EQUAL-02": ("Exact", "Splitting.two_agree Splitting.singleton_agrees Splitting.three_positions Splitting.common_split Splitting.active_bands Splitting.both_enhanced Splitting.bands_split Splitting.source_splits", "Three-particle active/skip mechanism and a separate two-band all-active witness."),
     "NRG-03": ("Exact", "Metrics.from_coordinates Metrics.square_factor Metrics.to_symmetric Metrics.spectral_coordinates Metrics.criterion", "Arbitrary finite real square matrix, with a real invertible coordinate change. The metric can mix sites."),
-    "PHASE-01": ("Exact", "Reconstruction.rep_props Reconstruction.next_invariant Reconstruction.lifted_update Reconstruction.history Overlap.phase_history", "Closed evolution and reconstruction for each natural time under the stated invariant-domain hypotheses."),
-    "PHASE-02": ("Exact", "Overlap.branch_resolved Overlap.phase_overlap Overlap.phase_nonidentity", "Principal angles on the admitted arc. The strict example uses the inherited nesting bound."),
+    "PHASE-01": ("Exact", "Reconstruction.rep_props Reconstruction.next_invariant Reconstruction.lifted_update Arc.phase_inputs Arc.exact_history", "Every natural time with one initial bearing. The invariant interval is proved for the specified coefficients."),
+    "PHASE-02": ("Exact", "Overlap.branch_resolved Arc.nested_arc Arc.exact_overlap Arc.exact_nonidentity", "Principal angles on the admitted arc, including a strict example at the fixed parameters."),
     "PHASE-03": ("Exact", "Bearings.same_line Bearings.affine_axes Bearings.decode_rotation Bearings.positioned_endpoint", "One stationary support per positioned panel with the prescribed frame signs."),
     "PHASE-04": ("Exact", "Bearings.tangent_gram Bearings.universal_rotation", "A single proper ambient rotation for every admitted state with fixed labels."),
     "SRG-PRODUCT-01": ("Exact", "MassShell.invariant MassShell.strict MassShell.split_bijection", "Positive factors at fixed strictly positive product. Future means positive first coordinate."),
@@ -81,6 +81,10 @@ LINKS = {
     "GM02:GM02-05": ("Exact", "Stores.neutral Stores.nonneutral Stores.immobile Stores.zero_direction", "Neutral initialization matters. Feedback cannot move a zero native increment."),
     "GM02:GM02-08": ("Exact", "GravityBox.unique_pair GravityBox.three_roots", "Under the positive gravity load and stated bounds, the cubic has two other real roots outside the selected box."),
     "GM02:GM02-09": ("Exact", "Work.native_potential_change Stores.self_change Stores.kinetic_change Stores.extra_account", "Self coefficients as assigned. Extra energy terms require separate accounting."),
+    "SPHERE-02": ("Exact", "Rays.affine_position Rays.meeting_parameter Rays.event_on_every_ray Rays.later_iff Rays.first_last", "On each original outward ray, meetings with distinct supporting lines after the initial event."),
+    "SRG-DIGIT-01": ("Exact", "Digits.permanent", "Raw decimal convolution coefficient at any fixed depth, before carry propagation."),
+    "SRG-DIGIT-02": ("Exact", "PairShift.scaled_boost PairShift.step PairShift.determinant PairShift.bilinear PairShift.telescoping", "Overlapping pairs of positive contributions. The multiplicative scale may vary."),
+    "SRG-DIGIT-03": ("Exact", "DigitInputs.zeta_bounds DigitInputs.prefixes Digits.unique_max Digits.canonical Digits.anchor Digits.reversal", "Certified initial digits with an all-depth tail bound. The canonical digit comparison assumes both digits positive."),
 }
 
 

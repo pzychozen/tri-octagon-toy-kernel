@@ -57,5 +57,7 @@ nonzero prestages. `PhaseInputs` also requires the output lifts to fit a
 nested interval of width at most (1 − 3√2/200) times the input width.
 These premises are explicit in the statements. The chart and spatial
 classification need neither the dynamical assumptions nor convergence.
+The [invariant interval proof](ARC.md) now supplies both sets of premises
+at that tuple, leaving only the initial membership assumption for the history.
 The modules do not prove the appendix derivative, infinite tail estimates
 or any material motion of the support lines.

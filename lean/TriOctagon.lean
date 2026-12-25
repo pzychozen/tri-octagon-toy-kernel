@@ -55,3 +55,8 @@ public import TriOctagon.Work
 public import TriOctagon.Stores
 public import TriOctagon.GravityBox
 public import TriOctagon.Magnetic
+public import TriOctagon.Arc
+public import TriOctagon.Rays
+public import TriOctagon.DigitInputs
+public import TriOctagon.Digits
+public import TriOctagon.PairShift

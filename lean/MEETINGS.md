@@ -1,6 +1,6 @@
 # Exact meetings and zero-state symmetries
 
-Run `lake build TriOctagon.Meetings TriOctagon.CrystalGroup` from the `lean` directory.
+Run `lake build TriOctagon.Rays TriOctagon.CrystalGroup` from the `lean` directory.
 
 ## Three and only three finite exit events
 
@@ -22,6 +22,8 @@ Their paired height magnitudes, with both signs taken, are $T,1,(1-T)/\sqrt2,(1+
 | Every other $T\ge\sqrt2-1$ | 42 | All single |
 
 `exactly_three`, `event_counts` and `position_multiplicity` certify these counts. The finite checks count labels in the proved quotient. They require no sampling of the continuous radius.
+
+[Rays.lean](TriOctagon/Rays.lean) proves the [order along every original ray](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPHERICAL_EDGE_EXTENSIONS/publication/v0.1/SPHERICAL_EDGE_EXTENSIONS_v0.1.tex#L278). The second line can be approached from either direction. After excluding the same geometric line, `later_iff` leaves exactly the two later intersections on each outward ray. Thus `first_last` certifies A as the first and B as the last finite meeting.
 
 ## Which symmetries survive the face lists?
 

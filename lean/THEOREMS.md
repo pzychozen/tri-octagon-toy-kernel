@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **850 named public theorems in 55 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **926 named public theorems in 60 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -22,6 +22,41 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.surface_compact`](TriOctagon/Annulus.lean#L148)
 - [`TriOctagon.Shell.surface_connected`](TriOctagon/Annulus.lean#L150)
 - [`TriOctagon.Shell.rim_iff`](TriOctagon/Annulus.lean#L155)
+
+## Arc · 32
+
+- [`TriOctagon.Bearings.rotor_add`](TriOctagon/Arc.lean#L18)
+- [`TriOctagon.Bearings.rotor_zero`](TriOctagon/Arc.lean#L22)
+- [`TriOctagon.Bearings.in_frame`](TriOctagon/Arc.lean#L24)
+- [`TriOctagon.Bearings.frame_re`](TriOctagon/Arc.lean#L28)
+- [`TriOctagon.Bearings.frame_im`](TriOctagon/Arc.lean#L33)
+- [`TriOctagon.Bearings.pair_lifted`](TriOctagon/Arc.lean#L38)
+- [`TriOctagon.Bearings.phaseWells_bounds`](TriOctagon/Arc.lean#L51)
+- [`TriOctagon.Bearings.coeff_bounds`](TriOctagon/Arc.lean#L55)
+- [`TriOctagon.Bearings.stage_eq`](TriOctagon/Arc.lean#L66)
+- [`TriOctagon.Bearings.stage_in_frame`](TriOctagon/Arc.lean#L72)
+- [`TriOctagon.Bearings.stage_re`](TriOctagon/Arc.lean#L79)
+- [`TriOctagon.Bearings.stage_im`](TriOctagon/Arc.lean#L86)
+- [`TriOctagon.Bearings.amplitude`](TriOctagon/Arc.lean#L93)
+- [`TriOctagon.Bearings.projection`](TriOctagon/Arc.lean#L98)
+- [`TriOctagon.Bearings.stage_bounds`](TriOctagon/Arc.lean#L111)
+- [`TriOctagon.Bearings.stage_nonzero`](TriOctagon/Arc.lean#L131)
+- [`TriOctagon.Bearings.frame_lift`](TriOctagon/Arc.lean#L134)
+- [`TriOctagon.Bearings.stage_arc`](TriOctagon/Arc.lean#L142)
+- [`TriOctagon.Bearings.rate_pos`](TriOctagon/Arc.lean#L184)
+- [`TriOctagon.Bearings.rate_small`](TriOctagon/Arc.lean#L186)
+- [`TriOctagon.Bearings.sine_slope`](TriOctagon/Arc.lean#L190)
+- [`TriOctagon.Bearings.sine_lower`](TriOctagon/Arc.lean#L204)
+- [`TriOctagon.Bearings.total_at`](TriOctagon/Arc.lean#L219)
+- [`TriOctagon.Bearings.angle_lower`](TriOctagon/Arc.lean#L230)
+- [`TriOctagon.Bearings.angle_upper`](TriOctagon/Arc.lean#L241)
+- [`TriOctagon.Bearings.output_lift`](TriOctagon/Arc.lean#L255)
+- [`TriOctagon.Bearings.nested_arc`](TriOctagon/Arc.lean#L266)
+- [`TriOctagon.Bearings.phase_invariant`](TriOctagon/Arc.lean#L283)
+- [`TriOctagon.Bearings.phase_inputs`](TriOctagon/Arc.lean#L293)
+- [`TriOctagon.Bearings.exact_history`](TriOctagon/Arc.lean#L297)
+- [`TriOctagon.Bearings.exact_overlap`](TriOctagon/Arc.lean#L301)
+- [`TriOctagon.Bearings.exact_nonidentity`](TriOctagon/Arc.lean#L306)
 
 ## Attachment · 18
 
@@ -227,6 +262,34 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CrystalGroup.preserves_faces`](TriOctagon/CrystalGroup.lean#L337)
 - [`TriOctagon.CrystalGroup.complex_group`](TriOctagon/CrystalGroup.lean#L342)
 - [`TriOctagon.CrystalGroup.group_sizes`](TriOctagon/CrystalGroup.lean#L351)
+
+## DigitInputs · 6
+
+- [`TriOctagon.Digits.series_summable`](TriOctagon/DigitInputs.lean#L54)
+- [`TriOctagon.Digits.zeta_bounds`](TriOctagon/DigitInputs.lean#L72)
+- [`TriOctagon.Digits.phi_bounds`](TriOctagon/DigitInputs.lean#L79)
+- [`TriOctagon.Digits.product_bounds`](TriOctagon/DigitInputs.lean#L85)
+- [`TriOctagon.Digits.gamma_bounds`](TriOctagon/DigitInputs.lean#L98)
+- [`TriOctagon.Digits.prefixes`](TriOctagon/DigitInputs.lean#L105)
+
+## Digits · 16
+
+- [`TriOctagon.Digits.conv_agree`](TriOctagon/Digits.lean#L23)
+- [`TriOctagon.Digits.four_agree`](TriOctagon/Digits.lean#L31)
+- [`TriOctagon.Digits.permanent`](TriOctagon/Digits.lean#L36)
+- [`TriOctagon.Digits.six_agree`](TriOctagon/Digits.lean#L46)
+- [`TriOctagon.Digits.coeff_agree`](TriOctagon/Digits.lean#L55)
+- [`TriOctagon.Digits.partial_coeff`](TriOctagon/Digits.lean#L62)
+- [`TriOctagon.Digits.conv_le`](TriOctagon/Digits.lean#L67)
+- [`TriOctagon.Digits.coeff_le`](TriOctagon/Digits.lean#L77)
+- [`TriOctagon.Digits.tail`](TriOctagon/Digits.lean#L83)
+- [`TriOctagon.Digits.certified_weights`](TriOctagon/Digits.lean#L96)
+- [`TriOctagon.Digits.unique_max`](TriOctagon/Digits.lean#L103)
+- [`TriOctagon.Digits.canonical`](TriOctagon/Digits.lean#L118)
+- [`TriOctagon.Digits.anchor`](TriOctagon/Digits.lean#L130)
+- [`TriOctagon.Digits.truncated_weight`](TriOctagon/Digits.lean#L136)
+- [`TriOctagon.Digits.two_place`](TriOctagon/Digits.lean#L140)
+- [`TriOctagon.Digits.reversal`](TriOctagon/Digits.lean#L151)
 
 ## Embedding · 17
 
@@ -506,6 +569,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.phase_overlap`](TriOctagon/Overlap.lean#L226)
 - [`TriOctagon.Bearings.phase_nonidentity`](TriOctagon/Overlap.lean#L240)
 
+## PairShift · 12
+
+- [`TriOctagon.PairShift.scale_ratio`](TriOctagon/PairShift.lean#L29)
+- [`TriOctagon.PairShift.height_ratio_sq`](TriOctagon/PairShift.lean#L35)
+- [`TriOctagon.PairShift.eta_diff`](TriOctagon/PairShift.lean#L39)
+- [`TriOctagon.PairShift.multipliers`](TriOctagon/PairShift.lean#L49)
+- [`TriOctagon.PairShift.scaled_boost`](TriOctagon/PairShift.lean#L61)
+- [`TriOctagon.PairShift.step`](TriOctagon/PairShift.lean#L68)
+- [`TriOctagon.PairShift.determinant`](TriOctagon/PairShift.lean#L74)
+- [`TriOctagon.PairShift.bilinear`](TriOctagon/PairShift.lean#L80)
+- [`TriOctagon.PairShift.fixed_iff`](TriOctagon/PairShift.lean#L87)
+- [`TriOctagon.PairShift.scaling_iff`](TriOctagon/PairShift.lean#L95)
+- [`TriOctagon.PairShift.telescoping`](TriOctagon/PairShift.lean#L104)
+- [`TriOctagon.PairShift.first_shift`](TriOctagon/PairShift.lean#L118)
+
 ## Panel · 19
 
 - [`TriOctagon.Interference.axis_agreement`](TriOctagon/Panel.lean#L31)
@@ -608,6 +686,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Balance.repeated`](TriOctagon/Quotient.lean#L89)
 - [`TriOctagon.Balance.roots`](TriOctagon/Quotient.lean#L119)
 - [`TriOctagon.Balance.unbalanced`](TriOctagon/Quotient.lean#L126)
+
+## Rays · 10
+
+- [`TriOctagon.Meetings.other_pairs`](TriOctagon/Rays.lean#L21)
+- [`TriOctagon.Meetings.opposite`](TriOctagon/Rays.lean#L23)
+- [`TriOctagon.Meetings.affine_position`](TriOctagon/Rays.lean#L31)
+- [`TriOctagon.Meetings.along_line`](TriOctagon/Rays.lean#L44)
+- [`TriOctagon.Meetings.meeting_parameter`](TriOctagon/Rays.lean#L53)
+- [`TriOctagon.Meetings.same_line`](TriOctagon/Rays.lean#L59)
+- [`TriOctagon.Meetings.event_on_every_ray`](TriOctagon/Rays.lean#L87)
+- [`TriOctagon.Meetings.ray_catalogue`](TriOctagon/Rays.lean#L111)
+- [`TriOctagon.Meetings.later_iff`](TriOctagon/Rays.lean#L127)
+- [`TriOctagon.Meetings.first_last`](TriOctagon/Rays.lean#L141)
 
 ## Readouts · 24
 

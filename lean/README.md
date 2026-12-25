@@ -19,13 +19,14 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Cube, crystal, spherical extensions and portal panels | [Crystal and panel guide](CRYSTAL.md) | The directions are geometric. The joint power measurement is an explicit experimental choice. |
 | Discrete map, half-turn, covers, symmetry and sharp bound | [Native kernel](KERNEL.md) | Exact complex arithmetic with a specified value of the argument at zero. |
 | Raw coherence and return periods | [Coherence](COHERENCE.md) | A return is assumed when deriving its phase remainder and repetitions. |
-| Retained coordinates and fixed support axes | [Phase reconstruction](BEARINGS.md) | The initial common phase and the admitted domain are explicit. |
+| Retained coordinates and fixed support axes | [Phase reconstruction](BEARINGS.md) and [invariant interval](ARC.md) | The initial common phase and the admitted domain are explicit. |
 | Chirality, intensity, harmonic sampling, reciprocal pairs and signed grids | [Readouts](READOUTS.md) | Staged observations and committed historical averages are separate. |
 | Six-site linear response | [Response](RESPONSE.md) | The supplied linearization and chosen parameter interval matter. |
 | Finite-ring contraction and positive triad | [Normal modes and balance](NORMAL.md) | Linearized blocks with the current update order. |
 | Selected neighbours, compression and amplitude splitting | [Local response](NEIGHBORS.md) | These SRG research passes use different state variables and guards from the native kernel. |
 | Product map and extraction | [Product](PRODUCT.md) | The left eigenfunctional condition is essential. |
 | Factor grouping and the collinear shell | [Positive products](MASS.md) | The dimensional interpretation is a separate assumption. |
+| Raw contributions and shifts | [Decimal products](DIGITS.md) | Carrying changes the data seen in the digits. |
 | Mechanical projection, angular obstruction and feedback | [Interaction work](WORK.md) | The conservation law depends on the declared interaction and stores. |
 | Input strength, snapshot fibres and lens geometry | [Readout inverses](RAYS.md) | The positive ray uses fixed coefficients. The snapshot theorem works on arbitrary complex triads. |
 | Continuous clock and transverse threshold | [Clock guide](CLOCK.md) | These follow from a separate continuous field and its stated polynomial. |
