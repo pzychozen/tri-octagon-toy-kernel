@@ -369,3 +369,14 @@ public import TriOctagon.FlightStep
 public import TriOctagon.FlightTheorem
 public import TriOctagon.CriticalProjection
 public import TriOctagon.CriticalCapture
+public import TriOctagon.CaptureGrid
+public import TriOctagon.CaptureSlope
+public import TriOctagon.CaptureBounds
+public import TriOctagon.CaptureTrap
+public import TriOctagon.TentMetric
+public import TriOctagon.TentSlope
+public import TriOctagon.TentPort
+public import TriOctagon.OrbitSlope
+public import TriOctagon.ExchangeSlope
+public import TriOctagon.LaunchFlow
+public import TriOctagon.AccessFlow
