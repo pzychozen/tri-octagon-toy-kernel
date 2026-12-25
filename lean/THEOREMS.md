@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2690 named public theorems in 255 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2700 named public theorems in 259 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1093,6 +1093,10 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Floquet.stable`](TriOctagon/Floquet.lean#L64)
 - [`TriOctagon.Floquet.unstable`](TriOctagon/Floquet.lean#L82)
 - [`TriOctagon.Floquet.square_zero_radius`](TriOctagon/Floquet.lean#L91)
+
+## Forced · 1
+
+- [`TriOctagon.Slab.clipped`](TriOctagon/Forced.lean#L24)
 
 ## Forces · 16
 
@@ -2729,6 +2733,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Mild.paired`](TriOctagon/SkewPort.lean#L48)
 - [`TriOctagon.Mild.coupling`](TriOctagon/SkewPort.lean#L55)
 - [`TriOctagon.Mild.dependence`](TriOctagon/SkewPort.lean#L62)
+
+## Slab · 4
+
+- [`TriOctagon.Slab.path_ac`](TriOctagon/Slab.lean#L19)
+- [`TriOctagon.Slab.squared_ac`](TriOctagon/Slab.lean#L38)
+- [`TriOctagon.Slab.work`](TriOctagon/Slab.lean#L44)
+- [`TriOctagon.Slab.incoming`](TriOctagon/Slab.lean#L53)
+
+## SlabExistence · 2
+
+- [`TriOctagon.Slab.first_exit`](TriOctagon/SlabExistence.lean#L15)
+- [`TriOctagon.Slab.forced`](TriOctagon/SlabExistence.lean#L34)
+
+## SlabUnique · 3
+
+- [`TriOctagon.Slab.unique`](TriOctagon/SlabUnique.lean#L16)
+- [`TriOctagon.Slab.delay`](TriOctagon/SlabUnique.lean#L66)
+- [`TriOctagon.Slab.matched`](TriOctagon/SlabUnique.lean#L69)
 
 ## SmallRotor · 6
 

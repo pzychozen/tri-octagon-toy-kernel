@@ -231,6 +231,7 @@ LINKS = {
     "ACCESS-01": ("Part", "Access.coarse Access.comparison Access.factor Access.access", "The 1053/4096 threshold follows from finite polynomial bounds on the normalized dynamics. The concrete preparation and operator estimates remain premises."),
     "CAP-03": ("Part", "Concentration.certificate TransferWindow.measured TransferWindow.drift TransferWindow.transfer", "Receiver concentration and 80/81 net recovery using the same intermediate stock, with the strong trajectory and comparison estimates supplied."),
     "RECEIVE-01": ("Part", "ReceivingEpisode.primitive_bound ReceivingEpisode.oscillator ReceivingEpisode.reference ReceivingEpisode.receiving ReceivingEpisode.recovery", "Quarter-capacity and 24/25 recovery bounds using the two stated stocks. The normalized oscillator and projected work and error estimates remain premises."),
+    "WT-03": ("Part", "Slab.path_ac Slab.work Slab.incoming Forced.clipped SlabExistence.forced SlabUnique.unique SlabUnique.delay SlabUnique.matched", "Existence, uniqueness and exact work on each forced interval for integrable inputs. The concrete characteristic histories, receiver and work matching across slabs remain open."),
 }
 
 

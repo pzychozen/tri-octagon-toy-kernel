@@ -78,6 +78,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Reciprocal exchange | [Global mild dynamics](MILD.md) | Two-sided flow and energy in an isometric frame. |
 | Alternating states | [Cycle lifting and attraction](ALTERNATING.md) | Native phase limits, branch joins and endpoint derivative bounds. |
 | Exchange episodes | [Capacity and recovery](EPISODES.md) | Conditional finite-time thresholds and separate stock denominators. |
+| Transport | [Forced intervals](SLABS.md) | Absolute continuity, energy, first exit and uniqueness. |
 
 ## Reproduce the checks
 

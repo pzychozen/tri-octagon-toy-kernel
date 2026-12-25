@@ -255,3 +255,7 @@ public import TriOctagon.NativeCredit
 public import TriOctagon.Concentration
 public import TriOctagon.ReceivingEpisode
 public import TriOctagon.TransferWindow
+public import TriOctagon.Slab
+public import TriOctagon.Forced
+public import TriOctagon.SlabExistence
+public import TriOctagon.SlabUnique
