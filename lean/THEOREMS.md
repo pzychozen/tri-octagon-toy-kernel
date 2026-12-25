@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1615 named public theorems in 133 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1672 named public theorems in 138 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -11,6 +11,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.orbit_steady`](TriOctagon/Aligned.lean#L62)
 - [`TriOctagon.NPC.fixed_shape`](TriOctagon/Aligned.lean#L70)
 - [`TriOctagon.NPC.zero_increment`](TriOctagon/Aligned.lean#L83)
+
+## AngularWindow · 6
+
+- [`TriOctagon.PairedSignals.positive_kernel`](TriOctagon/AngularWindow.lean#L18)
+- [`TriOctagon.PairedSignals.nonzero`](TriOctagon/AngularWindow.lean#L39)
+- [`TriOctagon.PairedSignals.sector`](TriOctagon/AngularWindow.lean#L61)
+- [`TriOctagon.PairedSignals.moments`](TriOctagon/AngularWindow.lean#L75)
+- [`TriOctagon.PairedSignals.path_derivative`](TriOctagon/AngularWindow.lean#L95)
+- [`TriOctagon.PairedSignals.scalar_nonzero`](TriOctagon/AngularWindow.lean#L108)
 
 ## Annulus · 16
 
@@ -442,6 +451,11 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Speed.secant`](TriOctagon/Damping.lean#L76)
 - [`TriOctagon.Speed.phi_secant`](TriOctagon/Damping.lean#L89)
 
+## Decay · 2
+
+- [`TriOctagon.Decay.flux_zero`](TriOctagon/Decay.lean#L38)
+- [`TriOctagon.Decay.parts`](TriOctagon/Decay.lean#L79)
+
 ## Delayed · 6
 
 - [`TriOctagon.Delayed.square`](TriOctagon/Delayed.lean#L18)
@@ -587,6 +601,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fading.radius_pos`](TriOctagon/FadingLimit.lean#L119)
 - [`TriOctagon.Fading.zero_drive_fixed`](TriOctagon/FadingLimit.lean#L121)
 - [`TriOctagon.Fading.distinct_endpoints`](TriOctagon/FadingLimit.lean#L135)
+
+## FieldWork · 9
+
+- [`TriOctagon.FieldWork.polynomial`](TriOctagon/FieldWork.lean#L27)
+- [`TriOctagon.FieldWork.linear`](TriOctagon/FieldWork.lean#L39)
+- [`TriOctagon.FieldWork.gravity_parts`](TriOctagon/FieldWork.lean#L64)
+- [`TriOctagon.FieldWork.gravity_variation`](TriOctagon/FieldWork.lean#L82)
+- [`TriOctagon.FieldWork.gravity_half`](TriOctagon/FieldWork.lean#L93)
+- [`TriOctagon.FieldWork.curl_parts`](TriOctagon/FieldWork.lean#L131)
+- [`TriOctagon.FieldWork.magnetic_variation`](TriOctagon/FieldWork.lean#L149)
+- [`TriOctagon.FieldWork.magnetic_half`](TriOctagon/FieldWork.lean#L168)
+- [`TriOctagon.FieldWork.remove_self`](TriOctagon/FieldWork.lean#L193)
 
 ## Forces · 16
 
@@ -1109,6 +1135,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PairedGap.pairwise_clearance`](TriOctagon/PairedGap.lean#L250)
 - [`TriOctagon.PairedGap.patch_plane`](TriOctagon/PairedGap.lean#L270)
 - [`TriOctagon.PairedGap.transverse`](TriOctagon/PairedGap.lean#L281)
+
+## PairedSignals · 16
+
+- [`TriOctagon.PairedSignals.phase_add`](TriOctagon/PairedSignals.lean#L20)
+- [`TriOctagon.PairedSignals.phase_norm`](TriOctagon/PairedSignals.lean#L23)
+- [`TriOctagon.PairedSignals.phase_neg`](TriOctagon/PairedSignals.lean#L25)
+- [`TriOctagon.PairedSignals.modulus`](TriOctagon/PairedSignals.lean#L28)
+- [`TriOctagon.PairedSignals.criterion`](TriOctagon/PairedSignals.lean#L34)
+- [`TriOctagon.PairedSignals.finite_pulses`](TriOctagon/PairedSignals.lean#L42)
+- [`TriOctagon.PairedSignals.proportional`](TriOctagon/PairedSignals.lean#L53)
+- [`TriOctagon.PairedSignals.real_histories`](TriOctagon/PairedSignals.lean#L58)
+- [`TriOctagon.PairedSignals.swap`](TriOctagon/PairedSignals.lean#L64)
+- [`TriOctagon.PairedSignals.common_time`](TriOctagon/PairedSignals.lean#L70)
+- [`TriOctagon.PairedSignals.plane`](TriOctagon/PairedSignals.lean#L81)
+- [`TriOctagon.PairedSignals.aliasing`](TriOctagon/PairedSignals.lean#L84)
+- [`TriOctagon.PairedSignals.two_rows`](TriOctagon/PairedSignals.lean#L90)
+- [`TriOctagon.PairedSignals.registered`](TriOctagon/PairedSignals.lean#L106)
+- [`TriOctagon.PairedSignals.calibrated`](TriOctagon/PairedSignals.lean#L111)
+- [`TriOctagon.PairedSignals.power`](TriOctagon/PairedSignals.lean#L123)
 
 ## Panel · 19
 
@@ -1777,6 +1822,33 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Stability.neutral_iff`](TriOctagon/Stability.lean#L92)
 - [`TriOctagon.Stability.fixture`](TriOctagon/Stability.lean#L108)
 - [`TriOctagon.Stability.frequency`](TriOctagon/Stability.lean#L115)
+
+## StagedRank · 24
+
+- [`TriOctagon.StagedRank.defect_eq`](TriOctagon/StagedRank.lean#L35)
+- [`TriOctagon.StagedRank.dot_pos`](TriOctagon/StagedRank.lean#L40)
+- [`TriOctagon.StagedRank.rank_split`](TriOctagon/StagedRank.lean#L47)
+- [`TriOctagon.StagedRank.cross_solution`](TriOctagon/StagedRank.lean#L59)
+- [`TriOctagon.StagedRank.independent`](TriOctagon/StagedRank.lean#L71)
+- [`TriOctagon.StagedRank.plane_rank`](TriOctagon/StagedRank.lean#L93)
+- [`TriOctagon.StagedRank.collinear`](TriOctagon/StagedRank.lean#L105)
+- [`TriOctagon.StagedRank.scalar_direction`](TriOctagon/StagedRank.lean#L141)
+- [`TriOctagon.StagedRank.extra_dimension`](TriOctagon/StagedRank.lean#L161)
+- [`TriOctagon.StagedRank.generic_rank`](TriOctagon/StagedRank.lean#L178)
+- [`TriOctagon.StagedRank.collinear_rank`](TriOctagon/StagedRank.lean#L187)
+- [`TriOctagon.StagedRank.blind_rank`](TriOctagon/StagedRank.lean#L201)
+- [`TriOctagon.StagedRank.maximal_rank`](TriOctagon/StagedRank.lean#L208)
+- [`TriOctagon.StagedRank.origin`](TriOctagon/StagedRank.lean#L231)
+- [`TriOctagon.StagedRank.differential`](TriOctagon/StagedRank.lean#L246)
+- [`TriOctagon.StagedRank.derivative_scalar`](TriOctagon/StagedRank.lean#L275)
+- [`TriOctagon.StagedRank.I_pos`](TriOctagon/StagedRank.lean#L284)
+- [`TriOctagon.StagedRank.staged_rank`](TriOctagon/StagedRank.lean#L292)
+- [`TriOctagon.StagedRank.scalar_recovery`](TriOctagon/StagedRank.lean#L304)
+- [`TriOctagon.StagedRank.invisible`](TriOctagon/StagedRank.lean#L311)
+- [`TriOctagon.StagedRank.origin_nondiff`](TriOctagon/StagedRank.lean#L316)
+- [`TriOctagon.StagedRank.kernel_directions`](TriOctagon/StagedRank.lean#L334)
+- [`TriOctagon.StagedRank.exceptional`](TriOctagon/StagedRank.lean#L362)
+- [`TriOctagon.StagedRank.blind_all`](TriOctagon/StagedRank.lean#L378)
 
 ## Stores · 14
 

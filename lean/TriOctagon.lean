@@ -133,3 +133,8 @@ public import TriOctagon.Klein
 public import TriOctagon.Patches
 public import TriOctagon.Fusion
 public import TriOctagon.Tower
+public import TriOctagon.FieldWork
+public import TriOctagon.Decay
+public import TriOctagon.PairedSignals
+public import TriOctagon.AngularWindow
+public import TriOctagon.StagedRank

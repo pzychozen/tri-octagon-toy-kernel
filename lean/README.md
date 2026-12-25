@@ -48,6 +48,9 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Source law and response | [Moments and forces](MOMENTLAW.md) | Fixed-source mechanics assumes the proposed interaction energy and collision-free paths. |
 | Three normal-crossing circles | [Finite contact geometry](PAIRED.md) | The selected circles cross the measurement triangles and clear the filled shell. |
 | Reciprocal maps and the six patches | [Three-Way constructions](THREEWAY.md) | The two involutions act in a projective chart. The geometric link uses only finite incidence. |
+| Static field energies | [Field variation](FIELDWORK.md) | The integrations use the stated decay and regularity assumptions. |
+| Staged measurements | [Rank and blind inputs](RANK.md) | Rank is over the reals and depends on the input stratum. |
+| Paired drives | [Signals and timing](SIGNALS.md) | Directional bias depends on temporal cross-phase. Height can resolve a calibrated complex amplitude pair. |
 
 ## Reproduce the checks
 
