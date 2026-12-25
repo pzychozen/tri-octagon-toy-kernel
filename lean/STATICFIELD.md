@@ -10,7 +10,7 @@
 * `ExteriorField.dipole` differentiates that vector potential to recover the dipole field exactly throughout the exterior. `lap_g`, `coulomb`, `div_b` and `curl_b` check the vacuum equations there. `FrozenFields.gravity_decay` and `FrozenFields.magnetic_decay` establish spatial decay in all directions.
 * `FrozenFields.field_energy` integrates \(m_1\Phi_2-\mu_1\cdot B_2\) over the first body's profile. Under strict separation it equals the finite pair energy proved in [the radial reduction](RADIALPROFILE.md).
 
-## All-space all-space result
+## Solution throughout the source
 
 `FrozenFields.ScalarInverse` records the scalar Newton operator assumptions for smooth compact densities. The defining integral exists, is smooth, commutes with first derivatives of the source and satisfies \(\Delta Nf=-4\pi f\). The [Newton inverse](NEWTON.md) now proves all these properties, including at the singularity.
 

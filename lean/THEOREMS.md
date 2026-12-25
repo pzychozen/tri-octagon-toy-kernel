@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **4109 named public theorems in 452 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **4212 named public theorems in 466 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2665,6 +2665,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.arc_imag`](TriOctagon/M2Arc.lean#L78)
 - [`TriOctagon.ABC.arc_quotient`](TriOctagon/M2Arc.lean#L84)
 
+## M2ArcGerm · 7
+
+- [`TriOctagon.ABC.numerator_analytic`](TriOctagon/M2ArcGerm.lean#L20)
+- [`TriOctagon.ABC.real_order`](TriOctagon/M2ArcGerm.lean#L35)
+- [`TriOctagon.ABC.imag_order`](TriOctagon/M2ArcGerm.lean#L45)
+- [`TriOctagon.ABC.numerator_order`](TriOctagon/M2ArcGerm.lean#L56)
+- [`TriOctagon.ABC.divided_germ`](TriOctagon/M2ArcGerm.lean#L72)
+- [`TriOctagon.ABC.divided_analytic`](TriOctagon/M2ArcGerm.lean#L93)
+- [`TriOctagon.ABC.centre_right_derivative`](TriOctagon/M2ArcGerm.lean#L99)
+
 ## M2Centre · 6
 
 - [`TriOctagon.ABC.arc_radial_limit`](TriOctagon/M2Centre.lean#L21)
@@ -2683,6 +2693,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.M2Series.Input.read_jet`](TriOctagon/M2Divided.lean#L54)
 - [`TriOctagon.M2Series.Input.exchange_jet`](TriOctagon/M2Divided.lean#L63)
 - [`TriOctagon.M2Series.Input.exchange_limit`](TriOctagon/M2Divided.lean#L72)
+
+## M2Factor · 3
+
+- [`TriOctagon.M2Series.analytic_factor`](TriOctagon/M2Factor.lean#L16)
+- [`TriOctagon.M2Series.O3.analytic`](TriOctagon/M2Factor.lean#L40)
+- [`TriOctagon.M2Series.O3.derivative_error`](TriOctagon/M2Factor.lean#L59)
 
 ## M2Feedback · 6
 
@@ -2703,6 +2719,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.M2Series.resolve`](TriOctagon/M2Gauge.lean#L58)
 - [`TriOctagon.M2Series.gauge_jet`](TriOctagon/M2Gauge.lean#L69)
 - [`TriOctagon.M2Series.response_jet`](TriOctagon/M2Gauge.lean#L90)
+
+## M2Germ · 6
+
+- [`TriOctagon.M2Series.joint_analytic`](TriOctagon/M2Germ.lean#L19)
+- [`TriOctagon.M2Series.signal_analytic`](TriOctagon/M2Germ.lean#L36)
+- [`TriOctagon.M2Series.trace_input`](TriOctagon/M2Germ.lean#L49)
+- [`TriOctagon.M2Series.signal_jet`](TriOctagon/M2Germ.lean#L56)
+- [`TriOctagon.M2Series.analytic_germ`](TriOctagon/M2Germ.lean#L69)
+- [`TriOctagon.M2Series.slope_remainder`](TriOctagon/M2Germ.lean#L76)
 
 ## M2Left · 3
 
@@ -3555,6 +3580,126 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PeriodicExchange.moving`](TriOctagon/PeriodicExchange.lean#L58)
 - [`TriOctagon.PeriodicExchange.free_pair`](TriOctagon/PeriodicExchange.lean#L77)
 - [`TriOctagon.PeriodicExchange.free_group`](TriOctagon/PeriodicExchange.lean#L98)
+
+## PhaseAngle · 8
+
+- [`TriOctagon.PhaseResponse.first_term`](TriOctagon/PhaseAngle.lean#L12)
+- [`TriOctagon.PhaseResponse.fifth_term`](TriOctagon/PhaseAngle.lean#L21)
+- [`TriOctagon.PhaseResponse.normalized_eq`](TriOctagon/PhaseAngle.lean#L41)
+- [`TriOctagon.PhaseResponse.norm_value`](TriOctagon/PhaseAngle.lean#L52)
+- [`TriOctagon.PhaseResponse.normalized_limit`](TriOctagon/PhaseAngle.lean#L60)
+- [`TriOctagon.PhaseResponse.angle_response`](TriOctagon/PhaseAngle.lean#L71)
+- [`TriOctagon.PhaseResponse.native_insertion`](TriOctagon/PhaseAngle.lean#L86)
+- [`TriOctagon.PhaseResponse.first_step`](TriOctagon/PhaseAngle.lean#L93)
+
+## PhaseIncrement · 12
+
+- [`TriOctagon.PhaseResponse.dy`](TriOctagon/PhaseIncrement.lean#L20)
+- [`TriOctagon.PhaseResponse.dx`](TriOctagon/PhaseIncrement.lean#L22)
+- [`TriOctagon.PhaseResponse.dv`](TriOctagon/PhaseIncrement.lean#L27)
+- [`TriOctagon.PhaseResponse.du`](TriOctagon/PhaseIncrement.lean#L33)
+- [`TriOctagon.PhaseResponse.dw`](TriOctagon/PhaseIncrement.lean#L39)
+- [`TriOctagon.PhaseResponse.phase_F`](TriOctagon/PhaseIncrement.lean#L50)
+- [`TriOctagon.PhaseResponse.phase_K`](TriOctagon/PhaseIncrement.lean#L54)
+- [`TriOctagon.PhaseResponse.phase_angle`](TriOctagon/PhaseIncrement.lean#L58)
+- [`TriOctagon.PhaseResponse.phase_rows`](TriOctagon/PhaseIncrement.lean#L70)
+- [`TriOctagon.PhaseResponse.angle_row`](TriOctagon/PhaseIncrement.lean#L75)
+- [`TriOctagon.PhaseResponse.after_amplitude`](TriOctagon/PhaseIncrement.lean#L79)
+- [`TriOctagon.PhaseResponse.single`](TriOctagon/PhaseIncrement.lean#L86)
+
+## PhaseMeasure · 7
+
+- [`TriOctagon.PhaseResponse.mixed`](TriOctagon/PhaseMeasure.lean#L23)
+- [`TriOctagon.PhaseResponse.mixed_q`](TriOctagon/PhaseMeasure.lean#L36)
+- [`TriOctagon.PhaseResponse.mixed_perp`](TriOctagon/PhaseMeasure.lean#L57)
+- [`TriOctagon.PhaseResponse.Shape.project`](TriOctagon/PhaseMeasure.lean#L67)
+- [`TriOctagon.PhaseResponse.off`](TriOctagon/PhaseMeasure.lean#L88)
+- [`TriOctagon.PhaseResponse.measure_deriv`](TriOctagon/PhaseMeasure.lean#L92)
+- [`TriOctagon.PhaseResponse.angle_deriv`](TriOctagon/PhaseMeasure.lean#L108)
+
+## PhaseNative · 6
+
+- [`TriOctagon.PhaseResponse.sync_derivative`](TriOctagon/PhaseNative.lean#L25)
+- [`TriOctagon.PhaseResponse.around`](TriOctagon/PhaseNative.lean#L34)
+- [`TriOctagon.PhaseResponse.force_sum`](TriOctagon/PhaseNative.lean#L44)
+- [`TriOctagon.PhaseResponse.Shape.force`](TriOctagon/PhaseNative.lean#L51)
+- [`TriOctagon.PhaseResponse.Shape.variation`](TriOctagon/PhaseNative.lean#L61)
+- [`TriOctagon.PhaseResponse.native_response`](TriOctagon/PhaseNative.lean#L78)
+
+## PhaseOrbit · 5
+
+- [`TriOctagon.PhaseResponse.regular_prod`](TriOctagon/PhaseOrbit.lean#L22)
+- [`TriOctagon.PhaseResponse.regular_next`](TriOctagon/PhaseOrbit.lean#L31)
+- [`TriOctagon.PhaseResponse.regular_lift`](TriOctagon/PhaseOrbit.lean#L40)
+- [`TriOctagon.PhaseResponse.expanded`](TriOctagon/PhaseOrbit.lean#L49)
+- [`TriOctagon.PhaseResponse.shape`](TriOctagon/PhaseOrbit.lean#L65)
+
+## PhasePowers · 6
+
+- [`TriOctagon.PhaseResponse.p3`](TriOctagon/PhasePowers.lean#L44)
+- [`TriOctagon.PhaseResponse.qss`](TriOctagon/PhasePowers.lean#L49)
+- [`TriOctagon.PhaseResponse.p5`](TriOctagon/PhasePowers.lean#L53)
+- [`TriOctagon.PhaseResponse.H1`](TriOctagon/PhasePowers.lean#L73)
+- [`TriOctagon.PhaseResponse.H3`](TriOctagon/PhasePowers.lean#L79)
+- [`TriOctagon.PhaseResponse.H5`](TriOctagon/PhasePowers.lean#L86)
+
+## PhaseRemainder · 16
+
+- [`TriOctagon.PhaseResponse.EvenJ.limit`](TriOctagon/PhaseRemainder.lean#L20)
+- [`TriOctagon.PhaseResponse.EvenJ.congr`](TriOctagon/PhaseRemainder.lean#L29)
+- [`TriOctagon.PhaseResponse.EvenJ.const`](TriOctagon/PhaseRemainder.lean#L33)
+- [`TriOctagon.PhaseResponse.EvenJ.add`](TriOctagon/PhaseRemainder.lean#L35)
+- [`TriOctagon.PhaseResponse.EvenJ.sub`](TriOctagon/PhaseRemainder.lean#L44)
+- [`TriOctagon.PhaseResponse.EvenJ.mul`](TriOctagon/PhaseRemainder.lean#L53)
+- [`TriOctagon.PhaseResponse.EvenJ.shift`](TriOctagon/PhaseRemainder.lean#L66)
+- [`TriOctagon.PhaseResponse.EvenJ.root`](TriOctagon/PhaseRemainder.lean#L73)
+- [`TriOctagon.PhaseResponse.EvenJ.recip`](TriOctagon/PhaseRemainder.lean#L95)
+- [`TriOctagon.PhaseResponse.OddJ.limit`](TriOctagon/PhaseRemainder.lean#L109)
+- [`TriOctagon.PhaseResponse.OddJ.congr`](TriOctagon/PhaseRemainder.lean#L114)
+- [`TriOctagon.PhaseResponse.OddJ.add`](TriOctagon/PhaseRemainder.lean#L118)
+- [`TriOctagon.PhaseResponse.OddJ.sub`](TriOctagon/PhaseRemainder.lean#L126)
+- [`TriOctagon.PhaseResponse.OddJ.mul`](TriOctagon/PhaseRemainder.lean#L134)
+- [`TriOctagon.PhaseResponse.OddJ.scale`](TriOctagon/PhaseRemainder.lean#L141)
+- [`TriOctagon.PhaseResponse.OddJ.product`](TriOctagon/PhaseRemainder.lean#L145)
+
+## PhaseTrace · 6
+
+- [`TriOctagon.PhaseResponse.third`](TriOctagon/PhaseTrace.lean#L12)
+- [`TriOctagon.PhaseResponse.fifth`](TriOctagon/PhaseTrace.lean#L16)
+- [`TriOctagon.PhaseResponse.traces`](TriOctagon/PhaseTrace.lean#L20)
+- [`TriOctagon.PhaseResponse.power3`](TriOctagon/PhaseTrace.lean#L39)
+- [`TriOctagon.PhaseResponse.power5`](TriOctagon/PhaseTrace.lean#L46)
+- [`TriOctagon.PhaseResponse.isolated`](TriOctagon/PhaseTrace.lean#L57)
+
+## PhaseTransport · 8
+
+- [`TriOctagon.PhaseResponse.amplitude_step`](TriOctagon/PhaseTransport.lean#L38)
+- [`TriOctagon.PhaseResponse.pushed`](TriOctagon/PhaseTransport.lean#L47)
+- [`TriOctagon.PhaseResponse.displaced`](TriOctagon/PhaseTransport.lean#L53)
+- [`TriOctagon.PhaseResponse.vector_add`](TriOctagon/PhaseTransport.lean#L69)
+- [`TriOctagon.PhaseResponse.angle_add`](TriOctagon/PhaseTransport.lean#L74)
+- [`TriOctagon.PhaseResponse.variation`](TriOctagon/PhaseTransport.lean#L79)
+- [`TriOctagon.PhaseResponse.converges`](TriOctagon/PhaseTransport.lean#L93)
+- [`TriOctagon.PhaseResponse.historical_limit`](TriOctagon/PhaseTransport.lean#L97)
+
+## PhaseUnit · 5
+
+- [`TriOctagon.PhaseResponse.Input.square`](TriOctagon/PhaseUnit.lean#L31)
+- [`TriOctagon.PhaseResponse.Input.recip`](TriOctagon/PhaseUnit.lean#L37)
+- [`TriOctagon.PhaseResponse.Input.phase`](TriOctagon/PhaseUnit.lean#L43)
+- [`TriOctagon.PhaseResponse.Phase.difference`](TriOctagon/PhaseUnit.lean#L55)
+- [`TriOctagon.PhaseResponse.Phase.pair`](TriOctagon/PhaseUnit.lean#L66)
+
+## PhaseVariation · 8
+
+- [`TriOctagon.PhaseResponse.Velocity.evolve`](TriOctagon/PhaseVariation.lean#L23)
+- [`TriOctagon.PhaseResponse.Velocity.insert`](TriOctagon/PhaseVariation.lean#L50)
+- [`TriOctagon.PhaseResponse.Velocity.coefficient`](TriOctagon/PhaseVariation.lean#L58)
+- [`TriOctagon.PhaseResponse.unperturbed`](TriOctagon/PhaseVariation.lean#L70)
+- [`TriOctagon.PhaseResponse.response_derivative`](TriOctagon/PhaseVariation.lean#L77)
+- [`TriOctagon.PhaseResponse.derivative`](TriOctagon/PhaseVariation.lean#L87)
+- [`TriOctagon.PhaseResponse.phase_limit`](TriOctagon/PhaseVariation.lean#L94)
+- [`TriOctagon.PhaseResponse.exchange`](TriOctagon/PhaseVariation.lean#L100)
 
 ## Placement · 7
 

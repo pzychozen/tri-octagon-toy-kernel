@@ -32,4 +32,4 @@ The coefficient limit at zero phase strength follows from the finite proof above
 
 ### What remains for the full limiting-angle theorem
 
-The source's phase-step derivation of (54), construction and uniform invertibility of the normalizing charts for the specific five-coordinate map, and control of the normalized angular denominator through all updates remain to be connected. The holomorphic convergence premises for the angles and their coefficients have not been derived from those chart estimates here. The exact rational slope checks the formula under those premises. It does not by itself establish the full joint expansion (61).
+[Phase response](PHASERESPONSE.md) derives the finite insertion and the coefficient recurrence (54). The full joint expansion (61) still needs uniform control of the nonlinear native coordinate changes and the holomorphic convergence hypotheses through arbitrarily many updates.

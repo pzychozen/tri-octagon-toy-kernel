@@ -452,3 +452,17 @@ public import TriOctagon.NewtonWave
 public import TriOctagon.NewtonWindow
 public import TriOctagon.NewtonModes
 public import TriOctagon.NewtonFourier
+public import TriOctagon.PhaseTrace
+public import TriOctagon.PhasePowers
+public import TriOctagon.PhaseIncrement
+public import TriOctagon.PhaseRemainder
+public import TriOctagon.PhaseUnit
+public import TriOctagon.PhaseNative
+public import TriOctagon.PhaseOrbit
+public import TriOctagon.PhaseMeasure
+public import TriOctagon.PhaseAngle
+public import TriOctagon.PhaseTransport
+public import TriOctagon.PhaseVariation
+public import TriOctagon.M2Factor
+public import TriOctagon.M2Germ
+public import TriOctagon.M2ArcGerm

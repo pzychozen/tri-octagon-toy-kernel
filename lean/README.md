@@ -111,6 +111,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Native critical expansion | [M2 series](M2SERIES.md) | Taylor remainders and the actual normalized residual at onset. |
 | Observation history | [Two sample lists](HISTORY_ROWS.md) | Clock and cache initialization, seven axial diagnostics and the atlas receipts. |
 | Smooth static fields | [Newton inverse](NEWTON.md) · [Fourier modes](WINDOWMODE.md) | Existence, uniqueness and the nonzero spatial frequency formula. |
+| Phase response | [Native insertion](PHASERESPONSE.md) · [Analytic M2 germ](M2GERM.md) | Finite phase derivatives, projected slope and a right derivative at onset. |
 
 ## Reproduce the checks
 
