@@ -1,5 +1,7 @@
 # Repeated drive and retained state
 
+[The individual pulse checks](PULSES.md) now prove strict speed comparisons and bit differences on the extracted data. This page describes the earlier aggregate checks.
+
 [RepeatedDrive.lean](TriOctagon/RepeatedDrive.lean) covers part of EARLY-02-01. It uses the [SIM02 v0.1 paper and records](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM02_REPEATED_DRIVE_AND_RETAINED_STATE/publication/v0.1) as finite input. The namespace is `TriOctagon.RepeatedDrive`.
 
 The inherited block is cycle 0. Update `200c+j` uses the incoming gate at that index and produces the speed at state `200c+j+1`. The new blocks are cycles 1 through 4. All transcribed decimals denote exact rationals.

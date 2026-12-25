@@ -126,6 +126,6 @@ A theorem verifies its formal statement. Connecting a definition to a particular
 
 ## Continuing the formalization
 
-The [remaining claims](FRONTIERS.md) are grouped by the kind of work needed to settle them. The [claim register](COVERAGE.md) gives each source location and its latest proof status.
+The [proof progress and open questions](FRONTIERS.md) cover the latest 32 claims. The [claim register](COVERAGE.md) gives each source location and proof status. [Separate record checks](EVIDENCE.md) compare the source tables and saved evidence with the pinned physics tree.
 
-For one example of the distinction, [the alternating branch](ALTERNATING.md) lifts a regular exchanged quotient pair to a full two-cycle. Proving that a particular initial state reaches the branch still requires the 301-step entrance certificate. Proving continuation across the stated range requires checking the 128 intervals and their joins.
+For example, [the terminal branch](STRIP.md) is locally attracting. [The entrance proof](ENTRANCE.md) verifies the last update and convergence from the step-300 enclosure. The earlier trajectory still needs certification. Continuation from the critical point requires the earlier 128 intervals and their joins.

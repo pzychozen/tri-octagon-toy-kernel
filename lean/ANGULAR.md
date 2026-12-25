@@ -1,5 +1,7 @@
 # Paper F · Signed channel angle
 
+[The normalized quotient](ANGLE_RATIO.md) now has a lower bound on its denominator and locally convergent derivatives under explicit scaled chart estimates.
+
 [Paper F v0.2](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md) uses h for the seed amplitude and n for the update count. All results here are in `TriOctagon.Angular`. Run `lake build TriOctagon.AngularChart` to check this chain.
 
 ## F-01 · Finite time

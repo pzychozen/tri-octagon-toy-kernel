@@ -13,4 +13,4 @@ With minimum delay at least \(h>0\), an incoming time \(t-\theta\) on slab \(n\)
 3. [SlabExistence](TriOctagon/SlabExistence.lean) proves the truncated solution cannot reach the cutoff radius if \(2\langle y,F(t,y)+p(t)\rangle\le j(t)\) for every state at almost every time, with nonnegative integrable \(j\). This gives existence for the entire slab and a bound at every time without assuming global conservation.
 4. [SlabUnique](TriOctagon/SlabUnique.lean) cancels the common rough input in the difference of two paths, proves uniqueness by Grönwall and sums matched work at slab endpoints.
 
-[Driven transport and variable delay](DRIVEN.md) now links the two sites to the delay equation. Its remaining hypotheses concern the spatial and time identifications.
+[Driven transport and variable delay](DRIVEN.md) connects the two sites to the delay equation. [Global transport](TIME_CHART.md) constructs the spatial maps and time isometries and joins all slabs into one continuous forward path.

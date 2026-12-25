@@ -1,5 +1,7 @@
 # SIM01 · What an ordered update carries
 
+[The recorded decisions](SWITCHES.md) now verify every switch transition on the saved gain and draw sequence. The arguments below describe the update rule.
+
 [EARLY-01-01 report](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/SIM01_REPORT.md#L23) · [A](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/sources/source_A.py#L38) · [B](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/sources/source_B.py#L74) · [C](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/sources/source_C.py#L100) · [EarlyMotion.lean](TriOctagon/EarlyMotion.lean)
 
 Run `lake build TriOctagon.EarlyMotion`. These are exact-real recurrences for the historical models, separate from the native complex triad.
