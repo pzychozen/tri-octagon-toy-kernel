@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1894 named public theorems in 168 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1910 named public theorems in 169 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2117,6 +2117,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.StagedRank.kernel_directions`](TriOctagon/StagedRank.lean#L334)
 - [`TriOctagon.StagedRank.exceptional`](TriOctagon/StagedRank.lean#L362)
 - [`TriOctagon.StagedRank.blind_all`](TriOctagon/StagedRank.lean#L378)
+
+## StaticLoad · 16
+
+- [`TriOctagon.StaticLoad.native`](TriOctagon/StaticLoad.lean#L56)
+- [`TriOctagon.StaticLoad.dictionary`](TriOctagon/StaticLoad.lean#L64)
+- [`TriOctagon.StaticLoad.work`](TriOctagon/StaticLoad.lean#L70)
+- [`TriOctagon.StaticLoad.source_smooth`](TriOctagon/StaticLoad.lean#L86)
+- [`TriOctagon.StaticLoad.pair_smooth`](TriOctagon/StaticLoad.lean#L112)
+- [`TriOctagon.StaticLoad.frozen`](TriOctagon/StaticLoad.lean#L129)
+- [`TriOctagon.StaticLoad.jac_cont`](TriOctagon/StaticLoad.lean#L136)
+- [`TriOctagon.StaticLoad.actual_work`](TriOctagon/StaticLoad.lean#L141)
+- [`TriOctagon.StaticLoad.feedback`](TriOctagon/StaticLoad.lean#L153)
+- [`TriOctagon.StaticLoad.loaded`](TriOctagon/StaticLoad.lean#L159)
+- [`TriOctagon.StaticLoad.off`](TriOctagon/StaticLoad.lean#L167)
+- [`TriOctagon.StaticLoad.neutral_step`](TriOctagon/StaticLoad.lean#L170)
+- [`TriOctagon.StaticLoad.matched_step`](TriOctagon/StaticLoad.lean#L174)
+- [`TriOctagon.StaticLoad.fourier_path`](TriOctagon/StaticLoad.lean#L187)
+- [`TriOctagon.StaticLoad.fourier_pair`](TriOctagon/StaticLoad.lean#L194)
+- [`TriOctagon.StaticLoad.exposed_copy`](TriOctagon/StaticLoad.lean#L206)
 
 ## Stores · 14
 

@@ -197,6 +197,9 @@ LINKS = {
     "GM06:C17": ("Part", "Contour.periodic Contour.quadrature Contour.normalize Contour.fraction Contour.resolution Contour.sample_sign NativeRim.sampled", "Continuous budget, periodic trapezoidal error and sign of the exact 1,024-term sum at R = 100w. The curvature estimate remains a premise."),
     "GM06:C01": ("Exact", "ProbePaths.arc_rate ProbePaths.unit_direction ProbePaths.steady ProbePaths.restore", "Delayed scalar and tangent observations specialize to the steady line integral in arclength. The straight delay and spatial kernel are adopted."),
     "GM06:C20": ("Exact", "ProbePaths.restore ProbePaths.bearings ProbePaths.overlap ProbePaths.sites BrokenPaths.next BrokenPaths.concatenate BrokenPaths.endpoint BrokenPaths.elbow_height BrokenPaths.halfspace BrokenPaths.separate BrokenPaths.nonplanar", "Frames, 84 distinct center sites, two disjoint closed six-edge WT routes and upper nonplanarity. Rim samples are separate."),
+    "GM02:GM02-P1": ("Exact", "StaticLoad.native StaticLoad.dictionary StaticLoad.work StaticLoad.source_smooth StaticLoad.pair_smooth", "Connect the native map, adopted posed mass and moment law, and once-counted smooth pair potential."),
+    "GM02:GM02-A1": ("Exact", "Stores.store_nonnegative StaticLoad.frozen StaticLoad.feedback StaticLoad.off StaticLoad.neutral_step StaticLoad.loaded", "The adopted quadratic stores and frozen-direction feedback. Neutral switch-off recovers the native step. Conservation assumes a solution of the gains."),
+    "GM03:GM03-P1": ("Exact", "StaticLoad.frozen StaticLoad.actual_work StaticLoad.loaded StaticLoad.fourier_path StaticLoad.fourier_pair StaticLoad.exposed_copy", "From the same reached state, compare the stored and neutral copies. The normalized Fourier specialization uses zero baselines and identity poses."),
 }
 
 

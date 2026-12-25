@@ -60,6 +60,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Weak carrier balance | [Spatial traces](TRACES.md) | Absolute continuity, endpoint powers and the local work equation with time-dependent tests. |
 | Receiver geometry | [Point probes and routes](PROBES.md) | The 84 sites, WT paths and steady limit of the delayed vector observation. |
 | Native launch | [Finite-distance sign](NATIVE_RIM.md) | Three actual source centers and weights, translation, averaging and reversal. |
+| Fixed centers | [Static load](STATIC_LOAD.md) | Native increments, pair work and a matched switch-off with the proposed stores. |
 
 ## Reproduce the checks
 

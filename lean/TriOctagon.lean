@@ -168,3 +168,4 @@ public import TriOctagon.BrokenPaths
 public import TriOctagon.Translation
 public import TriOctagon.NativeDisk
 public import TriOctagon.NativeRim
+public import TriOctagon.StaticLoad
