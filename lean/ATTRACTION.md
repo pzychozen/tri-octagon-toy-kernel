@@ -35,4 +35,4 @@ a^2=\frac{\sigma}{c_{\rm nf}}\mu+O(\mu^2),\qquad
 25.000075367 < \lim_{\mu\downarrow0} \frac{\lvert W\rvert}{\sqrt\mu} < 25.000075368 .
 \]
 
-This is a coefficient for the selected model and normalization. The [128-interval continuation](ABCGRAPH.md) still has separate enclosure obligations.
+This is a coefficient for the selected model and normalization. The [128-interval continuation](ABCGRAPH.md) identifies the same branch at the Fourier endpoint. Its proof leaves attraction in the intervening region open.

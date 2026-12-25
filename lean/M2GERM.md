@@ -23,4 +23,4 @@ where \(G_\nu\) is analytic at zero. `slope_remainder` bounds the error in \(S_\
 R_{\mathrm{signed}}(a)=a^2 G(a)
 \]
 
-with \(G\) analytic at zero. On the positive chart, \(a^2=\mu/\nu_0\) with \(\nu_0=c/(9m_1)>0\). `centre_right_derivative` establishes the right derivative in the original parameter at zero, with witness \(G(0)/\nu_0\). This proof gives existence at a single normalized point. It leaves the derivative enclosure over the first patch to a separate calculation.
+with \(G\) analytic at zero. On the positive chart, \(a^2=\mu/\nu_0\) with \(\nu_0=c/(9m_1)>0\). `centre_right_derivative` establishes the right derivative in the original parameter at zero, with witness \(G(0)/\nu_0\). This proof gives existence at a single normalized point. [ABCParameterSweep](TriOctagon/ABCParameterSweep.lean) verifies the derivative enclosure over the first patch, including the one-sided derivative at zero.

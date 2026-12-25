@@ -1,6 +1,8 @@
 """Optional record audit against trioctagon-physics at 83a7c0f. Read-only."""
 import argparse
 from collections import Counter
+from fractions import Fraction
+from math import ceil, floor
 import hashlib
 import json
 from pathlib import Path
@@ -9,6 +11,10 @@ import re
 
 # The values are Git blob identities. No .git directory or executing source required.
 BLOBS = {
+    "branch": (
+        "papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/data/CONNECTION_CERTIFICATE.json",
+        "4ae65a1cc6290ec0aec72481e2a5f41efd07dcf7",
+    ),
     "copies": (
         "SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/EVIDENCE_COPY_MANIFEST.json",
         "f9dd1774fd16e4ad8f45b2cb53e628a058d3a895",
@@ -175,11 +181,51 @@ def volume(root, text):
     print("VOL-III-03 158 evidence copies match their recorded lengths and SHA-256 digests.")
 
 
+def branch_certificate(text):
+    """Check directed rounding from the archived rational intervals to Lean literals."""
+    source = json.loads(text["branch"])
+    lean = (Path(__file__).with_name("TriOctagon") / "ABCRecords.lean").read_text(encoding="utf-8")
+    radii = [Fraction(v, 10000) for v in (5, 5, 6, 10, 1)]
+
+    def integers(line):
+        return [int(x) for x in re.findall(r"-?\d+", line)]
+
+    def center(patch):
+        terms = [Fraction(x)*3*10**20/r for x, r in zip(patch["center"], radii, strict=True)]
+        require(all(x.denominator == 1 for x in terms), "ABC center denominator")
+        return [int(x) for x in terms]
+
+    def outward(bounds, unit=1):
+        low, high = map(Fraction, bounds)
+        require(low <= high, "ABC endpoint order")
+        return floor(low*unit*10**18), ceil(high*unit*10**18)
+
+    rows = re.findall(r"⟨(.*?)⟩", lean, re.S)
+    require(len(rows) == len(source["patches"]) == 128, "ABC patch count")
+    for i, (line, p) in enumerate(zip(rows, source["patches"], strict=True)):
+        require(list(map(Fraction, p["mu"])) == [Fraction(i, 25600), Fraction(i+1, 25600)]
+                and list(map(Fraction, p["radii"])) == radii, f"ABC domain {i}")
+        values = center(p)
+        values.extend(floor(Fraction(x)*10**19/radii[j]) for j, row in enumerate(p["A"]) for x in row)
+        values.extend(v for row in p["state_derivative"] for j, bounds in enumerate(row)
+                      for v in outward(bounds, radii[j]))
+        values.extend(v for key in ("center_residual", "parameter_derivative")
+                      for bounds in p[key] for v in outward(bounds))
+        require(len(values) == 100 and integers(line) == values, f"ABC patch {i}")
+    for key in ("onset", "endpoint"):
+        residual = [v for bounds in source[key]["center_residual"] for v in outward(bounds)]
+        for name, goal in (("Target", center(source[key])), ("Residual", residual)):
+            lines = [line for line in lean.splitlines() if line.startswith(f"def {key}{name} ")]
+            require(len(lines) == 1 and integers(lines[0]) == goal, f"ABC {key} {name}")
+    print("ABC-01     12,830 integers match the 128 patches and two refinements.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     args = parser.parse_args()
     text = {name: record(args.source, name) for name in BLOBS}
+    branch_certificate(text)
     census(text)
     volume(args.source, text)
     markers = {
@@ -196,7 +242,7 @@ def main():
     for key, fragments in markers.items():
         for fragment in fragments:
             require(fragment in " ".join(text[key].split()), f"{key} marker {fragment}")
-    print("Nine source blobs and scope markers checked. No source simulation or review rerun.")
+    print(f"{len(BLOBS)} source blobs and scope markers checked. No source simulation or review rerun.")
 
 
 if __name__ == "__main__":

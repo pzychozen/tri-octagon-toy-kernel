@@ -105,7 +105,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Fourier trajectory | [All 300 steps](FLIGHT.md) and [critical data](CRITICAL.md) | From the exact input through the trapping region and the limiting two-cycle. |
 | Flow bounds | [Full trapping region](TRAP.md) and [finite-time access](STRONG_LAUNCH.md) | Two-step contraction on U+ and the strong empty-launch trajectory. |
 | Native credit and recovery | [Same path](TRANSFER.md) | Debit, gain and the concentration window in the continuous exchange. |
-| Nonlinear branch | [M2 to M3](ABCGRAPH.md) | Conditional continuation across 128 patches, with independent local and endpoint proofs. |
+| Nonlinear branch | [M2 to M3](ABCGRAPH.md) | A continuous branch from onset to the Fourier limit, with all 128 patches verified. |
 | Receiver recovery | [Receiving episode](RECEIVING.md) | A single solution supplies all three measurement times and the stock comparisons. |
 | Complete RETURN schedule | [800 updates](RETURN.md) | Recompute the two derivative rows, center defect and five Cartesian entries in Lean. |
 | Native critical expansion | [M2 series](M2SERIES.md) | Taylor remainders and the actual normalized residual at onset. |
@@ -118,6 +118,9 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Phase sensitivity | [Every update and the limit](PHASEFINITE.md) | Finite native derivative and a separate conditional exchange of limits. |
 | Onset | [Local nonlinear branch](ONSET.md) | Joint smooth division, five-coordinate exchange and a separate scalar stability theorem. |
 | Supercritical flip | [Native attraction](ATTRACTION.md) | The attracting pair, common phase, signed readouts and actual two-step multiplier. |
+| Nonlinear continuation | [Full connection theorem](TriOctagon/ABCCompleted.lean) | Midpoint values, parameter derivatives and state Jacobians on the original domains. |
+| Observer tests | [Historical comparisons](HISTORY_TESTS.md) | Clock rounding, recovery from signed areas and powers, and the frozen census. |
+| Static response and switches | [Carrier and source tests](SOURCE_TESTS.md) | Mechanical response under prescribed laws and witnesses for the missing donor and feedback rules. |
 
 ## Reproduce the checks
 
@@ -128,7 +131,7 @@ cd lean
 python verify.py --prepare
 ~~~
 
-The first run downloads the toolchain, pinned Lake packages and the mathlib cache for the imports in this project. Allow several GB of disk space. On later runs use `python verify.py`. To check only the Lean proofs and their axiom dependencies after setup, run `lake build` and `lake env lean Audit.lean`. To inspect one module use `lake build TriOctagon.Shell`.
+For memory-limited machines use `python verify.py --prepare --staged` on the first build. This runs two of the three long ABC sweeps before the rest of the build. The GitHub workflow uses this option. The first run downloads the toolchain, pinned Lake packages and the mathlib cache for the imports in this project. Allow several GB of disk space. On later runs use `python verify.py`. To check only the Lean proofs and their axiom dependencies after setup, run `lake build` and `lake env lean Audit.lean`. To inspect one module use `lake build TriOctagon.Shell`.
 
 [lean-toolchain](lean-toolchain) pins Lean 4.37.0-rc2. [lake-manifest.json](lake-manifest.json) pins mathlib and its dependencies. Keep these files together. The [GitHub workflow](../.github/workflows/lean.yml) repeats the check on relevant changes. The Lab runs independently of this directory.
 
@@ -142,6 +145,6 @@ A theorem verifies its formal statement. Connecting a definition to a particular
 
 ## Continuing the formalization
 
-The [proof progress and open questions](FRONTIERS.md) cover all 19 claims that began this pass with partial proofs. The [claim register](COVERAGE.md) gives each source location and proof status. [Separate record checks](EVIDENCE.md) compare the source tables and saved evidence with the pinned physics tree.
+The [proof progress and open questions](FRONTIERS.md) cover the 10 claims that began this pass with partial proofs. The [claim register](COVERAGE.md) gives each source location and proof status. [Separate record checks](EVIDENCE.md) compare the source tables and saved evidence with the pinned physics tree.
 
-[The Fourier trajectory](FLIGHT.md) reaches the trapping region at update 301. [The onset proof](ATTRACTION.md) establishes local attraction for sufficiently small positive μ. Joining onset to [the terminal branch](STRIP.md) still requires [three families of nonlinear bounds](ABCGRAPH.md) over 128 intervals.
+[The Fourier trajectory](FLIGHT.md) reaches the trapping region at update 301. [The onset proof](ATTRACTION.md) establishes local attraction for sufficiently small positive μ. [The continuation proof](ABCGRAPH.md) connects that pair to the Fourier limit and derives attraction on [the terminal strip](STRIP.md). Attraction throughout the intervening interval remains open.

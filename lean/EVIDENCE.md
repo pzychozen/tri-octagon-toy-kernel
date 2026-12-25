@@ -40,4 +40,4 @@ python -B check_records.py "PATH_TO_PINNED_TREE"
 python -B check_gm06.py "PATH_TO_PINNED_TREE"
 ```
 
-[check_records.py](check_records.py) checks nine Git blob identities and the scope markers, then uses the saved manifests for evidence comparisons. It permits CRLF to LF conversion only when the resulting bytes match the expected digest. File identity cannot authenticate a historical narrative. Neither script is required by Lean.
+[check_records.py](check_records.py) checks ten Git blob identities and the scope markers. It compares the 12,830 integers in the [ABC interval records](ABCGRAPH.md) against exact fractions and uses the saved manifests for evidence comparisons. It permits CRLF to LF conversion only when the resulting bytes match the expected digest. File identity cannot authenticate a historical narrative. Neither script is required by Lean.

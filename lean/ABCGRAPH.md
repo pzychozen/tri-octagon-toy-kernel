@@ -1,12 +1,12 @@
 # ABC-01 · From the slaved onset to the repaired trap
 
-[The local five-coordinate branch](ONSET.md) now exists independently of all 128 patch records. [The divided centre](M2GERM.md) also has a right derivative in μ. The continuation to the remote endpoint is a separate question.
+**[The continuation theorem](TriOctagon/ABCCompleted.lean) connects the local alternating pair to the pair approached by the Fourier launch.** Lean proves that one continuous graph joins them. Every positive parameter up to and including μ = 1/200 has a nontrivial period-two orbit on that graph. Around every positive point, even a patch boundary, the graph has a real analytic extension.
 
 [The connection theorem](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex#L365) concerns the selected alternating family with \(\epsilon=1/20\), \(g=1/5\), the paper's three wells and \(\lambda=(1+1/m_1)/9+\mu\). The critical data come from the exact M2 host. The host at \(\mu=0\) is the collapse point of this family. The alternating cycles have positive \(\mu\).
 
-**Status is partial.** [ABCClose](TriOctagon/ABCClose.lean) gives `ABC.certified` and `ABC.from_estimates`. Lean derives the full graph, its positive-parameter analyticity, its normalized onset limit and its M3 identity **provided that the primitive enclosures in `Raw u` hold**. All 128 tests and 127 joins have Lean proofs of their arithmetic. The remaining work is to prove that those primitive intervals enclose the values and derivatives of the actual divided residual. A successful branch test in the original software and a Lean proof of those enclosures are separate results.
+Run `lake build TriOctagon.ABCCompleted` from this directory. The final theorem `TriOctagon.ABC.continuation` requires no external interval hypotheses. [ABCSelection](TriOctagon/ABCSelection.lean) specifies uniqueness among graphs in the tested boxes. [ABCBridge](TriOctagon/ABCBridge.lean) identifies the graph with [the local branch](ONSET.md) near zero and the limit of [the Fourier trajectory](FLIGHT.md) at the other end.
 
-Run `lake build TriOctagon.ABCConnection TriOctagon.ABCMixed` in the Lean project. All definitions here are under `TriOctagon.ABC`.
+**Where is it attracting?** Local attraction holds for all sufficiently small positive μ and throughout the closed terminal strip from 0.004999 to 0.005. In both regimes the native subsequences approach one common rotation of the pair. The continuation theorem does not establish attraction, or rule out a change of stability, in between. The contraction used to continue a root concerns a different map from the native update.
 
 ## Which equation is being solved?
 
@@ -47,6 +47,20 @@ The contraction comparison in [ABCGlue](TriOctagon/ABCGlue.lean) holds the state
 * For positive \(\mu\), [ABCRoot](TriOctagon/ABCRoot.lean) derives the real-part and scale bounds directly on a patch before assuming any graph. The exchange equation then excludes a zero pre-synchronization channel and a zero gauge anchor. This gives smooth dependence at the root.
 * At zero the state derivative estimate gives a strict contraction. The explicit M2 solution lies inside the patch, so any root there must be that point. The [native expansion](M2SERIES.md) establishes its right limit. The argument makes no continuity assertion at arbitrary off-branch points of the onset face.
 
-## Remaining formal inputs
+## Deriving the three enclosures
 
-[ABCBox.Estimates](TriOctagon/ABCBox.lean) requires three enclosures on each interval \([i/25600,(i+1)/25600]\). These are the raw midpoint residual, the parameter derivative at the center over the interval and the state derivative throughout the ball and interval. The first interval includes the affine value at zero. The arithmetic tests prove the consequences of those bounds. Deriving the bounds themselves from the [divided expressions](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/scripts/model.py) still requires validated remainder bounds throughout those boxes.
+On interval \(i\) the parameter varies from \(i/25600\) to \((i+1)/25600\). One [straight-line formula](TriOctagon/ABCFormula.lean) implements the [source equations](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/scripts/model.py). Each pair \((c,d)\) means exactly \(c+t d\), including products, quotients and square roots. For example, the second component of the square root is \(d/(\sqrt c+\sqrt{c+t d})\). This avoids subtracting nearly equal roots and dividing by \(t\).
+
+The [positive-parameter identity](TriOctagon/ABCIdentity.lean) recovers the complex prestage, all three kicks, the common rotation and the quotient projection. At zero, [the onset identity](TriOctagon/ABCIdentityOnset.lean) uses continuity and [the right limit](TriOctagon/ABCIdentityLimit.lean) to identify the affine boundary equation for every input with positive \(\nu\). This also justifies the one-sided parameter derivative at the first boundary.
+
+| Quantity | Where Lean evaluates it | Checked components |
+|---|---|---:|
+| [Residual](TriOctagon/ABCParameterSweep.lean) | Midpoint parameter, center state | 128 × 5 |
+| [Parameter derivative](TriOctagon/ABCParameterSweep.lean) | Whole interval, center state | 128 × 5 |
+| [State derivative](TriOctagon/ABCStateSweep.lean) | Whole interval and closed unit ball in radius coordinates | 128 × 25 |
+
+[ABCConstants](TriOctagon/ABCConstants.lean) checks 37 dyadic enclosures from the host. [ABCTailBounds](TriOctagon/ABCTailBounds.lean) controls the 14-term Horner polynomials for the divided cosine and sinc functions. For squared kicks with absolute value at most one, each error and its first derivative have absolute value at most \(10^{-29}\). [ABCTailSweep](TriOctagon/ABCTailSweep.lean) propagates both errors through the chain rule.
+
+[ABCScan](TriOctagon/ABCScan.lean) evaluates the boxes with directed integer rounding at scale \(10^{30}\). [ABCValidity](TriOctagon/ABCValidity.lean) transfers the guards and derivative checks to the real functions. The [first eight patches](TriOctagon/ABCGrid00.lean) illustrate how the kernel reduces each test. Sixteen groups cover all 128 patches. The 4,480 scalar comparisons are bounds on the stated sets, including interval ends. No sampling in the interior is needed.
+
+[ABCCompleted](TriOctagon/ABCCompleted.lean) supplies these proofs to the existing [contraction argument](TriOctagon/ABCClose.lean). The optional [source audit](check_records.py) independently compares 12,830 integers against the submitted certificate with exact rational conversion. It checks the input transcription. The Lean proof establishes the inequalities even without the JSON file.
