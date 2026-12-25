@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1093 named public theorems in 81 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1129 named public theorems in 84 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -178,6 +178,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Budget.increment_square`](TriOctagon/Budget.lean#L103)
 - [`TriOctagon.Budget.circulation`](TriOctagon/Budget.lean#L119)
 - [`TriOctagon.Budget.distinct_from_area`](TriOctagon/Budget.lean#L123)
+
+## CellBounds · 11
+
+- [`TriOctagon.CellBounds.pulse`](TriOctagon/CellBounds.lean#L46)
+- [`TriOctagon.CellBounds.cosine_component`](TriOctagon/CellBounds.lean#L53)
+- [`TriOctagon.CellBounds.sine_component`](TriOctagon/CellBounds.lean#L63)
+- [`TriOctagon.CellBounds.difference_component`](TriOctagon/CellBounds.lean#L73)
+- [`TriOctagon.CellBounds.sum_component`](TriOctagon/CellBounds.lean#L80)
+- [`TriOctagon.CellBounds.strict_cells`](TriOctagon/CellBounds.lean#L89)
+- [`TriOctagon.CellBounds.neg_cell`](TriOctagon/CellBounds.lean#L94)
+- [`TriOctagon.CellBounds.translate`](TriOctagon/CellBounds.lean#L99)
+- [`TriOctagon.CellBounds.translated_code`](TriOctagon/CellBounds.lean#L105)
+- [`TriOctagon.CellBounds.code`](TriOctagon/CellBounds.lean#L109)
+- [`TriOctagon.CellBounds.codes`](TriOctagon/CellBounds.lean#L112)
 
 ## CircleLens · 19
 
@@ -622,6 +636,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Metrics.spectral_coordinates`](TriOctagon/Metrics.lean#L50)
 - [`TriOctagon.Metrics.criterion`](TriOctagon/Metrics.lean#L62)
 
+## Moments · 10
+
+- [`TriOctagon.Moments.determinant`](TriOctagon/Moments.lean#L29)
+- [`TriOctagon.Moments.det_ne`](TriOctagon/Moments.lean#L36)
+- [`TriOctagon.Moments.decode_encode`](TriOctagon/Moments.lean#L44)
+- [`TriOctagon.Moments.encode_decode`](TriOctagon/Moments.lean#L50)
+- [`TriOctagon.Moments.same_information`](TriOctagon/Moments.lean#L58)
+- [`TriOctagon.Moments.five_real`](TriOctagon/Moments.lean#L75)
+- [`TriOctagon.Moments.pulse_shift`](TriOctagon/Moments.lean#L80)
+- [`TriOctagon.Moments.pulse_quarter`](TriOctagon/Moments.lean#L88)
+- [`TriOctagon.Moments.collision`](TriOctagon/Moments.lean#L110)
+- [`TriOctagon.Moments.no_latest_decoder`](TriOctagon/Moments.lean#L119)
+
 ## Monomial · 7
 
 - [`TriOctagon.Monomial.doubled`](TriOctagon/Monomial.lean#L21)
@@ -1001,6 +1028,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 ## RetainedImage · 1
 
 - [`TriOctagon.NPC.joint_span`](TriOctagon/RetainedImage.lean#L32)
+
+## Saturation · 15
+
+- [`TriOctagon.Saturation.paired`](TriOctagon/Saturation.lean#L29)
+- [`TriOctagon.Saturation.progress`](TriOctagon/Saturation.lean#L36)
+- [`TriOctagon.Saturation.all_labels`](TriOctagon/Saturation.lean#L43)
+- [`TriOctagon.Saturation.terminal`](TriOctagon/Saturation.lean#L59)
+- [`TriOctagon.Saturation.after_67`](TriOctagon/Saturation.lean#L68)
+- [`TriOctagon.Saturation.reversal`](TriOctagon/Saturation.lean#L81)
+- [`TriOctagon.Saturation.sharp_step`](TriOctagon/Saturation.lean#L94)
+- [`TriOctagon.Saturation.sharp_history`](TriOctagon/Saturation.lean#L100)
+- [`TriOctagon.Saturation.sharp_terminal`](TriOctagon/Saturation.lean#L114)
+- [`TriOctagon.Saturation.after_64`](TriOctagon/Saturation.lean#L121)
+- [`TriOctagon.Saturation.witness_63`](TriOctagon/Saturation.lean#L135)
+- [`TriOctagon.Saturation.correct_63`](TriOctagon/Saturation.lean#L141)
+- [`TriOctagon.Saturation.exact_threshold`](TriOctagon/Saturation.lean#L150)
+- [`TriOctagon.Saturation.reduce_event`](TriOctagon/Saturation.lean#L166)
+- [`TriOctagon.Saturation.exact_blocks`](TriOctagon/Saturation.lean#L170)
 
 ## Scaffold · 8
 

@@ -102,6 +102,9 @@ LINKS = {
     "NPC-05": ("Exact", "RealClosure.real_fibres RealClosure.real_closed RealClosure.real_energy Dictionary.single_fails Dictionary.signed_minimum Dictionary.real_minimum", "Raw off-diagonal component dictionary with the three intensities already known."),
     "NPC-02": ("Exact", "PreDescent.pre_decrease SyncEdges.sync_edge Descent.sync_potential Descent.descent Aligned.minimum_angle Profile.unique_profile Descent.equality Descent.fixed_circle", "At the specified tuple on the closed coherent domain. Exact decrease bound on the squared prestage increment. Equality precisely on the aligned fixed circle."),
     "TURN-03": ("Exact", "Arc.phase_invariant Profile.unique_profile NestedLimit.bearing_arc Increments.increments Residual.residual_limit Comparison.comparison Relaxation.radial_limit Relaxation.relaxation", "Specified cube and coherent arc at the fixed coefficients. The limiting phase can depend on the entrance."),
+    "TEMPORAL-01": ("Exact", "Moments.determinant Moments.det_ne Moments.decode_encode Moments.encode_decode Moments.same_information Moments.five_real", "Invertible carrier change of five real coordinates. The baseline information content is unchanged."),
+    "TEMPORAL-02": ("Exact", "Moments.pulse_shift Moments.pulse_quarter Moments.collision Moments.no_latest_decoder", "Two aligned quarter-lag histories agree in all five exact coordinates and in last completion time."),
+    "TEMPORAL-03": ("Exact", "CellBounds.strict_cells CellBounds.codes Saturation.exact_blocks Saturation.all_labels Saturation.after_67 Saturation.reversal Saturation.exact_threshold", "The paper gives 67 pairs as sufficient. A separate Lean refinement proves 64 is sharp over all incoming codes under the same 12-bit eighth-period event rule."),
 }
 
 

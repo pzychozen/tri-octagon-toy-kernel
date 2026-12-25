@@ -81,3 +81,6 @@ public import TriOctagon.Increments
 public import TriOctagon.NestedLimit
 public import TriOctagon.Residual
 public import TriOctagon.Relaxation
+public import TriOctagon.Moments
+public import TriOctagon.CellBounds
+public import TriOctagon.Saturation
