@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2137 named public theorems in 193 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2187 named public theorems in 198 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -517,6 +517,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Cover.normalized_energy`](TriOctagon/Cover.lean#L203)
 - [`TriOctagon.Cover.normalized_lap`](TriOctagon/Cover.lean#L221)
 - [`TriOctagon.Cover.normalized_not_nonlinear`](TriOctagon/Cover.lean#L228)
+
+## CrossEnergy · 10
+
+- [`TriOctagon.CrossEnergy.reflected`](TriOctagon/CrossEnergy.lean#L25)
+- [`TriOctagon.CrossEnergy.double_eq`](TriOctagon/CrossEnergy.lean#L31)
+- [`TriOctagon.CrossEnergy.double_newton`](TriOctagon/CrossEnergy.lean#L43)
+- [`TriOctagon.CrossEnergy.double_hessian`](TriOctagon/CrossEnergy.lean#L47)
+- [`TriOctagon.CrossEnergy.pointwise`](TriOctagon/CrossEnergy.lean#L53)
+- [`TriOctagon.CrossEnergy.exterior_energy`](TriOctagon/CrossEnergy.lean#L58)
+- [`TriOctagon.CrossEnergy.finite`](TriOctagon/CrossEnergy.lean#L72)
+- [`TriOctagon.CrossEnergy.finite_rate`](TriOctagon/CrossEnergy.lean#L78)
+- [`TriOctagon.CrossEnergy.scale`](TriOctagon/CrossEnergy.lean#L89)
+- [`TriOctagon.CrossEnergy.density_pair`](TriOctagon/CrossEnergy.lean#L95)
 
 ## Crystal · 25
 
@@ -1685,6 +1698,58 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Speed.signed_segment`](TriOctagon/Radial.lean#L65)
 - [`TriOctagon.Speed.phi_component`](TriOctagon/Radial.lean#L79)
 - [`TriOctagon.Speed.numerator_bounds`](TriOctagon/Radial.lean#L82)
+
+## RadialKernel · 11
+
+- [`TriOctagon.RadialKernel.tangent_N`](TriOctagon/RadialKernel.lean#L26)
+- [`TriOctagon.RadialKernel.orthogonal`](TriOctagon/RadialKernel.lean#L30)
+- [`TriOctagon.RadialKernel.triangle`](TriOctagon/RadialKernel.lean#L35)
+- [`TriOctagon.RadialKernel.den_pos`](TriOctagon/RadialKernel.lean#L41)
+- [`TriOctagon.RadialKernel.grad_axis`](TriOctagon/RadialKernel.lean#L48)
+- [`TriOctagon.RadialKernel.num_rate`](TriOctagon/RadialKernel.lean#L51)
+- [`TriOctagon.RadialKernel.den_rate`](TriOctagon/RadialKernel.lean#L62)
+- [`TriOctagon.RadialKernel.trace_N`](TriOctagon/RadialKernel.lean#L71)
+- [`TriOctagon.RadialKernel.radial_cancel`](TriOctagon/RadialKernel.lean#L76)
+- [`TriOctagon.RadialKernel.contraction`](TriOctagon/RadialKernel.lean#L85)
+- [`TriOctagon.RadialKernel.divergence`](TriOctagon/RadialKernel.lean#L108)
+
+## RadialMean · 8
+
+- [`TriOctagon.RadialMean.local_pos`](TriOctagon/RadialMean.lean#L23)
+- [`TriOctagon.RadialMean.flow_rate`](TriOctagon/RadialMean.lean#L27)
+- [`TriOctagon.RadialMean.vanish`](TriOctagon/RadialMean.lean#L35)
+- [`TriOctagon.RadialMean.partial_reg`](TriOctagon/RadialMean.lean#L39)
+- [`TriOctagon.RadialMean.partial_integrable`](TriOctagon/RadialMean.lean#L55)
+- [`TriOctagon.RadialMean.partial_zero`](TriOctagon/RadialMean.lean#L59)
+- [`TriOctagon.RadialMean.k_cont`](TriOctagon/RadialMean.lean#L68)
+- [`TriOctagon.RadialMean.exterior`](TriOctagon/RadialMean.lean#L71)
+
+## RadialPair · 8
+
+- [`TriOctagon.RadialPair.cloud_integrable`](TriOctagon/RadialPair.lean#L27)
+- [`TriOctagon.RadialPair.next`](TriOctagon/RadialPair.lean#L32)
+- [`TriOctagon.RadialPair.grad_cont`](TriOctagon/RadialPair.lean#L85)
+- [`TriOctagon.RadialPair.hess_cont`](TriOctagon/RadialPair.lean#L92)
+- [`TriOctagon.RadialPair.grad_bound`](TriOctagon/RadialPair.lean#L100)
+- [`TriOctagon.RadialPair.hess_bound`](TriOctagon/RadialPair.lean#L111)
+- [`TriOctagon.RadialPair.gradient`](TriOctagon/RadialPair.lean#L129)
+- [`TriOctagon.RadialPair.hessian`](TriOctagon/RadialPair.lean#L134)
+
+## RadialSource · 13
+
+- [`TriOctagon.RadialSource.radius_sq`](TriOctagon/RadialSource.lean#L21)
+- [`TriOctagon.RadialSource.radius_continuous`](TriOctagon/RadialSource.lean#L24)
+- [`TriOctagon.RadialSource.coord`](TriOctagon/RadialSource.lean#L28)
+- [`TriOctagon.RadialSource.within_ball`](TriOctagon/RadialSource.lean#L33)
+- [`TriOctagon.RadialSource.support`](TriOctagon/RadialSource.lean#L47)
+- [`TriOctagon.RadialSource.compact_integrable`](TriOctagon/RadialSource.lean#L57)
+- [`TriOctagon.RadialSource.vanishes`](TriOctagon/RadialSource.lean#L70)
+- [`TriOctagon.RadialSource.coordinate_rate`](TriOctagon/RadialSource.lean#L84)
+- [`TriOctagon.RadialSource.outside`](TriOctagon/RadialSource.lean#L107)
+- [`TriOctagon.RadialSource.regular`](TriOctagon/RadialSource.lean#L110)
+- [`TriOctagon.RadialSource.d_outside`](TriOctagon/RadialSource.lean#L113)
+- [`TriOctagon.RadialSource.tangent`](TriOctagon/RadialSource.lean#L120)
+- [`TriOctagon.RadialSource.product`](TriOctagon/RadialSource.lean#L137)
 
 ## Rays · 10
 

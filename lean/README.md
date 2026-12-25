@@ -67,6 +67,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | First entry | [The full perturbation box](FIRST_ENTRY.md) | First entry at 41 for all six coordinate perturbations up to 10⁻⁹, with the published tail still starting at 50. |
 | Circular source field | [Curl and dipole](DIPOLE.md) | The axial field, the disk identity and the uniform fifth-order remainder. |
 | Ridge closure | [Facet completeness](RIDGE.md) | Supporting sides, dual pivots and finite incidence checks. |
+| Finite radial sources | [Energy and motion](RADIALPROFILE.md) | Exact mutual energy for separated supports and its time derivative. |
 
 ## Reproduce the checks
 

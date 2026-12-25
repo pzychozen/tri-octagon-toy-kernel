@@ -193,3 +193,8 @@ public import TriOctagon.Dipole
 public import TriOctagon.SourcePotential
 public import TriOctagon.RidgeClosure
 public import TriOctagon.FacetStars
+public import TriOctagon.RadialSource
+public import TriOctagon.RadialKernel
+public import TriOctagon.RadialMean
+public import TriOctagon.RadialPair
+public import TriOctagon.CrossEnergy
