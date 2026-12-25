@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1315 named public theorems in 103 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1351 named public theorems in 107 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -195,6 +195,44 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Budget.increment_square`](TriOctagon/Budget.lean#L103)
 - [`TriOctagon.Budget.circulation`](TriOctagon/Budget.lean#L119)
 - [`TriOctagon.Budget.distinct_from_area`](TriOctagon/Budget.lean#L123)
+
+## Cadence · 9
+
+- [`TriOctagon.Cadence.one`](TriOctagon/Cadence.lean#L19)
+- [`TriOctagon.Cadence.telescope`](TriOctagon/Cadence.lean#L25)
+- [`TriOctagon.Cadence.recovery`](TriOctagon/Cadence.lean#L36)
+- [`TriOctagon.Cadence.decoupled`](TriOctagon/Cadence.lean#L45)
+- [`TriOctagon.Cadence.still`](TriOctagon/Cadence.lean#L58)
+- [`TriOctagon.Cadence.moving`](TriOctagon/Cadence.lean#L69)
+- [`TriOctagon.Cadence.indexed`](TriOctagon/Cadence.lean#L74)
+- [`TriOctagon.Cadence.witness`](TriOctagon/Cadence.lean#L85)
+- [`TriOctagon.Cadence.small`](TriOctagon/Cadence.lean#L97)
+
+## Capacity · 9
+
+- [`TriOctagon.Capacity.floor_bound`](TriOctagon/Capacity.lean#L20)
+- [`TriOctagon.Capacity.half_angle`](TriOctagon/Capacity.lean#L30)
+- [`TriOctagon.Capacity.attained`](TriOctagon/Capacity.lean#L41)
+- [`TriOctagon.Capacity.feasible`](TriOctagon/Capacity.lean#L60)
+- [`TriOctagon.Capacity.least`](TriOctagon/Capacity.lean#L68)
+- [`TriOctagon.Capacity.bilinear`](TriOctagon/Capacity.lean#L82)
+- [`TriOctagon.Capacity.real_form`](TriOctagon/Capacity.lean#L92)
+- [`TriOctagon.Capacity.projection`](TriOctagon/Capacity.lean#L97)
+- [`TriOctagon.Capacity.ceiling`](TriOctagon/Capacity.lean#L108)
+
+## CarrierMean · 11
+
+- [`TriOctagon.CarrierMean.translate`](TriOctagon/CarrierMean.lean#L15)
+- [`TriOctagon.CarrierMean.free`](TriOctagon/CarrierMean.lean#L20)
+- [`TriOctagon.CarrierMean.inherited`](TriOctagon/CarrierMean.lean#L32)
+- [`TriOctagon.CarrierMean.empty`](TriOctagon/CarrierMean.lean#L40)
+- [`TriOctagon.CarrierMean.circle`](TriOctagon/CarrierMean.lean#L46)
+- [`TriOctagon.CarrierMean.moment`](TriOctagon/CarrierMean.lean#L51)
+- [`TriOctagon.CarrierMean.loaded_rate`](TriOctagon/CarrierMean.lean#L59)
+- [`TriOctagon.CarrierMean.return_sensitive`](TriOctagon/CarrierMean.lean#L69)
+- [`TriOctagon.CarrierMean.history`](TriOctagon/CarrierMean.lean#L81)
+- [`TriOctagon.CarrierMean.roundtrip`](TriOctagon/CarrierMean.lean#L90)
+- [`TriOctagon.CarrierMean.startup`](TriOctagon/CarrierMean.lean#L97)
 
 ## CellBounds · 11
 
@@ -661,6 +699,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Loops.fourier`](TriOctagon/LoopLift.lean#L113)
 - [`TriOctagon.Loops.conjugate`](TriOctagon/LoopLift.lean#L126)
 - [`TriOctagon.Loops.launch_cost`](TriOctagon/LoopLift.lean#L139)
+
+## LoopWork · 7
+
+- [`TriOctagon.Loops.uniform`](TriOctagon/LoopWork.lean#L19)
+- [`TriOctagon.Loops.work_one`](TriOctagon/LoopWork.lean#L31)
+- [`TriOctagon.Loops.signed`](TriOctagon/LoopWork.lean#L41)
+- [`TriOctagon.Loops.means`](TriOctagon/LoopWork.lean#L49)
+- [`TriOctagon.Loops.matched`](TriOctagon/LoopWork.lean#L54)
+- [`TriOctagon.Loops.signed_cost`](TriOctagon/LoopWork.lean#L66)
+- [`TriOctagon.Loops.interjump`](TriOctagon/LoopWork.lean#L77)
 
 ## Magnetic · 12
 

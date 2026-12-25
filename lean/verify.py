@@ -143,6 +143,16 @@ LINKS = {
     "TOROID-02": ("Exact", "ToroidSamples.intensity ToroidSamples.special_recovery ToroidSamples.determinant_identity ToroidSamples.known_phase ToroidSamples.injective_iff ToroidSamples.distinct_mod_pi", "Recovery of three intensity coefficients for phases distinct modulo pi. No uniqueness of the complex amplitude pair."),
     "TOROID-03": ("Exact", "ToroidRigid.exp_distinct ToroidRigid.dominant ToroidRigid.flat_intensity ToroidRigid.rigid_constant ToroidRigid.rigid_zero", "Rigid rotation over an interval under the finite Gaussian ring family hypotheses."),
     "SRG-ATTR-02": ("Exact", "FadingLimit.endpoint FadingLimit.zero_drive_fixed FadingLimit.distinct_endpoints", "Exact-real fading drive with admissible first remap. Distinct limiting points already occur at zero drive."),
+    "GM05:C11": ("Exact", "LoopWork.uniform LoopLift.mismatch LoopLift.visible LoopWork.interjump", "A spatially uniform impulse preserves centered profiles and existing mismatch. The specified active RX port changes W between jumps."),
+    "GM05:C13": ("Exact", "LoopWork.signed LoopWork.means LoopWork.matched LoopLift.launch_cost LoopWork.signed_cost", "Finite length and integrable first and second moments. Conjugates have equal launch cost. No donor assigned."),
+    "GM04:C07": ("Exact", "CarrierMean.translate CarrierMean.free CarrierMean.inherited CarrierMean.empty CarrierMean.circle CarrierMean.moment", "Periodic characteristic translations and a bounded mean on the inherited mild solution. An empty loop keeps zero centered moment."),
+    "GM04:C09": ("Exact", "CarrierMean.loaded_rate CarrierMean.history CarrierMean.roundtrip CarrierMean.startup CarrierMean.return_sensitive", "WT projected return in the co-moving equation and mild formula. Startup uses the empty-preparation return delay."),
+    "RX-02": ("Exact", "Capacity.bilinear Capacity.floor_bound Capacity.ceiling", "For all times of a global native exchange solution in the frame ending in the kernel axis. Ceiling on net native extraction."),
+    "CAP-01": ("Exact", "Capacity.real_form Capacity.projection Capacity.ceiling", "Conservation of the signed Hermitian form in the fixed kernel frame implies the joint ceiling for positive storage scale."),
+    "CAP-02": ("Exact", "Capacity.floor_bound Capacity.half_angle Capacity.feasible Capacity.attained Capacity.least", "Full common level in complex dimension three. Algebraic minimizers need not lie on a particular exchange trajectory."),
+    "RX-03": ("Exact", "Cadence.one Cadence.still Cadence.decoupled", "Assumes the inherited conserving exchange flow. Zero couplings give fixed core, free translation group and constant receiver between jumps."),
+    "CADENCE-01": ("Exact", "Cadence.telescope Cadence.recovery Cadence.indexed Cadence.moving Cadence.witness", "Finite pre-jump windows, positive initial external stock for ratios. An aligned native example moves the floor while capacity stays zero."),
+    "CADENCE-03": ("Exact", "Cadence.small", "Right continuity at zero dwell gives the lifted native update. For a moved state the displacement per dwell diverges."),
 }
 
 

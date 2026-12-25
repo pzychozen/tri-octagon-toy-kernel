@@ -103,3 +103,7 @@ public import TriOctagon.ToroidRigid
 public import TriOctagon.TorusMap
 public import TriOctagon.FadingDrive
 public import TriOctagon.FadingLimit
+public import TriOctagon.LoopWork
+public import TriOctagon.CarrierMean
+public import TriOctagon.Capacity
+public import TriOctagon.Cadence
