@@ -1,0 +1,912 @@
+# Claim register
+
+The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
+
+- **Exact · 13** means Lean proves the stated mathematical result under the recorded premises.
+- **Part · 20** identifies the narrower result shown in the row.
+- **Pending · 203** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+
+Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
+
+## [A · Cycle-Covering Dynamics of a Three-State Nonlinear Kernel](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md)
+
+native · publication 1.0 / science 0.5.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [A-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md#L91) | Exact | The cycle-Laplacian intertwining holds exactly for divisor covers; invariant images have the separately specified exceptional (3,2) case. | [`Cover.intertwining_iff`](TriOctagon/Cover.lean#L97), [`Cover.all_invariant`](TriOctagon/Cover.lean#L189), [`Cover.exception`](TriOctagon/Cover.lean#L121) Positive sizes with both incidences counted. |
+| [A-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md#L194) | Exact | For M=3q the nonlinear ring map restricts exactly to the triad map on the three-periodic sector. | [`Cover.pull_inj`](TriOctagon/Cover.lean#L23), [`Cover.iterate_cover`](TriOctagon/Cover.lean#L53), [`Cover.twelve`](TriOctagon/Cover.lean#L59) The wells repeat with the input. |
+| [A-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md#L257) | Pending | Linear transverse spectral tests and nonlinear attraction require different hypotheses; the reported stable parameter region is bounded numerical evidence. |  — |
+
+## [B · Triadic Chirality and Orientation Geometry](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_B/publication/v0.1.2/paper_B_final.tex)
+
+geometry · v0.1.2
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [B-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_B/publication/v0.1.2/paper_B_final.tex#L224) | Part | Matched transport makes the labelled tangent representation compatible with the existing complex-state algebra. | [`Transport.encode_decode`](TriOctagon/Transport.lean#L73), [`Transport.transport_compose`](TriOctagon/Transport.lean#L121) Coordinate matching and composition. |
+| [B-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_B/publication/v0.1.2/paper_B_final.tex#L283) | Part | Complex pair areas become signed areas after matched transport; their channel and spatial transformation laws must be distinguished. | [`Transport.signed_area`](TriOctagon/Transport.lean#L133), [`Transport.area_triple`](TriOctagon/Transport.lean#L139), [`Readouts.area_real_mix`](TriOctagon/Readouts.lean#L37) Tangent-area formula and channel mixing. |
+
+## [C · Exact Geometry of the Folded Tri-Octagon Module](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_C/publication/v1.0.1/PAPER_C_EXACT_TRIOCTAGON_GEOMETRY_PUBLICATION_v1.0.1.md)
+
+geometry · v1.0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [C-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_C/publication/v1.0.1/PAPER_C_EXACT_TRIOCTAGON_GEOMETRY_PUBLICATION_v1.0.1.md#L137) | Part | The specified welded shell has 18 vertices, 21 edges, three faces and two nine-edge boundary loops, hence annular topology. | [`Shell.counts`](TriOctagon/Shell.lean#L51), [`Shell.euler`](TriOctagon/Shell.lean#L55), [`Shell.two_simple_rims`](TriOctagon/Shell.lean#L72) Finite incidence and rims. Surface classification remains separate. |
+| [C-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_C/publication/v1.0.1/PAPER_C_EXACT_TRIOCTAGON_GEOMETRY_PUBLICATION_v1.0.1.md#L287) | Part | The folded-shell symmetry is classified for the specified finite geometry, with the full D3h upper bound proved analytically. | [`Transport.rotate_panel`](TriOctagon/Transport.lean#L172), [`Transport.vertical_panel`](TriOctagon/Transport.lean#L178), [`Transport.horizontal_panel`](TriOctagon/Transport.lean#L183) Generator actions only. |
+
+## [D · Tri-Octagon Reference-Scaffold Geometry](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_D/v0.1.1/PAPER_D_REFERENCE_SCAFFOLD_v0.1.1.md)
+
+geometry · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [D-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_D/v0.1.1/PAPER_D_REFERENCE_SCAFFOLD_v0.1.1.md#L159) | Exact | The alternating edge/connector hexagon is regular exactly when its connector length equals s. | [`Scaffold.lengths`](TriOctagon/Scaffold.lean#L41), [`Scaffold.turns`](TriOctagon/Scaffold.lean#L45), [`Scaffold.regular_radius`](TriOctagon/Scaffold.lean#L65) Equal sides in the supplied equiangular family. |
+| [D-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_D/v0.1.1/PAPER_D_REFERENCE_SCAFFOLD_v0.1.1.md#L327) | Part | Paper C belongs to the aligned measurement-polygon family at gap/s=1/sqrt(2); the regular scaffold is a distinct placement. | [`Scaffold.width_one`](TriOctagon/Scaffold.lean#L75) Width-one gap and failure of equal lengths given the registered radius. |
+
+## [E · The Tri-Octagon Z Manifold](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_E/v0.1.1/PAPER_E_Z_MANIFOLD_v0.1.1.md)
+
+observation · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [E-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_E/v0.1.1/PAPER_E_Z_MANIFOLD_v0.1.1.md#L112) | Part | The frozen scalar is harmonic three; the twelve-sector clock misses its continuous extrema. | [`Lens.first_four`](TriOctagon/Lens.lean#L48), [`Lens.exact_hit`](TriOctagon/Lens.lean#L62) Exact sampling criterion for arbitrary lock. A particular lock still needs substitution. |
+| [E-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_E/v0.1.1/PAPER_E_Z_MANIFOLD_v0.1.1.md#L247) | Exact | The chiral term is a channel-space oriented area with a Gram-determinant identity and sharp norm bound. | [`Lens.chiral_slack`](TriOctagon/Lens.lean#L87), [`Lens.chiral_bound`](TriOctagon/Lens.lean#L96), [`Lens.chiral_equality`](TriOctagon/Lens.lean#L99) Gram slack, upper bound and equality. |
+| [E-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_E/v0.1.1/PAPER_E_Z_MANIFOLD_v0.1.1.md#L681) | Part | Staged exponential decay and committed EMA are different observation laws with different long-time behavior. | [`Lens.mirror_response`](TriOctagon/Lens.lean#L206), [`Lens.ema_decay`](TriOctagon/Lens.lean#L142) One-step distinction and constant-input decay. |
+
+## [F · Transverse Chirality and Limiting Channel Direction](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md)
+
+native · 0.2
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [F-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md#L270) | Pending | The finite-step signed angular coefficient has the h^4 sin(6 phi) form under the stated phase-off and branch hypotheses. |  — |
+| [F-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_F/PAPER_F_PUBLICATION_v0.2.md#L673) | Pending | A uniform analytic linearization argument justifies the first-order phase-strength perturbation of the limiting channel angle. |  — |
+
+## [G · Geometry-Attached Axial Observables, Period-Doubling, and Certified Entrance Capture](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex)
+
+native · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [G-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex#L87) | Part | W=T C and the complementary scalar Gamma reconstruct the channel area vector; the equivariant real-linear attachment is unique up to scale. | [`Readouts.reconstruct`](TriOctagon/Readouts.lean#L93), [`Readouts.same_readouts_iff`](TriOctagon/Readouts.lean#L105) Recovery only. Equivariant uniqueness remains separate. |
+| [G-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex#L258) | Pending | A certified supercritical flip produces a locally attracting alternating branch near onset, modulo common phase. |  — |
+| [G-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex#L306) | Pending | At lambda_c+1/200 the exact normalized entrance reaches the inherited trapping region at update 301 and converges to a constant rotation of a full two-cycle. |  — |
+
+## [NRG · Native Response Geometry and Spectral Circulation](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/main.tex)
+
+response · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [NRG-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/response.tex#L57) | Pending | The homogeneous amplitude and phase responses have exact finite Fourier spectra and explicit strict normal-contraction tests. |  — |
+| [NRG-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/response.tex#L164) | Pending | The triad cycle-product obstruction characterizes local positive diagonal balance under its positivity hypotheses. |  — |
+| [NRG-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/spectral.tex#L4) | Pending | A real matrix has an SPD self-adjoint realization exactly when it is real diagonalizable with real spectrum. |  — |
+| [NRG-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/spectral.tex#L40) | Pending | The positive triad retains real transverse response spectrum even where positive diagonal balance fails. |  — |
+| [NRG-05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/spectral.tex#L119) | Pending | Non-real Bloch modes occur for the stated larger-ring and nondegeneracy conditions; this is separate from the triad. |  — |
+| [NRG-06](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/spectral.tex#L178) | Part | An exact six-ring square-zero response has a real/defective/complex unfolding under the stated parameter change. | [`Response.square_zero`](TriOctagon/Response.lean#L74), [`Response.characteristic_formula`](TriOctagon/Response.lean#L122), [`Response.sign_window`](TriOctagon/Response.lean#L225) The phase blocks are inputs. The second Jordan form remains separate. |
+| [NRG-07](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/observables_closure.tex#L201) | Part | Hermitian coherence has autonomous regular evolution; the adopted zero-stratum convention requires a separate exception. | [`Coherence.autonomous`](TriOctagon/Coherence.lean#L94), [`Coherence.regular_autonomous`](TriOctagon/Coherence.lean#L110), [`Symmetry.zero_breaks_rotation`](TriOctagon/Symmetry.lean#L50) Regular descent and explicit zero obstruction. |
+
+## [TURN · Transient Collective Turning and Coherent Relaxation](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex)
+
+native · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [TURN-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L159) | Pending | A retained enclosure certifies a strict two-step turn of the complex mean while amplitude proportions change. |  — |
+| [TURN-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L239) | Pending | With synchronization off, the delayed second mean response to graph strength is an exact cubic polynomial. |  — |
+| [TURN-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L414) | Pending | At the fixed tuple the annulus/ordinary-phase-sector domain is invariant and converges to a unique cube-qualified positive amplitude profile modulo a limiting phase. |  — |
+
+## [TC · Certified Capture of the Collective-Turning Trajectory](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_TURNING_CAPTURE_COMPANION/publication/v0.1/main.tex)
+
+native · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [TC-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_TURNING_CAPTURE_COMPANION/publication/v0.1/main.tex#L96) | Pending | The original turning trajectory lies strictly inside the coherent domain at update 50, with all 150 preceding prestage components nonzero. |  — |
+| [TC-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_TURNING_CAPTURE_COMPANION/publication/v0.1/main.tex#L169) | Pending | The same turning trajectory has the inherited convergence bounds with tail index j=n-50. |  — |
+| [TC-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_TURNING_CAPTURE_COMPANION/publication/v0.1/main.tex#L217) | Pending | Continuity yields an open neighborhood of entrances with both a strict early turn and update-50 inclusion at the same coefficients. |  — |
+
+## [ABC · Certified Connection from Local Period-Doubling to the Captured Alternating Cycle](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex)
+
+native · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ABC-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex#L365) | Pending | The local M2 germ is connected to the exact M3 endpoint cycle for every 0&lt;mu&lt;=1/200. |  — |
+| [ABC-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex#L377) | Pending | The connected quotient branch lifts to primitive full-state two-cycles with a neutral common-phase family. |  — |
+| [ABC-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex#L410) | Pending | The new explicit local-attraction bound holds only on 0.004999&lt;=mu&lt;=0.005. |  — |
+
+## [NPC · Native Potential Descent and Closed Coherence Coordinates](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_POTENTIAL_AND_CLOSED_COHERENCE/publication/v0.1/manuscript/main.tex)
+
+response · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [NPC-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_POTENTIAL_AND_CLOSED_COHERENCE/publication/v0.1/manuscript/local.tex#L19) | Pending | Strict normal stability implies local descent of the actual native potential around the admitted fixed circle. |  — |
+| [NPC-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_POTENTIAL_AND_CLOSED_COHERENCE/publication/v0.1/manuscript/finite.tex#L38) | Pending | On the fixed coherent domain the native potential decreases by at least 16869/20000 times the squared prestage increment. |  — |
+| [NPC-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_POTENTIAL_AND_CLOSED_COHERENCE/publication/v0.1/manuscript/coordinates.tex#L114) | Pending | Three intensities and two signed pair areas determine autonomous full-coherence evolution on the exact retained image. |  — |
+| [NPC-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_POTENTIAL_AND_CLOSED_COHERENCE/publication/v0.1/manuscript/retention.tex#L5) | Pending | Those retained coordinates recover the potential, every matched edge energy and the squared prestage increment. |  — |
+| [NPC-05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_POTENTIAL_AND_CLOSED_COHERENCE/publication/v0.1/manuscript/minimum.tex#L12) | Pending | Two additional signed raw entries are necessary and sufficient in the specified dictionary; the real-only dictionary needs three. |  — |
+
+## [PHASE · Phase Reconstruction and Stationary Support Axes](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PHASE_RECONSTRUCTION_AND_STATIONARY_SUPPORT_AXES/publication/v0.1/manuscript/main.tex)
+
+observation · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [PHASE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PHASE_RECONSTRUCTION_AND_STATIONARY_SUPPORT_AXES/publication/v0.1/manuscript/reconstruction.tex#L3) | Pending | Closed retained evolution plus one initial common phase reconstructs the complete native history. |  — |
+| [PHASE-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PHASE_RECONSTRUCTION_AND_STATIONARY_SUPPORT_AXES/publication/v0.1/manuscript/overlap.tex#L5) | Pending | The branch-resolved adjacent-state overlap angle includes a nontrivial representative-change correction. |  — |
+| [PHASE-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PHASE_RECONSTRUCTION_AND_STATIONARY_SUPPORT_AXES/publication/v0.1/manuscript/spatial.tex#L67) | Pending | Common rephasing rotates each decoded face vector around its own stationary positioned support axis. |  — |
+| [PHASE-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PHASE_RECONSTRUCTION_AND_STATIONARY_SUPPORT_AXES/publication/v0.1/manuscript/rotation.tex#L5) | Pending | One state-independent proper ambient rotation implements common rephasing for all admitted states and fixed labels only at whole turns. |  — |
+
+## [RD · Local Correspondence Between In-Phase Response Asymmetry and Chiral Common-Phase Drift](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_DRIFT_CORRESPONDENCE_COMPANION/publication/v0.1/manuscript/main.tex)
+
+response · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [RD-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_DRIFT_CORRESPONDENCE_COMPANION/publication/v0.1/manuscript/main.tex#L89) | Pending | The aligned and conjugate chiral branches share one qualitative local coefficient neighborhood uniformly over the stated h interval. |  — |
+| [RD-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_DRIFT_CORRESPONDENCE_COMPANION/publication/v0.1/manuscript/main.tex#L215) | Pending | Normalized aligned response obstruction and selected chiral rate have the same alternating factor with positive analytic quotients, hence identical local zeros and signs. |  — |
+| [RD-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_DRIFT_CORRESPONDENCE_COMPANION/publication/v0.1/manuscript/main.tex#L285) | Pending | The response product is order h^3 and per-update selected phase advance order h at fixed sufficiently small distinct coefficients; generator extensions handle h=0. |  — |
+| [RD-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_DRIFT_CORRESPONDENCE_COMPANION/publication/v0.1/manuscript/main.tex#L329) | Pending | The aligned state and two conjugate chiral states at identical parameters have different signed advances, so an assigned aligned diagnostic does not select the realized advance. |  — |
+
+## [RET · Coherence Returns and Phase-Remainder Bounds](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COHERENCE_RETURNS_AND_PHASE_REMAINDER_BOUNDS/publication/v0.1/manuscript/main.tex)
+
+native · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [RET-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COHERENCE_RETURNS_AND_PHASE_REMAINDER_BOUNDS/publication/v0.1/manuscript/main.tex#L70) | Exact | Raw-coherence return is equivalent on a regular block to a unit common-phase remainder, which equivariance propagates. | [`Coherence.regular_return_iff`](TriOctagon/Coherence.lean#L143), [`Coherence.repeat_block`](TriOctagon/Coherence.lean#L128), [`Coherence.full_return_iff`](TriOctagon/Coherence.lean#L160) Conditional on regularity. Existence of a return is a separate question. |
+| [RET-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COHERENCE_RETURNS_AND_PHASE_REMAINDER_BOUNDS/publication/v0.1/manuscript/main.tex#L132) | Pending | A nonzero regular finite unit-multiplier return meeting the closed 60-degree ordinary phase sector is fixed under the stated quantitative assumptions. |  — |
+| [RET-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COHERENCE_RETURNS_AND_PHASE_REMAINDER_BOUNDS/publication/v0.1/manuscript/main.tex#L174) | Pending | The three-update remainder bound excludes the specified quarter-phase remainder mechanism, not all twelve-cycles. |  — |
+
+## [CZ · Central Geometry, Z Readouts, and Chiral Response](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_GEOMETRY_Z_CHIRAL_RESPONSE/publication/v0.3/manuscript.tex)
+
+observation · v0.3
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [CZ-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_GEOMETRY_Z_CHIRAL_RESPONSE/publication/v0.3/manuscript.tex#L271) | Pending | The actual twelve-edge central section has a positive minimum area; the surrounding host section has the complementary maximum. |  — |
+| [CZ-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_GEOMETRY_Z_CHIRAL_RESPONSE/publication/v0.3/manuscript.tex#L552) | Pending | Frozen-curve contact has an amplitude threshold distinct from discrete clock contact. |  — |
+| [CZ-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_GEOMETRY_Z_CHIRAL_RESPONSE/publication/v0.3/manuscript.tex#L661) | Pending | The scoped four-update enclosure places only the first observation inside the band, with subsequent observations outside. |  — |
+| [CZ-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_GEOMETRY_Z_CHIRAL_RESPONSE/publication/v0.3/manuscript.tex#L1015) | Pending | A weighted finite-step criterion determines chiral-magnitude gain or loss; the certified domains give opposite signs. |  — |
+
+## [SPHERE · Spherical Edge Extensions of the Folded Tri-Octagon](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPHERICAL_EDGE_EXTENSIONS/publication/v0.1/SPHERICAL_EDGE_EXTENSIONS_v0.1.tex)
+
+geometry · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SPHERE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPHERICAL_EDGE_EXTENSIONS/publication/v0.1/SPHERICAL_EDGE_EXTENSIONS_v0.1.tex#L177) | Part | The supporting-line family has exactly three finite coincidence radii; every other admitted radius has 42 distinct positions. | [`Boundary.line_distance`](TriOctagon/Boundary.lean#L51), [`Boundary.event_order`](TriOctagon/Boundary.lean#L76), [`Boundary.event_B_lengths`](TriOctagon/Boundary.lean#L93) Metric values. No full enumeration of coincidences. |
+| [SPHERE-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPHERICAL_EDGE_EXTENSIONS/publication/v0.1/SPHERICAL_EDGE_EXTENSIONS_v0.1.tex#L278) | Pending | A and B are the first subsequent and last finite meetings on every original outward supporting ray. |  — |
+
+## [OUTER · Noncollision Facet Transition and Exact Outer-Envelope Classification](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex)
+
+geometry · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [OUTER-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L164) | Pending | The closed A-B envelope has exactly one interior combinatorial transition at t=3 h_edge; the two chambers and transition have 56, 50 and 44 facets respectively. |  — |
+| [OUTER-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L153) | Pending | Closure under true ridge adjacency proves completeness of an actual maximal-facet list. |  — |
+| [OUTER-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L188) | Pending | Six symmetry-related patches regroup at the noncollision event while 38 facets retain their label sets. |  — |
+| [OUTER-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L202) | Pending | No maximal facet in the closed A-B family has ten distinct vertices. |  — |
+
+## [ORIG · Tri-Octagon: Geometric Origins, Normalization, and Constant Interpretations](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRIC_ORIGINS_AND_NORMALIZATION/publication/v0.2/GEO_ORIGINS01_v0.2.tex)
+
+history · v0.2
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ORIG-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRIC_ORIGINS_AND_NORMALIZATION/publication/v0.2/history.tex#L2) | Pending | The author records a geometric and symbolic route to the construction; this is motivation rather than a physical theorem. |  — |
+| [ORIG-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRIC_ORIGINS_AND_NORMALIZATION/publication/v0.2/retained_mathematics.tex#L58) | Pending | The native shell has a unique minimum enclosing ball in the stated geometry. |  — |
+| [ORIG-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRIC_ORIGINS_AND_NORMALIZATION/publication/v0.2/retained_mathematics.tex#L89) | Pending | Crossing A measures a whole unit-width chord; Crossing B measures a unit-width addition at each end. |  — |
+
+## [LENS · Equal-Circle Lens Geometry](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/EQUAL_CIRCLE_LENS_GEOMETRY/v0.1.1/manuscript.tex)
+
+geometry · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [LENS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/EQUAL_CIRCLE_LENS_GEOMETRY/v0.1.1/manuscript.tex#L159) | Pending | Joint perimeter and area determine the equal-radius lens and parents up to rigid placement and parent exchange on the nontangent family. |  — |
+| [LENS-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/EQUAL_CIRCLE_LENS_GEOMETRY/v0.1.1/manuscript.tex#L259) | Pending | Tangency and coincidence have distinct inverse-conditioning behavior; uniqueness at coincidence survives a singular endpoint Jacobian. |  — |
+
+## [TOROID · Homothetic Toroidal Models](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/HOMOTHETIC_TOROIDAL_MODELS/v0.1.1/manuscript.tex)
+
+geometry · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [TOROID-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/HOMOTHETIC_TOROIDAL_MODELS/v0.1.1/manuscript.tex#L216) | Pending | Full toroidal image intersection has an exact aspect-ratio interval criterion; spindle-body containment is a different condition. |  — |
+| [TOROID-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/HOMOTHETIC_TOROIDAL_MODELS/v0.1.1/manuscript.tex#L479) | Pending | Three known phase samples recover the three real intensity coefficients exactly under the stated nonsingularity condition. |  — |
+| [TOROID-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/HOMOTHETIC_TOROIDAL_MODELS/v0.1.1/manuscript.tex#L569) | Pending | A nonzero continuously rotating rigid azimuthal profile is excluded only under the stated finite ring-family hypotheses. |  — |
+
+## [MEASURE · Measurement Geometry, Perspective, and Vesica Interfaces](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1.1/measurement/manuscript.tex)
+
+geometry · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [MEASURE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1.1/measurement/manuscript.tex#L330) | Pending | At fixed nonzero extraction data the lens initializer retains only d/r, with positive scaling rays as fibers. |  — |
+
+## [SPR · Strength-to-Pattern Conversion and Readout Identifiability](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex)
+
+observation · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SPR-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L135) | Pending | The signed raw output has a linear left inverse on the fixed positive input ray. |  — |
+| [SPR-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L147) | Pending | Normalized output coherence identifies a uniquely on that ray, including its separate exceptional chart point. |  — |
+| [SPR-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/STRENGTH_PATTERN_IDENTIFIABILITY/v0.1/source/SPR01_STRENGTH_PATTERN_IDENTIFIABILITY_v0.1.tex#L175) | Pending | Two different positive inputs can give identical populations but opposite off-diagonal coherence. |  — |
+
+## [SGO · Information Retention Across Geometry-Attached Observations](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex)
+
+observation · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SGO-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex#L190) | Pending | Output intensity is globally injective along the positive SPR family even though area and axial readouts vanish. |  — |
+| [SGO-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRY_ATTACHED_OBSERVATION_RETENTION/v0.1/source/SGO01_GEOMETRY_ATTACHED_OBSERVATION_RETENTION_v0.1.tex#L310) | Pending | The full mathematical snapshot retains (H,beta); its fibers are a sign pair when beta is nonzero, a common-phase circle for nonzero isotropic states, and a singleton at zero. |  — |
+
+## [SCC · SU(3), CP, and Chirality: A Mathematical Reassessment](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SU3_CP_CHIRALITY_REASSESSMENT/v0.1/source/SCC01_SU3_CP_CHIRALITY_REASSESSMENT_v0.1.tex)
+
+history · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SCC-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SU3_CP_CHIRALITY_REASSESSMENT/v0.1/source/SCC01_SU3_CP_CHIRALITY_REASSESSMENT_v0.1.tex#L193) | Pending | The literal tilted-column Gram obstruction is sin(epsilon)^2 under the stated frame hypothesis; generic unitarity does not follow. |  — |
+| [SCC-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SU3_CP_CHIRALITY_REASSESSMENT/v0.1/source/SCC01_SU3_CP_CHIRALITY_REASSESSMENT_v0.1.tex#L306) | Pending | For the phase-off amplitude map, nonzero onsite nonlinearity restricts unitary complex-linear symmetries to monomial form, with further coupling restrictions. |  — |
+
+## [HISTORY · Historical TORMENT and the Trioctagon Physics Kernel](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/KERNEL_HISTORY_AND_COMPARISON/source/KERNEL_HISTORY_AND_COMPARISON_v0.1.md)
+
+history · 0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [HISTORY-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/KERNEL_HISTORY_AND_COMPARISON/source/KERNEL_HISTORY_AND_COMPARISON_v0.1.md#L50) | Pending | The historical comparison separates recurrence equivalence at matched coefficients from coefficient choices, observers, initialization and production-only functionality. |  — |
+
+## [INT · Native Intensity Accounting and Conditional Carrier Crossings](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_INTENSITY_AND_CONDITIONAL_CARRIER_CROSSINGS/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [INT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_INTENSITY_AND_CONDITIONAL_CARRIER_CROSSINGS/publication/v0.1/manuscript/native.tex#L37) | Part | Exact component and total intensity balances retain graph mismatch and the full finite-step squared increment. | [`Readouts.step_intensity`](TriOctagon/Readouts.lean#L233), [`Readouts.intensity_budget`](TriOctagon/Readouts.lean#L259) Finite triad balance with squared increment. |
+| [INT-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_INTENSITY_AND_CONDITIONAL_CARRIER_CROSSINGS/publication/v0.1/manuscript/geometry.tex#L78) | Pending | The conditional carrier has signed cut powers and an exact short-arc balance at its two registered host-notch contacts. |  — |
+
+## [RECIRC · Recirculation and Diversion Accounting](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIRCULATION_AND_DIVERSION_ACCOUNTING/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [RECIRC-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIRCULATION_AND_DIVERSION_ACCOUNTING/publication/v0.1/manuscript/return.tex#L22) | Pending | Source-off characteristic profiles recur after L/c and preserve directional stocks. |  — |
+| [RECIRC-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIRCULATION_AND_DIVERSION_ACCOUNTING/publication/v0.1/manuscript/return.tex#L37) | Pending | One-circuit gross cut throughput equals total storage while net throughput equals the directional-stock difference. |  — |
+| [RECIRC-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIRCULATION_AND_DIVERSION_ACCOUNTING/publication/v0.1/manuscript/diversion.tex#L45) | Pending | A finite-window return deficit can represent diversion or temporary route storage; the deficit does not identify a unique diverted fraction. |  — |
+
+## [RX · A Reciprocal Chiral Exchange Extension](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [RX-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/wellposed.tex#L4) | Pending | The exchange-only candidate has global forward and backward mild evolution conserving matched total trial storage. |  — |
+| [RX-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/capacity.tex#L4) | Pending | The conserved complex bilinear invariant imposes an all-time net native extraction ceiling. |  — |
+| [RX-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECIPROCAL_CHIRAL_EXCHANGE/publication/v0.1/manuscript/hybrid.tex#L30) | Pending | The native-first hybrid changes total trial storage by exactly the native baseline increment and recovers native sampling at zero coupling. |  — |
+
+## [CREDIT · Same-Trajectory Native Credit](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SAME_TRAJECTORY_NATIVE_CREDIT/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [CREDIT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SAME_TRAJECTORY_NATIVE_CREDIT/publication/v0.1/manuscript/theorem.tex#L23) | Pending | One unchanged solution has initial native debit and later strict total native credit under the sufficient finite-coupling regime. |  — |
+
+## [CAP · Recoverable Transfer and Projection Capacity](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [CAP-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/projection.tex#L20) | Pending | The projection invariant sharpens the all-time native extraction ceiling. |  — |
+| [CAP-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/projection.tex#L74) | Pending | The exact minimum on the feasible common native invariant level is max(&#124;Z&#124;,j). |  — |
+| [CAP-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/RECOVERABLE_TRANSFER_AND_PROJECTION_CAPACITY/publication/v0.1/manuscript/transfer.tex#L46) | Pending | The specified episode attains receiver concentration and net recovery of at least 80/81 of the stated intermediate transferred stock. |  — |
+
+## [ACCESS · Finite-Time Access to Native Projection Capacity](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_FINITE_CAPACITY_ACCESS/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ACCESS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_FINITE_CAPACITY_ACCESS/publication/v0.1/manuscript/theorem.tex#L8) | Pending | At t=1/nu the combined carrier-plus-receiver stock exceeds 1053/4096 of joint capacity. |  — |
+
+## [RECEIVE · Capacity-Sized Receiving and Native Recovery](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_CAPACITY_RECEIVING_RECOVERY/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [RECEIVE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_CAPACITY_RECEIVING_RECOVERY/publication/v0.1/manuscript/theorem.tex#L31) | Pending | The same episode has receiver storage above one quarter of joint capacity and later net native recovery above 24/25 relative to each specified intermediate external stock. |  — |
+
+## [CADENCE · Native Stepping and Exchange Cadence](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/manuscript/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [CADENCE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/manuscript/accounts.tex#L1) | Pending | Finite-hybrid accounts subtract native baseline increments; the invariant floor can change at a native jump. |  — |
+| [CADENCE-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/manuscript/activity.tex#L77) | Pending | After the actual first native update, each admitted fixed phase has strict initial native debit and receiver gain on a sufficiently short interval. |  — |
+| [CADENCE-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/manuscript/cadence.tex#L2) | Pending | As dwell tends to zero the one-step hybrid tends to the finite native update, not generally to the identity. |  — |
+
+## [ROUTE · Central-Route Accounting and Six-Opening Geometry](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ROUTE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/03_account.tex#L75) | Pending | Exact regional work balance includes source/loading work outside the diagnostic ball as well as boundary flux and native jumps. |  — |
+| [ROUTE-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/04_launch.tex#L22) | Pending | The full cut-distance criterion includes cuts inside source support, where no positive support-distance delay follows. |  — |
+| [ROUTE-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/04_launch.tex#L68) | Pending | Receiving can be positive before nearest-carrier arrival or eligible outward diagnostic-cut passage. |  — |
+| [ROUTE-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/05_separation.tex#L66) | Pending | Every inherited carrier circle is separated from each central opening and its individual convex enclosure by more than 0.0594 times host width. |  — |
+
+## [WT · Spatial Observation and Causal Transport with Storage](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/main.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [WT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/sections/03_observation.tex#L19) | Pending | The G history observation is a bounded causal operator with the stated clearance-controlled norm. |  — |
+| [WT-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/sections/03_observation.tex#L64) | Pending | The complete finite-window Hilbert adjoint includes future-shifted test data and a prehistory term in the work account. |  — |
+| [WT-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/sections/06_evolution.tex#L11) | Pending | The declared storage-bearing transport extension has global forward mild evolution with matched total work/storage. |  — |
+| [WT-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/sections/07_preparation.tex#L75) | Pending | At zero added coupling the extension recovers RX for every added-state preparation, including inactive added states. |  — |
+| [WT-05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/sections/08_activity.tex#L35) | Pending | The stated carrier-preload witness yields strict receiving in the new connection. |  — |
+| [WT-06](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/SPATIAL_WORK_CAUSAL_TRANSPORT/publication/v0.1/sections/08_activity.tex#L62) | Pending | The same scoped witness produces later incoming boundary activity without establishing nonzero projected feedback or native recovery. |  — |
+
+## [THREE-I · Three-Way I: Reconstruction](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reconstruction/source/main.tex)
+
+history · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [THREE-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reconstruction/source/02_quotient_scaling.tex#L5) | Pending | The generic reduced Three-Way map admits the stated Klein-four normalization with explicit involutions. |  — |
+
+## [THREE-II · Three-Way II: Reciprocal Hierarchy](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reciprocal_hierarchy/source/main.tex)
+
+history · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [THREE-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reciprocal_hierarchy/source/06_bridge.tex#L94) | Pending | The retained bridge supplies a finite S3 action/incidence correspondence, not a native physical evolution. |  — |
+
+## [SRG-I · SRG-I: Foundational Reconstruction](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L337) | Pending | The implicit scalar successor problem has a complete branch classification, including missing and nonunique successors. |  — |
+| [SRG-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex#L871) | Pending | Sector exchange and quarter-turn commutation require distinct operator conditions. |  — |
+
+## [SRG-ORIG · SRG Origins: From Geometry to Recursive Operators](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ORIGINS_FROM_GEOMETRY_TO_RECURSION/publication/v0.1.1/manuscript/SRG_ORIGINS_v0.1.1.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-ORIG-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ORIGINS_FROM_GEOMETRY_TO_RECURSION/publication/v0.1.1/manuscript/SRG_ORIGINS_v0.1.1.tex#L339) | Pending | The operator lineage distinguishes geometry, chosen constants, fixed transfer, grid compression and moving-particle variants. |  — |
+
+## [SRG-GEO · SRG Geometry: Local Response, Neighbor Exchange, and Compression](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_GEOMETRY_LOCAL_RESPONSE/publication/v0.1/manuscript/SRG_GEOMETRY_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-GEO-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_GEOMETRY_LOCAL_RESPONSE/publication/v0.1/manuscript/SRG_GEOMETRY_v0.1.tex#L302) | Pending | Within a fixed selected-neighbor region, the normalized geometry response has an exact differential law. |  — |
+| [SRG-GEO-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_GEOMETRY_LOCAL_RESPONSE/publication/v0.1/manuscript/SRG_GEOMETRY_v0.1.tex#L492) | Pending | An isolated neighbor exchange has an exact jump including the selected enhanced-addition term. |  — |
+| [SRG-GEO-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_GEOMETRY_LOCAL_RESPONSE/publication/v0.1/manuscript/SRG_GEOMETRY_v0.1.tex#L568) | Pending | Distinct nonzero limiting inputs have equal compressed outputs exactly on common signed plateau branches. |  — |
+
+## [SRG-EQUAL · SRG Amplitude Equality](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_AMPLITUDE_EQUALITY/publication/v0.1/manuscript/SRG_AMPLITUDE_EQUALITY_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-EQUAL-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_AMPLITUDE_EQUALITY/publication/v0.1/manuscript/SRG_AMPLITUDE_EQUALITY_v0.1.tex#L223) | Pending | Equal incoming amplitudes and equal frequencies remain equal at an all-active pass. |  — |
+| [SRG-EQUAL-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_AMPLITUDE_EQUALITY/publication/v0.1/manuscript/SRG_AMPLITUDE_EQUALITY_v0.1.tex#L296) | Pending | Three particles are minimal for the common-frequency active/skip splitting mechanism; the actual two-band all-active mechanism is different. |  — |
+
+## [SRG-GRID · SRG Signed-Grid Reachability](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIGNED_GRID_REACHABILITY/publication/v0.1/manuscript/SRG_SIGNED_GRID_REACHABILITY_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-GRID-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIGNED_GRID_REACHABILITY/publication/v0.1/manuscript/SRG_SIGNED_GRID_REACHABILITY_v0.1.tex#L142) | Pending | The uncompressed finite-grid map P is a global smooth bijection with smooth inverse. |  — |
+| [SRG-GRID-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIGNED_GRID_REACHABILITY/publication/v0.1/manuscript/SRG_SIGNED_GRID_REACHABILITY_v0.1.tex#L245) | Part | Second-pass signed floor access is equivalent to an exact range/preimage intersection criterion. | [`SignedGrid.positive_floor`](TriOctagon/SignedGrid.lean#L123), [`SignedGrid.negative_floor`](TriOctagon/SignedGrid.lean#L131) Floor preimages in the small-grid proof. |
+| [SRG-GRID-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIGNED_GRID_REACHABILITY/publication/v0.1/manuscript/SRG_SIGNED_GRID_REACHABILITY_v0.1.tex#L425) | Exact | Sharp small-grid thresholds distinguish singleton, same-sign and opposite-sign targets. | [`SignedGrid.singleton_iff`](TriOctagon/SignedGrid.lean#L216), [`SignedGrid.same_iff`](TriOctagon/SignedGrid.lean#L244), [`SignedGrid.opposite_iff`](TriOctagon/SignedGrid.lean#L283) Arbitrary positive gains on the specified grids. |
+
+## [SRG-PRODUCT · SRG Multiplication Geometry and Mass-Shell Correspondence](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_MULTIPLICATION_MASS_SHELL/publication/v0.1/manuscript/SRG_MULTIPLICATION_MASS_SHELL_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-PRODUCT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_MULTIPLICATION_MASS_SHELL/publication/v0.1/manuscript/SRG_MULTIPLICATION_MASS_SHELL_v0.1.tex#L155) | Pending | The positive product pair maps invertibly to a future-hyperbola pair (R,X) with R^2-X^2=ab. |  — |
+| [SRG-PRODUCT-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_MULTIPLICATION_MASS_SHELL/publication/v0.1/manuscript/SRG_MULTIPLICATION_MASS_SHELL_v0.1.tex#L485) | Pending | Grouping four positive labelled factors into two has a two-dimensional invisible multiplicative kernel. |  — |
+| [SRG-PRODUCT-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_MULTIPLICATION_MASS_SHELL/publication/v0.1/manuscript/SRG_MULTIPLICATION_MASS_SHELL_v0.1.tex#L510) | Pending | An adopted dimensional dictionary gives a positive collinear massive-shell correspondence. |  — |
+
+## [SRG-DIGIT · SRG Contribution Geometry](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_CONTRIBUTION_GEOMETRY/publication/v0.1/manuscript/SRG_CONTRIBUTION_GEOMETRY_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-DIGIT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_CONTRIBUTION_GEOMETRY/publication/v0.1/manuscript/SRG_CONTRIBUTION_GEOMETRY_v0.1.tex#L135) | Pending | Each fixed raw contribution becomes permanent once its required input digits are fixed. |  — |
+| [SRG-DIGIT-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_CONTRIBUTION_GEOMETRY/publication/v0.1/manuscript/SRG_CONTRIBUTION_GEOMETRY_v0.1.tex#L312) | Pending | Adjacent positive contribution pairs obey a scale-plus-reciprocal action with telescoping log coordinate. |  — |
+| [SRG-DIGIT-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_CONTRIBUTION_GEOMETRY/publication/v0.1/manuscript/SRG_CONTRIBUTION_GEOMETRY_v0.1.tex#L384) | Pending | The fixed raw product has unique largest contribution w3=0.508; positive canonical adjacent digits have imbalance at least 1/19. |  — |
+
+## [SRG-RING · SRG Quantum Ring Spectral Correspondence](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_QUANTUM_RING_SPECTRAL_CORRESPONDENCE/publication/v0.1/SRG_QUANTUM_RING_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-RING-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_QUANTUM_RING_SPECTRAL_CORRESPONDENCE/publication/v0.1/SRG_QUANTUM_RING_v0.1.tex#L288) | Pending | The zero-excluded inverse-three-halves discrete Laplacian trace converges to L^3 zeta(3)/(4 pi^3), with explicit finite-size bounds. |  — |
+
+## [SRG-ATTR · SRG Attractor Dynamics](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-ATTR-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L129) | Pending | An exact inversion-paired nonempty selected mask has centroid zero; an empty mask has undefined centroid. |  — |
+| [SRG-ATTR-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L204) | Pending | Each admitted exact-real fading-drive trajectory converges to a point on the attracting circle, with possible retained angular dependence on its entrance. |  — |
+| [SRG-ATTR-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ATTRACTOR_DYNAMICS/publication/v0.1/manuscript.tex#L466) | Pending | At alpha=1/32 the complete 800-update return map has the certified local attracting fixed point; indexed saved states enter its certified region. |  — |
+
+## [VOL-I · SRG Simulation Reconstruction — Volume I](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/volume_i.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [VOL-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L247) | Pending | The reconstructed motion has an exact drive-damping bookkeeping identity on the specified sequential algorithm. |  — |
+| [VOL-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex#L287) | Pending | The unsigned-modulo displacement detector confounds seam crossings with motion; original callback frame labels may restart while state continues. |  — |
+
+## [VOL-II · SRG Simulation Reconstruction — Volume II](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [VOL-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L386) | Pending | An isolated component selecting five distinct non-self neighbors needs at least six points. |  — |
+| [VOL-II-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L394) | Pending | Under the stated positive unclipped assumptions, the normalized Seed Explorer amplitude interval cannot expand. |  — |
+| [VOL-II-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex#L417) | Pending | Infinity preserves exact within-group amplitude uniformity when the specified outgoing neighbor selections stay inside the group. |  — |
+
+## [VOL-III · SRG Simulation Reconstruction — Volume III](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/manuscript.tex)
+
+srg · v0.1-R1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [VOL-III-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/manuscript.tex#L171) | Pending | Tower II uses band-wide fusion with its own staged operator and band logic. |  — |
+| [VOL-III-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/universe_sections.tex#L1) | Pending | Universe uses ordered local weighted centers; sequential writes alter what later points read. |  — |
+| [VOL-III-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/closing_sections.tex#L68) | Pending | The volume closes its accepted SIM06/SIM07 reconstruction scopes while retaining finite-record limits, unrecovered original trajectories/runtime environments and the separate R3 and deferred-study qualifications. |  — |
+
+## [EARLY-01 · Early SRG Recursive Motion: Stateful Feedback and Finite Replays](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/SIM01_REPORT.md)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [EARLY-01-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/SIM01_REPORT.md#L23) | Pending | The bounded source reconstruction distinguishes carried velocities/sign state from displayed tetrahedra, wrapping and clock modulation. |  — |
+
+## [EARLY-02 · Repeated Driving and Retained State in Early SRG Motion](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM02_REPEATED_DRIVE_AND_RETAINED_STATE/publication/v0.1/SRG_SIM02_REPEATED_DRIVING_AND_RETAINED_STATE_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [EARLY-02-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM02_REPEATED_DRIVE_AND_RETAINED_STATE/publication/v0.1/SRG_SIM02_REPEATED_DRIVING_AND_RETAINED_STATE_v0.1.tex#L162) | Pending | Repeated driving renews speed pulses on the saved population without reproducing the tested same-phase labelled state. |  — |
+
+## [EARLY-03 · Driving, Geometry, and Response Alignment](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT/publication/v0.1/SRG_SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [EARLY-03-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT/publication/v0.1/SRG_SIM03_DRIVING_GEOMETRY_AND_RESPONSE_ALIGNMENT_v0.1.tex#L118) | Pending | The observed-path decomposition separates impulse magnitude, signed alignment and damping; saved scalar-variance reductions have a finite population scope. |  — |
+
+## [EARLY-04 · Finite-Step Collective-Speed Bounds I](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM04_FINITE_STEP_COLLECTIVE_SPEED_BOUNDS/publication/v0.1/SRG_SIM04_COMPONENT_PROFILE_BOUNDS_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [EARLY-04-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM04_FINITE_STEP_COLLECTIVE_SPEED_BOUNDS/publication/v0.1/SRG_SIM04_COMPONENT_PROFILE_BOUNDS_v0.1.tex#L78) | Pending | The component-profile hierarchy tightens finite-step bounds while retaining projection and cancellation slack. |  — |
+
+## [EARLY-05 · Finite-Step Collective-Speed Bounds II](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM05_SIGNED_RADIAL_CANCELLATION_BOUNDS/publication/v0.1/SRG_SIM05_SIGNED_RADIAL_INTERVALS_v0.1.tex)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [EARLY-05-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM05_SIGNED_RADIAL_CANCELLATION_BOUNDS/publication/v0.1/SRG_SIM05_SIGNED_RADIAL_INTERVALS_v0.1.tex#L164) | Pending | Signed radial enclosures exploit collective cancellation and supply separate sufficient decrease/increase conditions. |  — |
+
+## [PAIR-I · Paired-Gap Geometry and Toroidal Observation Maps](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_GAP_GEOMETRY_OBSERVATION/publication/v0.1.1/manuscript.tex)
+
+exchange · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [PAIR-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_GAP_GEOMETRY_OBSERVATION/publication/v0.1.1/geometry.tex#L78) | Pending | The selected normal-crossing circle is unique within its specified family and meets exactly its paired finite measurement triangles. |  — |
+| [PAIR-I-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_GAP_GEOMETRY_OBSERVATION/publication/v0.1.1/geometry.tex#L106) | Pending | Each selected circle clears the filled shell and other selected circles; the six selected contacts are not coplanar. |  — |
+| [PAIR-I-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_GAP_GEOMETRY_OBSERVATION/publication/v0.1.1/observation.tex#L86) | Pending | The staged native observation has generic real rank four rather than six, with explicit exceptional strata. |  — |
+
+## [PAIR-II · Paired Driving and Exterior Identifiability](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_DRIVING_EXTERIOR_IDENTIFIABILITY/publication/v0.1/manuscript.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [PAIR-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_DRIVING_EXTERIOR_IDENTIFIABILITY/publication/v0.1/carrier.tex#L50) | Pending | The conditional periodic carrier has a signed local source-work/flux identity and finite-time energy bound. |  — |
+| [PAIR-II-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_DRIVING_EXTERIOR_IDENTIFIABILITY/publication/v0.1/exterior.tex#L153) | Pending | Scalar exterior records can hide travelling direction; added height or calibrated directional data resolve only the stated ambiguities. |  — |
+| [PAIR-II-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/PAIRED_DRIVING_EXTERIOR_IDENTIFIABILITY/publication/v0.1/timing.tex#L19) | Pending | Finite paired pulse histories have an exact temporal cross-phase criterion for directional bias. |  — |
+
+## [TEMPORAL · Compact Temporal Encodings](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/COMPACT_TEMPORAL_ENCODINGS/publication/v0.1/manuscript.tex)
+
+exchange · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [TEMPORAL-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/COMPACT_TEMPORAL_ENCODINGS/publication/v0.1/equivalence.tex#L5) | Pending | The five-real carrier representation is invertibly equivalent to ordinary port Fourier moments. |  — |
+| [TEMPORAL-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/COMPACT_TEMPORAL_ENCODINGS/publication/v0.1/equivalence.tex#L72) | Pending | An exact aggregate collision obstructs universal latest-order retrieval from the lossless aggregate. |  — |
+| [TEMPORAL-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/COMPACT_TEMPORAL_ENCODINGS/publication/v0.1/failures.tex#L46) | Pending | At one-eighth-period lag the fixed 12-bit saturation map reverses every final label after the sufficient 67 pairs. |  — |
+
+## [SRG-BRIDGE · SRG Final Mathematical Bridge](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/FINAL_MATHEMATICAL_BRIDGE/publication/v0.1/SRG_FINAL_MATHEMATICAL_BRIDGE_v0.1.md)
+
+srg · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [SRG-BRIDGE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/FINAL_MATHEMATICAL_BRIDGE/publication/v0.1/SRG_FINAL_MATHEMATICAL_BRIDGE_v0.1.md#L86) | Pending | The adopted equal-channel area-norm preparation is uniquely the square-root lens gain times the supplied incident tensor state. |  — |
+| [SRG-BRIDGE-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/FINAL_MATHEMATICAL_BRIDGE/publication/v0.1/SRG_FINAL_MATHEMATICAL_BRIDGE_v0.1.md#L113) | Pending | The fixed six-state transfer factors as B tensor A; its channel factor is a weighted three-cycle. |  — |
+| [SRG-BRIDGE-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/FINAL_MATHEMATICAL_BRIDGE/publication/v0.1/SRG_FINAL_MATHEMATICAL_BRIDGE_v0.1.md#L133) | Pending | Eigenvector extraction intertwines the fixed six-state transfer with its reduced three-state transfer. |  — |
+
+## [DRIFT · Cubic Common-Phase Drift on a Chiral Branch](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1/drift/manuscript.tex)
+
+response · v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [DRIFT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1/drift/manuscript.tex#L420) | Pending | The selected chiral relative-equilibrium branch has a cubic alternating leading common-phase drift; conjugation reverses its sign. |  — |
+
+## [BRIDGE-I · First geometry-to-state bridge](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/top_to_recursive_bridge/TOP_TO_RECURSIVE_BRIDGE_DERIVATION.md)
+
+geometry · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [BRIDGE-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/top_to_recursive_bridge/TOP_TO_RECURSIVE_BRIDGE_DERIVATION.md#L113) | Pending | For fixed oriented face planes, J_i(v)=n_i cross v squares to -I on the tangent plane, and the frame decoder is an isometry from C^3 to the direct sum of those planes, intertwining multiplication by i. |  — |
+
+## [BRIDGE-II · Phase Bridge II](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/phase_bridge_II/PHASE_BRIDGE_II_CODEX_REVIEW.md)
+
+history · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [BRIDGE-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/phase_bridge_II/PHASE_BRIDGE_II_CODEX_REVIEW.md#L63) | Pending | Under the adopted isotropic Hamiltonian H=nu(q^2+p^2)/2 and convention i_X omega=dH with omega=dq wedge dp, the oscillator satisfies qdot=nu p, pdot=-nu q and Omegadot=-i nu Omega. |  — |
+
+## [BRIDGE-III · Phase Bridge III corrected accepted synthesis](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/phase_bridge_III/PHASE_BRIDGE_III_ACCEPTED_RESULTS.md)
+
+history · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [BRIDGE-III-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/phase_bridge_III/PHASE_BRIDGE_III_ACCEPTED_RESULTS.md#L9) | Pending | Away from zero, Omega=sqrt(2I) exp(i phi) gives dq wedge dp=dI wedge dphi. An action-dependent clock field is locally Hamiltonian in this fixed form exactly when its cross-partials agree. |  — |
+
+## [FACE · Folded-face state attachment](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/folded_face_state/FOLDED_FACE_STATE_ATTACHMENT_v0.1.md)
+
+geometry · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [FACE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/folded_face_state/FOLDED_FACE_STATE_ATTACHMENT_v0.1.md#L84) | Exact | The chosen face-state encoder E and decoder D satisfy ED=id on C^3, including zero, while DE is the tangent projector in ambient storage. This adopts the existing tangent isometry as the state attachment. | [`Transport.encode_decode`](TriOctagon/Transport.lean#L73), [`Transport.ambient_projection`](TriOctagon/Transport.lean#L88), [`Transport.decode_encode_iff`](TriOctagon/Transport.lean#L96) Per-slot coordinate inverse and tangent projection. |
+
+## [CRYSTAL · Twisted-hex host registration](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/twisted_hex_crystal_registration_v0.1/CRYSTAL_HOST_REGISTRATION_REPORT.md)
+
+geometry · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [CRYSTAL-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/twisted_hex_crystal_registration_v0.1/CRYSTAL_HOST_REGISTRATION_REPORT.md#L154) | Pending | Registering the upper triangle to the width-one host fixes its scale but leaves a lower degree of freedom. The additional lower-edge contact rule B_k=L_k-t J n_k gives alpha=r_0/sqrt(r_0^2+t^2)=cos(delta), delta=atan(t/r_0). |  — |
+
+## [CRYSTAL-FAMILY · Twisted-hex family analysis](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/twisted_hex_crystal_registration_v0.1/family_analysis/TWISTED_HEX_FAMILY_ANALYSIS.md)
+
+geometry · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [CRYSTAL-FAMILY-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/twisted_hex_crystal_registration_v0.1/family_analysis/TWISTED_HEX_FAMILY_ANALYSIS.md#L45) | Part | The signed static family has fixed upper registration and a rotated, dilated footprint; reflection exchanges its hands. At t=0 the vertex set has D3h symmetry, but each selected face complex retains D3 symmetry and the two face complexes do not merge. | [`Crystal.twist_gain`](TriOctagon/Crystal.lean#L28), [`Crystal.reflect_twist`](TriOctagon/Crystal.lean#L33) Planar similarity and reflection. No classification of complexes. |
+
+## [ATLAS · Current-kernel Mathematical Atlas completeness](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/completeness/v0.2/TRIOCTAGON_CURRENT_KERNEL_MATHEMATICAL_COMPLETENESS_REVIEW_v0.2.md)
+
+software · v0.2
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/completeness/v0.2/TRIOCTAGON_CURRENT_KERNEL_MATHEMATICAL_COMPLETENESS_REVIEW_v0.2.md#L139) | Pending | The frozen current-kernel census accounts for all 75 declared rows at its v0.2 documentary checkpoint, including explicitly open-by-definition interfaces and separately qualified execution evidence. |  — |
+
+## [KERNEL · Scientific kernel public contract](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/kernel_physics/README.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [KERNEL-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/kernel_physics/README.md#L3) | Pending | The documented package 0.2.0/API 1.0.0 adds passive axial_snapshot and axial_source_budget observations, including the seven-term source account, without advancing or feeding back into native state. |  — |
+
+## [ATLAS-01 · Complex triad documentary closeout](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_01_complex_triad/TRIOCTAGON_ATLAS_01_CLOSEOUT_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-01-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_01_complex_triad/TRIOCTAGON_ATLAS_01_CLOSEOUT_v0.1.md#L21) | Part | The closeout identifies the C^3 state, L=-3Q and the ordered native map, and distinguishes recovered historical recurrence relatives from the later harmonic-three synchronizer. | [`Graph.lap_total`](TriOctagon/Graph.lean#L15), [`Native.deterministic_specialization`](TriOctagon/Native.lean#L47) Graph and stage ordering. Historical provenance is documentary. |
+
+## [ATLAS-02 · Cycle covering](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_02_cycle_covering/TRIOCTAGON_ATLAS_02_3_TO_12_COVERING_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-02-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_02_cycle_covering/TRIOCTAGON_ATLAS_02_3_TO_12_COVERING_SOURCE_PACKET_v0.1.md#L189) | Exact | The unscaled residue pullback P intertwines the same-parameter native nonlinear map with its twelve-cycle lift. The normalized isometry Q=P/2 intertwines the linear Laplacian but not the same cubic map. | [`Cover.twelve`](TriOctagon/Cover.lean#L59), [`Cover.normalized_energy`](TriOctagon/Cover.lean#L203), [`Cover.normalized_lap`](TriOctagon/Cover.lean#L221), [`Cover.normalized_not_nonlinear`](TriOctagon/Cover.lean#L228) Unscaled nonlinear lift and normalized linear comparison. |
+
+## [ATLAS-03 · Folded geometry](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_03_folded_geometry/TRIOCTAGON_ATLAS_03_FOLDED_GEOMETRY_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-03-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_03_folded_geometry/TRIOCTAGON_ATLAS_03_FOLDED_GEOMETRY_SOURCE_PACKET_v0.1.md#L210) | Part | The frozen folded module is an embedded oriented compact annulus after the source proves face intersections and vertex links; its two nine-edge rims are nonplanar. | [`Shell.all_edge_lengths`](TriOctagon/Shell.lean#L155), [`Shell.two_simple_rims`](TriOctagon/Shell.lean#L72), [`Shell.band_iff`](TriOctagon/Shell.lean#L264) Selected incidence and metric facts. |
+
+## [ATLAS-04 · Face state and chirality](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_04_face_state_chirality/TRIOCTAGON_ATLAS_04_FACE_STATE_CHIRALITY_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-04-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_04_face_state_chirality/TRIOCTAGON_ATLAS_04_FACE_STATE_CHIRALITY_SOURCE_PACKET_v0.1.md#L69) | Part | The decoder represents six real state coordinates as nine constrained ambient components. Its inverse holds on the tangent subspace, and multiplication by i is the oriented normal cross product there. | [`Transport.triad_isometry`](TriOctagon/Transport.lean#L84), [`Transport.ambient_projection`](TriOctagon/Transport.lean#L88) Coordinate isometry and projection. |
+
+## [ATLAS-05 · Reference scaffold](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_05_reference_scaffold/TRIOCTAGON_ATLAS_05_REFERENCE_SCAFFOLD_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-05-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_05_reference_scaffold/TRIOCTAGON_ATLAS_05_REFERENCE_SCAFFOLD_SOURCE_PACKET_v0.1.md#L135) | Part | The scaffold gives an alternating convex equiangular hexagon; it is regular exactly when the geometric gap equals the segment length, equivalently p=sqrt(3)s/2. | [`Scaffold.recover`](TriOctagon/Scaffold.lean#L27), [`Scaffold.turns`](TriOctagon/Scaffold.lean#L45), [`Scaffold.equilateral_iff`](TriOctagon/Scaffold.lean#L54) All six turns and length criterion. Convex hull equality remains separate. |
+
+## [ATLAS-06 · Z observer](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_06_z_observer/TRIOCTAGON_ATLAS_06_Z_OBSERVER_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-06-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_06_z_observer/TRIOCTAGON_ATLAS_06_Z_OBSERVER_SOURCE_PACKET_v0.1.md#L342) | Part | The ideal EMA m_next=0.99m+0.01 innovation preserves [-1,1] when state and innovation lie there; with constant innovation b its deviation from b scales as 0.99^n. Reading the EMA does not advance it. | [`Lens.ema_interval`](TriOctagon/Lens.lean#L132), [`Lens.ema_decay`](TriOctagon/Lens.lean#L142), [`Lens.memory_eq_ema`](TriOctagon/Lens.lean#L150) Ideal arithmetic. Application state management is separate. |
+
+## [ATLAS-07 · Diagnostics and display](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_07_diagnostics_and_display/TRIOCTAGON_ATLAS_07_DIAGNOSTICS_AND_DISPLAY_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-07-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_07_diagnostics_and_display/TRIOCTAGON_ATLAS_07_DIAGNOSTICS_AND_DISPLAY_SOURCE_PACKET_v0.1.md#L246) | Exact | The exact finite native intensity increment is 2 epsilon sum(k_i s_i-s_i^2) - 2g sum_edges &#124;Omega_i-Omega_j&#124;^2 + &#124;&#124;D&#124;&#124;^2; the subsequent phase stage preserves moduli. | [`Readouts.intensity_budget`](TriOctagon/Readouts.lean#L259), [`Native.norm_step`](TriOctagon/Native.lean#L106) Full discrete increment and the modulus-preserving phase stage. |
+
+## [ATLAS-08 · Boundary and fixed SRG handoff](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_08_boundary_srg_handoff/TRIOCTAGON_ATLAS_08_BOUNDARY_SRG_HANDOFF_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-08-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_08_boundary_srg_handoff/TRIOCTAGON_ATLAS_08_BOUNDARY_SRG_HANDOFF_SOURCE_PACKET_v0.1.md#L293) | Part | For the fixed SRG product U=B tensor A and a normalized eigenvector chi of the normal/unitary B, E_chi U^n=lambda_chi^n A^n E_chi on all C^6. A generic extraction bra has no such eigenvector reduction. | [`Product.bra_of_unitary`](TriOctagon/Product.lean#L46), [`Product.extraction`](TriOctagon/Product.lean#L59), [`Product.right_eigenvector_insufficient`](TriOctagon/Product.lean#L147) Left eigenfunctional assumption or unitary specialization. |
+
+## [ATLAS-09 · Bounded operating region](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_09_bounded_operating_region/TRIOCTAGON_ATLAS_09_BOUNDED_OPERATING_REGION_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-09-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_09_bounded_operating_region/TRIOCTAGON_ATLAS_09_BOUNDED_OPERATING_REGION_SOURCE_PACKET_v0.1.md#L67) | Exact | For the admitted triad, the sharp uniform one-step modulus bound is B=6/5+4*sqrt(15)/9&lt;3. The polydisc D_3 maps into D_B strictly inside D_3, hence is forward invariant at each fixed admitted configuration. | [`Bound.component`](TriOctagon/Bound.lean#L55), [`Bound.sharp`](TriOctagon/Bound.lean#L81), [`Bound.invariant`](TriOctagon/Bound.lean#L70) The specified deterministic profile only. |
+
+## [ATLAS-A · General-cycle supplement](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/supplements/supplement_a_general_cycle_pullback/TRIOCTAGON_LANE1_SUPPLEMENT_A_GENERAL_CYCLE_PULLBACK_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-A-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/supplements/supplement_a_general_cycle_pullback/TRIOCTAGON_LANE1_SUPPLEMENT_A_GENERAL_CYCLE_PULLBACK_SOURCE_PACKET_v0.1.md#L181) | Exact | For all positive M,d, the residue pullback obeys Delta_M P=P Delta_d exactly when d divides M. Its image is invariant exactly when d>M, d divides M, or (M,d)=(3,2). | [`Cover.intertwining_iff`](TriOctagon/Cover.lean#L97), [`Cover.all_invariant`](TriOctagon/Cover.lean#L189) Includes d larger than the ring. |
+
+## [ATLAS-F · Transverse-theorem supplement](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/supplements/supplement_f_transverse_theorem_chain/TRIOCTAGON_LANE1_SUPPLEMENT_F_TRANSVERSE_THEOREM_CHAIN_SOURCE_PACKET_v0.1.md)
+
+software · see source
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [ATLAS-F-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/supplements/supplement_f_transverse_theorem_chain/TRIOCTAGON_LANE1_SUPPLEMENT_F_TRANSVERSE_THEOREM_CHAIN_SOURCE_PACKET_v0.1.md#L9) | Pending | The supplement separates finite-step angular jets at lambda=0 from analytically justified limiting-angle statements, with a hypothesis ladder controlling gauge, contraction and nonresonance. |  — |
+
+## [HS01 · Historical simulation 1: Three-point recursive attractor](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/02_three_points.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [HS02 · Historical simulation 2: Eight-body tetrahedral display](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/03_centroid.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [HS03 · Historical simulation 3: Switching eight-body dynamics](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_SIMULATION_RECONSTRUCTION_VOLUME_I/publication/v0.1.1/MANUSCRIPT/sections/04_switching.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [HS04 · Historical simulation 4: Seed Explorer](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [HS05 · Historical simulation 5: Infinity](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_LOCAL_GEOMETRY_AND_RESONANCE_SIM04_SIM05/publication/v0.1.1/manuscript.tex)
+
+srg · v0.1.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [HS06 · Historical simulation 6: Tower II](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/manuscript.tex)
+
+srg · v0.1-R1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [HS07 · Historical simulation 7: Universe](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/universe_sections.tex)
+
+srg · v0.1-R1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [GM01 · Gravity and magnetism: native constraints and explicit source dictionary](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/evidence/GM01/GRAVITY_AND_MAGNETISM.md)
+
+conditional physical correspondence · accepted investigation; reviewed source as preserved in publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [GM01:INH-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/01_native.tex#L7) | Pending | Native recurrence and its regular-domain qualification |  — |
+| [GM01:INH-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/07_bounds.tex#L88) | Pending | Native potential and scoped full-map descent |  — |
+| [GM01:INH-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/01_native.tex#L30) | Pending | Ambient axial attachment and restricted linear uniqueness |  — |
+| [GM01:INH-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/evidence/GM01/GRAVITY_AND_MAGNETISM.md#L27) | Pending | Response geometry, declared causal channels, and conditional SRG mass shell |  — |
+| [GM01:DED-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L1) | Pending | Underdetermination of extra mechanical updates with the same native projection |  — |
+| [GM01:DED-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/01_native.tex#L34) | Exact | Sharp W versus total intensity relation | [`Readouts.axial_bound`](TriOctagon/Readouts.lean#L152), [`Readouts.sharp_example`](TriOctagon/Readouts.lean#L173) Sharp W bound in the adopted coordinates. |
+| [GM01:DED-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L73) | Exact | Intensity changes inside the accepted NPC finite domain | [`Readouts.intensity_drift`](TriOctagon/Readouts.lean#L277) Counterexample at the specified wells. |
+| [GM01:DED-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/evidence/GM01/GRAVITY_AND_MAGNETISM.md#L1) | Pending | Naive localized axial B generally violates magnetic Gauss law |  — |
+| [GM01:DED-05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/evidence/GM01/GRAVITY_AND_MAGNETISM.md#L1) | Pending | Fixed graph coupling fails arbitrary independent-phase covariance |  — |
+| [GM01:EXT-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L7) | Pending | Body poses, smooth sources, m=m0+alpha I and moment=kappa R W |  — |
+| [GM01:EXT-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L23) | Pending | Newtonian Poisson equation, magnetostatics, passive/inertial mass equivalence and mechanical response |  — |
+| [GM01:COND-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L23) | Pending | Smooth source field solutions, currents, transverse projection and far fields |  — |
+| [GM01:COND-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L49) | Pending | Pair potential, forces, torques and fixed-source energy account |  — |
+| [GM01:COND-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L12) | Pending | Moment/mass bound, conjugation test, Fourier blind states and body-plane restriction |  — |
+| [GM01:DED-06](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L73) | Pending | No state-only energy correction closes the specified fixed-position native split step for all separations |  — |
+| [GM01:OPEN-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/06_observation.tex#L1) | Pending | Physical source selection, native backreaction, calibration, causality and empirical validation |  — |
+
+## [GM02 · Fixed-center energy backreaction and bounded unique advance](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/evidence/GM02/GM02_DERIVATIONS.md)
+
+conditional physical correspondence · accepted investigation; reviewed source as preserved in publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [GM02:GM02-P1](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/01_native.tex#L1) | Pending | Native map, GM01 mass/moment dictionary, and static pair potential |  — |
+| [GM02:GM02-A1](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/03_feedback.tex#L21) | Pending | Quadratic stores, neutral initialization and frozen-direction feedback |  — |
+| [GM02:GM02-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/01_native.tex#L58) | Pending | Magnetic silent-to-active work and angular obstruction |  — |
+| [GM02:GM02-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L49) | Pending | Exact finite radial source cross energies |  — |
+| [GM02:GM02-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/03_feedback.tex#L13) | Pending | Arithmetic endpoint fields give exact simultaneous work |  — |
+| [GM02:GM02-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/03_feedback.tex#L33) | Pending | Exact declared energy conservation and residual accounting |  — |
+| [GM02:GM02-05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/03_feedback.tex#L1) | Pending | Neutral zero-load recovery and inability to move a native fixed state |  — |
+| [GM02:GM02-06](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/03_feedback.tex#L68) | Pending | Local existence and uniqueness on explicit boxes |  — |
+| [GM02:GM02-07](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/04_spatial.tex#L5) | Pending | Equal-body branch, leading correction and exact response order |  — |
+| [GM02:GM02-08](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/03_feedback.tex#L82) | Pending | Other roots outside the certified box |  — |
+| [GM02:GM02-09](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/07_bounds.tex#L58) | Pending | Self, native and kinetic terms need their own work |  — |
+| [GM02:GM02-O1](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/06_observation.tex#L1) | Pending | Source and storage calibration, physical carrier, clock, causal fields and motion |  — |
+
+## [GM03 · Store identifiability, spatial response and switch-off test](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/evidence/GM03/GM03_DERIVATIONS.md)
+
+conditional physical correspondence · accepted investigation; reviewed source as preserved in publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [GM03:GM03-P1](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/02_fields.tex#L1) | Pending | GM01 physical dictionary and GM02 fixed-center store feedback |  — |
+| [GM03:GM03-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/04_spatial.tex#L62) | Pending | All-direction contraction coverage and neutral sign/locus |  — |
+| [GM03:GM03-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/04_spatial.tex#L70) | Pending | Benchmark angle, critical distance and held-out doubled-distance response |  — |
+| [GM03:GM03-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/05_test.tex#L6) | Pending | Matched-copy off-step doubling and persistent multiplier |  — |
+| [GM03:GM03-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/05_test.tex#L40) | Pending | Nonzero second native direction and regular prestages |  — |
+| [GM03:GM03-05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/05_test.tex#L71) | Pending | External switching and geometry work |  — |
+| [GM03:GM03-06](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/06_observation.tex#L7) | Pending | Registered advance projection and perpendicular-residual falsifier |  — |
+| [GM03:GM03-07](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/06_observation.tex#L23) | Pending | Work-based scale estimate and loss of sensitivity near neutrality |  — |
+| [GM03:GM03-08](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/06_observation.tex#L46) | Pending | Two source/storage ratios and remaining scale/sign degeneracies |  — |
+| [GM03:GM03-09](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/06_observation.tex#L1) | Pending | Existing observation and storage laws do not identify the complete proposed carrier |  — |
+| [GM03:GM03-10](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/05_test.tex#L6) | Pending | Off-step matched-control mismatch rejects the feedback without refitting source scales |  — |
+| [GM03:MR01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/05_test.tex#L55) | Pending | Middle-channel amplitude identifies first gain on specified path. |  — |
+| [GM03:MR02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/05_test.tex#L63) | Pending | Nonzero registered B-component gives a necessary switch-off test. |  — |
+
+## [GM04 · Prepared circular carrier, exterior curl and missing native coupling](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/evidence/GM06/inputs/GM05_reviewed/inputs/GM04_accepted/GM04_DERIVATIONS.md)
+
+conditional physical correspondence · accepted investigation; reviewed source as preserved in publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [GM04:C04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/02_field.tex#L1) | Pending | Exact curl, axial value, dipole tensor and uniform centered O(r^-5) remainder |  — |
+| [GM04:C06](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L1) | Pending | Native W, ordered normal matrix and three distinct centers |  — |
+| [GM04:C07](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L19) | Pending | Inherited carrier mean invariant and initially empty source obstruction |  — |
+| [GM04:C08](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L30) | Pending | Old source-port ambiguity: exact equal-port states with opposite nonzero W |  — |
+| [GM04:C09](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L44) | Pending | Loaded WT mean and return-history qualification |  — |
+| [GM04:C22](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/06_appendix.tex#L1) | Pending | Uniform differentiated-Newton-kernel bound |  — |
+
+## [GM05 · Native-moment circulation impulse, initialization and signed work](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/evidence/GM06/inputs/order/GM05_DERIVATIONS_REVIEWED.md)
+
+conditional physical correspondence · accepted investigation; reviewed source as preserved in publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [GM05:C10](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L52) | Pending | Full mean family and unique equal-weight minimum-storage lift |  — |
+| [GM05:C11](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L69) | Pending | Added mean impulse, persistent mismatch and interjump witness |  — |
+| [GM05:C12](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L99) | Pending | Exact native Fourier launch and opposite conjugate preparation |  — |
+| [GM05:C13](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L121) | Pending | Exact signed source work and empty-launch cost |  — |
+| [GM05:C14](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/03_source.tex#L140) | Pending | Persistent common offset, reversal and changed-offset work |  — |
+| [GM05:C21](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/05_scope.tex#L1) | Pending | Scope and missing source donor/autonomous receiving-state response |  — |
+
+## [GM06 · Passive contour receiving, sampling and delay](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/evidence/GM06/GM06_DERIVATIONS_REVIEWED.md)
+
+conditional physical correspondence · accepted investigation; reviewed source as preserved in publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| [GM06:C01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/01_coaxial.tex#L1) | Pending | Adopted delayed exterior vector observation and steady circle specialization |  — |
+| [GM06:C02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/01_coaxial.tex#L49) | Pending | Exact finite-radius coaxial sign, zero center vector and one-rim-sample corollary |  — |
+| [GM06:C03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/01_coaxial.tex#L89) | Pending | Actual radius and body-to-circle-center displacement |  — |
+| [GM06:C05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/02_field.tex#L45) | Pending | Area-average readout and finite-radius averaging bounds |  — |
+| [GM06:C15](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/04_receiver.tex#L1) | Pending | Registered finite native receiver with distinct source centers |  — |
+| [GM06:C16](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/04_receiver.tex#L36) | Pending | Native finite-area sign certificate for every R >= 100w |  — |
+| [GM06:C17](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/04_receiver.tex#L91) | Pending | 1,024 exact contour samples resolve the sign at R=100w |  — |
+| [GM06:C18](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/04_receiver.tex#L115) | Pending | First arrival, complete static record and equal latest disk/rim delays |  — |
+| [GM06:C19](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/05_scope.tex#L6) | Pending | Measured scalar and body-local rank-two limitation |  — |
+| [GM06:C20](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/05_scope.tex#L19) | Pending | Existing point probes and the two endpoint-closed WT paths |  — |
+| [GM06:C23](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/02_field.tex#L70) | Pending | Numerical tables reproduce saved finite-radius controls |  — |
+| [GM06:C24](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/06_appendix.tex#L19) | Pending | Provenance and evidence navigation |  — |
+
+## [GM13 · Gravitational and magnetic source correspondence in the Tri-Octagon model: energy exchange and a switch-off test](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/manuscript/main.tex)
+
+conditional physical correspondence · publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |
+
+## [GM46 · Dipole Fields and Passive Loop Readout in the Tri-Octagon Model](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/main.tex)
+
+conditional physical correspondence · publication v0.1
+
+| Source | Status | Atlas statement | Proof and scope |
+| --- | --- | --- | --- |
+| — | — | No linked claim in the portable atlas | — |

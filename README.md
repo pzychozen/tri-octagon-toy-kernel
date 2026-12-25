@@ -2,7 +2,7 @@
 
 **TriOcta Lab** is Hilmir Frímann Halldórsson’s local scientific application for exploring the Tri-Octagon model. The Observatory renders one TORMENT state on two nested shells. Separate experiments let you compare the model with historical runs, vary the geometry, and inspect what a measurement retains or loses.
 
-[Lab manual](notebook/TriOcta_Lab/README.md) · [Research notebook](notebook/START_HERE.md) · [Science atlas](notebook/045_Science_Atlas/README.md) · [Verification records](notebook/TriOcta_Lab/VALIDATION.md)
+[Lab manual](notebook/TriOcta_Lab/README.md) · [Research notebook](notebook/START_HERE.md) · [Science atlas](notebook/045_Science_Atlas/README.md) · [Lean proofs](lean/README.md) · [Verification records](notebook/TriOcta_Lab/VALIDATION.md)
 
 ![Twisted hex crystal and section measurements](notebook/045_Science_Atlas/Atlas.png)
 
@@ -47,8 +47,21 @@ node tests\atlas_checks.mjs
 
 [Atlas tests](notebook/TriOcta_Lab/ATLAS.md#verification) cover all 14 instruments. Some optional source audits require the original desktop collections, external physics checkout or accepted reference manual. These inputs are separate from the runnable distribution. Historical reports preserve their original evidence paths and version information.
 
+## Check the mathematics with Lean
+
+The optional [Lean 4 library](lean/README.md) starts with the geometry of the folded shell and the exact deterministic update. It includes proofs of the three-site half-turn, the sharp radius bound, the nonlinear cycle lift and the conditions for a phase return. Each result in the [theorem index](lean/THEOREMS.md) links to its formal statement and proof. The [claim register](lean/COVERAGE.md) identifies complete, partial and pending coverage across the paper catalog.
+
+With Git, [elan](https://github.com/leanprover/elan) and Python 3.10+ installed, open a terminal at the repository root.
+
+~~~text
+cd lean
+python verify.py --prepare
+~~~
+
+The check runs independently of the Lab. It verifies exact mathematical statements under their stated assumptions. Numerical experiments and the Python implementation retain their separate tests.
+
 ## Evidence and scope
 
-The repository distinguishes native recurrence, fixed geometry, historical reconstructions, new observational tools and proposed extensions. See the [research map](notebook/045_Science_Atlas/README.md) for numerical refinements, counterexamples and unresolved questions. Tests and independent calculations do not constitute a Lean formalization. Lean is not a runtime dependency.
+The repository distinguishes native recurrence, fixed geometry, historical reconstructions, new observational tools and proposed extensions. See the [research map](notebook/045_Science_Atlas/README.md) for numerical refinements, counterexamples and unresolved questions.
 
 This is a private project snapshot. The local research archive includes original manuscripts, provenance records and historical paths. Check applicable rights and contact details before redistributing any of those materials. No new licence is granted by this upload.

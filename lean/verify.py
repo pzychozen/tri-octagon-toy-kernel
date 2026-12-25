@@ -1,0 +1,166 @@
+"""Build, audit, and reproduce the two checked-in navigation tables. Python 3.10+."""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+import re
+import subprocess
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parent
+PAPERS = ROOT.parent / "notebook/TriOcta_Lab/web/atlas-data.json"
+PIN = "83a7c0f5e21e1314a7fcf542dafebd2556433ff7"
+BASE = f"https://github.com/pzychozen/trioctagon-physics/blob/{PIN}/"
+
+# Editorial links to precise mathematical statements. A link never promotes an
+# entire source paper, proof technique, experiment or implementation to verified.
+LINKS = {
+    "A-01": ("Exact", "Cover.intertwining_iff Cover.all_invariant Cover.exception", "Positive sizes with both incidences counted."),
+    "A-02": ("Exact", "Cover.pull_inj Cover.iterate_cover Cover.twelve", "The wells repeat with the input."),
+    "B-01": ("Part", "Transport.encode_decode Transport.transport_compose", "Coordinate matching and composition."),
+    "B-02": ("Part", "Transport.signed_area Transport.area_triple Readouts.area_real_mix", "Tangent-area formula and channel mixing."),
+    "C-01": ("Part", "Shell.counts Shell.euler Shell.two_simple_rims", "Finite incidence and rims. Surface classification remains separate."),
+    "C-02": ("Part", "Transport.rotate_panel Transport.vertical_panel Transport.horizontal_panel", "Generator actions only."),
+    "D-01": ("Exact", "Scaffold.lengths Scaffold.turns Scaffold.regular_radius", "Equal sides in the supplied equiangular family."),
+    "D-02": ("Part", "Scaffold.width_one", "Width-one gap and failure of equal lengths given the registered radius."),
+    "E-01": ("Part", "Lens.first_four Lens.exact_hit", "Exact sampling criterion for arbitrary lock. A particular lock still needs substitution."),
+    "E-02": ("Exact", "Lens.chiral_slack Lens.chiral_bound Lens.chiral_equality", "Gram slack, upper bound and equality."),
+    "E-03": ("Part", "Lens.mirror_response Lens.ema_decay", "One-step distinction and constant-input decay."),
+    "G-01": ("Part", "Readouts.reconstruct Readouts.same_readouts_iff", "Recovery only. Equivariant uniqueness remains separate."),
+    "NRG-06": ("Part", "Response.square_zero Response.characteristic_formula Response.sign_window", "The phase blocks are inputs. The second Jordan form remains separate."),
+    "NRG-07": ("Part", "Coherence.autonomous Coherence.regular_autonomous Symmetry.zero_breaks_rotation", "Regular descent and explicit zero obstruction."),
+    "RET-01": ("Exact", "Coherence.regular_return_iff Coherence.repeat_block Coherence.full_return_iff", "Conditional on regularity. Existence of a return is a separate question."),
+    "SPHERE-01": ("Part", "Boundary.line_distance Boundary.event_order Boundary.event_B_lengths", "Metric values. No full enumeration of coincidences."),
+    "INT-01": ("Part", "Readouts.step_intensity Readouts.intensity_budget", "Finite triad balance with squared increment."),
+    "SRG-GRID-02": ("Part", "SignedGrid.positive_floor SignedGrid.negative_floor", "Floor preimages in the small-grid proof."),
+    "SRG-GRID-03": ("Exact", "SignedGrid.singleton_iff SignedGrid.same_iff SignedGrid.opposite_iff", "Arbitrary positive gains on the specified grids."),
+    "FACE-01": ("Exact", "Transport.encode_decode Transport.ambient_projection Transport.decode_encode_iff", "Per-slot coordinate inverse and tangent projection."),
+    "CRYSTAL-FAMILY-01": ("Part", "Crystal.twist_gain Crystal.reflect_twist", "Planar similarity and reflection. No classification of complexes."),
+    "ATLAS-01-01": ("Part", "Graph.lap_total Native.deterministic_specialization", "Graph and stage ordering. Historical provenance is documentary."),
+    "ATLAS-02-01": ("Exact", "Cover.twelve Cover.normalized_energy Cover.normalized_lap Cover.normalized_not_nonlinear", "Unscaled nonlinear lift and normalized linear comparison."),
+    "ATLAS-03-01": ("Part", "Shell.all_edge_lengths Shell.two_simple_rims Shell.band_iff", "Selected incidence and metric facts."),
+    "ATLAS-04-01": ("Part", "Transport.triad_isometry Transport.ambient_projection", "Coordinate isometry and projection."),
+    "ATLAS-05-01": ("Part", "Scaffold.recover Scaffold.turns Scaffold.equilateral_iff", "All six turns and length criterion. Convex hull equality remains separate."),
+    "ATLAS-06-01": ("Part", "Lens.ema_interval Lens.ema_decay Lens.memory_eq_ema", "Ideal arithmetic. Application state management is separate."),
+    "ATLAS-07-01": ("Exact", "Readouts.intensity_budget Native.norm_step", "Full discrete increment and the modulus-preserving phase stage."),
+    "ATLAS-08-01": ("Part", "Product.bra_of_unitary Product.extraction Product.right_eigenvector_insufficient", "Left eigenfunctional assumption or unitary specialization."),
+    "ATLAS-09-01": ("Exact", "Bound.component Bound.sharp Bound.invariant", "The specified deterministic profile only."),
+    "ATLAS-A-01": ("Exact", "Cover.intertwining_iff Cover.all_invariant", "Includes d larger than the ring."),
+    "GM01:DED-02": ("Exact", "Readouts.axial_bound Readouts.sharp_example", "Sharp W bound in the adopted coordinates."),
+    "GM01:DED-03": ("Exact", "Readouts.intensity_drift", "Counterexample at the specified wells."),
+}
+
+
+def lake(*args, capture=False):
+    return subprocess.run(["lake", *args], cwd=ROOT, check=True, text=True,
+                          encoding="utf-8", stdout=subprocess.PIPE if capture else None).stdout
+
+
+def parse():
+    paths = sorted((ROOT / "TriOctagon").rglob("*.lean"))
+    imports = (ROOT / "TriOctagon.lean").read_text(encoding="utf-8")
+    modules = set(re.findall(r"^public import TriOctagon\.(\S+)", imports, re.M))
+    if modules != {p.stem for p in paths}:
+        raise SystemExit("Import every module in TriOctagon.lean")
+    named = {}
+    deps = set()
+    for path in paths:
+        contents = path.read_text(encoding="utf-8")
+        deps.update(re.findall(r"^(?:public )?import (Mathlib\.\S+)", contents, re.M))
+        namespace = None
+        for line, text in enumerate(contents.splitlines(), 1):
+            if text.startswith("namespace "):
+                namespace = text.split()[1]
+            if match := re.match(r"^(?:@\[.*?\] )?theorem ([^\s:(]+)", text):
+                key = f"{path.stem}.{match[1]}"
+                if key in named or not namespace or not namespace.startswith("TriOctagon."):
+                    raise SystemExit(f"Unrecognized theorem line in {path}:{line}")
+                named[key] = (f"{namespace}.{match[1]}", f"TriOctagon/{path.name}#L{line}")
+    return modules, named, sorted(deps)
+
+
+def audit(named):
+    log = lake("env", "lean", "Audit.lean", capture=True)
+    found = {tuple(line.split()[1:]) for line in log.splitlines() if line.startswith("checked ")}
+    for key, (full, _) in named.items():
+        if ("TriOctagon." + key.split(".")[0], full) not in found:
+            raise SystemExit(f"Missing elaborated public theorem {full}")
+    print(log.strip().splitlines()[-1])
+
+
+def theorem_index(modules, named):
+    out = ["# Theorem index", "",
+           f"Lean checked **{len(named)} named public theorems in {len(modules)} modules**. "
+           "The count excludes private lemmas, generated equations, projections and constructors. "
+           "Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.",
+           "", "Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.", ""]
+    for mod in sorted(modules):
+        entries = [(name, link) for k, (name, link) in named.items() if k.startswith(mod + ".")]
+        out += [f"## {mod} · {len(entries)}", ""]
+        out += [f"- [`{name}`]({link})" for name, link in entries]
+        out += [""]
+    return "\n".join(out)
+
+
+def register(named):
+    data = json.loads(PAPERS.read_text(encoding="utf-8"))
+    if data["pin"] != PIN or set(LINKS) - {c[0] for c in data["claims"]}:
+        raise SystemExit("Reconcile the claim map with the pinned atlas")
+    counts = Counter(LINKS[c[0]][0] if c[0] in LINKS else "Pending" for c in data["claims"])
+    out = ["# Claim register", "",
+           f"The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has "
+           f"{len(data['papers'])} paper records and {len(data['claims'])} linked claims at "
+           f"[`{PIN[:8]}`](https://github.com/pzychozen/trioctagon-physics/tree/{PIN}). "
+           "Each claim ID links to the first cited source location. The full premises, other sources "
+           "and exclusions are in the Lab’s Sources view.", "",
+           f"- **Exact · {counts['Exact']}** means Lean proves the stated mathematical result under the recorded premises.",
+           f"- **Part · {counts['Part']}** identifies the narrower result shown in the row.",
+           f"- **Pending · {counts['Pending']}** means no proof is assigned here. This includes open questions, "
+           "proposed physical laws, historical accounts, numerical observations and engineering records. "
+           "Some need evidence or a choice of model before they can be formalized.", "",
+           "Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. "
+           "The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock "
+           "threshold and three-panel measurement. A source display, label or equation is not a theorem count.",
+           ""]
+    for pid, title, lane, edition, fileidx, _ in data["papers"]:
+        path = quote(data["files"][fileidx][0], safe="/")
+        out += [f"## [{pid} · {title}]({BASE}{path})", "", f"{lane} · {edition}", "",
+                "| Source | Status | Atlas statement | Proof and scope |", "| --- | --- | --- | --- |"]
+        claims = [c for c in data["claims"] if c[1] == pid]
+        if not claims:
+            out += ["| — | — | No linked claim in the portable atlas | — |"]
+        for cid, _, statement, _, refs, _ in claims:
+            idx, line = refs[0]
+            ref = BASE + quote(data["files"][idx][0], safe="/") + f"#L{line}"
+            status, keys, note = LINKS.get(cid, ("Pending", "", ""))
+            links = ", ".join(f"[`{k}`]({named[k][1]})" for k in keys.split())
+            statement = " ".join(statement.split()).replace("|", "&#124;").replace("<", "&lt;")
+            out += [f"| [{cid}]({ref}) | {status} | {statement} | {links} {note or '—'} |"]
+        out += [""]
+    if {c[1] for c in data["claims"]} - {p[0] for p in data["papers"]}:
+        raise SystemExit("Claim refers to an unknown paper")
+    print("Claim register", dict(counts))
+    return "\n".join(out)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--prepare", action="store_true", help="fetch the required mathlib cache")
+    parser.add_argument("--write", action="store_true", help="regenerate indexes after a successful audit")
+    args = parser.parse_args()
+    modules, named, deps = parse()
+    if args.prepare:
+        lake("exe", "cache", "get", *deps)
+    lake("build")
+    audit(named)
+    for name, body in [("THEOREMS.md", theorem_index(modules, named)), ("COVERAGE.md", register(named))]:
+        target = ROOT / name
+        if args.write:
+            target.write_text(body, encoding="utf-8", newline="\n")
+        elif not target.exists() or body != target.read_text(encoding="utf-8"):
+            raise SystemExit(f"{name} is stale. Review the source changes and run python verify.py --write")
+    print(f"Verified {len(named)} named public theorems across {len(modules)} modules.")
+
+
+if __name__ == "__main__":
+    main()

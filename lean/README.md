@@ -1,0 +1,46 @@
+# Lean proofs for TriOcta Lab
+
+[Theorems by module](THEOREMS.md) · [Paper and claim register](COVERAGE.md) · [Automated checks](https://github.com/pzychozen/tri-octagon-toy-kernel/actions/workflows/lean.yml) · [Run the Lab](../README.md)
+
+Start with the fold. [`principal_closure`](TriOctagon/Shell.lean) selects $\pi/3$ from the reversed stacked-flat start. [`weld_iff`](TriOctagon/Shell.lean) tells you exactly when two of the 24 material corners coincide. The result has 18 distinct vertices, 21 edges, three faces and two nine-edge rims.
+
+The move from geometry to dynamics requires a modeling choice. We attach one complex coordinate to each oriented tangent frame. The three-panel graph then acts on the three coordinates. The fold alone supplies neither the nonlinear amplitude update nor the harmonic-three phase rule. The [kernel guide](KERNEL.md) follows the adopted equations through the proofs, including counterexamples to stronger interpretations.
+
+## Reading order
+
+| Subject | Start here | Limits |
+| --- | --- | --- |
+| Fold, incidence, face frames and Fourier modes | [Shell and transport](SHELL.md) | The finite incidence checks leave the topological surface classification separate. |
+| Alternating hexagon | [Scaffold](TriOctagon/Scaffold.lean) · [Atlas 05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_05_reference_scaffold/TRIOCTAGON_ATLAS_05_REFERENCE_SCAFFOLD_SOURCE_PACKET_v0.1.md) | The six directed turns agree. Equal lengths require $p=\sqrt{3}s/2$. The width-one folded host has gap $s/\sqrt2$. Connectors are measurement segments. |
+| Cube, crystal, spherical extensions and portal panels | [Crystal and panel guide](CRYSTAL.md) | The directions are geometric. The joint power measurement is an explicit experimental choice. |
+| Discrete map, half-turn, covers, symmetry and sharp bound | [Native kernel](KERNEL.md) | Exact complex arithmetic with a specified value of the argument at zero. |
+| Raw coherence and return periods | [Coherence](COHERENCE.md) | A return is assumed when deriving its phase remainder and repetitions. |
+| Chirality, intensity, harmonic sampling, reciprocal pairs and signed grids | [Readouts](READOUTS.md) | Staged observations and committed historical averages are separate. |
+| Six-site linear response | [Response](RESPONSE.md) | The supplied linearization and chosen parameter interval matter. |
+| Product map and extraction | [Product](PRODUCT.md) | The left eigenfunctional condition is essential. |
+| Continuous clock and transverse threshold | [Clock guide](CLOCK.md) | These follow from a separate continuous field and its stated polynomial. |
+
+## Reproduce the checks
+
+Use a short clone path, Git, [elan](https://github.com/leanprover/elan) and Python 3.10 or later. Run these commands from the repository root. The Lab's existing Conda environment works. The checker uses only the Python standard library.
+
+~~~text
+cd lean
+python verify.py --prepare
+~~~
+
+The first run downloads the toolchain, pinned Lake packages and the mathlib cache for the imports in this project. Allow several GB of disk space. On later runs use `python verify.py`. To check only the Lean proofs and their axiom dependencies after setup, run `lake build` and `lake env lean Audit.lean`. To inspect one module use `lake build TriOctagon.Shell`.
+
+[lean-toolchain](lean-toolchain) pins Lean 4.37.0-rc2. [lake-manifest.json](lake-manifest.json) pins mathlib and its dependencies. Keep these files together. The [GitHub workflow](../.github/workflows/lean.yml) repeats the check on relevant changes. The Lab runs independently of this directory.
+
+## What the check establishes
+
+1. Lake elaborates and type-checks the imported declarations. [TriOctagon.lean](TriOctagon.lean) imports every project module.
+2. [Audit.lean](Audit.lean) checks the transitive axiom dependencies of declarations in those modules. The only allowed names are `propext`, `Classical.choice` and `Quot.sound`. The audit rejects project axioms and placeholder dependencies such as `sorryAx`.
+3. [verify.py](verify.py) checks the names of explicitly declared public theorems against the elaborated environment. It regenerates both navigation tables in memory and fails if either differs from the committed copy. New proofs should follow the existing single-line `theorem name` declaration convention. After reviewing changes to statements and claim mappings, run `python verify.py --write`.
+
+A theorem verifies its formal statement. Connecting a definition to a particular paper, a Python function or a physical interpretation requires separate review. Multiple lemmas can establish one research claim, and some results here arose in the Lab outside the paper catalog. The [claim register](COVERAGE.md) preserves those distinctions across all 94 indexed papers. The numerical charts, hardware interpretations and empirical claims retain their original evidence status.
+
+## Continuing the formalization
+
+The highest-priority remaining steps are to prove the filled-face intersection and vertex-link results for the annulus, derive the response matrices directly from the differentiable native map on its regular chart, and connect the local polynomials to those derivatives. The [turning enclosure](../notebook/045_Science_Atlas/CAPTURE_REVIEW.md) and the [alternating branch](../notebook/045_Science_Atlas/PAPERS.md#alternating-branch) need separate certified interval and continuation arguments. A checked numerical fixture alone cannot supply either proof.
