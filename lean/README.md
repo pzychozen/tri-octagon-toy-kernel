@@ -36,6 +36,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Five-coordinate carrier and clipping | [Temporal encoding](TEMPORAL.md) | The 12-bit sign reversal is guaranteed from 64 pairs. A 63-pair witness shows the bound is sharp. |
 | Input strength, snapshot fibres and lens geometry | [Readout inverses](RAYS.md) | The positive ray uses fixed coefficients. The snapshot theorem works on arbitrary complex triads. |
 | Continuous clock and transverse threshold | [Clock guide](CLOCK.md) | These follow from a separate continuous field and its stated polynomial. |
+| Three carrier loops | [Source and sampling](LOOPS.md) | The native step supplies an axial readout. Loading the carriers requires an explicit impulse. |
 
 ## Reproduce the checks
 

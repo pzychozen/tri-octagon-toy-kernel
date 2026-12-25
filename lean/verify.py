@@ -105,6 +105,16 @@ LINKS = {
     "TEMPORAL-01": ("Exact", "Moments.determinant Moments.det_ne Moments.decode_encode Moments.encode_decode Moments.same_information Moments.five_real", "Invertible carrier change of five real coordinates. The baseline information content is unchanged."),
     "TEMPORAL-02": ("Exact", "Moments.pulse_shift Moments.pulse_quarter Moments.collision Moments.no_latest_decoder", "Two aligned quarter-lag histories agree in all five exact coordinates and in last completion time."),
     "TEMPORAL-03": ("Exact", "CellBounds.strict_cells CellBounds.codes Saturation.exact_blocks Saturation.all_labels Saturation.after_67 Saturation.reversal Saturation.exact_threshold", "The paper gives 67 pairs as sufficient. A separate Lean refinement proves 64 is sharp over all incoming codes under the same 12-bit eighth-period event rule."),
+    "GM01:INH-01": ("Exact", "Graph.lap_total Native.arg_origin Native.zero_iff Symmetry.step_rotate Symmetry.zero_breaks_rotation", "Inherited recurrence. Rotation uses a regular prestage. The zero convention admits a counterexample."),
+    "GM01:INH-02": ("Exact", "Descent.descent Descent.equality Descent.fixed_circle Work.native_potential_change", "Inherited internal potential and full-step decrease on the stated coherent domain at the specified tuple."),
+    "GM01:INH-03": ("Exact", "Equivariance.readouts Equivariance.T_equivariant Equivariance.unique_attachment Equivariance.all_words", "Inherited axial attachment for the declared action and linear class."),
+    "GM04:C06": ("Exact", "Equivariance.readouts Ports.rotated_axes Ports.ordered Ports.centre_injective", "Positive width. The columns of T have circle order 2, 0, 1."),
+    "GM04:C08": ("Exact", "Ports.blind Ports.no_decoder", "At each yaw the two old ports coincide for conjugate inputs of intensity two with opposite nonzero W."),
+    "GM05:C10": ("Exact", "LoopLift.right LoopLift.left LoopLift.family LoopLift.split LoopLift.minimum", "Planar target. The unique minimum assumes equal positive lengths and equal weights."),
+    "GM05:C12": ("Exact", "Magnetic.native_step LoopLift.fourier LoopLift.conjugate", "Exact native Fourier step followed by the proposed uniform impulse from empty carriers. Conjugation negates the launch."),
+    "GM05:C14": ("Exact", "LoopLift.offset LoopLift.reverse LoopLift.changed_offset", "An unchanged common offset survives source reversal. The energy difference for an imposed offset change includes a cross term."),
+    "GM06:C03": ("Exact", "Ports.placement Ports.centre_injective", "Adopted radius, actual displaced centre and body translation at positive width. The coaxial test has a separate placement."),
+    "GM06:C19": ("Exact", "Ports.projector Ports.same_samples Ports.rotated_projector Equivariance.rank_two Ports.centre_injective", "Scalar samples on one vector recover its body plane only. The three displaced loops need not sample the same vector."),
 }
 
 

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1129 named public theorems in 84 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1154 named public theorems in 86 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -570,6 +570,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Lens.mirror_response`](TriOctagon/Lens.lean#L206)
 - [`TriOctagon.Lens.imaginary_witness`](TriOctagon/Lens.lean#L220)
 
+## LoopLift · 16
+
+- [`TriOctagon.Loops.horizontal`](TriOctagon/LoopLift.lean#L23)
+- [`TriOctagon.Loops.right`](TriOctagon/LoopLift.lean#L25)
+- [`TriOctagon.Loops.mean_zero`](TriOctagon/LoopLift.lean#L31)
+- [`TriOctagon.Loops.left`](TriOctagon/LoopLift.lean#L35)
+- [`TriOctagon.Loops.family`](TriOctagon/LoopLift.lean#L40)
+- [`TriOctagon.Loops.split`](TriOctagon/LoopLift.lean#L52)
+- [`TriOctagon.Loops.minimum`](TriOctagon/LoopLift.lean#L57)
+- [`TriOctagon.Loops.mismatch`](TriOctagon/LoopLift.lean#L77)
+- [`TriOctagon.Loops.visible`](TriOctagon/LoopLift.lean#L82)
+- [`TriOctagon.Loops.offset`](TriOctagon/LoopLift.lean#L86)
+- [`TriOctagon.Loops.reverse`](TriOctagon/LoopLift.lean#L92)
+- [`TriOctagon.Loops.changed_offset`](TriOctagon/LoopLift.lean#L103)
+- [`TriOctagon.Loops.empty_jump`](TriOctagon/LoopLift.lean#L111)
+- [`TriOctagon.Loops.fourier`](TriOctagon/LoopLift.lean#L113)
+- [`TriOctagon.Loops.conjugate`](TriOctagon/LoopLift.lean#L126)
+- [`TriOctagon.Loops.launch_cost`](TriOctagon/LoopLift.lean#L139)
+
 ## Magnetic · 12
 
 - [`TriOctagon.Magnetic.input_unit`](TriOctagon/Magnetic.lean#L26)
@@ -808,6 +827,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Plateaus.interior_difference`](TriOctagon/Plateaus.lean#L125)
 - [`TriOctagon.Plateaus.continuous_nonzero`](TriOctagon/Plateaus.lean#L139)
 - [`TriOctagon.Plateaus.jump_limit`](TriOctagon/Plateaus.lean#L150)
+
+## Ports · 9
+
+- [`TriOctagon.Loops.rotated_axes`](TriOctagon/Ports.lean#L23)
+- [`TriOctagon.Loops.ordered`](TriOctagon/Ports.lean#L36)
+- [`TriOctagon.Loops.centre_injective`](TriOctagon/Ports.lean#L42)
+- [`TriOctagon.Loops.placement`](TriOctagon/Ports.lean#L55)
+- [`TriOctagon.Loops.projector`](TriOctagon/Ports.lean#L73)
+- [`TriOctagon.Loops.same_samples`](TriOctagon/Ports.lean#L78)
+- [`TriOctagon.Loops.rotated_projector`](TriOctagon/Ports.lean#L88)
+- [`TriOctagon.Loops.blind`](TriOctagon/Ports.lean#L99)
+- [`TriOctagon.Loops.no_decoder`](TriOctagon/Ports.lean#L122)
 
 ## PositiveRay · 17
 

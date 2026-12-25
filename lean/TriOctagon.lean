@@ -84,3 +84,5 @@ public import TriOctagon.Relaxation
 public import TriOctagon.Moments
 public import TriOctagon.CellBounds
 public import TriOctagon.Saturation
+public import TriOctagon.LoopLift
+public import TriOctagon.Ports
