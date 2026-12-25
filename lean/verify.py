@@ -189,6 +189,8 @@ LINKS = {
     "WT-04": ("Exact", "ZeroPort.decoupled ZeroPort.inherited ZeroPort.separate ZeroPort.normal ZeroPort.stationary ZeroPort.transit", "Zero coupling removes feedback for arbitrary added preparations. Uses inherited uniqueness. Includes positive stationary stock in the adjoint kernel."),
     "WT-05": ("Exact", "Preload.early Preload.reaches Preload.scalar Preload.receiving", "From the specified carrier preload, early uniform convergence, integrating-factor formula and conserved total. Strict receiving just after the first transit."),
     "WT-06": ("Exact", "Preload.early_forcing Preload.elapsed Preload.backward Preload.active Preload.return_energy", "Witness characteristic and stated early envelope. Nonzero return in the double-delay interval, a.e. in time for energy traces. No inference of projected feedback."),
+    "WT-01": ("Exact", "SpatialIntegral.formula TimeSlices.entry_value Retarded.clearance_bound Retarded.entry_causal Retarded.causal", "L² histories on finite spatial measures with measurable slice actions, isometric tangent map and strictly positive clearance. The output is clipped to the stated window."),
+    "WT-02": ("Exact", "Retarded.future Retarded.adjoint_formula Retarded.same_norm Prehistory.adjoint_support Prehistory.early_window Prehistory.prehistory TangentRead.tangent_adjoint TangentRead.shifted_test", "Hilbert adjoint includes future-shifted test data, support restriction and both prehistory and forward contributions."),
 }
 
 

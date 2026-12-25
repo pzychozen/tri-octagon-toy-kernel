@@ -148,3 +148,8 @@ public import TriOctagon.CarrierWork
 public import TriOctagon.CutBalance
 public import TriOctagon.ZeroPort
 public import TriOctagon.Preload
+public import TriOctagon.SpatialIntegral
+public import TriOctagon.TimeSlices
+public import TriOctagon.Retarded
+public import TriOctagon.Prehistory
+public import TriOctagon.TangentRead

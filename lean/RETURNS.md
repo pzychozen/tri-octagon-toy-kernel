@@ -13,7 +13,7 @@ Run `lake build TriOctagon.Bloch TriOctagon.SectorReturn` from `lean`. The secon
 For unit cell phase $z$, `imaginary` computes the imaginary part of the middle characteristic coefficient directly from those matrices,
 
 $$
--\frac{\ell g[\ell(1+3g)-g](a-b)(a-c)(b-c)}{abc}\operatorname{Im}z.
+-\frac{\ell g[\ell(1+3g)-g]\,(a-b)(a-c)(b-c)}{abc}\operatorname{Im}z.
 $$
 
 `coefficient` recovers that coefficient from the characteristic polynomial evaluated at $\pm1$. If all roots were real, both evaluations would be real. `obstruction` and `complex_mode` use this contradiction to obtain a non-real eigenvalue when the displayed quantity is nonzero.

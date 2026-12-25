@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1757 named public theorems in 148 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1787 named public theorems in 153 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1332,6 +1332,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 
 - [`TriOctagon.NPC.pre_decrease`](TriOctagon/PreDescent.lean#L86)
 
+## Prehistory · 5
+
+- [`TriOctagon.History.future_support`](TriOctagon/Prehistory.lean#L22)
+- [`TriOctagon.History.adjoint_support`](TriOctagon/Prehistory.lean#L39)
+- [`TriOctagon.History.early_window`](TriOctagon/Prehistory.lean#L56)
+- [`TriOctagon.History.split_time`](TriOctagon/Prehistory.lean#L63)
+- [`TriOctagon.History.prehistory`](TriOctagon/Prehistory.lean#L81)
+
 ## Preload · 10
 
 - [`TriOctagon.Preload.early`](TriOctagon/Preload.lean#L20)
@@ -1577,6 +1585,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 
 - [`TriOctagon.NPC.joint_span`](TriOctagon/RetainedImage.lean#L32)
 
+## Retarded · 8
+
+- [`TriOctagon.History.bounded_entry`](TriOctagon/Retarded.lean#L47)
+- [`TriOctagon.History.clearance_bound`](TriOctagon/Retarded.lean#L77)
+- [`TriOctagon.History.adjoint_formula`](TriOctagon/Retarded.lean#L84)
+- [`TriOctagon.History.same_norm`](TriOctagon/Retarded.lean#L89)
+- [`TriOctagon.History.future`](TriOctagon/Retarded.lean#L93)
+- [`TriOctagon.History.delay`](TriOctagon/Retarded.lean#L100)
+- [`TriOctagon.History.entry_causal`](TriOctagon/Retarded.lean#L105)
+- [`TriOctagon.History.causal`](TriOctagon/Retarded.lean#L131)
+
 ## Returning · 15
 
 - [`TriOctagon.Returning.cap_sq`](TriOctagon/Returning.lean#L25)
@@ -1807,6 +1826,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Spatial.threshold`](TriOctagon/Spatial.lean#L107)
 - [`TriOctagon.Spatial.interior_angle`](TriOctagon/Spatial.lean#L125)
 
+## SpatialIntegral · 10
+
+- [`TriOctagon.History.history_L1`](TriOctagon/SpatialIntegral.lean#L34)
+- [`TriOctagon.History.joint`](TriOctagon/SpatialIntegral.lean#L71)
+- [`TriOctagon.History.point`](TriOctagon/SpatialIntegral.lean#L76)
+- [`TriOctagon.History.squareIntegrable`](TriOctagon/SpatialIntegral.lean#L85)
+- [`TriOctagon.History.estimate`](TriOctagon/SpatialIntegral.lean#L112)
+- [`TriOctagon.History.spatial_bound`](TriOctagon/SpatialIntegral.lean#L126)
+- [`TriOctagon.History.formula`](TriOctagon/SpatialIntegral.lean#L130)
+- [`TriOctagon.History.pairable`](TriOctagon/SpatialIntegral.lean#L134)
+- [`TriOctagon.History.tested`](TriOctagon/SpatialIntegral.lean#L144)
+- [`TriOctagon.History.assembled_adjoint`](TriOctagon/SpatialIntegral.lean#L154)
+
 ## Spectrum · 19
 
 - [`TriOctagon.Spectrum.mode_origin`](TriOctagon/Spectrum.lean#L20)
@@ -2020,6 +2052,11 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.lifted_edge`](TriOctagon/SyncEdges.lean#L64)
 - [`TriOctagon.NPC.sync_edge`](TriOctagon/SyncEdges.lean#L78)
 
+## TangentRead · 2
+
+- [`TriOctagon.History.tangent_adjoint`](TriOctagon/TangentRead.lean#L39)
+- [`TriOctagon.History.shifted_test`](TriOctagon/TangentRead.lean#L47)
+
 ## Throat · 11
 
 - [`TriOctagon.Central.next_det`](TriOctagon/Throat.lean#L15)
@@ -2043,6 +2080,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Tilt.orthogonal_iff`](TriOctagon/Tilt.lean#L59)
 - [`TriOctagon.Tilt.orthonormal_iff`](TriOctagon/Tilt.lean#L70)
 - [`TriOctagon.Tilt.gram_poly`](TriOctagon/Tilt.lean#L79)
+
+## TimeSlices · 5
+
+- [`TriOctagon.History.restrict_norm`](TriOctagon/TimeSlices.lean#L43)
+- [`TriOctagon.History.projected`](TriOctagon/TimeSlices.lean#L54)
+- [`TriOctagon.History.entry_norm`](TriOctagon/TimeSlices.lean#L68)
+- [`TriOctagon.History.entry_value`](TriOctagon/TimeSlices.lean#L76)
+- [`TriOctagon.History.future_value`](TriOctagon/TimeSlices.lean#L92)
 
 ## Toroid · 12
 

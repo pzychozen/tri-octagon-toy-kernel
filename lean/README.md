@@ -55,6 +55,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Aligned control and finite receiver | [Rim and disk](RECEIVER.md) | A single rim sample suffices in the aligned control. Latest delays agree more generally. |
 | Periodic transport | [Carrier work](CARRIERWORK.md) and [two cuts](CUTS.md) | The registered cut signs and the carrier energy bound use explicitly stated solution regularity. |
 | Empty and preloaded transport | [Preload and return](PRELOAD.md) | The witness uses initial carrier stock. The incoming return is measured before projection. |
+| Finite history windows | [Retarded observation](WT.md) | The adjoint uses future shifts and retains the prehistory contribution to work. |
 
 ## Reproduce the checks
 
