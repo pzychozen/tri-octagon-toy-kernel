@@ -108,6 +108,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Nonlinear branch | [M2 to M3](ABCGRAPH.md) | A normalized onset, 128 local patches and the independent terminal root. |
 | Receiver recovery | [Receiving episode](RECEIVING.md) | A single solution supplies all three measurement times and the stock comparisons. |
 | Complete RETURN schedule | [800 updates](RETURN.md) | Recompute the two derivative rows, center defect and five Cartesian entries in Lean. |
+| Native critical expansion | [M2 series](M2SERIES.md) | Taylor remainders and the actual normalized residual at onset. |
+| Observation history | [Two sample lists](HISTORY_ROWS.md) | Clock and cache initialization, seven axial diagnostics and the atlas receipts. |
 
 ## Reproduce the checks
 

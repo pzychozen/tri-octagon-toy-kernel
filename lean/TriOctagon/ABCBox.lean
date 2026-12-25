@@ -16,11 +16,15 @@ abbrev Field := ℝ → V → V
 def mid (i : ℕ) : ℝ := (node i + node (i+1))/2
 def domain (p : Record) := closedBall (center p) 1
 
-structure Enclosed (R : Field) (i : ℕ) (p : Record) : Prop where
+structure Estimates (R : Field) (i : ℕ) (p : Record) : Prop where
   valMid : Holds p.mid (R (mid i) (center p))
   param : ∀ μ ∈ interval i, ∃ d, HasDerivWithinAt (fun t => R t (center p)) d (interval i) μ ∧ Holds p.slope d
   state : ∀ μ ∈ interval i, ∀ x ∈ domain p, ∃ d, HasFDerivAt (R μ) (derivative d) x ∧ Held p.J scale d
-  varies : ∀ x ∈ domain p, ContinuousOn (fun μ => R μ x) (interval i)
+
+/-- Continuity only at a zero, with the state fixed there. -/
+structure Enclosed (R : Field) (i : ℕ) (p : Record) : Prop extends Estimates R i p where
+  atRoot : ∀ μ ∈ interval i, ∀ x ∈ domain p, R μ x = 0 →
+    ContinuousWithinAt (fun t => R t x) (interval i) μ
 
 def next (R : Field) (p : Record) (μ : ℝ) (x : V) := x - pre p (R μ x)
 
@@ -51,7 +55,7 @@ theorem motion (hp : Pass p) (h : Enclosed R i p) (ht : μ ∈ interval i) :
   change ‖F μ‖ ≤ _
   linarith only [hm,hz,nearby ht,norm_le_norm_sub_add (F μ) (F (mid i))]
 
-theorem lip (hp : Pass p) (h : Enclosed R i p) (ht : μ ∈ interval i) {x y : V}
+theorem estimate_lip (hp : Pass p) (h : Estimates R i p) (ht : μ ∈ interval i) {x y : V}
     (hx : x ∈ domain p) (hy : y ∈ domain p) :
     dist (next R p μ x) (next R p μ y) ≤ 614/1000 * dist x y := by
   have hb (z : V) (hz : z ∈ domain p) :
@@ -68,6 +72,11 @@ theorem lip (hp : Pass p) (h : Enclosed R i p) (ht : μ ∈ interval i) {x y : V
   rw [dist_eq_norm,dist_eq_norm]
   exact (convex_closedBall _ _).norm_image_sub_le_of_norm_fderiv_le
     (fun z hz => (hb z hz).1) (fun z hz => (hb z hz).2) hy hx
+
+theorem lip (hp : Pass p) (h : Enclosed R i p) (ht : μ ∈ interval i) {x y : V}
+    (hx : x ∈ domain p) (hy : y ∈ domain p) :
+    dist (next R p μ x) (next R p μ y) ≤ 614/1000 * dist x y := by
+  exact estimate_lip hp h.toEstimates ht hx hy
 
 theorem interior (hp : Pass p) (h : Enclosed R i p) (ht : μ ∈ interval i) {x : V}
     (hx : x ∈ domain p) (hr : R μ x = 0) : dist x (center p) < 1/2 := by

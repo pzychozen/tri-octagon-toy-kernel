@@ -74,7 +74,7 @@ theorem graph (h : Inputs R) : ∃ f, Graph R f := by
     obtain ⟨hx,hr⟩ := hf μ i hi ht
     have hc : ContinuousWithinAt (fun t => next R (record i) t (f μ)) (interval i) μ :=
       continuousWithinAt_const.sub ((pre (record i)).continuous.continuousAt.comp_continuousWithinAt
-        ((h i hi).varies _ hx _ ht))
+        ((h i hi).atRoot _ ht _ hx hr))
     apply Metric.continuousWithinAt_iff.mpr
     intro ε hε
     obtain ⟨δ,hδ,hd⟩ := Metric.continuousWithinAt_iff.mp hc (ε/3) (by positivity)

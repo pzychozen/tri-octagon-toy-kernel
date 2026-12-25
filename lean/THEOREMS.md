@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3874 named public theorems in 422 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **4043 named public theorems in 443 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -15,17 +15,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 ## ABCAtZero · 0
 
 
-## ABCBox · 9
+## ABCBox · 10
 
-- [`TriOctagon.ABC.mid_mem`](TriOctagon/ABCBox.lean#L27)
-- [`TriOctagon.ABC.nearby`](TriOctagon/ABCBox.lean#L32)
-- [`TriOctagon.ABC.center_mem`](TriOctagon/ABCBox.lean#L38)
-- [`TriOctagon.ABC.motion`](TriOctagon/ABCBox.lean#L40)
-- [`TriOctagon.ABC.lip`](TriOctagon/ABCBox.lean#L54)
-- [`TriOctagon.ABC.interior`](TriOctagon/ABCBox.lean#L72)
-- [`TriOctagon.ABC.unique`](TriOctagon/ABCBox.lean#L78)
-- [`TriOctagon.ABC.exists_inside`](TriOctagon/ABCBox.lean#L84)
-- [`TriOctagon.ABC.refine_target`](TriOctagon/ABCBox.lean#L103)
+- [`TriOctagon.ABC.mid_mem`](TriOctagon/ABCBox.lean#L31)
+- [`TriOctagon.ABC.nearby`](TriOctagon/ABCBox.lean#L36)
+- [`TriOctagon.ABC.center_mem`](TriOctagon/ABCBox.lean#L42)
+- [`TriOctagon.ABC.motion`](TriOctagon/ABCBox.lean#L44)
+- [`TriOctagon.ABC.estimate_lip`](TriOctagon/ABCBox.lean#L58)
+- [`TriOctagon.ABC.lip`](TriOctagon/ABCBox.lean#L76)
+- [`TriOctagon.ABC.interior`](TriOctagon/ABCBox.lean#L81)
+- [`TriOctagon.ABC.unique`](TriOctagon/ABCBox.lean#L87)
+- [`TriOctagon.ABC.exists_inside`](TriOctagon/ABCBox.lean#L93)
+- [`TriOctagon.ABC.refine_target`](TriOctagon/ABCBox.lean#L112)
 
 ## ABCChart · 10
 
@@ -39,6 +40,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.continuous`](TriOctagon/ABCChart.lean#L74)
 - [`TriOctagon.ABC.refined_onset`](TriOctagon/ABCChart.lean#L89)
 - [`TriOctagon.ABC.refined_end`](TriOctagon/ABCChart.lean#L96)
+
+## ABCClose · 4
+
+- [`TriOctagon.ABC.zero_root`](TriOctagon/ABCClose.lean#L17)
+- [`TriOctagon.ABC.supply_continuity`](TriOctagon/ABCClose.lean#L29)
+- [`TriOctagon.ABC.certified`](TriOctagon/ABCClose.lean#L44)
+- [`TriOctagon.ABC.from_estimates`](TriOctagon/ABCClose.lean#L47)
 
 ## ABCConnection · 5
 
@@ -140,7 +148,7 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.anchored`](TriOctagon/ABCOnset.lean#L63)
 - [`TriOctagon.ABC.from_right`](TriOctagon/ABCOnset.lean#L66)
 - [`TriOctagon.ABC.removable`](TriOctagon/ABCOnset.lean#L73)
-- [`TriOctagon.ABC.leading`](TriOctagon/ABCOnset.lean#L90)
+- [`TriOctagon.ABC.leading`](TriOctagon/ABCOnset.lean#L91)
 
 ## ABCReal · 8
 
@@ -155,6 +163,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 
 ## ABCRecords · 0
 
+
+## ABCRoot · 4
+
+- [`TriOctagon.ABC.raw_bounds`](TriOctagon/ABCRoot.lean#L15)
+- [`TriOctagon.ABC.raw_nu`](TriOctagon/ABCRoot.lean#L34)
+- [`TriOctagon.ABC.raw_positive`](TriOctagon/ABCRoot.lean#L39)
+- [`TriOctagon.ABC.root_smooth`](TriOctagon/ABCRoot.lean#L59)
 
 ## ABCSmooth · 6
 
@@ -461,6 +476,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.AtlasCensus.unresolved`](TriOctagon/AtlasCensus.lean#L127)
 - [`TriOctagon.AtlasCensus.depth`](TriOctagon/AtlasCensus.lean#L135)
 
+## AtlasReview · 4
+
+- [`TriOctagon.AtlasReview.reconcile`](TriOctagon/AtlasReview.lean#L446)
+- [`TriOctagon.AtlasReview.references`](TriOctagon/AtlasReview.lean#L455)
+- [`TriOctagon.AtlasReview.receipts`](TriOctagon/AtlasReview.lean#L459)
+- [`TriOctagon.AtlasReview.qualified`](TriOctagon/AtlasReview.lean#L468)
+
 ## Attachment · 18
 
 - [`TriOctagon.Attachment.decode_add`](TriOctagon/Attachment.lean#L29)
@@ -481,6 +503,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Attachment.step_identity`](TriOctagon/Attachment.lean#L161)
 - [`TriOctagon.Attachment.conjugacy`](TriOctagon/Attachment.lean#L167)
 - [`TriOctagon.Attachment.iterates`](TriOctagon/Attachment.lean#L171)
+
+## AxialChecks · 7
+
+- [`TriOctagon.AxialChecks.cross`](TriOctagon/AxialChecks.lean#L28)
+- [`TriOctagon.AxialChecks.orthogonal`](TriOctagon/AxialChecks.lean#L39)
+- [`TriOctagon.AxialChecks.rebuild`](TriOctagon/AxialChecks.lean#L46)
+- [`TriOctagon.AxialChecks.gram_check`](TriOctagon/AxialChecks.lean#L59)
+- [`TriOctagon.AxialChecks.snapshot`](TriOctagon/AxialChecks.lean#L63)
+- [`TriOctagon.AxialChecks.congruent`](TriOctagon/AxialChecks.lean#L81)
+- [`TriOctagon.AxialChecks.budget`](TriOctagon/AxialChecks.lean#L87)
 
 ## AxialLedger · 9
 
@@ -2413,6 +2445,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Historical.changed_profile`](TriOctagon/Historical.lean#L73)
 - [`TriOctagon.Historical.zero_angle`](TriOctagon/Historical.lean#L84)
 
+## HistoryRows · 6
+
+- [`TriOctagon.HistoryRows.read_new`](TriOctagon/HistoryRows.lean#L61)
+- [`TriOctagon.HistoryRows.matched`](TriOctagon/HistoryRows.lean#L65)
+- [`TriOctagon.HistoryRows.with_terminal`](TriOctagon/HistoryRows.lean#L84)
+- [`TriOctagon.HistoryRows.initial_only`](TriOctagon/HistoryRows.lean#L89)
+- [`TriOctagon.HistoryRows.refresh_iff`](TriOctagon/HistoryRows.lean#L93)
+- [`TriOctagon.HistoryRows.nonzero_cache`](TriOctagon/HistoryRows.lean#L110)
+
 ## Increments · 5
 
 - [`TriOctagon.NPC.potential_lower`](TriOctagon/Increments.lean#L20)
@@ -2602,6 +2643,183 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Loops.matched`](TriOctagon/LoopWork.lean#L54)
 - [`TriOctagon.Loops.signed_cost`](TriOctagon/LoopWork.lean#L66)
 - [`TriOctagon.Loops.interjump`](TriOctagon/LoopWork.lean#L77)
+
+## M2Angles · 8
+
+- [`TriOctagon.M2Series.bounded_error`](TriOctagon/M2Angles.lean#L16)
+- [`TriOctagon.M2Series.atan_error`](TriOctagon/M2Angles.lean#L30)
+- [`TriOctagon.M2Series.O3.cubic`](TriOctagon/M2Angles.lean#L57)
+- [`TriOctagon.M2Series.O3.sin`](TriOctagon/M2Angles.lean#L77)
+- [`TriOctagon.M2Series.O3.atan`](TriOctagon/M2Angles.lean#L87)
+- [`TriOctagon.M2Series.O3.cos`](TriOctagon/M2Angles.lean#L91)
+- [`TriOctagon.M2Series.arg_jet`](TriOctagon/M2Angles.lean#L111)
+- [`TriOctagon.M2Series.norm_jet`](TriOctagon/M2Angles.lean#L119)
+
+## M2Arc · 7
+
+- [`TriOctagon.ABC.centre_nu`](TriOctagon/M2Arc.lean#L27)
+- [`TriOctagon.ABC.arc_input`](TriOctagon/M2Arc.lean#L32)
+- [`TriOctagon.ABC.arc_parameter`](TriOctagon/M2Arc.lean#L52)
+- [`TriOctagon.ABC.arc_real`](TriOctagon/M2Arc.lean#L55)
+- [`TriOctagon.ABC.arc_cubic`](TriOctagon/M2Arc.lean#L63)
+- [`TriOctagon.ABC.arc_imag`](TriOctagon/M2Arc.lean#L78)
+- [`TriOctagon.ABC.arc_quotient`](TriOctagon/M2Arc.lean#L84)
+
+## M2Centre · 6
+
+- [`TriOctagon.ABC.arc_radial_limit`](TriOctagon/M2Centre.lean#L21)
+- [`TriOctagon.ABC.arc_angular_limit`](TriOctagon/M2Centre.lean#L31)
+- [`TriOctagon.ABC.arc_limit`](TriOctagon/M2Centre.lean#L44)
+- [`TriOctagon.ABC.amplitude_tendsto`](TriOctagon/M2Centre.lean#L62)
+- [`TriOctagon.ABC.arc_convert`](TriOctagon/M2Centre.lean#L72)
+- [`TriOctagon.ABC.centre_limit`](TriOctagon/M2Centre.lean#L84)
+
+## M2Divided · 7
+
+- [`TriOctagon.M2Series.Bound.square_limit`](TriOctagon/M2Divided.lean#L15)
+- [`TriOctagon.M2Series.E2.divide`](TriOctagon/M2Divided.lean#L24)
+- [`TriOctagon.M2Series.O3.divide`](TriOctagon/M2Divided.lean#L36)
+- [`TriOctagon.M2Series.unit_mode`](TriOctagon/M2Divided.lean#L45)
+- [`TriOctagon.M2Series.Input.read_jet`](TriOctagon/M2Divided.lean#L54)
+- [`TriOctagon.M2Series.Input.exchange_jet`](TriOctagon/M2Divided.lean#L63)
+- [`TriOctagon.M2Series.Input.exchange_limit`](TriOctagon/M2Divided.lean#L72)
+
+## M2Feedback · 6
+
+- [`TriOctagon.M2Series.Input.phase`](TriOctagon/M2Feedback.lean#L26)
+- [`TriOctagon.M2Series.Input.pair`](TriOctagon/M2Feedback.lean#L31)
+- [`TriOctagon.M2Series.lambda_family`](TriOctagon/M2Feedback.lean#L38)
+- [`TriOctagon.M2Series.Input.tilt`](TriOctagon/M2Feedback.lean#L45)
+- [`TriOctagon.M2Series.Input.driven`](TriOctagon/M2Feedback.lean#L60)
+- [`TriOctagon.M2Series.slope_formula`](TriOctagon/M2Feedback.lean#L83)
+
+## M2Gauge · 8
+
+- [`TriOctagon.M2Series.fits_dot`](TriOctagon/M2Gauge.lean#L15)
+- [`TriOctagon.M2Series.center_real`](TriOctagon/M2Gauge.lean#L23)
+- [`TriOctagon.M2Series.positive_anchor`](TriOctagon/M2Gauge.lean#L33)
+- [`TriOctagon.M2Series.center_arg`](TriOctagon/M2Gauge.lean#L40)
+- [`TriOctagon.M2Series.regular`](TriOctagon/M2Gauge.lean#L48)
+- [`TriOctagon.M2Series.resolve`](TriOctagon/M2Gauge.lean#L58)
+- [`TriOctagon.M2Series.gauge_jet`](TriOctagon/M2Gauge.lean#L69)
+- [`TriOctagon.M2Series.response_jet`](TriOctagon/M2Gauge.lean#L90)
+
+## M2Left · 3
+
+- [`TriOctagon.M2Series.symmetric`](TriOctagon/M2Left.lean#L12)
+- [`TriOctagon.M2Series.right_mode`](TriOctagon/M2Left.lean#L20)
+- [`TriOctagon.M2Series.left_mode`](TriOctagon/M2Left.lean#L44)
+
+## M2Linear · 6
+
+- [`TriOctagon.M2Series.neighbors`](TriOctagon/M2Linear.lean#L12)
+- [`TriOctagon.M2Series.gauge_first`](TriOctagon/M2Linear.lean#L27)
+- [`TriOctagon.M2Series.normal_component`](TriOctagon/M2Linear.lean#L39)
+- [`TriOctagon.M2Series.critical_action`](TriOctagon/M2Linear.lean#L48)
+- [`TriOctagon.M2Series.linear_projection`](TriOctagon/M2Linear.lean#L58)
+- [`TriOctagon.M2Series.quadratic_projection`](TriOctagon/M2Linear.lean#L67)
+
+## M2Modes · 8
+
+- [`TriOctagon.M2Series.mode_repr`](TriOctagon/M2Modes.lean#L23)
+- [`TriOctagon.M2Series.mode_dot`](TriOctagon/M2Modes.lean#L30)
+- [`TriOctagon.M2Series.companion_dot`](TriOctagon/M2Modes.lean#L37)
+- [`TriOctagon.M2Series.mu_companion`](TriOctagon/M2Modes.lean#L45)
+- [`TriOctagon.M2Series.crit_action`](TriOctagon/M2Modes.lean#L55)
+- [`TriOctagon.M2Series.lin_coord`](TriOctagon/M2Modes.lean#L64)
+- [`TriOctagon.M2Series.change_coord`](TriOctagon/M2Modes.lean#L74)
+- [`TriOctagon.M2Series.Input.imag_coord`](TriOctagon/M2Modes.lean#L88)
+
+## M2Moving · 7
+
+- [`TriOctagon.M2Series.shift_dot`](TriOctagon/M2Moving.lean#L22)
+- [`TriOctagon.M2Series.Input.pivot_real`](TriOctagon/M2Moving.lean#L29)
+- [`TriOctagon.M2Series.Input.pivot_arg`](TriOctagon/M2Moving.lean#L40)
+- [`TriOctagon.M2Series.output_eq`](TriOctagon/M2Moving.lean#L49)
+- [`TriOctagon.M2Series.Input.moving`](TriOctagon/M2Moving.lean#L60)
+- [`TriOctagon.M2Series.projected_change`](TriOctagon/M2Moving.lean#L81)
+- [`TriOctagon.M2Series.Input.moving_projection`](TriOctagon/M2Moving.lean#L95)
+
+## M2Pre · 7
+
+- [`TriOctagon.M2Series.coefficient_well`](TriOctagon/M2Pre.lean#L19)
+- [`TriOctagon.M2Series.coefficient_eps`](TriOctagon/M2Pre.lean#L24)
+- [`TriOctagon.M2Series.coefficient_three`](TriOctagon/M2Pre.lean#L25)
+- [`TriOctagon.M2Series.coefficient_two`](TriOctagon/M2Pre.lean#L26)
+- [`TriOctagon.M2Series.pre_real`](TriOctagon/M2Pre.lean#L34)
+- [`TriOctagon.M2Series.pre_imag`](TriOctagon/M2Pre.lean#L46)
+- [`TriOctagon.M2Series.pre_jet`](TriOctagon/M2Pre.lean#L57)
+
+## M2Series · 29
+
+- [`TriOctagon.M2Series.Bound.of_limit`](TriOctagon/M2Series.lean#L20)
+- [`TriOctagon.M2Series.Bound.const`](TriOctagon/M2Series.lean#L24)
+- [`TriOctagon.M2Series.Bound.add`](TriOctagon/M2Series.lean#L25)
+- [`TriOctagon.M2Series.Bound.sub`](TriOctagon/M2Series.lean#L30)
+- [`TriOctagon.M2Series.Bound.mul`](TriOctagon/M2Series.lean#L35)
+- [`TriOctagon.M2Series.Bound.pow`](TriOctagon/M2Series.lean#L42)
+- [`TriOctagon.M2Series.Bound.monomial`](TriOctagon/M2Series.lean#L48)
+- [`TriOctagon.M2Series.Bound.comp`](TriOctagon/M2Series.lean#L50)
+- [`TriOctagon.M2Series.Bound.vanish`](TriOctagon/M2Series.lean#L53)
+- [`TriOctagon.M2Series.E2.limit`](TriOctagon/M2Series.lean#L61)
+- [`TriOctagon.M2Series.E2.congr`](TriOctagon/M2Series.lean#L67)
+- [`TriOctagon.M2Series.E2.const`](TriOctagon/M2Series.lean#L70)
+- [`TriOctagon.M2Series.E2.add`](TriOctagon/M2Series.lean#L72)
+- [`TriOctagon.M2Series.E2.sub`](TriOctagon/M2Series.lean#L79)
+- [`TriOctagon.M2Series.E2.mul`](TriOctagon/M2Series.lean#L86)
+- [`TriOctagon.M2Series.E2.scale`](TriOctagon/M2Series.lean#L96)
+- [`TriOctagon.M2Series.E2.shift`](TriOctagon/M2Series.lean#L98)
+- [`TriOctagon.M2Series.E2.perturb`](TriOctagon/M2Series.lean#L104)
+- [`TriOctagon.M2Series.E2.inv`](TriOctagon/M2Series.lean#L110)
+- [`TriOctagon.M2Series.E2.sqrt`](TriOctagon/M2Series.lean#L121)
+- [`TriOctagon.M2Series.O3.congr`](TriOctagon/M2Series.lean#L141)
+- [`TriOctagon.M2Series.O3.limit`](TriOctagon/M2Series.lean#L144)
+- [`TriOctagon.M2Series.O3.add`](TriOctagon/M2Series.lean#L148)
+- [`TriOctagon.M2Series.O3.sub`](TriOctagon/M2Series.lean#L154)
+- [`TriOctagon.M2Series.O3.scale`](TriOctagon/M2Series.lean#L160)
+- [`TriOctagon.M2Series.O3.mulEven`](TriOctagon/M2Series.lean#L165)
+- [`TriOctagon.M2Series.O3.divEven`](TriOctagon/M2Series.lean#L171)
+- [`TriOctagon.M2Series.O3.mulOdd`](TriOctagon/M2Series.lean#L175)
+- [`TriOctagon.M2Series.O3.remainder`](TriOctagon/M2Series.lean#L181)
+
+## M2Sync · 13
+
+- [`TriOctagon.M2Series.Fits.add`](TriOctagon/M2Sync.lean#L17)
+- [`TriOctagon.M2Series.Fits.diff`](TriOctagon/M2Sync.lean#L19)
+- [`TriOctagon.M2Series.Fits.scale`](TriOctagon/M2Sync.lean#L21)
+- [`TriOctagon.M2Series.Fits.sin`](TriOctagon/M2Sync.lean#L23)
+- [`TriOctagon.M2Series.Fits.cos`](TriOctagon/M2Sync.lean#L28)
+- [`TriOctagon.M2Series.Fits.mulEven`](TriOctagon/M2Sync.lean#L31)
+- [`TriOctagon.M2Series.Fits.arg`](TriOctagon/M2Sync.lean#L33)
+- [`TriOctagon.M2Series.pre_phase`](TriOctagon/M2Sync.lean#L43)
+- [`TriOctagon.M2Series.pre_radius`](TriOctagon/M2Sync.lean#L48)
+- [`TriOctagon.M2Series.harmonic_pair`](TriOctagon/M2Sync.lean#L54)
+- [`TriOctagon.M2Series.lambda_critical`](TriOctagon/M2Sync.lean#L60)
+- [`TriOctagon.M2Series.sync_angle`](TriOctagon/M2Sync.lean#L67)
+- [`TriOctagon.M2Series.sync_jet`](TriOctagon/M2Sync.lean#L76)
+
+## M2Taylor · 8
+
+- [`TriOctagon.M2Series.trace_read`](TriOctagon/M2Taylor.lean#L19)
+- [`TriOctagon.M2Series.slice_trace`](TriOctagon/M2Taylor.lean#L23)
+- [`TriOctagon.M2Series.read_proj`](TriOctagon/M2Taylor.lean#L37)
+- [`TriOctagon.M2Series.read_q`](TriOctagon/M2Taylor.lean#L47)
+- [`TriOctagon.M2Series.trace_jet`](TriOctagon/M2Taylor.lean#L53)
+- [`TriOctagon.M2Series.real_residual`](TriOctagon/M2Taylor.lean#L58)
+- [`TriOctagon.M2Series.finite_remainder`](TriOctagon/M2Taylor.lean#L67)
+- [`TriOctagon.M2Series.pinned_remainder`](TriOctagon/M2Taylor.lean#L74)
+
+## M2Variation · 9
+
+- [`TriOctagon.M2Series.Shift.add`](TriOctagon/M2Variation.lean#L28)
+- [`TriOctagon.M2Series.Shift.diff`](TriOctagon/M2Variation.lean#L35)
+- [`TriOctagon.M2Series.Shift.scale`](TriOctagon/M2Variation.lean#L41)
+- [`TriOctagon.M2Series.Shift.sin`](TriOctagon/M2Variation.lean#L47)
+- [`TriOctagon.M2Series.Shift.cos`](TriOctagon/M2Variation.lean#L53)
+- [`TriOctagon.M2Series.Shift.mulEven`](TriOctagon/M2Variation.lean#L56)
+- [`TriOctagon.M2Series.Shift.modulate`](TriOctagon/M2Variation.lean#L61)
+- [`TriOctagon.M2Series.Shift.arg`](TriOctagon/M2Variation.lean#L68)
+- [`TriOctagon.M2Series.Input.pre_jet`](TriOctagon/M2Variation.lean#L77)
 
 ## Magnetic · 12
 
@@ -4893,6 +5111,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 ## TubeMap · 1
 
 - [`TriOctagon.Tube.compute`](TriOctagon/TubeMap.lean#L61)
+
+## TubeOrbit · 11
+
+- [`TriOctagon.Tube.cartesian`](TriOctagon/TubeOrbit.lean#L12)
+- [`TriOctagon.Tube.meridian`](TriOctagon/TubeOrbit.lean#L19)
+- [`TriOctagon.Tube.magnitude`](TriOctagon/TubeOrbit.lean#L21)
+- [`TriOctagon.Tube.turning`](TriOctagon/TubeOrbit.lean#L23)
+- [`TriOctagon.Tube.shift_continuous`](TriOctagon/TubeOrbit.lean#L30)
+- [`TriOctagon.Tube.normalized`](TriOctagon/TubeOrbit.lean#L40)
+- [`TriOctagon.Tube.smooth_remap`](TriOctagon/TubeOrbit.lean#L44)
+- [`TriOctagon.Tube.admissible`](TriOctagon/TubeOrbit.lean#L53)
+- [`TriOctagon.Tube.advance_blocks`](TriOctagon/TubeOrbit.lean#L63)
+- [`TriOctagon.Tube.on_chart`](TriOctagon/TubeOrbit.lean#L70)
+- [`TriOctagon.Tube.response`](TriOctagon/TubeOrbit.lean#L75)
 
 ## TubePath · 4
 

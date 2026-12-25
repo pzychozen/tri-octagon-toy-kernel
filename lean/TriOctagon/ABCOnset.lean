@@ -70,7 +70,8 @@ theorem from_right : 𝓝[>] (0:ℝ) ≤ 𝓝[corridor] 0 := by
     (eventually_lt_nhds (by norm_num : (0:ℝ)<1/200)).filter_mono
       (nhdsWithin_le_nhds (s:=Set.Ioi 0))] with b hb he using ⟨(show 0 < b from hb).le,he.le⟩
 
-theorem removable (hi : Inputs (residual u)) {x : V} (hx : x ∈ domain (record 0)) :
+theorem removable (hi : Inputs (residual u)) {x : V} (hx : x ∈ domain (record 0))
+    (hz : residual u 0 x = 0) :
     Tendsto (fun b => ordinary u b x) (𝓝[>] 0) (𝓝 (limiting u x)) := by
   have hm : (0:ℝ) ∈ BranchPatches.interval 0 := by norm_num [BranchPatches.interval,BranchPatches.node]
   have hr : 𝓝[>] (0:ℝ) ≤ 𝓝[BranchPatches.interval 0] 0 := by
@@ -81,7 +82,7 @@ theorem removable (hi : Inputs (residual u)) {x : V} (hx : x ∈ domain (record 
         (nhdsWithin_le_nhds (s:=Set.Ioi 0))] with b hb he
     norm_num [BranchPatches.interval,BranchPatches.node]
     exact ⟨(show 0 < b from hb).le,he.le⟩
-  have hs := ((hi 0 (by decide)).varies _ hx _ hm).tendsto.mono_left hr
+  have hs := ((hi 0 (by decide)).atRoot _ hm _ hx hz).tendsto.mono_left hr
   rw [show residual u 0 x = limiting u x by simp [residual]] at hs
   refine hs.congr' ?_
   filter_upwards [self_mem_nhdsWithin] with b hb
