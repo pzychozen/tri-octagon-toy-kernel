@@ -63,6 +63,11 @@ LINKS = {
     "SRG-GEO-03": ("Exact", "Plateaus.log_branch Plateaus.continuous_nonzero Plateaus.same_plateau Plateaus.interior_difference Plateaus.jump_limit", "Signed compression on distinct, nonzero limiting inputs."),
     "SRG-EQUAL-01": ("Exact", "Splitting.active_equal Splitting.all_active", "Common frequencies, common input amplitude, all rows active."),
     "SRG-EQUAL-02": ("Exact", "Splitting.two_agree Splitting.singleton_agrees Splitting.three_positions Splitting.common_split Splitting.active_bands Splitting.both_enhanced Splitting.bands_split Splitting.source_splits", "Three-particle active/skip mechanism and a separate two-band all-active witness."),
+    "NRG-03": ("Exact", "Metrics.from_coordinates Metrics.square_factor Metrics.to_symmetric Metrics.spectral_coordinates Metrics.criterion", "Arbitrary finite real square matrix, with a real invertible coordinate change. The metric can mix sites."),
+    "PHASE-01": ("Exact", "Reconstruction.rep_props Reconstruction.next_invariant Reconstruction.lifted_update Reconstruction.history Overlap.phase_history", "Closed evolution and reconstruction for each natural time under the stated invariant-domain hypotheses."),
+    "PHASE-02": ("Exact", "Overlap.branch_resolved Overlap.phase_overlap Overlap.phase_nonidentity", "Principal angles on the admitted arc. The strict example uses the inherited nesting bound."),
+    "PHASE-03": ("Exact", "Bearings.same_line Bearings.affine_axes Bearings.decode_rotation Bearings.positioned_endpoint", "One stationary support per positioned panel with the prescribed frame signs."),
+    "PHASE-04": ("Exact", "Bearings.tangent_gram Bearings.universal_rotation", "A single proper ambient rotation for every admitted state with fixed labels."),
 }
 
 

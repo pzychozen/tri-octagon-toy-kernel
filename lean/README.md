@@ -19,6 +19,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Cube, crystal, spherical extensions and portal panels | [Crystal and panel guide](CRYSTAL.md) | The directions are geometric. The joint power measurement is an explicit experimental choice. |
 | Discrete map, half-turn, covers, symmetry and sharp bound | [Native kernel](KERNEL.md) | Exact complex arithmetic with a specified value of the argument at zero. |
 | Raw coherence and return periods | [Coherence](COHERENCE.md) | A return is assumed when deriving its phase remainder and repetitions. |
+| Retained coordinates and fixed support axes | [Phase reconstruction](BEARINGS.md) | The initial common phase and the admitted domain are explicit. |
 | Chirality, intensity, harmonic sampling, reciprocal pairs and signed grids | [Readouts](READOUTS.md) | Staged observations and committed historical averages are separate. |
 | Six-site linear response | [Response](RESPONSE.md) | The supplied linearization and chosen parameter interval matter. |
 | Finite-ring contraction and positive triad | [Normal modes and balance](NORMAL.md) | Linearized blocks with the current update order. |

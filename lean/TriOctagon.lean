@@ -46,3 +46,7 @@ public import TriOctagon.Quotient
 public import TriOctagon.Neighbors
 public import TriOctagon.Plateaus
 public import TriOctagon.Splitting
+public import TriOctagon.Metrics
+public import TriOctagon.Bearings
+public import TriOctagon.Reconstruction
+public import TriOctagon.Overlap

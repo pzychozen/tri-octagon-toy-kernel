@@ -26,3 +26,7 @@ $$
 $$
 
 Consequently the generator discriminant is nonnegative, with equality exactly at equal radii. The final response can also have a repeated root when a scalar multiplier degenerates. `roots` handles these cases without dividing by that multiplier. With $(a,b,c)=(1,2,3)$ and $g=\ell=1/10$, `unbalanced` exhibits failure of positive diagonal balance while both transverse roots remain real.
+
+## General positive metrics
+
+[Metrics.lean](TriOctagon/Metrics.lean) proves the [finite real criterion](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/spectral.tex#L4) for any real square matrix $J$. It allows a symmetric positive definite $G$ with $GJ=J^T G$ exactly when there is an invertible real $T$ with $TJ=DT$ for a real diagonal $D$. Given $G$, its positive square root conjugates $J$ to a real symmetric matrix and the spectral theorem provides the coordinates. In the reverse direction, take $G=T^T T$. The columns of $T^{-1}$ are the eigenvectors. This permits repeated eigenvalues and requires a full eigenbasis.
