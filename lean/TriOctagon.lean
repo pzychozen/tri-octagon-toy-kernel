@@ -172,3 +172,13 @@ public import TriOctagon.StaticLoad
 public import TriOctagon.WireRate
 public import TriOctagon.Sampling
 public import TriOctagon.PosedSource
+public import TriOctagon.SmallRotor
+public import TriOctagon.InverseRoot
+public import TriOctagon.Boxes
+public import TriOctagon.Enclose
+public import TriOctagon.Turning
+public import TriOctagon.StrictCone
+public import TriOctagon.TurnOpen
+public import TriOctagon.Capture
+public import TriOctagon.TailEstimate
+public import TriOctagon.TurnTail

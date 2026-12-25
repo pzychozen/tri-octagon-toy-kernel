@@ -63,6 +63,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Fixed centers | [Static load](STATIC_LOAD.md) | Native increments, pair work and a matched switch-off with the proposed stores. |
 | Sampling | [Exact tangent samples](SAMPLING.md) | Inverse-distance wire derivatives and the 1,024-site sign certificate. |
 | Smooth sources | [Posed density](POSED_SOURCE.md) | Normalized radial profiles, mass and moment integrals of the adopted dictionary. |
+| Original turning trajectory | [Turn, capture and convergence](TURNING.md) | Certified mean increments, all 50 steps, a common cone and the tail estimate for nearby entrances. |
 
 ## Reproduce the checks
 
@@ -87,4 +88,4 @@ A theorem verifies its formal statement. Connecting a definition to a particular
 
 ## Continuing the formalization
 
-Further steps include deriving response matrices directly from the differentiable native map on its regular chart and connecting local polynomials to those derivatives. The [turning enclosure](../notebook/045_Science_Atlas/CAPTURE_REVIEW.md) and the [alternating branch](../notebook/045_Science_Atlas/PAPERS.md#alternating-branch) need separate certified interval and continuation arguments. A checked numerical fixture alone cannot supply either proof.
+The [turning trajectory](TURNING.md) now has its own Lean enclosure and convergence proof. Further steps include deriving response matrices directly from the differentiable native map on its regular chart and connecting local polynomials to those derivatives. The [alternating branch](../notebook/045_Science_Atlas/PAPERS.md#alternating-branch) still needs separate certified interval and continuation arguments.
