@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1694 named public theorems in 142 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1710 named public theorems in 144 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -319,6 +319,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Clock.translation`](TriOctagon/Clock.lean#L69)
 - [`TriOctagon.Clock.return_iff`](TriOctagon/Clock.lean#L78)
 - [`TriOctagon.Clock.shear_roots`](TriOctagon/Clock.lean#L92)
+
+## Coaxial · 8
+
+- [`TriOctagon.Coaxial.geometry`](TriOctagon/Coaxial.lean#L22)
+- [`TriOctagon.Coaxial.clearance`](TriOctagon/Coaxial.lean#L29)
+- [`TriOctagon.Coaxial.periodic`](TriOctagon/Coaxial.lean#L35)
+- [`TriOctagon.Coaxial.pair`](TriOctagon/Coaxial.lean#L39)
+- [`TriOctagon.Coaxial.positive`](TriOctagon/Coaxial.lean#L49)
+- [`TriOctagon.Coaxial.sign`](TriOctagon/Coaxial.lean#L70)
+- [`TriOctagon.Coaxial.rim`](TriOctagon/Coaxial.lean#L81)
+- [`TriOctagon.Coaxial.centre`](TriOctagon/Coaxial.lean#L87)
 
 ## Coherence · 17
 
@@ -1382,6 +1393,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.real_diagonal`](TriOctagon/RealClosure.lean#L86)
 - [`TriOctagon.NPC.real_symmetric`](TriOctagon/RealClosure.lean#L90)
 - [`TriOctagon.NPC.real_energy`](TriOctagon/RealClosure.lean#L94)
+
+## Receiver · 8
+
+- [`TriOctagon.Receiver.proper`](TriOctagon/Receiver.lean#L19)
+- [`TriOctagon.Receiver.registered`](TriOctagon/Receiver.lean#L24)
+- [`TriOctagon.Receiver.component`](TriOctagon/Receiver.lean#L44)
+- [`TriOctagon.Receiver.upper`](TriOctagon/Receiver.lean#L56)
+- [`TriOctagon.Receiver.latest`](TriOctagon/Receiver.lean#L69)
+- [`TriOctagon.Receiver.early`](TriOctagon/Receiver.lean#L79)
+- [`TriOctagon.Receiver.plateau`](TriOctagon/Receiver.lean#L85)
+- [`TriOctagon.Receiver.bounds`](TriOctagon/Receiver.lean#L99)
 
 ## Reciprocal · 20
 

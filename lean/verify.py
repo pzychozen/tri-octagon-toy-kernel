@@ -181,6 +181,9 @@ LINKS = {
     "ROUTE-02": ("Exact", "CutDistance.lower CutDistance.cut_distance CutDistance.nearest CutDistance.criterion CutDistance.silent_pair", "Minimum over the periodic cover with the stated empty characteristic and source support. No positive gap inside support."),
     "ROUTE-03": ("Exact", "Launch.receiver_state Launch.native_debit Launch.receiver_gain Launch.positive Launch.before_arrival", "Nonzero empty launch with the specified port equations and launch limits. Receiving precedes each strictly positive eligible arrival bound."),
     "CADENCE-02": ("Exact", "PostJump.area_pre PostJump.gap_retained PostJump.area_post PostJump.ports_identity PostJump.drive_lower PostJump.first_exchange", "Native PHASE step and 0 < φ ≤ 1/100 with inherited launch premises. The positive interval is pointwise in phase and coefficients."),
+    "GM06:C02": ("Exact", "Coaxial.geometry Coaxial.clearance Coaxial.pair Coaxial.positive Coaxial.sign Coaxial.centre Coaxial.rim", "Aligned coaxial control only. Finite radii, positive gain, nonzero axial separation. Zero at the center and a signed tangent measurement on the rim."),
+    "GM06:C15": ("Exact", "Ports.centre_injective Receiver.proper Receiver.registered Receiver.component LoopLift.fourier", "Held launch, distinct source centers and the cyclically registered finite receiver. The body and circle centers differ."),
+    "GM06:C18": ("Exact", "Receiver.upper Receiver.latest Receiver.early Receiver.plateau Receiver.bounds", "Straight delays with a held plateau and zero prehistory. The disk and rim share their latest delay. Strict waiting gives a neighborhood."),
 }
 
 

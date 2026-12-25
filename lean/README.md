@@ -52,6 +52,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Staged measurements | [Rank and blind inputs](RANK.md) | Rank is over the reals and depends on the input stratum. |
 | Paired drives | [Signals and timing](SIGNALS.md) | Directional bias depends on temporal cross-phase. Height can resolve a calibrated complex amplitude pair. |
 | Source support and first receiving | [Routes and cadence](REDISCOVERY.md) | Initial debit and gain hold on an interval that can depend on the preparation. |
+| Aligned control and finite receiver | [Rim and disk](RECEIVER.md) | A single rim sample suffices in the aligned control. Latest delays agree more generally. |
 
 ## Reproduce the checks
 

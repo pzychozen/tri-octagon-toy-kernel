@@ -142,3 +142,5 @@ public import TriOctagon.Regional
 public import TriOctagon.CutDistance
 public import TriOctagon.Launch
 public import TriOctagon.PostJump
+public import TriOctagon.Coaxial
+public import TriOctagon.Receiver
