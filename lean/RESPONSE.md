@@ -1,35 +1,26 @@
-# Six-ring phase response
+# What fixes a response?
 
-[Lean module](TriOctagon/Response.lean) · [Observer derivation](../notebook/045_Science_Atlas/DESKTOP.md) · [Instrument](../notebook/TriOcta_Lab/web/atlas-desktop.js) · [Native Response Geometry §§9–10](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_GEOMETRY/manuscript/spectral.tex)
+The following results concern separate mathematical models. The comparison depends on which measurements and constitutive laws are specified. Run `lake build TriOctagon.ResponseProbe TriOctagon.LoopScope`.
 
-Run `lake build TriOctagon.Response` from the `lean` directory. All declarations use `TriOctagon.Response`.
+## Frozen test in a prescribed smooth field
 
-## What the block assumes
+[GM01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GRAVITY_MAGNETISM_SOURCE_CORRESPONDENCE/publication/v0.1/evidence/GM01/GRAVITY_AND_MAGNETISM.md#L193) specifies a test energy. With fixed mass \(m\), external fields \(\Phi,H\), location \(x\) and moment \(a\), let \(U=m\Phi(x)-a\cdot H(x)\). For an instantaneous displacement \(v\) and rotation \(\dot a=\omega\times a\), [SmoothResponse](TriOctagon/SmoothResponse.lean) proves
 
-The six-ring extension repeats the radii $(1-\tau,1,1+\tau)$ twice with $g=(1-\tau^2)/4$. The wells vary with $\tau$ to keep this background fixed. The starting point is the paper's linearized phase prestage in the sector where the second cell takes the opposite perturbation. The minus signs across the cell boundary encode this choice. The harmonic kick follows the prestage, with detuning $d=3\lambda-1$.
+\[
+-\dot U=F\cdot v+\tau\cdot\omega,\qquad
+F=-m\nabla\Phi+\nabla(a\cdot H),\qquad \tau=a\times H .
+\]
 
-`cancel_radii` justifies eliminating denominators for $-1<\tau<1$. At $d=0$, `rank_one_formula` derives
+The gradient holds the test moment fixed. [ResponseProbe](TriOctagon/ResponseProbe.lean) proves that measurements for all these variations uniquely identify that force and torque. `posed` applies directly to the [smooth solution](NEWTON.md) for a finite ensemble at any test point. Smooth supports may overlap.
 
-$$
-J=\frac{\tau^2}{4}(1,-1,1)^\mathsf{T}(1+\tau,2,1-\tau).
-$$
+For a calibrated acceleration \(z\) satisfying \(mz=F\), replace the coefficient in the gravitational force by \(p\) and the inertial coefficient by \(r\). Matching both work and response identifies \(p=r=m\) when \(\nabla\Phi\ne0\) and \(z\ne0\). `degeneracies` gives both exceptional cases. At a zero gradient, the work cannot distinguish passive masses. At zero acceleration, the inertial mass drops out. The calibration and mechanical laws remain external assumptions in GM01:EXT-02.
 
-For nonzero $\tau$, `image_line` and `nonzero_response` show that every point of the line is reachable and the middle input basis vector has a nonzero response. `square_zero` proves $J^2=0$. `no_positive_metric` rules out any positive pairing that vanishes against zero and makes this block self-adjoint.
+## A passive loop has two separate gaps
 
-## The sign window
+[GM05 §5](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/DIPOLE_FIELDS_PASSIVE_LOOP_READOUT/publication/v0.1/manuscript/05_scope.tex) leaves a source of work and a receiving law unspecified. [LoopScope](TriOctagon/LoopScope.lean) strengthens the [one-step tests](BINDINGS.md) for GM05:C21.
 
-`characteristic_formula` expands the determinant from the three response columns. `scaled_formula` substitutes $d=u\tau^4$ and $\xi=w\tau^4$ before dividing out the overall factor $\tau^{12}$ for nonzero $\tau$. `depressed_form` verifies the instrument's discriminant formula. `discriminant_factor` writes the scaled discriminant as $(27/1024)u^3p_v(u)$ with $v=\tau^2$.
+* Even if a recorder keeps the whole incoming signal, a triad updated independently by \(F\) follows \(F^n(q)\) for every input. No decoder of its entire trajectory alone can distinguish two different messages in that setting.
+* An added law that sends the successor to its negative when the sensed signal is nonzero agrees in silence and leaves each one-step axial record unchanged. It changes the registered state whenever the successor is nonzero. This is a witness of ambiguity. The sign represents the same common-phase class.
+* If the baseline already balances, the empty signed benchmark launch needs additional work \(270750001\,L a^2/40000000000000000\), strictly positive for \(L>0\) and \(a\ne0\). If either of two accounts can cover this cost, a whole interval of different nonnegative allocations balances identically, even at fixed initial funds.
 
-For $0\le v\le 1/400$, `slope_bound` and `decreasing` use a divided difference of $p_v$ over the whole interval $[-1,1]$. `unique_crossing` proves there is exactly one zero $c$ of $p_v$ in $(1/2,1)$. `sign_window` establishes all three cases.
-
-| Scaled detuning in $[-1,1]$ | Scaled discriminant |
-|---|---|
-| $u<0$ or $c<u$ | Negative |
-| $u=0$ or $u=c$ | Zero |
-| $0<u<c$ | Positive |
-
-At $\tau=1/1000$, `bracket_fixed` certifies $0.698365<c<0.698366$ by exact rational evaluations. The observer uses $0.001\le\tau\le0.05$. Although the scaled polynomial extends to $\tau=0$, the change of spectral variable degenerates there.
-
-[Unfolding.lean](TriOctagon/Unfolding.lean) now supplies the root classification. It first produces a real root by an intermediate value argument. The remaining quadratic splits according to the sign of the cubic discriminant. `unfolding` applies the result to the original characteristic polynomial for 0 < |τ| ≤ 1/20 and −1 ≤ u ≤ 1/2. A negative u gives a nonreal conjugate pair, a positive u gives three distinct real roots, and at zero `jordan` provides invertible coordinates in which the block sends (x,y,z) to (y,0,0).
-
-`fixed_background` checks the prescribed background in the nonlinear recurrence. The response proof takes the two supplied linearized phase operators as its starting point. Deriving that linearization, analyzing the other cell sector, determining the Jordan structure at the second zero and testing nonlinear stability remain separate tasks.
+These results leave the actual donor and any receiving feedback law open. [The separate switch tests](CARRIERSWITCH.md) examine the existing RX, WT and PHASE candidates.

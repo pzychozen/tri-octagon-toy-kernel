@@ -112,6 +112,9 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Observation history | [Two sample lists](HISTORY_ROWS.md) | Clock and cache initialization, seven axial diagnostics and the atlas receipts. |
 | Smooth static fields | [Newton inverse](NEWTON.md) · [Fourier modes](WINDOWMODE.md) | Existence, uniqueness and the nonzero spatial frequency formula. |
 | Phase response | [Native insertion](PHASERESPONSE.md) · [Analytic M2 germ](M2GERM.md) | Finite phase derivatives, projected slope and a right derivative at onset. |
+| Inherited results | [Triads, routes and orbits](INHERITED.md) | Screened radii and metric, pulse retiming and the single mass-shell criterion. |
+| Carrier comparisons | [What survives each switch](CARRIERSWITCH.md) | Equal energy with a different Fourier successor, WT port and PHASE domain. |
+| Source and receiver | [Response and ambiguity](RESPONSE.md) | Work, smooth force probes, passive histories and donor allocations. |
 
 ## Reproduce the checks
 

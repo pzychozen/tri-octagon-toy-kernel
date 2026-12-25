@@ -10,9 +10,15 @@ These checks use [the physics tree at 83a7c0f5](https://github.com/pzychozen/tri
 * January's worked 3 × 3 example uses unit spacing in both directions, step 0.1, limit 9 and offset 10⁻⁹. The proof evaluates the stencil on every cell. The nonlinear term reads the incoming field. Both compressors agree on the center and four edge entries. On the four zero corners the paper compressor returns 1 and the signed one returns 0.
 * In March's Infinity update, exchanging the two sectors before the simultaneous update commutes with swapping its output precisely when each coordinate already equals its own neighbor mean. This holds for every common cross coefficient, including the assigned sinusoid. The statement concerns rows with neighbors before later gains.
 
+[TowerRow](TriOctagon/TowerRow.lean) checks (28) and (29) in §8.3. An empty neighbor set or weight sum below 10⁻¹⁰ skips the entire mix. On an active row, moving the additive matches inside the sine multiplier gives the same result exactly when the sine or the total addition vanishes. At phase zero, a positive constant row strictly grows under positive total additions and normalized neighbor weights. These statements stop before H, fusion and compression.
+
+With Ω = 0.244, the static zeta argument exceeds one for positive ω exactly when ω > Ω/φ. The boundary gives one. At ω = Ωφⁿ for natural n, the argument is 2n + 3 and the older odd index must be m = n + 1. These bands pass the diagnostic cutoff of 1.01. This is an index calculation with no time recursion or measured coupling.
+
 These differences do not establish historical chronology. [ORIG-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRIC_ORIGINS_AND_NORMALIZATION/publication/v0.2/history.tex#L2) explicitly concerns a retrospective account. The neighboring [geometry proofs](TriOctagon/Origins.lean) cannot establish the author's motivation.
 
 ## Counting the frozen atlas
+
+[AtlasReview](TriOctagon/AtlasReview.lean) checks the revalidation and receipt. The optional [source checker](check_records.py) also compares the ordered registry, changes, every evidence list, all receipt items and the three caveat records with the pinned JSON. See [the scope of the record proofs](HISTORY_ROWS.md).
 
 [AtlasCensus](TriOctagon/AtlasCensus.lean) checks the finite table for [ATLAS-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/completeness/v0.2/TRIOCTAGON_CURRENT_KERNEL_MATHEMATICAL_COMPLETENESS_REVIEW_v0.2.md#L139). The declared ranges agree in order with all 75 keys and none occurs twice. There are 24 core, 27 optional, 8 historical, 13 research-only and 3 open entries. The depth counts are 47 full, 11 sufficient and 17 inapplicable. Eight software, six historical literal and three deliberately open rows account exactly for those 17. The three open keys are O01, O02 and O03.
 

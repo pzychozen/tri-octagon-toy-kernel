@@ -90,6 +90,43 @@ def record(root, name):
     raise SystemExit(f"Source differs from pinned blob at {path}")
 
 
+def review(x, checks):
+    """Match the finite inputs to AtlasReview against both frozen JSON records."""
+    lean = (Path(__file__).with_name("TriOctagon") / "AtlasReview.lean").read_text(encoding="utf-8")
+
+    def key(i):
+        return f'("{i[0]}",{int(i[1:])})'
+
+    def literal(value):
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+    def declaration(name, rows, sep=",\n   "):
+        match = re.search(rf"^def {name} : .*? :=\s*(.*?)(?=\n\S|\n\n|\Z)", lean, re.M | re.S)
+        require(match and match[1] == "[" + sep.join(rows) + "]", f"AtlasReview.{name}")
+
+    declaration("registry", map(literal, x["artifacts"]))
+    declaration("changes", map(key, x["closure_reassessments"]), ",")
+    declaration("revision", (
+        f'⟨{key(r["LEDGER_ID"])}, {literal(r["prior_row_preserved"])}, '
+        f'{literal(r["contradiction_found"])}, {literal(r["coverage_review"])},\n'
+        f'     {literal(r["evidence_artifacts"])}⟩'
+        for r in x["row_revalidations"]
+    ))
+
+    def item(c):
+        m = re.fullmatch(r"row ([A-Z]\d\d) frozen identity, evidence and reassessment", c["name"])
+        entry = f".row {key(m[1])}" if m else f'.other {literal(c["name"])}'
+        return f'({entry}, {literal(c["passed"])})'
+
+    declaration("receipt", map(item, checks["checks"]))
+    *head, last = x["runtime_caveat_register"]
+    fields = ("entry", "status", "caveat_status", "investigated_in_v02")
+    declaration("caveats", ("(" + ", ".join(literal(r[k]) for k in fields) + ")" for r in head))
+    pair = f'({literal(last["status"])}, {literal(last["clears_prior_caveats"])})'
+    require(last["entry"] == "SUPPLEMENT_F" and
+            f"def supplement : String × Bool := {pair}" in lean.splitlines(), "AtlasReview.supplement")
+
+
 def census(text):
     x = json.loads(text["atlas"])
     rows = x["ledger_rows"]
@@ -118,6 +155,7 @@ def census(text):
             and any(r.get("clears_prior_caveats") is False and r["entry"] == "SUPPLEMENT_F"
                     for r in caveats), "runtime caveats")
     checks = json.loads(text["results"])
+    review(x, checks)
     require(len(checks["checks"]) == checks["checks_passed"] == checks["checks_total"] == 138
             and all(c["passed"] is True for c in checks["checks"]), "saved receipt")
     print("ATLAS-01   75 rows, 67 preserved + 8 reassessed. 138 recorded passes. 07/08 caveats open.")
