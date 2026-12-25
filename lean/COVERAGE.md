@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 154** means Lean proves the stated mathematical result under the recorded premises.
+- **Exact · 158** means Lean proves the stated mathematical result under the recorded premises.
 - **Part · 1** identifies the narrower result shown in the row.
-- **Pending · 81** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Pending · 77** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -369,7 +369,7 @@ history · see source
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [THREE-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reconstruction/source/02_quotient_scaling.tex#L5) | Pending | The generic reduced Three-Way map admits the stated Klein-four normalization with explicit involutions. |  — |
+| [THREE-I-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reconstruction/source/02_quotient_scaling.tex#L5) | Exact | The generic reduced Three-Way map admits the stated Klein-four normalization with explicit involutions. | [`Klein.involutions`](TriOctagon/Klein.lean#L24), [`Klein.fibres`](TriOctagon/Klein.lean#L29), [`Klein.coherent`](TriOctagon/Klein.lean#L38), [`Klein.change_variables`](TriOctagon/Klein.lean#L46), [`Klein.invertible`](TriOctagon/Klein.lean#L54), [`Klein.normalized`](TriOctagon/Klein.lean#L66), [`Klein.constant`](TriOctagon/Klein.lean#L34), [`Klein.klein_four`](TriOctagon/Klein.lean#L77), [`Klein.four_distinct`](TriOctagon/Klein.lean#L81) Homogeneous identities at nonzero discriminant with a coherent square root. Includes the A = 1 constant rational specialization. |
 
 ## [THREE-II · Three-Way II: Reciprocal Hierarchy](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reciprocal_hierarchy/source/main.tex)
 
@@ -377,7 +377,7 @@ history · see source
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [THREE-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reciprocal_hierarchy/source/06_bridge.tex#L94) | Pending | The retained bridge supplies a finite S3 action/incidence correspondence, not a native physical evolution. |  — |
+| [THREE-II-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/three_way_reciprocal_hierarchy/source/06_bridge.tex#L94) | Exact | The retained bridge supplies a finite S3 action/incidence correspondence, not a native physical evolution. | [`Patches.rotate_face`](TriOctagon/Patches.lean#L34), [`Patches.reverse_face`](TriOctagon/Patches.lean#L42), [`Patches.action`](TriOctagon/Patches.lean#L54), [`Patches.incidence`](TriOctagon/Patches.lean#L59), [`Patches.ordered_pair`](TriOctagon/Patches.lean#L65), [`Patches.normal_words`](TriOctagon/Patches.lean#L73), [`Patches.regular`](TriOctagon/Patches.lean#L77) Finite S3 action on the six whole measurement patches with the chosen label and orientation. No continuous calibration or evolution follows. |
 
 ## [SRG-I · SRG-I: Foundational Reconstruction](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_I_FOUNDATIONAL_RECONSTRUCTION/publication/v0.1.1/manuscript/SRG_I_v0.1.1.tex)
 
@@ -488,8 +488,8 @@ srg · v0.1-R1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [VOL-III-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/manuscript.tex#L171) | Pending | Tower II uses band-wide fusion with its own staged operator and band logic. |  — |
-| [VOL-III-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/universe_sections.tex#L1) | Pending | Universe uses ordered local weighted centers; sequential writes alter what later points read. |  — |
+| [VOL-III-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/manuscript.tex#L171) | Exact | Tower II uses band-wide fusion with its own staged operator and band logic. | [`Fusion.commute`](TriOctagon/Fusion.lean#L60), [`Fusion.untouched`](TriOctagon/Fusion.lean#L55), [`Fusion.band_delta`](TriOctagon/Fusion.lean#L72), [`Fusion.bridge`](TriOctagon/Fusion.lean#L86), [`Tower.tower_linear`](TriOctagon/Tower.lean#L97), [`Tower.guard_boundary`](TriOctagon/Tower.lean#L73), [`Tower.tower_stage`](TriOctagon/Tower.lean#L157) Tower II band-wide center and staged amplitude rule with incoming selections, labels, normalization data and noise supplied. |
+| [VOL-III-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/universe_sections.tex#L1) | Exact | Universe uses ordered local weighted centers; sequential writes alter what later points read. | [`Fusion.frontier`](TriOctagon/Fusion.lean#L125), [`Fusion.ordered_write`](TriOctagon/Fusion.lean#L131), [`Fusion.correction`](TriOctagon/Fusion.lean#L142), [`Fusion.reciprocal`](TriOctagon/Fusion.lean#L161), [`Fusion.locality`](TriOctagon/Fusion.lean#L170), [`Fusion.return_visible`](TriOctagon/Fusion.lean#L183), [`Tower.universe_linear`](TriOctagon/Tower.lean#L104), [`Tower.universe_stage`](TriOctagon/Tower.lean#L167) Ordered local centers and dependency on earlier writes. The selected graph, normalization data and draws are inputs. |
 | [VOL-III-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/closing_sections.tex#L68) | Pending | The volume closes its accepted SIM06/SIM07 reconstruction scopes while retaining finite-record limits, unrecovered original trajectories/runtime environments and the separate R3 and deferred-study qualifications. |  — |
 
 ## [EARLY-01 · Early SRG Recursive Motion: Stateful Feedback and Finite Replays](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/SIM01_REPORT.md)

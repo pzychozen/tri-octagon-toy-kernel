@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1572 named public theorems in 129 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1615 named public theorems in 133 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -636,6 +636,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.FourierBox.unique_pair`](TriOctagon/FourierBox.lean#L259)
 - [`TriOctagon.FourierBox.positive_range`](TriOctagon/FourierBox.lean#L280)
 
+## Fusion · 17
+
+- [`TriOctagon.Fusion.mass_pos`](TriOctagon/Fusion.lean#L25)
+- [`TriOctagon.Fusion.center_singleton`](TriOctagon/Fusion.lean#L29)
+- [`TriOctagon.Fusion.center_ext`](TriOctagon/Fusion.lean#L35)
+- [`TriOctagon.Fusion.center_delta`](TriOctagon/Fusion.lean#L40)
+- [`TriOctagon.Fusion.band_skip`](TriOctagon/Fusion.lean#L49)
+- [`TriOctagon.Fusion.untouched`](TriOctagon/Fusion.lean#L55)
+- [`TriOctagon.Fusion.commute`](TriOctagon/Fusion.lean#L60)
+- [`TriOctagon.Fusion.band_delta`](TriOctagon/Fusion.lean#L72)
+- [`TriOctagon.Fusion.bridge`](TriOctagon/Fusion.lean#L86)
+- [`TriOctagon.Fusion.prior`](TriOctagon/Fusion.lean#L106)
+- [`TriOctagon.Fusion.after`](TriOctagon/Fusion.lean#L114)
+- [`TriOctagon.Fusion.frontier`](TriOctagon/Fusion.lean#L125)
+- [`TriOctagon.Fusion.ordered_write`](TriOctagon/Fusion.lean#L131)
+- [`TriOctagon.Fusion.correction`](TriOctagon/Fusion.lean#L142)
+- [`TriOctagon.Fusion.reciprocal`](TriOctagon/Fusion.lean#L161)
+- [`TriOctagon.Fusion.locality`](TriOctagon/Fusion.lean#L170)
+- [`TriOctagon.Fusion.return_visible`](TriOctagon/Fusion.lean#L183)
+
 ## Graph · 9
 
 - [`TriOctagon.Graph.lap_total`](TriOctagon/Graph.lean#L15)
@@ -732,6 +752,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.summable_prestageSq`](TriOctagon/Increments.lean#L39)
 - [`TriOctagon.NPC.summable_increment_sq`](TriOctagon/Increments.lean#L46)
 - [`TriOctagon.NPC.increments`](TriOctagon/Increments.lean#L54)
+
+## Klein · 9
+
+- [`TriOctagon.Klein.involutions`](TriOctagon/Klein.lean#L24)
+- [`TriOctagon.Klein.fibres`](TriOctagon/Klein.lean#L29)
+- [`TriOctagon.Klein.constant`](TriOctagon/Klein.lean#L34)
+- [`TriOctagon.Klein.coherent`](TriOctagon/Klein.lean#L38)
+- [`TriOctagon.Klein.change_variables`](TriOctagon/Klein.lean#L46)
+- [`TriOctagon.Klein.invertible`](TriOctagon/Klein.lean#L54)
+- [`TriOctagon.Klein.normalized`](TriOctagon/Klein.lean#L66)
+- [`TriOctagon.Klein.klein_four`](TriOctagon/Klein.lean#L77)
+- [`TriOctagon.Klein.four_distinct`](TriOctagon/Klein.lean#L81)
 
 ## Lens · 21
 
@@ -1099,6 +1131,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Interference.broadcast_range`](TriOctagon/Panel.lean#L159)
 - [`TriOctagon.Interference.broadcast_injective`](TriOctagon/Panel.lean#L165)
 - [`TriOctagon.Interference.scalar_reading`](TriOctagon/Panel.lean#L177)
+
+## Patches · 9
+
+- [`TriOctagon.Patches.rotate_place`](TriOctagon/Patches.lean#L21)
+- [`TriOctagon.Patches.reverse_place`](TriOctagon/Patches.lean#L28)
+- [`TriOctagon.Patches.rotate_face`](TriOctagon/Patches.lean#L34)
+- [`TriOctagon.Patches.reverse_face`](TriOctagon/Patches.lean#L42)
+- [`TriOctagon.Patches.action`](TriOctagon/Patches.lean#L54)
+- [`TriOctagon.Patches.incidence`](TriOctagon/Patches.lean#L59)
+- [`TriOctagon.Patches.ordered_pair`](TriOctagon/Patches.lean#L65)
+- [`TriOctagon.Patches.normal_words`](TriOctagon/Patches.lean#L73)
+- [`TriOctagon.Patches.regular`](TriOctagon/Patches.lean#L77)
 
 ## Placement · 7
 
@@ -1870,6 +1914,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fading.dir_distance`](TriOctagon/TorusMap.lean#L80)
 - [`TriOctagon.Fading.limit_circle`](TriOctagon/TorusMap.lean#L86)
 - [`TriOctagon.Fading.contraction`](TriOctagon/TorusMap.lean#L112)
+
+## Tower · 8
+
+- [`TriOctagon.Fusion.exchange_lin`](TriOctagon/Tower.lean#L54)
+- [`TriOctagon.Fusion.guard_boundary`](TriOctagon/Tower.lean#L73)
+- [`TriOctagon.Fusion.tower_linear`](TriOctagon/Tower.lean#L97)
+- [`TriOctagon.Fusion.universe_linear`](TriOctagon/Tower.lean#L104)
+- [`TriOctagon.Fusion.skipped`](TriOctagon/Tower.lean#L111)
+- [`TriOctagon.Fusion.separate`](TriOctagon/Tower.lean#L135)
+- [`TriOctagon.Fusion.tower_stage`](TriOctagon/Tower.lean#L157)
+- [`TriOctagon.Fusion.universe_stage`](TriOctagon/Tower.lean#L167)
 
 ## Transport · 34
 

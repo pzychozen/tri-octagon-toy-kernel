@@ -129,3 +129,7 @@ public import TriOctagon.MomentLaw
 public import TriOctagon.Ordering
 public import TriOctagon.Forces
 public import TriOctagon.PairedGap
+public import TriOctagon.Klein
+public import TriOctagon.Patches
+public import TriOctagon.Fusion
+public import TriOctagon.Tower

@@ -170,6 +170,10 @@ LINKS = {
     "GM01:COND-02": ("Part", "Forces.pair_energy Forces.external_energy Forces.gravity_rate Forces.magnetic_rate Forces.dipole_force Forces.torque Forces.exchange_power Forces.mechanical_rate Forces.conserved", "Pair energies, forces, torque and fixed-source mechanical conservation. The static field variation needs a separate proof."),
     "PAIR-I-01": ("Exact", "PairedGap.median_unique PairedGap.median_interior PairedGap.crossings PairedGap.patch_plane PairedGap.crossing_tangent PairedGap.transverse", "Uniqueness in the prescribed median-plane family. Exactly the two paired finite triangles are crossed, with normal tangents."),
     "PAIR-I-02": ("Exact", "PairedGap.seam_clearance PairedGap.clear_surface PairedGap.pairwise_clearance PairedGap.plane_obstruction", "Clearance from the filled shell and the other carrier circles. The six contacts cannot all lie in one plane."),
+    "THREE-I-01": ("Exact", "Klein.involutions Klein.fibres Klein.coherent Klein.change_variables Klein.invertible Klein.normalized Klein.constant Klein.klein_four Klein.four_distinct", "Homogeneous identities at nonzero discriminant with a coherent square root. Includes the A = 1 constant rational specialization."),
+    "THREE-II-01": ("Exact", "Patches.rotate_face Patches.reverse_face Patches.action Patches.incidence Patches.ordered_pair Patches.normal_words Patches.regular", "Finite S3 action on the six whole measurement patches with the chosen label and orientation. No continuous calibration or evolution follows."),
+    "VOL-III-01": ("Exact", "Fusion.commute Fusion.untouched Fusion.band_delta Fusion.bridge Tower.tower_linear Tower.guard_boundary Tower.tower_stage", "Tower II band-wide center and staged amplitude rule with incoming selections, labels, normalization data and noise supplied."),
+    "VOL-III-02": ("Exact", "Fusion.frontier Fusion.ordered_write Fusion.correction Fusion.reciprocal Fusion.locality Fusion.return_visible Tower.universe_linear Tower.universe_stage", "Ordered local centers and dependency on earlier writes. The selected graph, normalization data and draws are inputs."),
 }
 
 
