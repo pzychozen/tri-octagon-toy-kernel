@@ -153,6 +153,14 @@ LINKS = {
     "RX-03": ("Exact", "Cadence.one Cadence.still Cadence.decoupled", "Assumes the inherited conserving exchange flow. Zero couplings give fixed core, free translation group and constant receiver between jumps."),
     "CADENCE-01": ("Exact", "Cadence.telescope Cadence.recovery Cadence.indexed Cadence.moving Cadence.witness", "Finite pre-jump windows, positive initial external stock for ratios. An aligned native example moves the floor while capacity stays zero."),
     "CADENCE-03": ("Exact", "Cadence.small", "Right continuity at zero dwell gives the lifted native update. For a moved state the displacement per dwell diverges."),
+    "BRIDGE-II-01": ("Exact", "Hamiltonian.derivative Hamiltonian.contraction Hamiltonian.complex_rate Hamiltonian.solution", "The chosen isotropic H and contraction convention fix the minus sign. Includes the exponential solution."),
+    "BRIDGE-III-01": ("Exact", "Hamiltonian.polar Hamiltonian.chart_derivative Hamiltonian.area Hamiltonian.partial_rate Hamiltonian.symmetric Hamiltonian.integrability", "Positive actions for polar coordinates. On open convex charts, a differentiable clock one-form has a primitive iff the signed rate cross-partials agree."),
+    "NRG-05": ("Exact", "Bloch.coefficient Bloch.obstruction Bloch.imaginary Bloch.complex_mode Bloch.larger_ring Bloch.lift_block Bloch.ring_mode", "Nonreal mode on the stated ring of 3q sites for q at least three with distinct positive radii and the nondegenerate gain product."),
+    "RET-02": ("Exact", "Returning.cap_return Sectors.strict_stage Sectors.interior_sync Sectors.strict_block Sectors.aligned_return SectorReturn.minimum_return SectorReturn.at_start SectorReturn.fixed", "Regular finite return at the specified PHASE tuple in the radius-three ball. One cyclic entrance into the closed ordinary sixty-degree sector suffices."),
+    "RET-03": ("Exact", "Returning.prestage_cost Returning.step_cost Returning.triangle_cycle Returning.chord Returning.angle Returning.exclude_quarter", "The three-update chord and angle bounds exclude the two quarter-phase remainders only."),
+    "CZ-01": ("Exact", "Throat.area_identity Throat.positive_wedges Throat.actual_twist Throat.throat Throat.throat_height", "From the shifted section vertices for either hand. A unique positive minimum corresponds to a complementary maximum."),
+    "CZ-02": ("Exact", "ContactThreshold.frozen_threshold ContactThreshold.wave_flip ContactThreshold.first_four ContactThreshold.clock_contacts", "Continuous frozen amplitude test and separate twelve-sample clock under the specified clearance hypotheses."),
+    "CZ-04": ("Exact", "ChiralStep.native_pair ChiralStep.finite_step ChiralStep.magnitude_criterion ChiralDomains.uniform_gain ChiralDomains.uniform_loss", "Weighted finite-step test and uniform margins on the two supplied closed domains. Entry into those domains is separate."),
 }
 
 

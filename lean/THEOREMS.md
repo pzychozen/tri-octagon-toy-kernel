@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1351 named public theorems in 107 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1424 named public theorems in 116 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -130,6 +130,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Benchmark.gravity_sign`](TriOctagon/Benchmark.lean#L148)
 - [`TriOctagon.Benchmark.identified`](TriOctagon/Benchmark.lean#L156)
 
+## Bloch · 7
+
+- [`TriOctagon.Bloch.coefficient`](TriOctagon/Bloch.lean#L33)
+- [`TriOctagon.Bloch.obstruction`](TriOctagon/Bloch.lean#L50)
+- [`TriOctagon.Bloch.imaginary`](TriOctagon/Bloch.lean#L68)
+- [`TriOctagon.Bloch.complex_mode`](TriOctagon/Bloch.lean#L76)
+- [`TriOctagon.Bloch.larger_ring`](TriOctagon/Bloch.lean#L87)
+- [`TriOctagon.Bloch.lift_block`](TriOctagon/Bloch.lean#L113)
+- [`TriOctagon.Bloch.ring_mode`](TriOctagon/Bloch.lean#L133)
+
 ## Bound · 9
 
 - [`TriOctagon.Bound.peak_sq`](TriOctagon/Bound.lean#L21)
@@ -248,6 +258,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CellBounds.code`](TriOctagon/CellBounds.lean#L109)
 - [`TriOctagon.CellBounds.codes`](TriOctagon/CellBounds.lean#L112)
 
+## ChiralDomains · 8
+
+- [`TriOctagon.Central.third_angles`](TriOctagon/ChiralDomains.lean#L53)
+- [`TriOctagon.Central.fourth_angles`](TriOctagon/ChiralDomains.lean#L84)
+- [`TriOctagon.Central.third_terms`](TriOctagon/ChiralDomains.lean#L125)
+- [`TriOctagon.Central.fourth_terms`](TriOctagon/ChiralDomains.lean#L150)
+- [`TriOctagon.Central.gain_bound`](TriOctagon/ChiralDomains.lean#L178)
+- [`TriOctagon.Central.loss_bound`](TriOctagon/ChiralDomains.lean#L187)
+- [`TriOctagon.Central.uniform_gain`](TriOctagon/ChiralDomains.lean#L196)
+- [`TriOctagon.Central.uniform_loss`](TriOctagon/ChiralDomains.lean#L205)
+
+## ChiralStep · 6
+
+- [`TriOctagon.Central.pair_step`](TriOctagon/ChiralStep.lean#L17)
+- [`TriOctagon.Central.shifted_lift`](TriOctagon/ChiralStep.lean#L42)
+- [`TriOctagon.Central.native_pair`](TriOctagon/ChiralStep.lean#L47)
+- [`TriOctagon.Central.chiral_formula`](TriOctagon/ChiralStep.lean#L73)
+- [`TriOctagon.Central.finite_step`](TriOctagon/ChiralStep.lean#L87)
+- [`TriOctagon.Central.magnitude_criterion`](TriOctagon/ChiralStep.lean#L97)
+
 ## CircleLens · 19
 
 - [`TriOctagon.CircleLens.h_derivative`](TriOctagon/CircleLens.lean#L28)
@@ -308,6 +338,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.comparison`](TriOctagon/Comparison.lean#L46)
 - [`TriOctagon.NPC.profile_order`](TriOctagon/Comparison.lean#L55)
 - [`TriOctagon.NPC.profile_nonconstant`](TriOctagon/Comparison.lean#L76)
+
+## ContactThreshold · 7
+
+- [`TriOctagon.Central.wave_flip`](TriOctagon/ContactThreshold.lean#L17)
+- [`TriOctagon.Central.wave_repeat`](TriOctagon/ContactThreshold.lean#L21)
+- [`TriOctagon.Central.frozen_threshold`](TriOctagon/ContactThreshold.lean#L25)
+- [`TriOctagon.Central.sample_repeat`](TriOctagon/ContactThreshold.lean#L86)
+- [`TriOctagon.Central.first_four`](TriOctagon/ContactThreshold.lean#L93)
+- [`TriOctagon.Central.sample_pair`](TriOctagon/ContactThreshold.lean#L106)
+- [`TriOctagon.Central.clock_contacts`](TriOctagon/ContactThreshold.lean#L120)
 
 ## Contraction · 7
 
@@ -621,6 +661,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Grid.capture_iff`](TriOctagon/GridRange.lean#L180)
 - [`TriOctagon.Grid.access_iff`](TriOctagon/GridRange.lean#L189)
 - [`TriOctagon.Grid.all_precursors`](TriOctagon/GridRange.lean#L200)
+
+## Hamiltonian · 10
+
+- [`TriOctagon.Hamiltonian.derivative`](TriOctagon/Hamiltonian.lean#L27)
+- [`TriOctagon.Hamiltonian.contraction`](TriOctagon/Hamiltonian.lean#L35)
+- [`TriOctagon.Hamiltonian.complex_rate`](TriOctagon/Hamiltonian.lean#L47)
+- [`TriOctagon.Hamiltonian.solution`](TriOctagon/Hamiltonian.lean#L54)
+- [`TriOctagon.Hamiltonian.polar`](TriOctagon/Hamiltonian.lean#L67)
+- [`TriOctagon.Hamiltonian.chart_derivative`](TriOctagon/Hamiltonian.lean#L78)
+- [`TriOctagon.Hamiltonian.area`](TriOctagon/Hamiltonian.lean#L89)
+- [`TriOctagon.Hamiltonian.partial_rate`](TriOctagon/Hamiltonian.lean#L106)
+- [`TriOctagon.Hamiltonian.symmetric`](TriOctagon/Hamiltonian.lean#L113)
+- [`TriOctagon.Hamiltonian.integrability`](TriOctagon/Hamiltonian.lean#L125)
 
 ## Harmonics · 5
 
@@ -1225,6 +1278,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 
 - [`TriOctagon.NPC.joint_span`](TriOctagon/RetainedImage.lean#L32)
 
+## Returning · 15
+
+- [`TriOctagon.Returning.cap_sq`](TriOctagon/Returning.lean#L25)
+- [`TriOctagon.Returning.cap_pos`](TriOctagon/Returning.lean#L26)
+- [`TriOctagon.Returning.cap_small`](TriOctagon/Returning.lean#L27)
+- [`TriOctagon.Returning.coeff_pos`](TriOctagon/Returning.lean#L29)
+- [`TriOctagon.Returning.stage_upper`](TriOctagon/Returning.lean#L33)
+- [`TriOctagon.Returning.scalar_upper`](TriOctagon/Returning.lean#L47)
+- [`TriOctagon.Returning.bound_step`](TriOctagon/Returning.lean#L69)
+- [`TriOctagon.Returning.iter_bound`](TriOctagon/Returning.lean#L78)
+- [`TriOctagon.Returning.cap_return`](TriOctagon/Returning.lean#L84)
+- [`TriOctagon.Returning.prestage_cost`](TriOctagon/Returning.lean#L98)
+- [`TriOctagon.Returning.step_cost`](TriOctagon/Returning.lean#L114)
+- [`TriOctagon.Returning.triangle_cycle`](TriOctagon/Returning.lean#L146)
+- [`TriOctagon.Returning.chord`](TriOctagon/Returning.lean#L165)
+- [`TriOctagon.Returning.angle`](TriOctagon/Returning.lean#L172)
+- [`TriOctagon.Returning.exclude_quarter`](TriOctagon/Returning.lean#L190)
+
 ## RingEstimate · 8
 
 - [`TriOctagon.RingEstimate.sine_excess`](TriOctagon/RingEstimate.lean#L15)
@@ -1264,6 +1335,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Scaffold.regular_radius`](TriOctagon/Scaffold.lean#L65)
 - [`TriOctagon.Scaffold.width_one`](TriOctagon/Scaffold.lean#L75)
 - [`TriOctagon.Scaffold.irregular`](TriOctagon/Scaffold.lean#L92)
+
+## SectorReturn · 5
+
+- [`TriOctagon.Sectors.aligned_step`](TriOctagon/SectorReturn.lean#L20)
+- [`TriOctagon.Sectors.minimum_step`](TriOctagon/SectorReturn.lean#L48)
+- [`TriOctagon.Sectors.minimum_return`](TriOctagon/SectorReturn.lean#L67)
+- [`TriOctagon.Sectors.at_start`](TriOctagon/SectorReturn.lean#L88)
+- [`TriOctagon.Sectors.fixed`](TriOctagon/SectorReturn.lean#L100)
+
+## Sectors · 4
+
+- [`TriOctagon.Sectors.strict_stage`](TriOctagon/Sectors.lean#L26)
+- [`TriOctagon.Sectors.interior_sync`](TriOctagon/Sectors.lean#L88)
+- [`TriOctagon.Sectors.strict_block`](TriOctagon/Sectors.lean#L106)
+- [`TriOctagon.Sectors.aligned_return`](TriOctagon/Sectors.lean#L123)
 
 ## Shell · 27
 
@@ -1535,6 +1621,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.phase_cos`](TriOctagon/SyncEdges.lean#L50)
 - [`TriOctagon.NPC.lifted_edge`](TriOctagon/SyncEdges.lean#L64)
 - [`TriOctagon.NPC.sync_edge`](TriOctagon/SyncEdges.lean#L78)
+
+## Throat · 11
+
+- [`TriOctagon.Central.next_det`](TriOctagon/Throat.lean#L15)
+- [`TriOctagon.Central.next_six`](TriOctagon/Throat.lean#L19)
+- [`TriOctagon.Central.wedge_eq`](TriOctagon/Throat.lean#L38)
+- [`TriOctagon.Central.first_det`](TriOctagon/Throat.lean#L45)
+- [`TriOctagon.Central.second_det`](TriOctagon/Throat.lean#L50)
+- [`TriOctagon.Central.positive_wedges`](TriOctagon/Throat.lean#L56)
+- [`TriOctagon.Central.area_identity`](TriOctagon/Throat.lean#L69)
+- [`TriOctagon.Central.p_bounds`](TriOctagon/Throat.lean#L80)
+- [`TriOctagon.Central.actual_twist`](TriOctagon/Throat.lean#L89)
+- [`TriOctagon.Central.throat`](TriOctagon/Throat.lean#L96)
+- [`TriOctagon.Central.throat_height`](TriOctagon/Throat.lean#L127)
 
 ## Tilt · 7
 

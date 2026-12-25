@@ -41,6 +41,9 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Loaded directions and matched copies | [Switch-off experiment](SWITCH.md) | The four benchmark roots use signed rational brackets. A neutral response loses scale information. |
 | Enclosing ball, tangent frames and toroidal images | [Geometry guide](GEOMETRY3.md) | The toroidal chart can include an interior sheet. Known-phase sampling recovers three intensity coefficients. |
 | Native extraction and jumps | [Exchange and cadence](EXCHANGE.md) | The invariant minimum is algebraic. Corrected recovery subtracts every native baseline in the window. |
+| Ring modes and PHASE returns | [Return bounds](RETURNS.md) | The regular sector and three-step remainder tests have different hypotheses. |
+| Oriented oscillators | [Phase bridges](PHASE.md) | The adopted clock convention fixes the sign. A local primitive requires symmetric cross-partials. |
+| Central sections, contact and chirality | [Section guide](CENTRAL.md) | The sign tests use the two stated domains. The trajectory certificate has a separate entry. |
 
 ## Reproduce the checks
 

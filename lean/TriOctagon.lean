@@ -107,3 +107,12 @@ public import TriOctagon.LoopWork
 public import TriOctagon.CarrierMean
 public import TriOctagon.Capacity
 public import TriOctagon.Cadence
+public import TriOctagon.Hamiltonian
+public import TriOctagon.Bloch
+public import TriOctagon.Returning
+public import TriOctagon.Sectors
+public import TriOctagon.SectorReturn
+public import TriOctagon.Throat
+public import TriOctagon.ContactThreshold
+public import TriOctagon.ChiralStep
+public import TriOctagon.ChiralDomains
