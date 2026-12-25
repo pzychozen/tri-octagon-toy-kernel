@@ -76,3 +76,8 @@ public import TriOctagon.PreDescent
 public import TriOctagon.SyncEdges
 public import TriOctagon.Aligned
 public import TriOctagon.Descent
+public import TriOctagon.Comparison
+public import TriOctagon.Increments
+public import TriOctagon.NestedLimit
+public import TriOctagon.Residual
+public import TriOctagon.Relaxation

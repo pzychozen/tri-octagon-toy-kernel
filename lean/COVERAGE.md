@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 86** means Lean proves the stated mathematical result under the recorded premises.
+- **Exact · 87** means Lean proves the stated mathematical result under the recorded premises.
 - **Part · 0** identifies the narrower result shown in the row.
-- **Pending · 150** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Pending · 149** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -96,7 +96,7 @@ native · v0.1
 | --- | --- | --- | --- |
 | [TURN-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L159) | Pending | A retained enclosure certifies a strict two-step turn of the complex mean while amplitude proportions change. |  — |
 | [TURN-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L239) | Exact | With synchronization off, the delayed second mean response to graph strength is an exact cubic polynomial. | [`Delayed.affine`](TriOctagon/Delayed.lean#L35), [`Delayed.first_independent`](TriOctagon/Delayed.lean#L45), [`Delayed.square`](TriOctagon/Delayed.lean#L18), [`Delayed.onsite`](TriOctagon/Delayed.lean#L25), [`Delayed.second_mean`](TriOctagon/Delayed.lean#L49) Fixed entrance, wells and onsite coefficient with synchronization disabled. The three coefficients are exact. |
-| [TURN-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L414) | Pending | At the fixed tuple the annulus/ordinary-phase-sector domain is invariant and converges to a unique cube-qualified positive amplitude profile modulo a limiting phase. |  — |
+| [TURN-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L414) | Exact | At the fixed tuple the annulus/ordinary-phase-sector domain is invariant and converges to a unique cube-qualified positive amplitude profile modulo a limiting phase. | [`Arc.phase_invariant`](TriOctagon/Arc.lean#L283), [`Profile.unique_profile`](TriOctagon/Profile.lean#L97), [`NestedLimit.bearing_arc`](TriOctagon/NestedLimit.lean#L29), [`Increments.increments`](TriOctagon/Increments.lean#L54), [`Residual.residual_limit`](TriOctagon/Residual.lean#L39), [`Comparison.comparison`](TriOctagon/Comparison.lean#L46), [`Relaxation.radial_limit`](TriOctagon/Relaxation.lean#L20), [`Relaxation.relaxation`](TriOctagon/Relaxation.lean#L41) Specified cube and coherent arc at the fixed coefficients. The limiting phase can depend on the entrance. |
 
 ## [TC · Certified Capture of the Collective-Turning Trajectory](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_TURNING_CAPTURE_COMPANION/publication/v0.1/main.tex)
 

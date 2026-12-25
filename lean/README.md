@@ -20,7 +20,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Discrete map, half-turn, covers, symmetry and sharp bound | [Native kernel](KERNEL.md) | Exact complex arithmetic with a specified value of the argument at zero. |
 | Raw coherence and return periods | [Coherence](COHERENCE.md) | A return is assumed when deriving its phase remainder and repetitions. |
 | Closed coordinates and minimum observation counts | [Retained data](NPC.md) | The minima depend on the permitted raw entries. |
-| Potential descent and equality | [Coherent domain](DESCENT.md) | This bound depends on the coefficients and the phase and radius limits. |
+| Potential descent, equality and convergence | [Coherent domain](DESCENT.md) | These theorems depend on the coefficients and the phase and radius limits. |
 | Spherical intersections and lens inversion | [Rays and lenses](RAYS_AND_LENS.md) | Tangency and coincidence have different inverse limits. |
 | Retained coordinates and fixed support axes | [Phase reconstruction](BEARINGS.md) and [invariant interval](ARC.md) | The initial common phase and the admitted domain are explicit. |
 | Chirality, intensity, harmonic sampling, reciprocal pairs and signed grids | [Readouts](READOUTS.md) | Staged observations and committed historical averages are separate. |

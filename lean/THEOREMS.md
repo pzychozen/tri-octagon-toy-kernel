@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1068 named public theorems in 76 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1093 named public theorems in 81 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -231,6 +231,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Coherence.repeat_regular`](TriOctagon/Coherence.lean#L135)
 - [`TriOctagon.Coherence.regular_return_iff`](TriOctagon/Coherence.lean#L143)
 - [`TriOctagon.Coherence.full_return_iff`](TriOctagon/Coherence.lean#L160)
+
+## Comparison · 5
+
+- [`TriOctagon.NPC.onsite_sharp`](TriOctagon/Comparison.lean#L18)
+- [`TriOctagon.NPC.aligned_contraction`](TriOctagon/Comparison.lean#L28)
+- [`TriOctagon.NPC.comparison`](TriOctagon/Comparison.lean#L46)
+- [`TriOctagon.NPC.profile_order`](TriOctagon/Comparison.lean#L55)
+- [`TriOctagon.NPC.profile_nonconstant`](TriOctagon/Comparison.lean#L76)
 
 ## Contraction · 7
 
@@ -516,6 +524,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Product.necessary`](TriOctagon/Helicity.lean#L74)
 - [`TriOctagon.Product.generic_failure`](TriOctagon/Helicity.lean#L95)
 
+## Increments · 5
+
+- [`TriOctagon.NPC.potential_lower`](TriOctagon/Increments.lean#L20)
+- [`TriOctagon.NPC.increment_budget`](TriOctagon/Increments.lean#L30)
+- [`TriOctagon.NPC.summable_prestageSq`](TriOctagon/Increments.lean#L39)
+- [`TriOctagon.NPC.summable_increment_sq`](TriOctagon/Increments.lean#L46)
+- [`TriOctagon.NPC.increments`](TriOctagon/Increments.lean#L54)
+
 ## Lens · 21
 
 - [`TriOctagon.Lens.saturation`](TriOctagon/Lens.lean#L25)
@@ -664,6 +680,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Neighbors.candidate_limit`](TriOctagon/Neighbors.lean#L136)
 - [`TriOctagon.Neighbors.exchange_jump`](TriOctagon/Neighbors.lean#L145)
 - [`TriOctagon.Neighbors.no_jump`](TriOctagon/Neighbors.lean#L152)
+
+## NestedLimit · 6
+
+- [`TriOctagon.Bearings.arc_factor_range`](TriOctagon/NestedLimit.lean#L15)
+- [`TriOctagon.Bearings.admissible_iterate`](TriOctagon/NestedLimit.lean#L19)
+- [`TriOctagon.Bearings.bearing_arc`](TriOctagon/NestedLimit.lean#L29)
+- [`TriOctagon.Bearings.rotor_chord`](TriOctagon/NestedLimit.lean#L71)
+- [`TriOctagon.Bearings.bearing_estimate`](TriOctagon/NestedLimit.lean#L77)
+- [`TriOctagon.Bearings.bearing_limit`](TriOctagon/NestedLimit.lean#L91)
 
 ## Overlap · 20
 
@@ -935,6 +960,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.increment_unit`](TriOctagon/Reconstruction.lean#L198)
 - [`TriOctagon.Bearings.lifted_update`](TriOctagon/Reconstruction.lean#L201)
 - [`TriOctagon.Bearings.history`](TriOctagon/Reconstruction.lean#L214)
+
+## Relaxation · 5
+
+- [`TriOctagon.NPC.profile_fixed`](TriOctagon/Relaxation.lean#L13)
+- [`TriOctagon.NPC.radial_limit`](TriOctagon/Relaxation.lean#L20)
+- [`TriOctagon.NPC.limit_point`](TriOctagon/Relaxation.lean#L31)
+- [`TriOctagon.NPC.relaxation`](TriOctagon/Relaxation.lean#L41)
+- [`TriOctagon.NPC.no_nontrivial_return`](TriOctagon/Relaxation.lean#L55)
+
+## Residual · 4
+
+- [`TriOctagon.NPC.residual_identity`](TriOctagon/Residual.lean#L14)
+- [`TriOctagon.NPC.stays`](TriOctagon/Residual.lean#L23)
+- [`TriOctagon.NPC.coeff_uniform`](TriOctagon/Residual.lean#L30)
+- [`TriOctagon.NPC.residual_limit`](TriOctagon/Residual.lean#L39)
 
 ## Response · 19
 

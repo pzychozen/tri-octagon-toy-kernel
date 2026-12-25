@@ -101,6 +101,7 @@ LINKS = {
     "NPC-04": ("Exact", "NPC.matched NPC.trace_formula NPC.retention", "At each admitted state, including all matched edge energies."),
     "NPC-05": ("Exact", "RealClosure.real_fibres RealClosure.real_closed RealClosure.real_energy Dictionary.single_fails Dictionary.signed_minimum Dictionary.real_minimum", "Raw off-diagonal component dictionary with the three intensities already known."),
     "NPC-02": ("Exact", "PreDescent.pre_decrease SyncEdges.sync_edge Descent.sync_potential Descent.descent Aligned.minimum_angle Profile.unique_profile Descent.equality Descent.fixed_circle", "At the specified tuple on the closed coherent domain. Exact decrease bound on the squared prestage increment. Equality precisely on the aligned fixed circle."),
+    "TURN-03": ("Exact", "Arc.phase_invariant Profile.unique_profile NestedLimit.bearing_arc Increments.increments Residual.residual_limit Comparison.comparison Relaxation.radial_limit Relaxation.relaxation", "Specified cube and coherent arc at the fixed coefficients. The limiting phase can depend on the entrance."),
 }
 
 

@@ -16,3 +16,14 @@ This coefficient is a valid bound. No optimality is asserted. The norm on the ri
 4. [Profile.lean](TriOctagon/Profile.lean) constructs an aligned amplitude profile using a monotone self-map of the closed box. A maximum difference argument gives uniqueness. `fixed_circle` proves that all its common rotations are fixed and exhaust the equality cases on the admitted domain.
 
 The proof concerns an exact deterministic map. It assigns no potential law to runs with arbitrary settings or external samples.
+
+## Which point does the orbit approach?
+
+[Relaxation.lean](TriOctagon/Relaxation.lean) proves [coherent relaxation](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/COLLECTIVE_TURNING_AND_COHERENT_RELAXATION/v0.1/main.tex#L414) for every admitted entrance. The limiting bearing can depend on the entrance. The amplitude profile is unique, and its entries are strictly ordered by the three wells.
+
+* [NestedLimit](TriOctagon/NestedLimit.lean) chooses a single real bearing in all the shrinking phase intervals. At update $n$, every channel has a lift within $(\pi/12)(1-3\sqrt{2}/200)^n$ of that bearing.
+* [Increments](TriOctagon/Increments.lean) telescopes the potential bound. Since the potential is bounded below, the sum of squared prestage increments is finite. Each increment tends to zero.
+* [Residual](TriOctagon/Residual.lean) combines those two limits. If $y$ is the vector of current magnitudes and $A$ is the aligned real update, then $A(y)-y$ tends to zero.
+* [Comparison](TriOctagon/Comparison.lean) bounds the Lipschitz constant of $A$ by $8571/10000$ on the entire cube. In the maximum norm, $\|y-r_*\|\le 8\|A(y)-y\|$. This gives convergence of all three amplitudes.
+
+The proof uses a vanishing residual for the amplitude limit. It does not assign the geometric phase rate to the full nonlinear state. As a separate consequence, `no_nontrivial_return` rules out a positive-time return up to any common unit multiplier in this domain, except for a fixed state with multiplier one.
