@@ -91,3 +91,7 @@ public import TriOctagon.Motion
 public import TriOctagon.LocalMixing
 public import TriOctagon.Masks
 public import TriOctagon.RingEstimate
+public import TriOctagon.Switch
+public import TriOctagon.Direction
+public import TriOctagon.Spatial
+public import TriOctagon.Benchmark

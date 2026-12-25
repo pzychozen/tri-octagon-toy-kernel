@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1188 named public theorems in 91 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1243 named public theorems in 95 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -112,6 +112,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.imaginary_witness`](TriOctagon/Bearings.lean#L139)
 - [`TriOctagon.Bearings.tangent_gram`](TriOctagon/Bearings.lean#L144)
 - [`TriOctagon.Bearings.universal_rotation`](TriOctagon/Bearings.lean#L151)
+
+## Benchmark · 14
+
+- [`TriOctagon.Benchmark.moment_sq`](TriOctagon/Benchmark.lean#L23)
+- [`TriOctagon.Benchmark.moment_dot`](TriOctagon/Benchmark.lean#L27)
+- [`TriOctagon.Benchmark.values`](TriOctagon/Benchmark.lean#L33)
+- [`TriOctagon.Benchmark.unit`](TriOctagon/Benchmark.lean#L50)
+- [`TriOctagon.Benchmark.direction`](TriOctagon/Benchmark.lean#L60)
+- [`TriOctagon.Benchmark.allowed`](TriOctagon/Benchmark.lean#L82)
+- [`TriOctagon.Benchmark.exact_test`](TriOctagon/Benchmark.lean#L93)
+- [`TriOctagon.Benchmark.bracket`](TriOctagon/Benchmark.lean#L104)
+- [`TriOctagon.Benchmark.start_parallel`](TriOctagon/Benchmark.lean#L128)
+- [`TriOctagon.Benchmark.start_transverse`](TriOctagon/Benchmark.lean#L133)
+- [`TriOctagon.Benchmark.doubled_parallel`](TriOctagon/Benchmark.lean#L138)
+- [`TriOctagon.Benchmark.doubled_transverse`](TriOctagon/Benchmark.lean#L143)
+- [`TriOctagon.Benchmark.gravity_sign`](TriOctagon/Benchmark.lean#L148)
+- [`TriOctagon.Benchmark.identified`](TriOctagon/Benchmark.lean#L156)
 
 ## Bound · 9
 
@@ -389,6 +406,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Digits.truncated_weight`](TriOctagon/Digits.lean#L136)
 - [`TriOctagon.Digits.two_place`](TriOctagon/Digits.lean#L140)
 - [`TriOctagon.Digits.reversal`](TriOctagon/Digits.lean#L151)
+
+## Direction · 12
+
+- [`TriOctagon.Direction.factor`](TriOctagon/Direction.lean#L15)
+- [`TriOctagon.Direction.radii`](TriOctagon/Direction.lean#L20)
+- [`TriOctagon.Direction.radius`](TriOctagon/Direction.lean#L26)
+- [`TriOctagon.Direction.recover_middle`](TriOctagon/Direction.lean#L30)
+- [`TriOctagon.Direction.path_sum`](TriOctagon/Direction.lean#L36)
+- [`TriOctagon.Direction.coupling_small`](TriOctagon/Direction.lean#L45)
+- [`TriOctagon.Direction.coeff_bounds`](TriOctagon/Direction.lean#L60)
+- [`TriOctagon.Direction.second_pre`](TriOctagon/Direction.lean#L70)
+- [`TriOctagon.Direction.regular`](TriOctagon/Direction.lean#L76)
+- [`TriOctagon.Direction.component`](TriOctagon/Direction.lean#L92)
+- [`TriOctagon.Direction.direction_length`](TriOctagon/Direction.lean#L99)
+- [`TriOctagon.Direction.middle_test`](TriOctagon/Direction.lean#L111)
 
 ## Embedding · 17
 
@@ -1269,6 +1301,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Snapshot.phase_circle`](TriOctagon/Snapshot.lean#L91)
 - [`TriOctagon.Snapshot.singleton`](TriOctagon/Snapshot.lean#L100)
 
+## Spatial · 8
+
+- [`TriOctagon.Spatial.contraction`](TriOctagon/Spatial.lean#L24)
+- [`TriOctagon.Spatial.coverage`](TriOctagon/Spatial.lean#L47)
+- [`TriOctagon.Spatial.scalar`](TriOctagon/Spatial.lean#L53)
+- [`TriOctagon.Spatial.sign`](TriOctagon/Spatial.lean#L60)
+- [`TriOctagon.Spatial.endpoint`](TriOctagon/Spatial.lean#L82)
+- [`TriOctagon.Spatial.locus`](TriOctagon/Spatial.lean#L94)
+- [`TriOctagon.Spatial.threshold`](TriOctagon/Spatial.lean#L107)
+- [`TriOctagon.Spatial.interior_angle`](TriOctagon/Spatial.lean#L125)
+
 ## Spectrum · 19
 
 - [`TriOctagon.Spectrum.mode_origin`](TriOctagon/Spectrum.lean#L20)
@@ -1350,6 +1393,30 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Stores.self_change`](TriOctagon/Stores.lean#L152)
 - [`TriOctagon.Stores.kinetic_change`](TriOctagon/Stores.lean#L158)
 - [`TriOctagon.Stores.extra_account`](TriOctagon/Stores.lean#L163)
+
+## Switch · 21
+
+- [`TriOctagon.Switch.persistent`](TriOctagon/Switch.lean#L20)
+- [`TriOctagon.Switch.sustained`](TriOctagon/Switch.lean#L25)
+- [`TriOctagon.Switch.doubling`](TriOctagon/Switch.lean#L35)
+- [`TriOctagon.Switch.matched`](TriOctagon/Switch.lean#L46)
+- [`TriOctagon.Switch.rejects`](TriOctagon/Switch.lean#L53)
+- [`TriOctagon.Switch.distinguish`](TriOctagon/Switch.lean#L59)
+- [`TriOctagon.Switch.switch_work`](TriOctagon/Switch.lean#L69)
+- [`TriOctagon.Switch.geometry_work`](TriOctagon/Switch.lean#L74)
+- [`TriOctagon.Switch.simultaneous_work`](TriOctagon/Switch.lean#L82)
+- [`TriOctagon.Switch.perpendicular`](TriOctagon/Switch.lean#L95)
+- [`TriOctagon.Switch.recovered`](TriOctagon/Switch.lean#L99)
+- [`TriOctagon.Switch.residual_iff`](TriOctagon/Switch.lean#L103)
+- [`TriOctagon.Switch.error_bound`](TriOctagon/Switch.lean#L111)
+- [`TriOctagon.Switch.scale_balance`](TriOctagon/Switch.lean#L122)
+- [`TriOctagon.Switch.scale_iff`](TriOctagon/Switch.lean#L130)
+- [`TriOctagon.Switch.neutral_independent`](TriOctagon/Switch.lean#L137)
+- [`TriOctagon.Switch.sensitivity`](TriOctagon/Switch.lean#L140)
+- [`TriOctagon.Switch.ratio_row`](TriOctagon/Switch.lean#L155)
+- [`TriOctagon.Switch.recover_ratios`](TriOctagon/Switch.lean#L161)
+- [`TriOctagon.Switch.signed_rank`](TriOctagon/Switch.lean#L167)
+- [`TriOctagon.Switch.common_scale`](TriOctagon/Switch.lean#L170)
 
 ## Symmetry · 11
 

@@ -38,6 +38,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Continuous clock and transverse threshold | [Clock guide](CLOCK.md) | These follow from a separate continuous field and its stated polynomial. |
 | Three carrier loops | [Source and sampling](LOOPS.md) | The native step supplies an axial readout. Loading the carriers requires an explicit impulse. |
 | SRG equations, simulations and spectral sum | [Reconstruction guide](REDISCOVERY.md) | Fixed linear symmetries, carried state, local mixing, inversion masks and a finite ring error bound. |
+| Loaded directions and matched copies | [Switch-off experiment](SWITCH.md) | The four benchmark roots use signed rational brackets. A neutral response loses scale information. |
 
 ## Reproduce the checks
 

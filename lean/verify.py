@@ -124,6 +124,17 @@ LINKS = {
     "VOL-II-03": ("Exact", "LocalMixing.infinity_uniform", "Exact uniform amplitudes on a group closed under the outgoing neighbor lists."),
     "SRG-ATTR-01": ("Exact", "Masks.reflection Masks.exact_centroid Masks.zero_drive", "Exact inversion pairing. An empty selection has no centroid."),
     "SRG-RING-01": ("Exact", "RingEstimate.trace_spectrum RingEstimate.pairing RingEstimate.finite_error RingEstimate.limit", "From the displayed nonzero spectrum at exponent 3/2. Includes the even midpoint and a finite harmonic-number bound."),
+    "GM03:GM03-01": ("Exact", "Spatial.contraction Spatial.coverage Spatial.scalar Spatial.sign Spatial.endpoint Spatial.locus Spatial.threshold Spatial.interior_angle", "All directions in the specified box with the fixed external branch data. Includes neutrality and the endpoint case."),
+    "GM03:GM03-02": ("Exact", "Benchmark.values Benchmark.unit Benchmark.direction Benchmark.allowed Benchmark.exact_test Benchmark.bracket Benchmark.start_parallel Benchmark.start_transverse Benchmark.doubled_parallel Benchmark.doubled_transverse", "Exact critical angle and four loaded roots enclosed by signed rational brackets for the stated benchmark."),
+    "GM03:GM03-03": ("Exact", "Switch.persistent Switch.sustained Switch.doubling Switch.matched Switch.distinguish", "Matched reached state. Doubling applies to the multiplier departure from unity."),
+    "GM03:GM03-04": ("Exact", "Direction.factor Direction.radii Direction.radius Direction.path_sum Direction.coupling_small Direction.coeff_bounds Direction.second_pre Direction.regular Direction.component Direction.direction_length", "Nonzero next direction and regular prestages along the specified loaded Fourier segment."),
+    "GM03:GM03-05": ("Exact", "Switch.switch_work Switch.geometry_work Switch.simultaneous_work", "External changes of switch, geometry or both at fixed source states."),
+    "GM03:GM03-06": ("Exact", "Switch.perpendicular Switch.recovered Switch.residual_iff Switch.error_bound", "Registered real displacement with known nonzero native direction."),
+    "GM03:GM03-07": ("Exact", "Switch.scale_balance Switch.scale_iff Switch.neutral_independent Switch.sensitivity", "Loaded endpoint energy change and nonneutral denominator. Neutrality loses scale information."),
+    "GM03:GM03-08": ("Exact", "Switch.ratio_row Switch.recover_ratios Switch.signed_rank Switch.common_scale Benchmark.gravity_sign Benchmark.identified", "Zero baseline mass, two independent rows. Ratios leave a common scale and moment sign free."),
+    "GM03:GM03-10": ("Exact", "Switch.matched Switch.rejects", "A matched switch-off mismatch contradicts the stated feedback rule with identical reached native states."),
+    "GM03:MR01": ("Exact", "Direction.recover_middle", "First multiplier from the middle amplitude on the admitted path."),
+    "GM03:MR02": ("Exact", "Direction.middle_test", "Necessary middle-channel test for the second update along the registered direction."),
 }
 
 
