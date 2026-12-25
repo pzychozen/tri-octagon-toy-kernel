@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3377 named public theorems in 345 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3425 named public theorems in 353 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1347,6 +1347,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.DiskSource.disk_derivatives`](TriOctagon/DiskSource.lean#L125)
 - [`TriOctagon.DiskSource.disk_curvature`](TriOctagon/DiskSource.lean#L146)
 
+## DoubleIntegral · 10
+
+- [`TriOctagon.Driven.DoubleIntegral.by_distance`](TriOctagon/DoubleIntegral.lean#L20)
+- [`TriOctagon.Driven.DoubleIntegral.sections`](TriOctagon/DoubleIntegral.lean#L48)
+- [`TriOctagon.Driven.DoubleIntegral.int_sq`](TriOctagon/DoubleIntegral.lean#L57)
+- [`TriOctagon.Driven.DoubleIntegral.at_slice`](TriOctagon/DoubleIntegral.lean#L61)
+- [`TriOctagon.Driven.DoubleIntegral.sq`](TriOctagon/DoubleIntegral.lean#L71)
+- [`TriOctagon.Driven.DoubleIntegral.slice_sq`](TriOctagon/DoubleIntegral.lean#L75)
+- [`TriOctagon.Driven.DoubleIntegral.slice_mem`](TriOctagon/DoubleIntegral.lean#L83)
+- [`TriOctagon.Driven.DoubleIntegral.asNest_ae`](TriOctagon/DoubleIntegral.lean#L103)
+- [`TriOctagon.Driven.DoubleIntegral.asNest_norm`](TriOctagon/DoubleIntegral.lean#L110)
+- [`TriOctagon.Driven.DoubleIntegral.surjective`](TriOctagon/DoubleIntegral.lean#L142)
+
 ## DriftFactors · 4
 
 - [`TriOctagon.ResponseDrift.aligned_origin`](TriOctagon/DriftFactors.lean#L30)
@@ -1371,6 +1384,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Driven.receiving_ac`](TriOctagon/DrivenDynamics.lean#L96)
 - [`TriOctagon.Driven.sending_damping`](TriOctagon/DrivenDynamics.lean#L112)
 - [`TriOctagon.Driven.coupled`](TriOctagon/DrivenDynamics.lean#L146)
+
+## DrivenPath · 4
+
+- [`TriOctagon.Driven.Schedule.initial_site`](TriOctagon/DrivenPath.lean#L43)
+- [`TriOctagon.Driven.Schedule.follows_unique`](TriOctagon/DrivenPath.lean#L49)
+- [`TriOctagon.Driven.Schedule.full_work`](TriOctagon/DrivenPath.lean#L64)
+- [`TriOctagon.Driven.Schedule.full_path`](TriOctagon/DrivenPath.lean#L80)
 
 ## DrivenSite · 9
 
@@ -1880,6 +1900,10 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.EnergyFlow.uniqueness`](TriOctagon/GlobalEnergy.lean#L28)
 - [`TriOctagon.EnergyFlow.interval_solution`](TriOctagon/GlobalEnergy.lean#L38)
 - [`TriOctagon.EnergyFlow.global_solution`](TriOctagon/GlobalEnergy.lean#L58)
+
+## GlobalTransport · 1
+
+- [`TriOctagon.Driven.TransportSystem.global_transport`](TriOctagon/GlobalTransport.lean#L29)
 
 ## Graph · 9
 
@@ -3370,6 +3394,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Scaffold.width_one`](TriOctagon/Scaffold.lean#L75)
 - [`TriOctagon.Scaffold.irregular`](TriOctagon/Scaffold.lean#L92)
 
+## ScheduledPath · 3
+
+- [`TriOctagon.Driven.Schedule.at_slab`](TriOctagon/ScheduledPath.lean#L16)
+- [`TriOctagon.Driven.Schedule.locate`](TriOctagon/ScheduledPath.lean#L36)
+- [`TriOctagon.Driven.Schedule.continuous_path`](TriOctagon/ScheduledPath.lean#L43)
+
 ## SectorReturn · 5
 
 - [`TriOctagon.Sectors.aligned_step`](TriOctagon/SectorReturn.lean#L20)
@@ -3604,6 +3634,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.History.pairable`](TriOctagon/SpatialIntegral.lean#L134)
 - [`TriOctagon.History.tested`](TriOctagon/SpatialIntegral.lean#L144)
 - [`TriOctagon.History.assembled_adjoint`](TriOctagon/SpatialIntegral.lean#L154)
+
+## SpatialJoin · 4
+
+- [`TriOctagon.Driven.SpatialJoin.atPoint_sq`](TriOctagon/SpatialJoin.lean#L22)
+- [`TriOctagon.Driven.SpatialJoin.atPoint_mem`](TriOctagon/SpatialJoin.lean#L26)
+- [`TriOctagon.Driven.SpatialJoin.dup_ae`](TriOctagon/SpatialJoin.lean#L38)
+- [`TriOctagon.Driven.SpatialJoin.dup_norm`](TriOctagon/SpatialJoin.lean#L42)
+
+## SpatialReceiver · 9
+
+- [`TriOctagon.Driven.SpatialJoin.project_norm`](TriOctagon/SpatialReceiver.lean#L36)
+- [`TriOctagon.Driven.SpatialJoin.pairing`](TriOctagon/SpatialReceiver.lean#L44)
+- [`TriOctagon.Driven.SpatialJoin.Data.read_le`](TriOctagon/SpatialReceiver.lean#L61)
+- [`TriOctagon.Driven.SpatialJoin.Data.read_meas`](TriOctagon/SpatialReceiver.lean#L72)
+- [`TriOctagon.Driven.SpatialJoin.Data.read_mem`](TriOctagon/SpatialReceiver.lean#L82)
+- [`TriOctagon.Driven.SpatialJoin.Data.lift_ae`](TriOctagon/SpatialReceiver.lean#L107)
+- [`TriOctagon.Driven.SpatialJoin.Data.lift_norm`](TriOctagon/SpatialReceiver.lean#L111)
+- [`TriOctagon.Driven.SpatialJoin.Data.adjoint_ae`](TriOctagon/SpatialReceiver.lean#L131)
+- [`TriOctagon.Driven.SpatialJoin.Data.weak_formula`](TriOctagon/SpatialReceiver.lean#L136)
 
 ## Spectrum · 19
 
@@ -4051,6 +4100,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Tilt.orthonormal_iff`](TriOctagon/Tilt.lean#L70)
 - [`TriOctagon.Tilt.gram_poly`](TriOctagon/Tilt.lean#L79)
 
+## TimeChart · 12
+
+- [`TriOctagon.Driven.Charts.band_meas`](TriOctagon/TimeChart.lean#L19)
+- [`TriOctagon.Driven.Charts.factor`](TriOctagon/TimeChart.lean#L25)
+- [`TriOctagon.Driven.Charts.ext_mem`](TriOctagon/TimeChart.lean#L30)
+- [`TriOctagon.Driven.Charts.value`](TriOctagon/TimeChart.lean#L41)
+- [`TriOctagon.Driven.Charts.band_integral`](TriOctagon/TimeChart.lean#L45)
+- [`TriOctagon.Driven.Charts.support`](TriOctagon/TimeChart.lean#L50)
+- [`TriOctagon.Driven.Charts.norm_extend`](TriOctagon/TimeChart.lean#L54)
+- [`TriOctagon.Driven.Charts.in_band`](TriOctagon/TimeChart.lean#L63)
+- [`TriOctagon.Driven.Charts.exhaust`](TriOctagon/TimeChart.lean#L93)
+- [`TriOctagon.Driven.Charts.truncated`](TriOctagon/TimeChart.lean#L129)
+- [`TriOctagon.Driven.Charts.cut_commutes`](TriOctagon/TimeChart.lean#L133)
+- [`TriOctagon.Driven.Charts.local_chart`](TriOctagon/TimeChart.lean#L150)
+
 ## TimeSlices · 5
 
 - [`TriOctagon.History.restrict_norm`](TriOctagon/TimeSlices.lean#L43)
@@ -4180,6 +4244,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.encode_turns`](TriOctagon/Transport.lean#L230)
 - [`TriOctagon.Shell.transport_tangent`](TriOctagon/Transport.lean#L239)
 - [`TriOctagon.Shell.projected_rotation`](TriOctagon/Transport.lean#L248)
+
+## TransportSystem · 5
+
+- [`TriOctagon.Driven.TransportSystem.travel_meas`](TriOctagon/TransportSystem.lean#L28)
+- [`TriOctagon.Driven.TransportSystem.minimum`](TriOctagon/TransportSystem.lean#L31)
+- [`TriOctagon.Driven.TransportSystem.admissible`](TriOctagon/TransportSystem.lean#L41)
+- [`TriOctagon.Driven.TransportSystem.evolution`](TriOctagon/TransportSystem.lean#L47)
+- [`TriOctagon.Driven.TransportSystem.in_transit`](TriOctagon/TransportSystem.lean#L59)
 
 ## TransverseMode · 4
 

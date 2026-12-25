@@ -345,3 +345,11 @@ public import TriOctagon.FlipResult
 public import TriOctagon.FlipBlock
 public import TriOctagon.FlipHost
 public import TriOctagon.FlipTerminal
+public import TriOctagon.DoubleIntegral
+public import TriOctagon.TimeChart
+public import TriOctagon.SpatialJoin
+public import TriOctagon.SpatialReceiver
+public import TriOctagon.TransportSystem
+public import TriOctagon.ScheduledPath
+public import TriOctagon.DrivenPath
+public import TriOctagon.GlobalTransport
