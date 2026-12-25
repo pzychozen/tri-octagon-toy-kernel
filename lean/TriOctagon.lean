@@ -125,3 +125,7 @@ public import TriOctagon.SignedBands
 public import TriOctagon.Radial
 public import TriOctagon.SpeedEnvelope
 public import TriOctagon.OpeningClearance
+public import TriOctagon.MomentLaw
+public import TriOctagon.Ordering
+public import TriOctagon.Forces
+public import TriOctagon.PairedGap

@@ -45,6 +45,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Oriented oscillators | [Phase bridges](PHASE.md) | The adopted clock convention fixes the sign. A local primitive requires symmetric cross-partials. |
 | Central sections, contact and chirality | [Section guide](CENTRAL.md) | The sign tests use the two stated domains. The trajectory certificate has a separate entry. |
 | Carrier clearance | [Six openings](OPENING.md) | The bound applies to each opening and its own convex hull at every positive width. |
+| Source law and response | [Moments and forces](MOMENTLAW.md) | Fixed-source mechanics assumes the proposed interaction energy and collision-free paths. |
+| Three normal-crossing circles | [Finite contact geometry](PAIRED.md) | The selected circles cross the measurement triangles and clear the filled shell. |
 
 ## Reproduce the checks
 

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1514 named public theorems in 125 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1572 named public theorems in 129 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -588,6 +588,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fading.zero_drive_fixed`](TriOctagon/FadingLimit.lean#L121)
 - [`TriOctagon.Fading.distinct_endpoints`](TriOctagon/FadingLimit.lean#L135)
 
+## Forces · 16
+
+- [`TriOctagon.Forces.pair_energy`](TriOctagon/Forces.lean#L32)
+- [`TriOctagon.Forces.external_energy`](TriOctagon/Forces.lean#L38)
+- [`TriOctagon.Forces.dot_rate`](TriOctagon/Forces.lean#L50)
+- [`TriOctagon.Forces.radius_rate`](TriOctagon/Forces.lean#L58)
+- [`TriOctagon.Forces.fixed_rate`](TriOctagon/Forces.lean#L67)
+- [`TriOctagon.Forces.dot_scale`](TriOctagon/Forces.lean#L72)
+- [`TriOctagon.Forces.dot_add`](TriOctagon/Forces.lean#L76)
+- [`TriOctagon.Forces.gravity_rate`](TriOctagon/Forces.lean#L80)
+- [`TriOctagon.Forces.magnetic_rate`](TriOctagon/Forces.lean#L88)
+- [`TriOctagon.Forces.dipole_force`](TriOctagon/Forces.lean#L101)
+- [`TriOctagon.Forces.pair_rate`](TriOctagon/Forces.lean#L106)
+- [`TriOctagon.Forces.torque`](TriOctagon/Forces.lean#L114)
+- [`TriOctagon.Forces.kinetic_rate`](TriOctagon/Forces.lean#L125)
+- [`TriOctagon.Forces.exchange_power`](TriOctagon/Forces.lean#L138)
+- [`TriOctagon.Forces.mechanical_rate`](TriOctagon/Forces.lean#L174)
+- [`TriOctagon.Forces.conserved`](TriOctagon/Forces.lean#L193)
+
 ## Foundation · 9
 
 - [`TriOctagon.Foundation.phi_sq`](TriOctagon/Foundation.lean#L18)
@@ -848,6 +867,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Metrics.spectral_coordinates`](TriOctagon/Metrics.lean#L50)
 - [`TriOctagon.Metrics.criterion`](TriOctagon/Metrics.lean#L62)
 
+## MomentLaw · 10
+
+- [`TriOctagon.MomentLaw.moment_sq`](TriOctagon/MomentLaw.lean#L24)
+- [`TriOctagon.MomentLaw.refinement`](TriOctagon/MomentLaw.lean#L30)
+- [`TriOctagon.MomentLaw.magnitude_eq`](TriOctagon/MomentLaw.lean#L37)
+- [`TriOctagon.MomentLaw.plane`](TriOctagon/MomentLaw.lean#L41)
+- [`TriOctagon.MomentLaw.envelope`](TriOctagon/MomentLaw.lean#L50)
+- [`TriOctagon.MomentLaw.attained`](TriOctagon/MomentLaw.lean#L62)
+- [`TriOctagon.MomentLaw.preparation`](TriOctagon/MomentLaw.lean#L71)
+- [`TriOctagon.MomentLaw.reverse`](TriOctagon/MomentLaw.lean#L79)
+- [`TriOctagon.MomentLaw.equal_areas`](TriOctagon/MomentLaw.lean#L92)
+- [`TriOctagon.MomentLaw.blind`](TriOctagon/MomentLaw.lean#L103)
+
 ## Moments · 10
 
 - [`TriOctagon.Moments.determinant`](TriOctagon/Moments.lean#L29)
@@ -955,6 +987,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Opening.pointwise`](TriOctagon/OpeningClearance.lean#L153)
 - [`TriOctagon.Opening.opening_clearance`](TriOctagon/OpeningClearance.lean#L165)
 
+## Ordering · 9
+
+- [`TriOctagon.Ordering.equal_branch`](TriOctagon/Ordering.lean#L17)
+- [`TriOctagon.Ordering.split_work`](TriOctagon/Ordering.lean#L22)
+- [`TriOctagon.Ordering.first_order`](TriOctagon/Ordering.lean#L29)
+- [`TriOctagon.Ordering.first_order_work`](TriOctagon/Ordering.lean#L39)
+- [`TriOctagon.Ordering.gravity_order`](TriOctagon/Ordering.lean#L47)
+- [`TriOctagon.Ordering.gravity_leading`](TriOctagon/Ordering.lean#L54)
+- [`TriOctagon.Ordering.fourier_leading`](TriOctagon/Ordering.lean#L77)
+- [`TriOctagon.Ordering.angular_gap`](TriOctagon/Ordering.lean#L103)
+- [`TriOctagon.Ordering.response_order`](TriOctagon/Ordering.lean#L123)
+
 ## Origins · 12
 
 - [`TriOctagon.Shell.octagon_bound`](TriOctagon/Origins.lean#L18)
@@ -1007,6 +1051,32 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PairShift.scaling_iff`](TriOctagon/PairShift.lean#L95)
 - [`TriOctagon.PairShift.telescoping`](TriOctagon/PairShift.lean#L104)
 - [`TriOctagon.PairShift.first_shift`](TriOctagon/PairShift.lean#L118)
+
+## PairedGap · 23
+
+- [`TriOctagon.PairedGap.constants`](TriOctagon/PairedGap.lean#L32)
+- [`TriOctagon.PairedGap.numeric`](TriOctagon/PairedGap.lean#L43)
+- [`TriOctagon.PairedGap.apos`](TriOctagon/PairedGap.lean#L59)
+- [`TriOctagon.PairedGap.radius_pos`](TriOctagon/PairedGap.lean#L60)
+- [`TriOctagon.PairedGap.inner_pos`](TriOctagon/PairedGap.lean#L61)
+- [`TriOctagon.PairedGap.a_eq`](TriOctagon/PairedGap.lean#L62)
+- [`TriOctagon.PairedGap.radius_eq`](TriOctagon/PairedGap.lean#L63)
+- [`TriOctagon.PairedGap.median_unique`](TriOctagon/PairedGap.lean#L68)
+- [`TriOctagon.PairedGap.trace_iff`](TriOctagon/PairedGap.lean#L86)
+- [`TriOctagon.PairedGap.radial_positive`](TriOctagon/PairedGap.lean#L97)
+- [`TriOctagon.PairedGap.projection`](TriOctagon/PairedGap.lean#L100)
+- [`TriOctagon.PairedGap.other_projection`](TriOctagon/PairedGap.lean#L105)
+- [`TriOctagon.PairedGap.median_interior`](TriOctagon/PairedGap.lean#L112)
+- [`TriOctagon.PairedGap.crossings`](TriOctagon/PairedGap.lean#L128)
+- [`TriOctagon.PairedGap.outward_unit`](TriOctagon/PairedGap.lean#L176)
+- [`TriOctagon.PairedGap.path_velocity`](TriOctagon/PairedGap.lean#L184)
+- [`TriOctagon.PairedGap.crossing_tangent`](TriOctagon/PairedGap.lean#L195)
+- [`TriOctagon.PairedGap.seam_clearance`](TriOctagon/PairedGap.lean#L209)
+- [`TriOctagon.PairedGap.clear_surface`](TriOctagon/PairedGap.lean#L217)
+- [`TriOctagon.PairedGap.plane_obstruction`](TriOctagon/PairedGap.lean#L236)
+- [`TriOctagon.PairedGap.pairwise_clearance`](TriOctagon/PairedGap.lean#L250)
+- [`TriOctagon.PairedGap.patch_plane`](TriOctagon/PairedGap.lean#L270)
+- [`TriOctagon.PairedGap.transverse`](TriOctagon/PairedGap.lean#L281)
 
 ## Panel · 19
 
