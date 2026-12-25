@@ -328,3 +328,14 @@ public import TriOctagon.EntranceReadout
 public import TriOctagon.EntranceReceipt
 public import TriOctagon.AngleRatio
 public import TriOctagon.MassTest
+public import TriOctagon.D1Taylor
+public import TriOctagon.D1KickTaylor
+public import TriOctagon.D1Wave
+public import TriOctagon.D1Forcing
+public import TriOctagon.D1Kinematics
+public import TriOctagon.D1Rows
+public import TriOctagon.D1Eliminate
+public import TriOctagon.D1Ray
+public import TriOctagon.D1Uniform
+public import TriOctagon.D1Correspondence
+public import TriOctagon.D1Orders

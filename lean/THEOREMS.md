@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3269 named public theorems in 328 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3335 named public theorems in 339 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -956,6 +956,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.D1.dose_ref`](TriOctagon/D1Coordinates.lean#L115)
 - [`TriOctagon.D1.kick_embed`](TriOctagon/D1Coordinates.lean#L117)
 
+## D1Correspondence · 6
+
+- [`TriOctagon.D1.sigma_swap`](TriOctagon/D1Correspondence.lean#L14)
+- [`TriOctagon.D1.profile_swap`](TriOctagon/D1Correspondence.lean#L18)
+- [`TriOctagon.D1.response_swap`](TriOctagon/D1Correspondence.lean#L25)
+- [`TriOctagon.D1.rate_expansion`](TriOctagon/D1Correspondence.lean#L56)
+- [`TriOctagon.D1.leading_ratio`](TriOctagon/D1Correspondence.lean#L61)
+- [`TriOctagon.D1.local_correspondence`](TriOctagon/D1Correspondence.lean#L66)
+
 ## D1Differential · 9
 
 - [`TriOctagon.D1.dre`](TriOctagon/D1Differential.lean#L22)
@@ -988,6 +997,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.D1.witnesses`](TriOctagon/D1Domain.lean#L103)
 - [`TriOctagon.D1.zero_selected`](TriOctagon/D1Domain.lean#L131)
 
+## D1Eliminate · 3
+
+- [`TriOctagon.D1.Rows.unique`](TriOctagon/D1Eliminate.lean#L15)
+- [`TriOctagon.D1.Rows.solved`](TriOctagon/D1Eliminate.lean#L53)
+- [`TriOctagon.D1.Rows.intensity`](TriOctagon/D1Eliminate.lean#L59)
+
 ## D1Factors · 9
 
 - [`TriOctagon.D1.copy_bound`](TriOctagon/D1Factors.lean#L28)
@@ -1000,10 +1015,37 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.D1.inherit_zero`](TriOctagon/D1Factors.lean#L95)
 - [`TriOctagon.D1.factor_all`](TriOctagon/D1Factors.lean#L114)
 
+## D1Forcing · 7
+
+- [`TriOctagon.D1.kick_total`](TriOctagon/D1Forcing.lean#L14)
+- [`TriOctagon.D1.forcing_sum`](TriOctagon/D1Forcing.lean#L24)
+- [`TriOctagon.D1.analytic_input`](TriOctagon/D1Forcing.lean#L29)
+- [`TriOctagon.D1.world`](TriOctagon/D1Forcing.lean#L33)
+- [`TriOctagon.D1.forcing`](TriOctagon/D1Forcing.lean#L36)
+- [`TriOctagon.D1.stage_curve`](TriOctagon/D1Forcing.lean#L60)
+- [`TriOctagon.D1.projected`](TriOctagon/D1Forcing.lean#L71)
+
 ## D1Implicit · 2
 
 - [`TriOctagon.D1.local_root`](TriOctagon/D1Implicit.lean#L22)
 - [`TriOctagon.D1.glue`](TriOctagon/D1Implicit.lean#L62)
+
+## D1KickTaylor · 3
+
+- [`TriOctagon.D1.J.matching`](TriOctagon/D1KickTaylor.lean#L12)
+- [`TriOctagon.D1.twice`](TriOctagon/D1KickTaylor.lean#L16)
+- [`TriOctagon.D1.exponential`](TriOctagon/D1KickTaylor.lean#L24)
+
+## D1Kinematics · 8
+
+- [`TriOctagon.D1.J.analytic`](TriOctagon/D1Kinematics.lean#L17)
+- [`TriOctagon.D1.J.base`](TriOctagon/D1Kinematics.lean#L25)
+- [`TriOctagon.D1.C.origin`](TriOctagon/D1Kinematics.lean#L28)
+- [`TriOctagon.D1.C.intensity`](TriOctagon/D1Kinematics.lean#L32)
+- [`TriOctagon.D1.C.norm`](TriOctagon/D1Kinematics.lean#L38)
+- [`TriOctagon.D1.C.pair`](TriOctagon/D1Kinematics.lean#L48)
+- [`TriOctagon.D1.C.product`](TriOctagon/D1Kinematics.lean#L75)
+- [`TriOctagon.D1.C.prestage`](TriOctagon/D1Kinematics.lean#L87)
 
 ## D1NoQuartic · 7
 
@@ -1014,6 +1056,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.D1.centered_flat`](TriOctagon/D1NoQuartic.lean#L39)
 - [`TriOctagon.D1.centered_expansion`](TriOctagon/D1NoQuartic.lean#L56)
 - [`TriOctagon.D1.ray_limit`](TriOctagon/D1NoQuartic.lean#L84)
+
+## D1Orders · 6
+
+- [`TriOctagon.D1.distinct_local`](TriOctagon/D1Orders.lean#L15)
+- [`TriOctagon.D1.actual_orders`](TriOctagon/D1Orders.lean#L28)
+- [`TriOctagon.D1.actual_nonselection`](TriOctagon/D1Orders.lean#L49)
+- [`TriOctagon.D1.step_coefficient`](TriOctagon/D1Orders.lean#L72)
+- [`TriOctagon.D1.ray_small`](TriOctagon/D1Orders.lean#L79)
+- [`TriOctagon.D1.two_parameters`](TriOctagon/D1Orders.lean#L85)
 
 ## D1Quotient · 11
 
@@ -1028,6 +1079,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.D1.ray_swap`](TriOctagon/D1Quotient.lean#L103)
 - [`TriOctagon.D1.ray_zero`](TriOctagon/D1Quotient.lean#L110)
 - [`TriOctagon.D1.ray_expansion`](TriOctagon/D1Quotient.lean#L112)
+
+## D1Ray · 6
+
+- [`TriOctagon.D1.amp_pairing`](TriOctagon/D1Ray.lean#L15)
+- [`TriOctagon.D1.torque_sum`](TriOctagon/D1Ray.lean#L31)
+- [`TriOctagon.D1.torque_jet`](TriOctagon/D1Ray.lean#L47)
+- [`TriOctagon.D1.third`](TriOctagon/D1Ray.lean#L54)
+- [`TriOctagon.D1.actual_jets`](TriOctagon/D1Ray.lean#L65)
+- [`TriOctagon.D1.actual_limit`](TriOctagon/D1Ray.lean#L77)
 
 ## D1Regular · 6
 
@@ -1059,6 +1119,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.D1.generator_root`](TriOctagon/D1Residual.lean#L97)
 - [`TriOctagon.D1.slice`](TriOctagon/D1Residual.lean#L112)
 
+## D1Rows · 4
+
+- [`TriOctagon.D1.reality`](TriOctagon/D1Rows.lean#L24)
+- [`TriOctagon.D1.imaginary`](TriOctagon/D1Rows.lean#L30)
+- [`TriOctagon.D1.row`](TriOctagon/D1Rows.lean#L36)
+- [`TriOctagon.D1.equations`](TriOctagon/D1Rows.lean#L42)
+
 ## D1Signs · 4
 
 - [`TriOctagon.D1.coefficient`](TriOctagon/D1Signs.lean#L19)
@@ -1082,6 +1149,38 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.D1.cyclic`](TriOctagon/D1Symmetry.lean#L90)
 - [`TriOctagon.D1.swap_equal`](TriOctagon/D1Symmetry.lean#L97)
 - [`TriOctagon.D1.equal_zero`](TriOctagon/D1Symmetry.lean#L109)
+
+## D1Taylor · 14
+
+- [`TriOctagon.D1.J.expand`](TriOctagon/D1Taylor.lean#L17)
+- [`TriOctagon.D1.J.congr`](TriOctagon/D1Taylor.lean#L28)
+- [`TriOctagon.D1.J.coeff`](TriOctagon/D1Taylor.lean#L32)
+- [`TriOctagon.D1.J.const`](TriOctagon/D1Taylor.lean#L72)
+- [`TriOctagon.D1.J.var`](TriOctagon/D1Taylor.lean#L75)
+- [`TriOctagon.D1.J.add`](TriOctagon/D1Taylor.lean#L78)
+- [`TriOctagon.D1.J.sub`](TriOctagon/D1Taylor.lean#L86)
+- [`TriOctagon.D1.J.mul`](TriOctagon/D1Taylor.lean#L94)
+- [`TriOctagon.D1.J.scale`](TriOctagon/D1Taylor.lean#L107)
+- [`TriOctagon.D1.J.change`](TriOctagon/D1Taylor.lean#L111)
+- [`TriOctagon.D1.J.pre`](TriOctagon/D1Taylor.lean#L114)
+- [`TriOctagon.D1.J.cubic_limit`](TriOctagon/D1Taylor.lean#L125)
+- [`TriOctagon.D1.J.div`](TriOctagon/D1Taylor.lean#L137)
+- [`TriOctagon.D1.J.compose`](TriOctagon/D1Taylor.lean#L141)
+
+## D1Uniform · 3
+
+- [`TriOctagon.D1.hessian_bound`](TriOctagon/D1Uniform.lean#L15)
+- [`TriOctagon.D1.difference_bound`](TriOctagon/D1Uniform.lean#L39)
+- [`TriOctagon.D1.uniform_drift`](TriOctagon/D1Uniform.lean#L46)
+
+## D1Wave · 6
+
+- [`TriOctagon.D1.ray_smooth`](TriOctagon/D1Wave.lean#L21)
+- [`TriOctagon.D1.local_ray`](TriOctagon/D1Wave.lean#L26)
+- [`TriOctagon.D1.curve_analytic`](TriOctagon/D1Wave.lean#L35)
+- [`TriOctagon.D1.state_curve`](TriOctagon/D1Wave.lean#L41)
+- [`TriOctagon.D1.shape`](TriOctagon/D1Wave.lean#L54)
+- [`TriOctagon.D1.rate_curve`](TriOctagon/D1Wave.lean#L83)
 
 ## Damping · 10
 

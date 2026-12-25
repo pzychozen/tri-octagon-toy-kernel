@@ -1,10 +1,10 @@
 # Twisted branches and alternating drift
 
-Run `lake build TriOctagon.D1Signs` from the Lean directory. This checks all thirteen modules below, in the namespace `TriOctagon.D1`. The sources are the [response–drift companion, especially §§3 and 6](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_DRIFT_CORRESPONDENCE_COMPANION/publication/v0.1/manuscript/main.tex) and the [chiral drift paper, D23–D36](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1/drift/manuscript.tex). These results discharge several assumptions listed in [the earlier checks](DRIFTCHECKS.md).
+Run `lake build TriOctagon.D1Orders` from the Lean directory. This checks all 25 modules below, in the namespace `TriOctagon.D1`. The sources are the [response–drift companion, especially §§3 and 6](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_RESPONSE_DRIFT_CORRESPONDENCE_COMPANION/publication/v0.1/manuscript/main.tex) and the [chiral drift paper, D23–D40 and Appendix A](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/MEASUREMENT_AND_CHIRAL_DRIFT/v0.1/drift/manuscript.tex). These results discharge several assumptions listed in [the earlier checks](DRIFTCHECKS.md).
 
 **RD-01 is proved for the native equations.** There is one coefficient ball for the positive aligned and two conjugate chiral profiles over 0 ≤ h ≤ 1/4. The profiles solve the equations on the regular domain. The radius is qualitative. The existence proof includes the endpoints and gives no attraction claim.
 
-**DRIFT-01 and RD-02 now reduce to one scalar coefficient.** The selected rate has an analytic symmetric quotient by the alternating product. The cubic term and absence of a quartic term are proved in every centered direction. The formalized sign comparison requires positivity of the quotient at the reference for each h. The exact numerical identification of the reference coefficient with D36 remains a separate input.
+**DRIFT-01 and RD-02 are proved on the selected branches.** The native equations determine the cubic coefficient and rule out the quartic term, with a uniform fifth-order error bound on the centered plane. The aligned response and chiral rate have the same local zeros and signs. Their ratio extends analytically across all three equality lines. The direct existence and comparison result is `D1.local_correspondence` in [D1Correspondence](TriOctagon/D1Correspondence.lean).
 
 ## Native map and analytic solution
 
@@ -33,10 +33,33 @@ The quotient is invariant under each reflection. On the ray x = (−t,0,t), the 
 
 Here h and x are fixed for the remainder. The proof does not assume oddness for general rays.
 
-## Remaining scalar input
+## Recovering the actual coefficient
 
-[D1Signs](TriOctagon/D1Signs.lean) isolates D36 as `RayInput`, the limit of ν(h,(−t,0,t))/(2t³) equaling cD(h) as t tends to zero through nonzero values. The existence of this limit and its equality to S(h,0) are already proved by `ray_limit`. The earlier `ResponseDrift.lowerJet_coefficient` checks the algebraic substitution of the published jets. A derivation of those jets and their contribution to the balance from the analytic solution is still needed to evaluate the limit independently.
+[D1Signs](TriOctagon/D1Signs.lean) separates one scalar limit as `RayInput`. The earlier [TwistBalance](TriOctagon/TwistBalance.lean) checks the algebra after substituting the published first and second jets. The following proofs derive those coefficients directly for the selected solution and supply the scalar limit.
 
-- `all_directions` identifies the cubic coefficient in every centered direction from that single limit at the selected h.
-- `positive_quotient` obtains strict positivity from that input for each h in the interval.
-- `sign_comparison` needs only S(h,0) > 0 for every h in the interval. It gives a common radius on which the normalized aligned obstruction and the chiral rate have identical zeros and signs, with a positive analytic ratio even on the equality planes. These are observables of different states. The comparison cannot select which state is realized.
+1. [D1Taylor](TriOctagon/D1Taylor.lean) defines `J` by a polynomial of degree three plus t⁴ times an analytic remainder. These are ordinary series coefficients. Products, comparisons of coefficients and substitutions retain the remainder. [D1KickTaylor](TriOctagon/D1KickTaylor.lean) derives the expansion of E(h,t) from its derivative at zero and the doubling identity E(h,2t) = 2E(h,t) − h E(h,t)². The real quadratic coefficient is h/2 and the imaginary cubic coefficient is −h²/6.
+2. [D1Kinematics](TriOctagon/D1Kinematics.lean) expands the normalized pair sine and prestage rotation. [D1Wave](TriOctagon/D1Wave.lean) uses reflection on the ray, the phase gauge and the vanishing lower rate terms to obtain the shape of the first two state jets. The reference has unit entries in this chart. The real corrections are (u,0,−u) and (a,b,a), the imaginary corrections (v,−2v,v) and (f,0,−f).
+3. [D1Forcing](TriOctagon/D1Forcing.lean) uses the actual prestage kicks. If Dᵢ = dᵢ − ν then ΣDᵢ = −3ν. The first two D coefficients have patterns (l,−2l,l) and (m,0,−m). The resulting equations are (10−3h)l = −3v and (10−3h)m = −3(f−uv).
+4. [D1Rows](TriOctagon/D1Rows.lean) extracts the independent equations from the complex residual. [D1Eliminate](TriOctagon/D1Eliminate.lean) proves uniqueness for these seven scalar equations and recovers DA2 and DA3 as rational functions of h and √3.
+5. [D1Ray](TriOctagon/D1Ray.lean) proves the exact balance Σ|wᵢ|² Im E(h,Dᵢ) = 0, including h = 0. The cubic kick sum equals −3ν₃. This removes the need to evaluate third-order state corrections. The theorem `actual_jets` proves DA2, DA3 and the rate in D36. The theorem `actual_limit` divides the resulting ray coefficient by two because A(−t,0,t) = 2t³.
+
+The explicit value, including both endpoints, is
+
+    S(h,0) = cD(h) = √3 (33h² − 240h + 688) / [6 (1 − 3h)³].
+
+This identifies the scalar from the exact implicit branch. The independent third-order state coefficients in DA4 and the separate interval certificates for finite roots lie outside this proof.
+
+## Uniform estimates and interpretation
+
+[D1Uniform](TriOctagon/D1Uniform.lean) obtains one bound for the Hessian of S near the compact line of references. Two applications of the mean-value inequality along the coefficient displacement give `uniform_drift`. For sufficiently small centered x, the same K > 0 works throughout the closed step interval.
+
+    |S(h,x) − cD(h)| ≤ K ‖x‖∞²
+    |ν(h,x) − cD(h) A(x)| ≤ 8 K ‖x‖∞⁵
+
+[D1Correspondence](TriOctagon/D1Correspondence.lean) combines the exact limit with the analytic quotient in `local_correspondence`. The selected positive chiral rate and aligned normalized response both equal A(x) times positive analytic factors. Each factor is invariant under all three transpositions, including on their fixed sets. The ratio at x = 0 is cD(h)/aC(h) by `leading_ratio`. Conjugation gives the opposite advance at the same coefficients.
+
+[D1Orders](TriOctagon/D1Orders.lean) specializes the earlier [small-step and nonselection arguments](DRIFTCHECKS.md) to these actual states.
+
+- For fixed sufficiently small distinct centered coefficients, `actual_orders` proves nonzero leading coefficients and the orders h³, 1 and h for raw response, rate and per-update advance. Their remainders have orders h⁴, h and h². At h = 0 the per-update advance and raw response both vanish.
+- For h > 0 on this domain, `actual_nonselection` gives the distinct fixed and two conjugate relative equilibria. A function of the single aligned response cannot select all three advances.
+- `two_parameters` proves D38 with a simultaneous bound. On x = (−t,0,t), the error in approximating hν by (688√3/3)ht³ + 1984√3 h²t³ is bounded by K h |t|⁵ + L h³ |t|³ for fixed positive constants K and L. The proof supplies existence of a common radius and bounds. It makes no assertion of a physical time scale or of global continuation.
