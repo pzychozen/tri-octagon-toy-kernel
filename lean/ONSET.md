@@ -1,6 +1,6 @@
 # The local M2 exchange branch
 
-[Paper G](M2SERIES.md) • [Continuation problem](ABCGRAPH.md) • [Native branch theorem](TriOctagon/ABCCycle.lean)
+[Native attraction and multiplier](ATTRACTION.md) • [Paper G](M2SERIES.md) • [Continuation problem](ABCGRAPH.md) • [Native branch theorem](TriOctagon/ABCCycle.lean)
 
 Run `lake build TriOctagon.ABCCycle TriOctagon.M2Projected`. The local arguments below assume the specified host box and fixed-point equation. [FlipHost](TriOctagon/FlipHost.lean) constructs the host. They require no numerical patch enclosures.
 

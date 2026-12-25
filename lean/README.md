@@ -117,6 +117,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Source and receiver | [Response and ambiguity](RESPONSE.md) | Work, smooth force probes, passive histories and donor allocations. |
 | Phase sensitivity | [Every update and the limit](PHASEFINITE.md) | Finite native derivative and a separate conditional exchange of limits. |
 | Onset | [Local nonlinear branch](ONSET.md) | Joint smooth division, five-coordinate exchange and a separate scalar stability theorem. |
+| Supercritical flip | [Native attraction](ATTRACTION.md) | The attracting pair, common phase, signed readouts and actual two-step multiplier. |
 
 ## Reproduce the checks
 

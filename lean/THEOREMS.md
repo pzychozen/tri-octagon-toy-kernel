@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **4415 named public theorems in 502 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **4525 named public theorems in 521 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -14,6 +14,47 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 
 ## ABCAtZero · 0
 
+
+## ABCAttract · 11
+
+- [`TriOctagon.ABC.size_nonneg`](TriOctagon/ABCAttract.lean#L18)
+- [`TriOctagon.ABC.size_triangle`](TriOctagon/ABCAttract.lean#L22)
+- [`TriOctagon.ABC.size_scale`](TriOctagon/ABCAttract.lean#L30)
+- [`TriOctagon.ABC.size_upper`](TriOctagon/ABCAttract.lean#L35)
+- [`TriOctagon.ABC.norm_upper`](TriOctagon/ABCAttract.lean#L44)
+- [`TriOctagon.ABC.size_linear`](TriOctagon/ABCAttract.lean#L51)
+- [`TriOctagon.ABC.size_contract`](TriOctagon/ABCAttract.lean#L63)
+- [`TriOctagon.ABC.attract_rate`](TriOctagon/ABCAttract.lean#L95)
+- [`TriOctagon.ABC.attract_sum`](TriOctagon/ABCAttract.lean#L129)
+- [`TriOctagon.ABC.attract`](TriOctagon/ABCAttract.lean#L138)
+- [`TriOctagon.ABC.attract_stay`](TriOctagon/ABCAttract.lean#L145)
+
+## ABCAttracting · 9
+
+- [`TriOctagon.ABC.Germ.tangent_contraction`](TriOctagon/ABCAttracting.lean#L21)
+- [`TriOctagon.ABC.Germ.transverse_contraction`](TriOctagon/ABCAttracting.lean#L29)
+- [`TriOctagon.ABC.at_model`](TriOctagon/ABCAttracting.lean#L37)
+- [`TriOctagon.ABC.at_parameter`](TriOctagon/ABCAttracting.lean#L45)
+- [`TriOctagon.ABC.tracked_derivative`](TriOctagon/ABCAttracting.lean#L53)
+- [`TriOctagon.ABC.along_point`](TriOctagon/ABCAttracting.lean#L59)
+- [`TriOctagon.ABC.Germ.native_attraction`](TriOctagon/ABCAttracting.lean#L71)
+- [`TriOctagon.ABC.Germ.alternates`](TriOctagon/ABCAttracting.lean#L82)
+- [`TriOctagon.ABC.supercritical`](TriOctagon/ABCAttracting.lean#L90)
+
+## ABCAxial · 12
+
+- [`TriOctagon.ABC.Leading.add`](TriOctagon/ABCAxial.lean#L20)
+- [`TriOctagon.ABC.Leading.sub`](TriOctagon/ABCAxial.lean#L26)
+- [`TriOctagon.ABC.Leading.scale`](TriOctagon/ABCAxial.lean#L32)
+- [`TriOctagon.ABC.Leading.ratio`](TriOctagon/ABCAxial.lean#L37)
+- [`TriOctagon.ABC.Leading.positive`](TriOctagon/ABCAxial.lean#L49)
+- [`TriOctagon.ABC.Leading.negative`](TriOctagon/ABCAxial.lean#L54)
+- [`TriOctagon.ABC.channel_real`](TriOctagon/ABCAxial.lean#L66)
+- [`TriOctagon.ABC.channel_imag`](TriOctagon/ABCAxial.lean#L71)
+- [`TriOctagon.ABC.Germ.side`](TriOctagon/ABCAxial.lean#L76)
+- [`TriOctagon.ABC.Germ.leading`](TriOctagon/ABCAxial.lean#L95)
+- [`TriOctagon.ABC.Germ.axial_signs`](TriOctagon/ABCAxial.lean#L115)
+- [`TriOctagon.ABC.Germ.axial_cycle`](TriOctagon/ABCAxial.lean#L121)
 
 ## ABCBox · 10
 
@@ -48,6 +89,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.certified`](TriOctagon/ABCClose.lean#L44)
 - [`TriOctagon.ABC.from_estimates`](TriOctagon/ABCClose.lean#L47)
 
+## ABCColumn · 10
+
+- [`TriOctagon.ABC.Response.ν_shift`](TriOctagon/ABCColumn.lean#L26)
+- [`TriOctagon.ABC.Response.arc_shift`](TriOctagon/ABCColumn.lean#L31)
+- [`TriOctagon.ABC.Response.real_shift`](TriOctagon/ABCColumn.lean#L36)
+- [`TriOctagon.ABC.Response.limit_shift`](TriOctagon/ABCColumn.lean#L41)
+- [`TriOctagon.ABC.Response.arc_neg`](TriOctagon/ABCColumn.lean#L49)
+- [`TriOctagon.ABC.Response.chart_even`](TriOctagon/ABCColumn.lean#L54)
+- [`TriOctagon.ABC.Response.column_zero`](TriOctagon/ABCColumn.lean#L66)
+- [`TriOctagon.ABC.Response.column_even`](TriOctagon/ABCColumn.lean#L77)
+- [`TriOctagon.ABC.Response.column_deriv`](TriOctagon/ABCColumn.lean#L81)
+- [`TriOctagon.ABC.Response.column_smooth`](TriOctagon/ABCColumn.lean#L95)
+
 ## ABCConnection · 5
 
 - [`TriOctagon.ABC.selected`](TriOctagon/ABCConnection.lean#L20)
@@ -81,6 +135,30 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.smooth_divide_parametric`](TriOctagon/ABCDivide.lean#L181)
 - [`TriOctagon.ABC.smooth_divide`](TriOctagon/ABCDivide.lean#L196)
 
+## ABCEigen · 7
+
+- [`TriOctagon.ABC.LeftMode.invariant`](TriOctagon/ABCEigen.lean#L30)
+- [`TriOctagon.ABC.LeftMode.dual_kernel`](TriOctagon/ABCEigen.lean#L36)
+- [`TriOctagon.ABC.LeftMode.smooth`](TriOctagon/ABCEigen.lean#L64)
+- [`TriOctagon.ABC.LeftMode.vertical`](TriOctagon/ABCEigen.lean#L75)
+- [`TriOctagon.ABC.LeftMode.kernel`](TriOctagon/ABCEigen.lean#L87)
+- [`TriOctagon.ABC.LeftMode.pair_chart_target`](TriOctagon/ABCEigen.lean#L108)
+- [`TriOctagon.ABC.left_pair`](TriOctagon/ABCEigen.lean#L124)
+
+## ABCEigenSlope · 2
+
+- [`TriOctagon.ABC.Germ.step_limit`](TriOctagon/ABCEigenSlope.lean#L14)
+- [`TriOctagon.ABC.Germ.left_slope`](TriOctagon/ABCEigenSlope.lean#L36)
+
+## ABCEigenSymmetry · 6
+
+- [`TriOctagon.ABC.Germ.moving_smooth`](TriOctagon/ABCEigenSymmetry.lean#L19)
+- [`TriOctagon.ABC.Germ.moving_origin`](TriOctagon/ABCEigenSymmetry.lean#L27)
+- [`TriOctagon.ABC.central_origin`](TriOctagon/ABCEigenSymmetry.lean#L31)
+- [`TriOctagon.ABC.Germ.moving_reflect`](TriOctagon/ABCEigenSymmetry.lean#L47)
+- [`TriOctagon.ABC.tangent_reflect`](TriOctagon/ABCEigenSymmetry.lean#L69)
+- [`TriOctagon.ABC.read_reflect`](TriOctagon/ABCEigenSymmetry.lean#L73)
+
 ## ABCEnd · 5
 
 - [`TriOctagon.ABC.checked`](TriOctagon/ABCEnd.lean#L27)
@@ -88,6 +166,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.reconstruction`](TriOctagon/ABCEnd.lean#L43)
 - [`TriOctagon.ABC.containment`](TriOctagon/ABCEnd.lean#L59)
 - [`TriOctagon.ABC.endpoint`](TriOctagon/ABCEnd.lean#L73)
+
+## ABCEvenRate · 6
+
+- [`TriOctagon.ABC.rate_step`](TriOctagon/ABCEvenRate.lean#L18)
+- [`TriOctagon.ABC.rate_slope_zero`](TriOctagon/ABCEvenRate.lean#L33)
+- [`TriOctagon.ABC.rate_deriv`](TriOctagon/ABCEvenRate.lean#L51)
+- [`TriOctagon.ABC.even_quartic`](TriOctagon/ABCEvenRate.lean#L56)
+- [`TriOctagon.ABC.even_rate`](TriOctagon/ABCEvenRate.lean#L84)
+- [`TriOctagon.ABC.Germ.mult_error`](TriOctagon/ABCEvenRate.lean#L107)
 
 ## ABCFrame · 0
 
@@ -124,6 +211,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.graph_unique`](TriOctagon/ABCGlue.lean#L98)
 - [`TriOctagon.ABC.graph_bounds`](TriOctagon/ABCGlue.lean#L106)
 
+## ABCGrowth · 3
+
+- [`TriOctagon.ABC.tangent_step`](TriOctagon/ABCGrowth.lean#L13)
+- [`TriOctagon.ABC.tangent_strict`](TriOctagon/ABCGrowth.lean#L26)
+- [`TriOctagon.ABC.transverse_strict`](TriOctagon/ABCGrowth.lean#L40)
+
 ## ABCImplicit · 2
 
 - [`TriOctagon.ABC.nonsingular`](TriOctagon/ABCImplicit.lean#L15)
@@ -152,6 +245,10 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.source_affine`](TriOctagon/ABCInvert.lean#L76)
 - [`TriOctagon.ABC.limiting_affine`](TriOctagon/ABCInvert.lean#L87)
 
+## ABCLeftMode · 1
+
+- [`TriOctagon.ABC.Germ.critical_pair`](TriOctagon/ABCLeftMode.lean#L19)
+
 ## ABCLive · 6
 
 - [`TriOctagon.ABC.host_gt`](TriOctagon/ABCLive.lean#L16)
@@ -160,6 +257,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.positive_outputs`](TriOctagon/ABCLive.lean#L44)
 - [`TriOctagon.ABC.live_of_outputs`](TriOctagon/ABCLive.lean#L58)
 - [`TriOctagon.ABC.exchanged`](TriOctagon/ABCLive.lean#L69)
+
+## ABCLocalUnique · 5
+
+- [`TriOctagon.ABC.unscaled_parameter`](TriOctagon/ABCLocalUnique.lean#L17)
+- [`TriOctagon.ABC.unscaled_state`](TriOctagon/ABCLocalUnique.lean#L24)
+- [`TriOctagon.ABC.projection_tends`](TriOctagon/ABCLocalUnique.lean#L30)
+- [`TriOctagon.ABC.Germ.local_unique`](TriOctagon/ABCLocalUnique.lean#L46)
+- [`TriOctagon.ABC.Germ.native_unique`](TriOctagon/ABCLocalUnique.lean#L65)
 
 ## ABCMixed · 21
 
@@ -185,6 +290,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.aff_gauged`](TriOctagon/ABCMixed.lean#L130)
 - [`TriOctagon.ABC.mixed_exact`](TriOctagon/ABCMixed.lean#L135)
 
+## ABCMultiplier · 4
+
+- [`TriOctagon.ABC.right_mode`](TriOctagon/ABCMultiplier.lean#L16)
+- [`TriOctagon.ABC.twice_deriv`](TriOctagon/ABCMultiplier.lean#L32)
+- [`TriOctagon.ABC.Germ.mode`](TriOctagon/ABCMultiplier.lean#L46)
+- [`TriOctagon.ABC.Germ.multiplier`](TriOctagon/ABCMultiplier.lean#L58)
+
 ## ABCOnset · 10
 
 - [`TriOctagon.ABC.m2_coord`](TriOctagon/ABCOnset.lean#L16)
@@ -203,11 +315,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.imag_terms`](TriOctagon/ABCParam.lean#L21)
 - [`TriOctagon.ABC.real_terms`](TriOctagon/ABCParam.lean#L26)
 
+## ABCPhaseLift · 5
+
+- [`TriOctagon.ABC.exchange_fixed`](TriOctagon/ABCPhaseLift.lean#L20)
+- [`TriOctagon.ABC.project_gauge`](TriOctagon/ABCPhaseLift.lean#L28)
+- [`TriOctagon.ABC.reflected_twice`](TriOctagon/ABCPhaseLift.lean#L33)
+- [`TriOctagon.ABC.phase_trap`](TriOctagon/ABCPhaseLift.lean#L40)
+- [`TriOctagon.ABC.phase_lift`](TriOctagon/ABCPhaseLift.lean#L101)
+
 ## ABCPositive · 3
 
 - [`TriOctagon.ABC.Germ.lift`](TriOctagon/ABCPositive.lean#L20)
 - [`TriOctagon.ABC.Germ.positive_chart`](TriOctagon/ABCPositive.lean#L61)
 - [`TriOctagon.ABC.Germ.amplitude`](TriOctagon/ABCPositive.lean#L74)
+
+## ABCPrefactor · 3
+
+- [`TriOctagon.ABC.prefactor_cert`](TriOctagon/ABCPrefactor.lean#L22)
+- [`TriOctagon.ABC.prefactor_bound`](TriOctagon/ABCPrefactor.lean#L25)
+- [`TriOctagon.ABC.Germ.scale_axial`](TriOctagon/ABCPrefactor.lean#L36)
 
 ## ABCReal · 8
 
@@ -240,6 +366,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.raw_positive`](TriOctagon/ABCRoot.lean#L39)
 - [`TriOctagon.ABC.root_smooth`](TriOctagon/ABCRoot.lean#L59)
 
+## ABCScale · 6
+
+- [`TriOctagon.ABC.arc_negative`](TriOctagon/ABCScale.lean#L17)
+- [`TriOctagon.ABC.extended_even`](TriOctagon/ABCScale.lean#L22)
+- [`TriOctagon.ABC.Germ.even`](TriOctagon/ABCScale.lean#L37)
+- [`TriOctagon.ABC.Germ.nu_deriv_zero`](TriOctagon/ABCScale.lean#L46)
+- [`TriOctagon.ABC.Germ.nu_error`](TriOctagon/ABCScale.lean#L57)
+- [`TriOctagon.ABC.Germ.scale_error`](TriOctagon/ABCScale.lean#L81)
+
 ## ABCSmooth · 6
 
 - [`TriOctagon.ABC.pair_smooth`](TriOctagon/ABCSmooth.lean#L18)
@@ -248,6 +383,11 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.smooth_slice`](TriOctagon/ABCSmooth.lean#L65)
 - [`TriOctagon.ABC.smooth_proj`](TriOctagon/ABCSmooth.lean#L75)
 - [`TriOctagon.ABC.q_smooth`](TriOctagon/ABCSmooth.lean#L79)
+
+## ABCStable · 2
+
+- [`TriOctagon.ABC.L_reflect`](TriOctagon/ABCStable.lean#L91)
+- [`TriOctagon.ABC.stable_origin`](TriOctagon/ABCStable.lean#L230)
 
 ## ABCStart · 8
 
@@ -259,6 +399,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.Germ.smooth_load`](TriOctagon/ABCStart.lean#L56)
 - [`TriOctagon.ABC.Germ.live_nu`](TriOctagon/ABCStart.lean#L59)
 - [`TriOctagon.ABC.Germ.exchange`](TriOctagon/ABCStart.lean#L63)
+
+## ABCSuscept · 5
+
+- [`TriOctagon.ABC.Response.even_small`](TriOctagon/ABCSuscept.lean#L24)
+- [`TriOctagon.ABC.Response.radial_limit`](TriOctagon/ABCSuscept.lean#L65)
+- [`TriOctagon.ABC.Response.output_coord`](TriOctagon/ABCSuscept.lean#L77)
+- [`TriOctagon.ABC.Response.varying`](TriOctagon/ABCSuscept.lean#L85)
+- [`TriOctagon.ABC.susceptibility`](TriOctagon/ABCSuscept.lean#L113)
+
+## ABCTangent · 7
+
+- [`TriOctagon.ABC.jointH_smooth`](TriOctagon/ABCTangent.lean#L25)
+- [`TriOctagon.ABC.jac_has`](TriOctagon/ABCTangent.lean#L29)
+- [`TriOctagon.ABC.Germ.track_zero`](TriOctagon/ABCTangent.lean#L35)
+- [`TriOctagon.ABC.Germ.jac_limit`](TriOctagon/ABCTangent.lean#L40)
+- [`TriOctagon.ABC.Germ.response_limit`](TriOctagon/ABCTangent.lean#L48)
+- [`TriOctagon.ABC.Germ.joint_live`](TriOctagon/ABCTangent.lean#L54)
+- [`TriOctagon.ABC.Germ.tangent_identity`](TriOctagon/ABCTangent.lean#L59)
 
 ## ABCTerminal · 8
 
@@ -277,6 +435,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ABC.adjacent`](TriOctagon/ABCTests.lean#L52)
 - [`TriOctagon.ABC.onset_pass`](TriOctagon/ABCTests.lean#L54)
 - [`TriOctagon.ABC.endpoint_pass`](TriOctagon/ABCTests.lean#L55)
+
+## ABCVelocity · 6
+
+- [`TriOctagon.ABC.read_tangent`](TriOctagon/ABCVelocity.lean#L19)
+- [`TriOctagon.ABC.Germ.direction`](TriOctagon/ABCVelocity.lean#L24)
+- [`TriOctagon.ABC.Germ.velocity`](TriOctagon/ABCVelocity.lean#L39)
+- [`TriOctagon.ABC.Germ.normal_tangent`](TriOctagon/ABCVelocity.lean#L45)
+- [`TriOctagon.ABC.Germ.scale_zero`](TriOctagon/ABCVelocity.lean#L56)
+- [`TriOctagon.ABC.Germ.scale_positive`](TriOctagon/ABCVelocity.lean#L61)
 
 ## Access · 8
 

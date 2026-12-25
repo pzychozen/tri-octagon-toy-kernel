@@ -1,6 +1,6 @@
 # Alternating branch and common phase
 
-See [the computed M2 host](M2JET.md), [terminal attraction](STRIP.md) and [the last entrance update](ENTRANCE.md) for the additional hypotheses discharged since the conditional results below.
+See [the computed M2 host](M2JET.md), [local attraction](ATTRACTION.md), [terminal attraction](STRIP.md) and [the full Fourier trajectory](FLIGHT.md) for the additional hypotheses discharged since the conditional results below.
 
 [Paper G, M2 and M3](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex#L196) · [Branch connection](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/main.tex#L78) · [Endpoint strip receipt](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/data/ENDPOINT_STABILITY_STRIP.json)
 

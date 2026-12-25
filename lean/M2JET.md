@@ -2,7 +2,7 @@
 
 [Paper G, local flip](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex#L191) · [Accepted data](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/sources/m2_accepted_certificate.json) · [Formal jet algorithm](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/sources/reference_implementations/gpt_m2_analytic_interval_review.py#L110)
 
-Run `lake build TriOctagon.FlipTerminal`. The main results are in `TriOctagon.FlipJet`. **G-02 remains partial.**
+Run `lake build TriOctagon.FlipTerminal`. The main results are in `TriOctagon.FlipJet`. [Full native attraction](ATTRACTION.md) now completes G-02.
 
 ## What the proof computes
 
@@ -20,6 +20,6 @@ for the formal coefficient and leading signals at the unique host. No precompute
 
 ## Scope
 
-`reduced` derives the scalar local cycle and multiplier estimate under the explicit oddness, regularity and remainder hypotheses of `Flip.Normal`. The [native Taylor calculation](M2SERIES.md) now identifies the projected coefficient and controls its remainder along the specified input curves. An invariant center manifold with the required dynamical estimates remains open.
+`reduced` derives the scalar local cycle and multiplier estimate under the explicit oddness, regularity and remainder hypotheses of `Flip.Normal`. The [native Taylor calculation](M2SERIES.md) now identifies the projected coefficient and controls its remainder along the specified input curves. The [native proof](ATTRACTION.md) uses the tangent to the actual exchanged branch and a transverse contraction estimate. It avoids a center manifold construction.
 
 [FlipTerminal](TriOctagon/FlipTerminal.lean) uses the computed critical parameter directly. `terminal` proves a unique exchanged root in the [terminal domain](STRIP.md) for every \(\mu\in[0.004999,0.005]\), with local quotient attraction and a native lift. [The nonlinear continuation](ABCGRAPH.md) connects this endpoint to the normalized germ under three local enclosure hypotheses. [The critical bounds](CRITICAL.md) and [Fourier trajectory](FLIGHT.md) supply the tighter M2 data and the earlier updates separately.

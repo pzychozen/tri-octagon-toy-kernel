@@ -13,7 +13,7 @@ S_\nu(a)=p^\top Q_{\nu a^2}(Z_w(a))
 =-a+(c-9m_1\nu)a^3+a^5 G_\nu(a)
 \]
 
-where \(G_\nu\) is analytic at zero. `slope_remainder` bounds the error in \(S_\nu'(a)\) after the quadratic term by \(K_\nu |a|^4\). This derivative follows the parabola \(\mu=\nu a^2\). Holding \(\mu\) fixed gives a different derivative when \(\nu\ne0\). The result concerns the projected quadratic embedding. A proof of G-02's uniform estimates on an invariant center manifold remains open.
+where \(G_\nu\) is analytic at zero. `slope_remainder` bounds the error in \(S_\nu'(a)\) after the quadratic term by \(K_\nu |a|^4\). This derivative follows the parabola \(\mu=\nu a^2\). Holding \(\mu\) fixed gives a different derivative when \(\nu\ne0\). The result concerns the projected quadratic embedding. The [fixed-parameter estimates](ONSET.md) establish the projected cycle. A [separate argument](ATTRACTION.md) proves the full attraction result directly.
 
 ## Divided residual at the normalized centre
 
