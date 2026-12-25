@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2998 named public theorems in 295 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3125 named public theorems in 309 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -861,6 +861,175 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Route.cut_distance`](TriOctagon/CutDistance.lean#L100)
 - [`TriOctagon.Route.silent`](TriOctagon/CutDistance.lean#L121)
 - [`TriOctagon.Route.silent_pair`](TriOctagon/CutDistance.lean#L136)
+
+## D1Aligned · 6
+
+- [`TriOctagon.D1.aligned_smooth`](TriOctagon/D1Aligned.lean#L14)
+- [`TriOctagon.D1.aligned_dir`](TriOctagon/D1Aligned.lean#L20)
+- [`TriOctagon.D1.aligned_germ`](TriOctagon/D1Aligned.lean#L34)
+- [`TriOctagon.D1.aligned_from_root`](TriOctagon/D1Aligned.lean#L41)
+- [`TriOctagon.D1.aligned_estimate`](TriOctagon/D1Aligned.lean#L58)
+- [`TriOctagon.D1.analytic_profile`](TriOctagon/D1Aligned.lean#L90)
+
+## D1Border · 11
+
+- [`TriOctagon.D1.plus2`](TriOctagon/D1Border.lean#L13)
+- [`TriOctagon.D1.minus2`](TriOctagon/D1Border.lean#L14)
+- [`TriOctagon.D1.neighbors`](TriOctagon/D1Border.lean#L16)
+- [`TriOctagon.D1.border_parts`](TriOctagon/D1Border.lean#L27)
+- [`TriOctagon.D1.phase_row`](TriOctagon/D1Border.lean#L40)
+- [`TriOctagon.D1.gauge_zero`](TriOctagon/D1Border.lean#L48)
+- [`TriOctagon.D1.da_phase`](TriOctagon/D1Border.lean#L55)
+- [`TriOctagon.D1.phase_force`](TriOctagon/D1Border.lean#L70)
+- [`TriOctagon.D1.border_injective`](TriOctagon/D1Border.lean#L77)
+- [`TriOctagon.D1.pack_inj`](TriOctagon/D1Border.lean#L92)
+- [`TriOctagon.D1.implicit_root`](TriOctagon/D1Border.lean#L110)
+
+## D1Coordinates · 16
+
+- [`TriOctagon.D1.root_id`](TriOctagon/D1Coordinates.lean#L20)
+- [`TriOctagon.D1.q_next`](TriOctagon/D1Coordinates.lean#L32)
+- [`TriOctagon.D1.q_prev`](TriOctagon/D1Coordinates.lean#L41)
+- [`TriOctagon.D1.q_cube`](TriOctagon/D1Coordinates.lean#L46)
+- [`TriOctagon.D1.q_unit`](TriOctagon/D1Coordinates.lean#L55)
+- [`TriOctagon.D1.radius_pos`](TriOctagon/D1Coordinates.lean#L60)
+- [`TriOctagon.D1.ref_norm`](TriOctagon/D1Coordinates.lean#L61)
+- [`TriOctagon.D1.ref_ne`](TriOctagon/D1Coordinates.lean#L66)
+- [`TriOctagon.D1.ref_angle`](TriOctagon/D1Coordinates.lean#L71)
+- [`TriOctagon.D1.pair_embed`](TriOctagon/D1Coordinates.lean#L76)
+- [`TriOctagon.D1.prestage`](TriOctagon/D1Coordinates.lean#L88)
+- [`TriOctagon.D1.amp_ref`](TriOctagon/D1Coordinates.lean#L97)
+- [`TriOctagon.D1.stage_ref`](TriOctagon/D1Coordinates.lean#L101)
+- [`TriOctagon.D1.triple_pair`](TriOctagon/D1Coordinates.lean#L107)
+- [`TriOctagon.D1.dose_ref`](TriOctagon/D1Coordinates.lean#L115)
+- [`TriOctagon.D1.kick_embed`](TriOctagon/D1Coordinates.lean#L117)
+
+## D1Differential · 9
+
+- [`TriOctagon.D1.dre`](TriOctagon/D1Differential.lean#L22)
+- [`TriOctagon.D1.dim`](TriOctagon/D1Differential.lean#L25)
+- [`TriOctagon.D1.dtriple`](TriOctagon/D1Differential.lean#L29)
+- [`TriOctagon.D1.dE`](TriOctagon/D1Differential.lean#L41)
+- [`TriOctagon.D1.dw`](TriOctagon/D1Differential.lean#L48)
+- [`TriOctagon.D1.damp`](TriOctagon/D1Differential.lean#L52)
+- [`TriOctagon.D1.dstage`](TriOctagon/D1Differential.lean#L70)
+- [`TriOctagon.D1.ddose`](TriOctagon/D1Differential.lean#L74)
+- [`TriOctagon.D1.directional`](TriOctagon/D1Differential.lean#L80)
+
+## D1Division · 4
+
+- [`TriOctagon.D1.divided_series_identity`](TriOctagon/D1Division.lean#L24)
+- [`TriOctagon.D1.divided_series_bound`](TriOctagon/D1Division.lean#L52)
+- [`TriOctagon.D1.divided_radius`](TriOctagon/D1Division.lean#L80)
+- [`TriOctagon.D1.linear_division`](TriOctagon/D1Division.lean#L98)
+
+## D1Domain · 10
+
+- [`TriOctagon.D1.state_zero`](TriOctagon/D1Domain.lean#L16)
+- [`TriOctagon.D1.oriented`](TriOctagon/D1Domain.lean#L18)
+- [`TriOctagon.D1.flipped`](TriOctagon/D1Domain.lean#L24)
+- [`TriOctagon.D1.open_admissible`](TriOctagon/D1Domain.lean#L31)
+- [`TriOctagon.D1.solution`](TriOctagon/D1Domain.lean#L38)
+- [`TriOctagon.D1.matched`](TriOctagon/D1Domain.lean#L68)
+- [`TriOctagon.D1.pre_flip`](TriOctagon/D1Domain.lean#L80)
+- [`TriOctagon.D1.generator_flip`](TriOctagon/D1Domain.lean#L85)
+- [`TriOctagon.D1.witnesses`](TriOctagon/D1Domain.lean#L103)
+- [`TriOctagon.D1.zero_selected`](TriOctagon/D1Domain.lean#L131)
+
+## D1Factors · 9
+
+- [`TriOctagon.D1.copy_bound`](TriOctagon/D1Factors.lean#L28)
+- [`TriOctagon.D1.axis_bound`](TriOctagon/D1Factors.lean#L38)
+- [`TriOctagon.D1.gap_copy`](TriOctagon/D1Factors.lean#L46)
+- [`TriOctagon.D1.direction`](TriOctagon/D1Factors.lean#L51)
+- [`TriOctagon.D1.moved_gap`](TriOctagon/D1Factors.lean#L56)
+- [`TriOctagon.D1.off_plane`](TriOctagon/D1Factors.lean#L61)
+- [`TriOctagon.D1.divide`](TriOctagon/D1Factors.lean#L76)
+- [`TriOctagon.D1.inherit_zero`](TriOctagon/D1Factors.lean#L95)
+- [`TriOctagon.D1.factor_all`](TriOctagon/D1Factors.lean#L114)
+
+## D1Implicit · 2
+
+- [`TriOctagon.D1.local_root`](TriOctagon/D1Implicit.lean#L22)
+- [`TriOctagon.D1.glue`](TriOctagon/D1Implicit.lean#L62)
+
+## D1NoQuartic · 7
+
+- [`TriOctagon.D1.line_zero`](TriOctagon/D1NoQuartic.lean#L13)
+- [`TriOctagon.D1.line_tendsto`](TriOctagon/D1NoQuartic.lean#L14)
+- [`TriOctagon.D1.line_derivative`](TriOctagon/D1NoQuartic.lean#L18)
+- [`TriOctagon.D1.sum_swaps`](TriOctagon/D1NoQuartic.lean#L25)
+- [`TriOctagon.D1.centered_flat`](TriOctagon/D1NoQuartic.lean#L39)
+- [`TriOctagon.D1.centered_expansion`](TriOctagon/D1NoQuartic.lean#L56)
+- [`TriOctagon.D1.ray_limit`](TriOctagon/D1NoQuartic.lean#L84)
+
+## D1Quotient · 11
+
+- [`TriOctagon.D1.reflect_zero`](TriOctagon/D1Quotient.lean#L13)
+- [`TriOctagon.D1.reflect_continuous`](TriOctagon/D1Quotient.lean#L14)
+- [`TriOctagon.D1.reflect_sign`](TriOctagon/D1Quotient.lean#L18)
+- [`TriOctagon.D1.dense_generic`](TriOctagon/D1Quotient.lean#L28)
+- [`TriOctagon.D1.local_flip`](TriOctagon/D1Quotient.lean#L40)
+- [`TriOctagon.D1.rate_factor`](TriOctagon/D1Quotient.lean#L53)
+- [`TriOctagon.D1.factor_symmetry`](TriOctagon/D1Quotient.lean#L68)
+- [`TriOctagon.D1.uniform_division`](TriOctagon/D1Quotient.lean#L88)
+- [`TriOctagon.D1.ray_swap`](TriOctagon/D1Quotient.lean#L103)
+- [`TriOctagon.D1.ray_zero`](TriOctagon/D1Quotient.lean#L110)
+- [`TriOctagon.D1.ray_expansion`](TriOctagon/D1Quotient.lean#L112)
+
+## D1Regular · 6
+
+- [`TriOctagon.D1.amp_smooth`](TriOctagon/D1Regular.lean#L17)
+- [`TriOctagon.D1.stage_smooth`](TriOctagon/D1Regular.lean#L22)
+- [`TriOctagon.D1.open_good`](TriOctagon/D1Regular.lean#L29)
+- [`TriOctagon.D1.sine_smooth`](TriOctagon/D1Regular.lean#L42)
+- [`TriOctagon.D1.dose_smooth`](TriOctagon/D1Regular.lean#L52)
+- [`TriOctagon.D1.smooth`](TriOctagon/D1Regular.lean#L59)
+
+## D1Residual · 18
+
+- [`TriOctagon.D1.coe_contDiff`](TriOctagon/D1Residual.lean#L20)
+- [`TriOctagon.D1.re_contDiff`](TriOctagon/D1Residual.lean#L21)
+- [`TriOctagon.D1.im_contDiff`](TriOctagon/D1Residual.lean#L22)
+- [`TriOctagon.D1.remExp_diff`](TriOctagon/D1Residual.lean#L24)
+- [`TriOctagon.D1.remExp_deriv`](TriOctagon/D1Residual.lean#L28)
+- [`TriOctagon.D1.E_analytic`](TriOctagon/D1Residual.lean#L33)
+- [`TriOctagon.D1.E_zero`](TriOctagon/D1Residual.lean#L39)
+- [`TriOctagon.D1.E_tzero`](TriOctagon/D1Residual.lean#L42)
+- [`TriOctagon.D1.E_mul`](TriOctagon/D1Residual.lean#L44)
+- [`TriOctagon.D1.w_zero`](TriOctagon/D1Residual.lean#L55)
+- [`TriOctagon.D1.solution_zero`](TriOctagon/D1Residual.lean#L56)
+- [`TriOctagon.D1.prestage_ne`](TriOctagon/D1Residual.lean#L62)
+- [`TriOctagon.D1.state_ne`](TriOctagon/D1Residual.lean#L67)
+- [`TriOctagon.D1.factor_plus`](TriOctagon/D1Residual.lean#L74)
+- [`TriOctagon.D1.divided`](TriOctagon/D1Residual.lean#L77)
+- [`TriOctagon.D1.native`](TriOctagon/D1Residual.lean#L86)
+- [`TriOctagon.D1.generator_root`](TriOctagon/D1Residual.lean#L97)
+- [`TriOctagon.D1.slice`](TriOctagon/D1Residual.lean#L112)
+
+## D1Signs · 4
+
+- [`TriOctagon.D1.coefficient`](TriOctagon/D1Signs.lean#L19)
+- [`TriOctagon.D1.all_directions`](TriOctagon/D1Signs.lean#L22)
+- [`TriOctagon.D1.sign_comparison`](TriOctagon/D1Signs.lean#L28)
+- [`TriOctagon.D1.positive_quotient`](TriOctagon/D1Signs.lean#L73)
+
+## D1Symmetry · 14
+
+- [`TriOctagon.D1.swap_norm`](TriOctagon/D1Symmetry.lean#L17)
+- [`TriOctagon.D1.mirror_norm`](TriOctagon/D1Symmetry.lean#L21)
+- [`TriOctagon.D1.E_neg`](TriOctagon/D1Symmetry.lean#L29)
+- [`TriOctagon.D1.w_mirror`](TriOctagon/D1Symmetry.lean#L36)
+- [`TriOctagon.D1.amp_swap`](TriOctagon/D1Symmetry.lean#L39)
+- [`TriOctagon.D1.stage_swap`](TriOctagon/D1Symmetry.lean#L44)
+- [`TriOctagon.D1.triple_conj`](TriOctagon/D1Symmetry.lean#L50)
+- [`TriOctagon.D1.dose_reverse`](TriOctagon/D1Symmetry.lean#L54)
+- [`TriOctagon.D1.residual_swap`](TriOctagon/D1Symmetry.lean#L60)
+- [`TriOctagon.D1.branch_swap`](TriOctagon/D1Symmetry.lean#L77)
+- [`TriOctagon.D1.alternating`](TriOctagon/D1Symmetry.lean#L85)
+- [`TriOctagon.D1.cyclic`](TriOctagon/D1Symmetry.lean#L90)
+- [`TriOctagon.D1.swap_equal`](TriOctagon/D1Symmetry.lean#L97)
+- [`TriOctagon.D1.equal_zero`](TriOctagon/D1Symmetry.lean#L109)
 
 ## Damping · 10
 

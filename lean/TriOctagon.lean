@@ -295,3 +295,17 @@ public import TriOctagon.StripCase
 public import TriOctagon.StripEndpoint
 public import TriOctagon.StripPath
 public import TriOctagon.StripLift
+public import TriOctagon.D1Coordinates
+public import TriOctagon.D1Residual
+public import TriOctagon.D1Regular
+public import TriOctagon.D1Differential
+public import TriOctagon.D1Border
+public import TriOctagon.D1Implicit
+public import TriOctagon.D1Aligned
+public import TriOctagon.D1Domain
+public import TriOctagon.D1Symmetry
+public import TriOctagon.D1Division
+public import TriOctagon.D1Factors
+public import TriOctagon.D1Quotient
+public import TriOctagon.D1NoQuartic
+public import TriOctagon.D1Signs

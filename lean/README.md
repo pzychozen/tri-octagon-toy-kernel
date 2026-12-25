@@ -91,6 +91,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Reciprocal exchange | [Periodic tent profiles](CIRCLE_EXCHANGE.md) | Concrete circle, field, drive, feedback, work and conserved storage. |
 | Passive observation | [Comparison and provenance](PROTOCOL.md) | Adjacent index, residual, matched histories and the homogeneous coefficient test. |
 | Alternating attractor | [Terminal interval](STRIP.md) | Direct existence, derivative bounds and convergence to a single phase. |
+| Chiral drift | [Joint analytic branch](TWISTED.md) | One shared neighborhood and division on the intersecting equality planes. |
 
 ## Reproduce the checks
 
