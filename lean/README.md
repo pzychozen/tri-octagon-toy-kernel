@@ -25,6 +25,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Finite-ring contraction and positive triad | [Normal modes and balance](NORMAL.md) | Linearized blocks with the current update order. |
 | Selected neighbours, compression and amplitude splitting | [Local response](NEIGHBORS.md) | These SRG research passes use different state variables and guards from the native kernel. |
 | Product map and extraction | [Product](PRODUCT.md) | The left eigenfunctional condition is essential. |
+| Factor grouping and the collinear shell | [Positive products](MASS.md) | The dimensional interpretation is a separate assumption. |
+| Mechanical projection, angular obstruction and feedback | [Interaction work](WORK.md) | The conservation law depends on the declared interaction and stores. |
 | Input strength, snapshot fibres and lens geometry | [Readout inverses](RAYS.md) | The positive ray uses fixed coefficients. The snapshot theorem works on arbitrary complex triads. |
 | Continuous clock and transverse threshold | [Clock guide](CLOCK.md) | These follow from a separate continuous field and its stated polynomial. |
 

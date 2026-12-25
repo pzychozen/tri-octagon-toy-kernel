@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **793 named public theorems in 50 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **850 named public theorems in 55 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -295,6 +295,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Graph.experimental_gain`](TriOctagon/Graph.lean#L61)
 - [`TriOctagon.Graph.nonlinear_witness`](TriOctagon/Graph.lean#L65)
 
+## GravityBox · 6
+
+- [`TriOctagon.GravityBox.diagonal`](TriOctagon/GravityBox.lean#L28)
+- [`TriOctagon.GravityBox.equal_gains`](TriOctagon/GravityBox.lean#L34)
+- [`TriOctagon.GravityBox.increasing`](TriOctagon/GravityBox.lean#L46)
+- [`TriOctagon.GravityBox.selected`](TriOctagon/GravityBox.lean#L64)
+- [`TriOctagon.GravityBox.unique_pair`](TriOctagon/GravityBox.lean#L74)
+- [`TriOctagon.GravityBox.three_roots`](TriOctagon/GravityBox.lean#L96)
+
 ## GridInverse · 15
 
 - [`TriOctagon.Grid.singleton`](TriOctagon/GridInverse.lean#L36)
@@ -373,6 +382,35 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Lens.committed_flip_iff`](TriOctagon/Lens.lean#L198)
 - [`TriOctagon.Lens.mirror_response`](TriOctagon/Lens.lean#L206)
 - [`TriOctagon.Lens.imaginary_witness`](TriOctagon/Lens.lean#L220)
+
+## Magnetic · 12
+
+- [`TriOctagon.Magnetic.input_unit`](TriOctagon/Magnetic.lean#L26)
+- [`TriOctagon.Magnetic.input_cube`](TriOctagon/Magnetic.lean#L32)
+- [`TriOctagon.Magnetic.input_sum`](TriOctagon/Magnetic.lean#L40)
+- [`TriOctagon.Magnetic.prestage`](TriOctagon/Magnetic.lean#L44)
+- [`TriOctagon.Magnetic.native_step`](TriOctagon/Magnetic.lean#L50)
+- [`TriOctagon.Magnetic.silent`](TriOctagon/Magnetic.lean#L62)
+- [`TriOctagon.Magnetic.exposed`](TriOctagon/Magnetic.lean#L69)
+- [`TriOctagon.Magnetic.dot_axial`](TriOctagon/Magnetic.lean#L89)
+- [`TriOctagon.Magnetic.orientations`](TriOctagon/Magnetic.lean#L93)
+- [`TriOctagon.Magnetic.identical_pair`](TriOctagon/Magnetic.lean#L112)
+- [`TriOctagon.Magnetic.angular_difference`](TriOctagon/Magnetic.lean#L123)
+- [`TriOctagon.Magnetic.no_common_correction`](TriOctagon/Magnetic.lean#L133)
+
+## MassShell · 11
+
+- [`TriOctagon.MassShell.invariant`](TriOctagon/MassShell.lean#L18)
+- [`TriOctagon.MassShell.strict`](TriOctagon/MassShell.lean#L20)
+- [`TriOctagon.MassShell.split_bijection`](TriOctagon/MassShell.lean#L36)
+- [`TriOctagon.MassShell.action`](TriOctagon/MassShell.lean#L45)
+- [`TriOctagon.MassShell.acts_additively`](TriOctagon/MassShell.lean#L52)
+- [`TriOctagon.MassShell.onto`](TriOctagon/MassShell.lean#L57)
+- [`TriOctagon.MassShell.invisible`](TriOctagon/MassShell.lean#L60)
+- [`TriOctagon.MassShell.fibres`](TriOctagon/MassShell.lean#L72)
+- [`TriOctagon.MassShell.mass_identity`](TriOctagon/MassShell.lean#L102)
+- [`TriOctagon.MassShell.correspondence`](TriOctagon/MassShell.lean#L125)
+- [`TriOctagon.MassShell.boost`](TriOctagon/MassShell.lean#L129)
 
 ## MeasureRay · 8
 
@@ -869,6 +907,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Stability.fixture`](TriOctagon/Stability.lean#L108)
 - [`TriOctagon.Stability.frequency`](TriOctagon/Stability.lean#L115)
 
+## Stores · 14
+
+- [`TriOctagon.Stores.simultaneous`](TriOctagon/Stores.lean#L32)
+- [`TriOctagon.Stores.store_nonnegative`](TriOctagon/Stores.lean#L55)
+- [`TriOctagon.Stores.feedback_iff`](TriOctagon/Stores.lean#L59)
+- [`TriOctagon.Stores.store_defect`](TriOctagon/Stores.lean#L72)
+- [`TriOctagon.Stores.neutral`](TriOctagon/Stores.lean#L84)
+- [`TriOctagon.Stores.nonneutral`](TriOctagon/Stores.lean#L90)
+- [`TriOctagon.Stores.immobile`](TriOctagon/Stores.lean#L93)
+- [`TriOctagon.Stores.zero_direction`](TriOctagon/Stores.lean#L100)
+- [`TriOctagon.Stores.path_work`](TriOctagon/Stores.lean#L104)
+- [`TriOctagon.Stores.energy_defect`](TriOctagon/Stores.lean#L128)
+- [`TriOctagon.Stores.conservation`](TriOctagon/Stores.lean#L138)
+- [`TriOctagon.Stores.self_change`](TriOctagon/Stores.lean#L152)
+- [`TriOctagon.Stores.kinetic_change`](TriOctagon/Stores.lean#L158)
+- [`TriOctagon.Stores.extra_account`](TriOctagon/Stores.lean#L163)
+
 ## Symmetry · 11
 
 - [`TriOctagon.Symmetry.pair_angle`](TriOctagon/Symmetry.lean#L13)
@@ -932,6 +987,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Response.jordan`](TriOctagon/Unfolding.lean#L132)
 - [`TriOctagon.Response.background_pos`](TriOctagon/Unfolding.lean#L149)
 - [`TriOctagon.Response.fixed_background`](TriOctagon/Unfolding.lean#L154)
+
+## Work · 14
+
+- [`TriOctagon.Work.projection`](TriOctagon/Work.lean#L22)
+- [`TriOctagon.Work.underdetermination`](TriOctagon/Work.lean#L29)
+- [`TriOctagon.Work.graph_commutator`](TriOctagon/Work.lean#L39)
+- [`TriOctagon.Work.prestage_commutator`](TriOctagon/Work.lean#L45)
+- [`TriOctagon.Work.independent_phase_failure`](TriOctagon/Work.lean#L54)
+- [`TriOctagon.Work.gaussian_partial`](TriOctagon/Work.lean#L68)
+- [`TriOctagon.Work.localized_divergence`](TriOctagon/Work.lean#L80)
+- [`TriOctagon.Work.divergence_ne_zero`](TriOctagon/Work.lean#L88)
+- [`TriOctagon.Work.real_witness`](TriOctagon/Work.lean#L98)
+- [`TriOctagon.Work.silent_start`](TriOctagon/Work.lean#L112)
+- [`TriOctagon.Work.real_mass`](TriOctagon/Work.lean#L119)
+- [`TriOctagon.Work.gravity_change`](TriOctagon/Work.lean#L129)
+- [`TriOctagon.Work.no_state_correction`](TriOctagon/Work.lean#L136)
+- [`TriOctagon.Work.native_potential_change`](TriOctagon/Work.lean#L156)
 
 ## ZeroStratum · 11
 

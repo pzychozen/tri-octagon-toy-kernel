@@ -50,3 +50,8 @@ public import TriOctagon.Metrics
 public import TriOctagon.Bearings
 public import TriOctagon.Reconstruction
 public import TriOctagon.Overlap
+public import TriOctagon.MassShell
+public import TriOctagon.Work
+public import TriOctagon.Stores
+public import TriOctagon.GravityBox
+public import TriOctagon.Magnetic

@@ -68,6 +68,19 @@ LINKS = {
     "PHASE-02": ("Exact", "Overlap.branch_resolved Overlap.phase_overlap Overlap.phase_nonidentity", "Principal angles on the admitted arc. The strict example uses the inherited nesting bound."),
     "PHASE-03": ("Exact", "Bearings.same_line Bearings.affine_axes Bearings.decode_rotation Bearings.positioned_endpoint", "One stationary support per positioned panel with the prescribed frame signs."),
     "PHASE-04": ("Exact", "Bearings.tangent_gram Bearings.universal_rotation", "A single proper ambient rotation for every admitted state with fixed labels."),
+    "SRG-PRODUCT-01": ("Exact", "MassShell.invariant MassShell.strict MassShell.split_bijection", "Positive factors at fixed strictly positive product. Future means positive first coordinate."),
+    "SRG-PRODUCT-02": ("Exact", "MassShell.action MassShell.acts_additively MassShell.onto MassShell.invisible MassShell.fibres", "Three factors grouped against the fourth, with a unique pair of real log parameters for each same-grouping partner."),
+    "SRG-PRODUCT-03": ("Exact", "MassShell.mass_identity MassShell.correspondence MassShell.boost", "Conditional dimensional dictionary with fixed positive K and c. No physical identification is inferred."),
+    "GM01:DED-01": ("Exact", "Work.projection Work.underdetermination", "Two different appended rules give identical native projections at every time."),
+    "GM01:DED-04": ("Exact", "Work.gaussian_partial Work.localized_divergence Work.divergence_ne_zero", "Direct component derivatives of the naive Gaussian axial field."),
+    "GM01:DED-05": ("Exact", "Work.graph_commutator Work.prestage_commutator Work.independent_phase_failure", "A one-site sign flip breaks covariance for nonzero fixed graph coupling."),
+    "GM01:DED-06": ("Exact", "Work.real_witness Work.silent_start Work.real_mass Work.gravity_change Work.no_state_correction", "Identical real preparation at distinct positive separations, with the declared mass assignment."),
+    "GM02:GM02-01": ("Exact", "Magnetic.native_step Magnetic.silent Magnetic.exposed Magnetic.orientations Magnetic.angular_difference Magnetic.no_common_correction", "Specified Fourier preparation and two fixed orientations."),
+    "GM02:GM02-03": ("Exact", "Stores.simultaneous", "Declared bilinear pair interaction and simultaneous changes."),
+    "GM02:GM02-04": ("Exact", "Stores.feedback_iff Stores.path_work Stores.energy_defect Stores.conservation", "Frozen directions and declared quadratic stores with the stated work law."),
+    "GM02:GM02-05": ("Exact", "Stores.neutral Stores.nonneutral Stores.immobile Stores.zero_direction", "Neutral initialization matters. Feedback cannot move a zero native increment."),
+    "GM02:GM02-08": ("Exact", "GravityBox.unique_pair GravityBox.three_roots", "Under the positive gravity load and stated bounds, the cubic has two other real roots outside the selected box."),
+    "GM02:GM02-09": ("Exact", "Work.native_potential_change Stores.self_change Stores.kinetic_change Stores.extra_account", "Self coefficients as assigned. Extra energy terms require separate accounting."),
 }
 
 
