@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5018 named public theorems in 615 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5142 named public theorems in 630 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1696,6 +1696,63 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.comparison`](TriOctagon/Comparison.lean#L46)
 - [`TriOctagon.NPC.profile_order`](TriOctagon/Comparison.lean#L55)
 - [`TriOctagon.NPC.profile_nonconstant`](TriOctagon/Comparison.lean#L76)
+
+## ComparisonCensus · 3
+
+- [`TriOctagon.Comparison.maximum_missing`](TriOctagon/ComparisonCensus.lean#L13)
+- [`TriOctagon.Comparison.dependent_missing`](TriOctagon/ComparisonCensus.lean#L31)
+- [`TriOctagon.Comparison.p3_counts`](TriOctagon/ComparisonCensus.lean#L38)
+
+## ComparisonDelay · 5
+
+- [`TriOctagon.Comparison.stays_real`](TriOctagon/ComparisonDelay.lean#L16)
+- [`TriOctagon.Comparison.first_update`](TriOctagon/ComparisonDelay.lean#L24)
+- [`TriOctagon.Comparison.second_update`](TriOctagon/ComparisonDelay.lean#L38)
+- [`TriOctagon.Comparison.delayed`](TriOctagon/ComparisonDelay.lean#L55)
+- [`TriOctagon.Comparison.third_turn`](TriOctagon/ComparisonDelay.lean#L79)
+
+## ComparisonDistance · 14
+
+- [`TriOctagon.Comparison.unit_rotor`](TriOctagon/ComparisonDistance.lean#L27)
+- [`TriOctagon.Comparison.unit_choice`](TriOctagon/ComparisonDistance.lean#L29)
+- [`TriOctagon.Comparison.kernel_cost`](TriOctagon/ComparisonDistance.lean#L31)
+- [`TriOctagon.Comparison.expansion`](TriOctagon/ComparisonDistance.lean#L36)
+- [`TriOctagon.Comparison.excess`](TriOctagon/ComparisonDistance.lean#L43)
+- [`TriOctagon.Comparison.optimum`](TriOctagon/ComparisonDistance.lean#L52)
+- [`TriOctagon.Comparison.optimizer_iff`](TriOctagon/ComparisonDistance.lean#L55)
+- [`TriOctagon.Comparison.best_le`](TriOctagon/ComparisonDistance.lean#L60)
+- [`TriOctagon.Comparison.best_nonneg`](TriOctagon/ComparisonDistance.lean#L64)
+- [`TriOctagon.Comparison.minimum`](TriOctagon/ComparisonDistance.lean#L68)
+- [`TriOctagon.Comparison.saved_square`](TriOctagon/ComparisonDistance.lean#L74)
+- [`TriOctagon.Comparison.cost_zero`](TriOctagon/ComparisonDistance.lean#L79)
+- [`TriOctagon.Comparison.aligned_zero`](TriOctagon/ComparisonDistance.lean#L94)
+- [`TriOctagon.Comparison.amplitude_floor`](TriOctagon/ComparisonDistance.lean#L108)
+
+## ComparisonIntervals · 4
+
+- [`TriOctagon.Comparison.interval_test`](TriOctagon/ComparisonIntervals.lean#L14)
+- [`TriOctagon.Comparison.aligned_test`](TriOctagon/ComparisonIntervals.lean#L25)
+- [`TriOctagon.Comparison.increment_test`](TriOctagon/ComparisonIntervals.lean#L48)
+- [`TriOctagon.Comparison.terminal_rounding`](TriOctagon/ComparisonIntervals.lean#L63)
+
+## ComparisonTerminal · 5
+
+- [`TriOctagon.Comparison.resolved`](TriOctagon/ComparisonTerminal.lean#L17)
+- [`TriOctagon.Comparison.terminal`](TriOctagon/ComparisonTerminal.lean#L41)
+- [`TriOctagon.Comparison.hidden`](TriOctagon/ComparisonTerminal.lean#L52)
+- [`TriOctagon.Comparison.equal_drives`](TriOctagon/ComparisonTerminal.lean#L61)
+- [`TriOctagon.Comparison.half_threshold`](TriOctagon/ComparisonTerminal.lean#L71)
+
+## ComparisonTuning · 8
+
+- [`TriOctagon.Comparison.permitted`](TriOctagon/ComparisonTuning.lean#L15)
+- [`TriOctagon.Comparison.permitted_sine`](TriOctagon/ComparisonTuning.lean#L32)
+- [`TriOctagon.Comparison.lowest`](TriOctagon/ComparisonTuning.lean#L49)
+- [`TriOctagon.Comparison.partial_energy`](TriOctagon/ComparisonTuning.lean#L58)
+- [`TriOctagon.Comparison.kick_factor`](TriOctagon/ComparisonTuning.lean#L67)
+- [`TriOctagon.Comparison.no_uniform_units`](TriOctagon/ComparisonTuning.lean#L75)
+- [`TriOctagon.Comparison.profile_difference`](TriOctagon/ComparisonTuning.lean#L86)
+- [`TriOctagon.Comparison.support_iff`](TriOctagon/ComparisonTuning.lean#L92)
 
 ## Concentration · 8
 
@@ -4185,6 +4242,118 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.bundle_intertwine`](TriOctagon/Origins.lean#L105)
 - [`TriOctagon.Shell.bundle_isometry`](TriOctagon/Origins.lean#L109)
 - [`TriOctagon.Meetings.crossing_units`](TriOctagon/Origins.lean#L126)
+
+## OriginsCircles · 9
+
+- [`TriOctagon.OriginsProbe.projections`](TriOctagon/OriginsCircles.lean#L15)
+- [`TriOctagon.OriginsProbe.midpoint`](TriOctagon/OriginsCircles.lean#L25)
+- [`TriOctagon.OriginsProbe.intersections`](TriOctagon/OriginsCircles.lean#L37)
+- [`TriOctagon.OriginsProbe.vesica`](TriOctagon/OriginsCircles.lean#L42)
+- [`TriOctagon.OriginsProbe.diagonal`](TriOctagon/OriginsCircles.lean#L48)
+- [`TriOctagon.OriginsProbe.separate`](TriOctagon/OriginsCircles.lean#L54)
+- [`TriOctagon.OriginsProbe.inradius`](TriOctagon/OriginsCircles.lean#L61)
+- [`TriOctagon.OriginsProbe.scale_invariant`](TriOctagon/OriginsCircles.lean#L72)
+- [`TriOctagon.OriginsProbe.gamma_gap`](TriOctagon/OriginsCircles.lean#L75)
+
+## OriginsComparison · 9
+
+- [`TriOctagon.OriginsProbe.Cycle.from_spectrum`](TriOctagon/OriginsComparison.lean#L20)
+- [`TriOctagon.OriginsProbe.Cycle.exact_remainder`](TriOctagon/OriginsComparison.lean#L42)
+- [`TriOctagon.OriginsProbe.Cycle.scale_limit`](TriOctagon/OriginsComparison.lean#L53)
+- [`TriOctagon.OriginsProbe.Cycle.coefficient_limit`](TriOctagon/OriginsComparison.lean#L58)
+- [`TriOctagon.OriginsProbe.Cycle.estimate`](TriOctagon/OriginsComparison.lean#L61)
+- [`TriOctagon.OriginsProbe.Cycle.finite_limit`](TriOctagon/OriginsComparison.lean#L71)
+- [`TriOctagon.OriginsProbe.bulk_integral`](TriOctagon/OriginsComparison.lean#L93)
+- [`TriOctagon.OriginsProbe.weighted_difference`](TriOctagon/OriginsComparison.lean#L101)
+- [`TriOctagon.OriginsProbe.distinct_subtractions`](TriOctagon/OriginsComparison.lean#L108)
+
+## OriginsCotangent · 9
+
+- [`TriOctagon.OriginsProbe.Cycle.next_part`](TriOctagon/OriginsCotangent.lean#L18)
+- [`TriOctagon.OriginsProbe.Cycle.part_at`](TriOctagon/OriginsCotangent.lean#L23)
+- [`TriOctagon.OriginsProbe.Cycle.value`](TriOctagon/OriginsCotangent.lean#L28)
+- [`TriOctagon.OriginsProbe.Cycle.extract_part`](TriOctagon/OriginsCotangent.lean#L34)
+- [`TriOctagon.OriginsProbe.Cycle.sine`](TriOctagon/OriginsCotangent.lean#L42)
+- [`TriOctagon.OriginsProbe.Cycle.sin_series`](TriOctagon/OriginsCotangent.lean#L45)
+- [`TriOctagon.OriginsProbe.Cycle.cos_series`](TriOctagon/OriginsCotangent.lean#L52)
+- [`TriOctagon.OriginsProbe.Cycle.residue_analytic`](TriOctagon/OriginsCotangent.lean#L66)
+- [`TriOctagon.OriginsProbe.Cycle.expansion`](TriOctagon/OriginsCotangent.lean#L76)
+
+## OriginsCycle · 5
+
+- [`TriOctagon.OriginsProbe.Cycle.interior`](TriOctagon/OriginsCycle.lean#L25)
+- [`TriOctagon.OriginsProbe.Cycle.above_zero`](TriOctagon/OriginsCycle.lean#L33)
+- [`TriOctagon.OriginsProbe.Cycle.sum_eq`](TriOctagon/OriginsCycle.lean#L36)
+- [`TriOctagon.OriginsProbe.Cycle.bulk_eq`](TriOctagon/OriginsCycle.lean#L49)
+- [`TriOctagon.OriginsProbe.Cycle.deficit`](TriOctagon/OriginsCycle.lean#L58)
+
+## OriginsDamping · 9
+
+- [`TriOctagon.OriginsProbe.regular`](TriOctagon/OriginsDamping.lean#L24)
+- [`TriOctagon.OriginsProbe.damping`](TriOctagon/OriginsDamping.lean#L27)
+- [`TriOctagon.OriginsProbe.geometric`](TriOctagon/OriginsDamping.lean#L31)
+- [`TriOctagon.OriginsProbe.weighted`](TriOctagon/OriginsDamping.lean#L42)
+- [`TriOctagon.OriginsProbe.reversed_diverges`](TriOctagon/OriginsDamping.lean#L52)
+- [`TriOctagon.OriginsProbe.generator_derivative`](TriOctagon/OriginsDamping.lean#L59)
+- [`TriOctagon.OriginsProbe.signs`](TriOctagon/OriginsDamping.lean#L65)
+- [`TriOctagon.OriginsProbe.reversed`](TriOctagon/OriginsDamping.lean#L71)
+- [`TriOctagon.OriginsProbe.reversal_chain`](TriOctagon/OriginsDamping.lean#L84)
+
+## OriginsFinitePart · 12
+
+- [`TriOctagon.OriginsProbe.tail_regular`](TriOctagon/OriginsFinitePart.lean#L18)
+- [`TriOctagon.OriginsProbe.slope_regular`](TriOctagon/OriginsFinitePart.lean#L24)
+- [`TriOctagon.OriginsProbe.removed_slope`](TriOctagon/OriginsFinitePart.lean#L36)
+- [`TriOctagon.OriginsProbe.even_regular_slope`](TriOctagon/OriginsFinitePart.lean#L39)
+- [`TriOctagon.OriginsProbe.derivative_finite`](TriOctagon/OriginsFinitePart.lean#L46)
+- [`TriOctagon.OriginsProbe.weighted_finite`](TriOctagon/OriginsFinitePart.lean#L55)
+- [`TriOctagon.OriginsProbe.laurent`](TriOctagon/OriginsFinitePart.lean#L59)
+- [`TriOctagon.OriginsProbe.errors`](TriOctagon/OriginsFinitePart.lean#L71)
+- [`TriOctagon.OriginsProbe.finite_limits`](TriOctagon/OriginsFinitePart.lean#L87)
+- [`TriOctagon.OriginsProbe.half_difference`](TriOctagon/OriginsFinitePart.lean#L102)
+- [`TriOctagon.OriginsProbe.half_slope`](TriOctagon/OriginsFinitePart.lean#L118)
+- [`TriOctagon.OriginsProbe.shifted_limit`](TriOctagon/OriginsFinitePart.lean#L130)
+
+## OriginsReflection · 5
+
+- [`TriOctagon.OriginsProbe.polar`](TriOctagon/OriginsReflection.lean#L14)
+- [`TriOctagon.OriginsProbe.full_sweep`](TriOctagon/OriginsReflection.lean#L37)
+- [`TriOctagon.OriginsProbe.away_from_axis`](TriOctagon/OriginsReflection.lean#L56)
+- [`TriOctagon.OriginsProbe.no_extension`](TriOctagon/OriginsReflection.lean#L68)
+- [`TriOctagon.OriginsProbe.possible`](TriOctagon/OriginsReflection.lean#L94)
+
+## OriginsRemoval · 13
+
+- [`TriOctagon.OriginsProbe.successor`](TriOctagon/OriginsRemoval.lean#L17)
+- [`TriOctagon.OriginsProbe.tail_analytic`](TriOctagon/OriginsRemoval.lean#L20)
+- [`TriOctagon.OriginsProbe.coefficient`](TriOctagon/OriginsRemoval.lean#L25)
+- [`TriOctagon.OriginsProbe.extract`](TriOctagon/OriginsRemoval.lean#L32)
+- [`TriOctagon.OriginsProbe.divided`](TriOctagon/OriginsRemoval.lean#L40)
+- [`TriOctagon.OriginsProbe.live`](TriOctagon/OriginsRemoval.lean#L44)
+- [`TriOctagon.OriginsProbe.sixth`](TriOctagon/OriginsRemoval.lean#L50)
+- [`TriOctagon.OriginsProbe.analytic_remainder`](TriOctagon/OriginsRemoval.lean#L60)
+- [`TriOctagon.OriginsProbe.reciprocal`](TriOctagon/OriginsRemoval.lean#L67)
+- [`TriOctagon.OriginsProbe.analytic_R`](TriOctagon/OriginsRemoval.lean#L76)
+- [`TriOctagon.OriginsProbe.regular_part`](TriOctagon/OriginsRemoval.lean#L81)
+- [`TriOctagon.OriginsProbe.regular_zero`](TriOctagon/OriginsRemoval.lean#L86)
+- [`TriOctagon.OriginsProbe.regular_odd`](TriOctagon/OriginsRemoval.lean#L88)
+
+## OriginsSweep · 14
+
+- [`TriOctagon.OriginsProbe.left_sweep`](TriOctagon/OriginsSweep.lean#L26)
+- [`TriOctagon.OriginsProbe.right_sweep`](TriOctagon/OriginsSweep.lean#L29)
+- [`TriOctagon.OriginsProbe.half_turn`](TriOctagon/OriginsSweep.lean#L32)
+- [`TriOctagon.OriginsProbe.mirror_iff`](TriOctagon/OriginsSweep.lean#L35)
+- [`TriOctagon.OriginsProbe.half_profiles`](TriOctagon/OriginsSweep.lean#L40)
+- [`TriOctagon.OriginsProbe.turn_preserves`](TriOctagon/OriginsSweep.lean#L45)
+- [`TriOctagon.OriginsProbe.ratio_preserved`](TriOctagon/OriginsSweep.lean#L49)
+- [`TriOctagon.OriginsProbe.two_profiles`](TriOctagon/OriginsSweep.lean#L61)
+- [`TriOctagon.OriginsProbe.major_bound`](TriOctagon/OriginsSweep.lean#L74)
+- [`TriOctagon.OriginsProbe.disjoint_profiles`](TriOctagon/OriginsSweep.lean#L78)
+- [`TriOctagon.OriginsProbe.radial_point`](TriOctagon/OriginsSweep.lean#L85)
+- [`TriOctagon.OriginsProbe.ring_equation`](TriOctagon/OriginsSweep.lean#L90)
+- [`TriOctagon.OriginsProbe.projection_gap`](TriOctagon/OriginsSweep.lean#L99)
+- [`TriOctagon.OriginsProbe.right_insufficient`](TriOctagon/OriginsSweep.lean#L109)
 
 ## OuterCases · 11
 

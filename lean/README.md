@@ -123,6 +123,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Observer tests | [Historical comparisons](HISTORY_TESTS.md) | Clock rounding, hidden EMA sign, binary64 cancellation, Tower II and the frozen census. |
 | Static response and switches | [Carrier and source tests](SOURCE_TESTS.md) | Mechanical response under prescribed laws and witnesses for the missing donor and feedback rules. |
 
+The latest partial-claim guides cover [phase registration and historical comparisons](COMPARISON.md) and [the geometry and finite parts in SRG Origins](ORIGINS_NEXT.md).
+
 ## Reproduce the checks
 
 Use a short clone path, Git, [elan](https://github.com/leanprover/elan) and Python 3.10 or later. Run these commands from the repository root. The Lab's existing Conda environment works. The checker uses only the Python standard library.
