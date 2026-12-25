@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2834 named public theorems in 277 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2841 named public theorems in 278 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -3230,6 +3230,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Switch.recover_ratios`](TriOctagon/Switch.lean#L161)
 - [`TriOctagon.Switch.signed_rank`](TriOctagon/Switch.lean#L167)
 - [`TriOctagon.Switch.common_scale`](TriOctagon/Switch.lean#L170)
+
+## SwitchTape · 7
+
+- [`TriOctagon.SwitchTape.native_mode`](TriOctagon/SwitchTape.lean#L256)
+- [`TriOctagon.SwitchTape.eligible`](TriOctagon/SwitchTape.lean#L272)
+- [`TriOctagon.SwitchTape.open_at`](TriOctagon/SwitchTape.lean#L275)
+- [`TriOctagon.SwitchTape.draws`](TriOctagon/SwitchTape.lean#L281)
+- [`TriOctagon.SwitchTape.totals`](TriOctagon/SwitchTape.lean#L285)
+- [`TriOctagon.SwitchTape.replay`](TriOctagon/SwitchTape.lean#L294)
+- [`TriOctagon.SwitchTape.sign_matters`](TriOctagon/SwitchTape.lean#L301)
 
 ## Symmetry · 11
 

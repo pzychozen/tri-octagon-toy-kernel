@@ -2,8 +2,8 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 205** means Lean proves the stated mathematical result under the recorded premises.
-- **Part · 24** identifies the narrower result shown in the row.
+- **Exact · 206** means Lean proves the stated mathematical result under the recorded premises.
+- **Part · 23** identifies the narrower result shown in the row.
 - **Pending · 7** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
@@ -498,7 +498,7 @@ srg · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [EARLY-01-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/SIM01_REPORT.md#L23) | Part | The bounded source reconstruction distinguishes carried velocities/sign state from displayed tetrahedra, wrapping and clock modulation. | [`EarlyMotion.current`](TriOctagon/EarlyMotion.lean#L45), [`EarlyMotion.carriedA`](TriOctagon/EarlyMotion.lean#L73), [`EarlyMotion.next_centre`](TriOctagon/EarlyMotion.lean#L204), [`EarlyMotion.switched`](TriOctagon/EarlyMotion.lean#L101), [`EarlyMotion.discrepancy`](TriOctagon/EarlyMotion.lean#L150), [`EarlyMotion.fixed_offsets`](TriOctagon/EarlyMotion.lean#L158), [`EarlyMotion.actual_work`](TriOctagon/EarlyMotion.lean#L179), [`EarlyMotion.kick_bound`](TriOctagon/EarlyMotion.lean#L188) Formal update ordering, velocity, wrapping and signs under supplied draw inputs. The original random sequence and saved replay remain external. |
+| [EARLY-01-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM01_SURVIVING_RECURSIVE_MOTION/publication/v0.1/SIM01_REPORT.md#L23) | Exact | The bounded source reconstruction distinguishes carried velocities/sign state from displayed tetrahedra, wrapping and clock modulation. | [`EarlyMotion.current`](TriOctagon/EarlyMotion.lean#L45), [`EarlyMotion.carriedA`](TriOctagon/EarlyMotion.lean#L73), [`EarlyMotion.next_centre`](TriOctagon/EarlyMotion.lean#L204), [`EarlyMotion.discrepancy`](TriOctagon/EarlyMotion.lean#L150), [`EarlyMotion.fixed_offsets`](TriOctagon/EarlyMotion.lean#L158), [`EarlyMotion.carried`](TriOctagon/EarlyMotion.lean#L136), [`SwitchTape.sign_matters`](TriOctagon/SwitchTape.lean#L301), [`SwitchTape.open_at`](TriOctagon/SwitchTape.lean#L275), [`SwitchTape.totals`](TriOctagon/SwitchTape.lean#L285), [`SwitchTape.replay`](TriOctagon/SwitchTape.lean#L294) Bounded model reconstruction with recorded randomness. The exact-real motion and display laws are separated and all engine C sign histories are checked on the saved gain and draw tape. No binary64 trajectory equivalence. |
 
 ## [EARLY-02 · Repeated Driving and Retained State in Early SRG Motion](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/SIM02_REPEATED_DRIVE_AND_RETAINED_STATE/publication/v0.1/SRG_SIM02_REPEATED_DRIVING_AND_RETAINED_STATE_v0.1.tex)
 

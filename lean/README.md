@@ -85,6 +85,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Early motion | [Carried state](EARLY_MOTION.md) and [repeated drive](SIM02.md) | Sequential reads, velocity and the scope of the saved comparisons. |
 | Storage and readout | [Calibration and signed ambiguity](ACCOUNTING.md) | What a mass, energy or launch cost can determine. |
 | Saved population | [Restart pulses](PULSES.md) | All four restarts by label and all 1,400 tested comparisons. |
+| Carried signs | [Recorded switch tape](SWITCHES.md) | Sequential signs and 1,600 supplied random inputs. |
 
 ## Reproduce the checks
 
