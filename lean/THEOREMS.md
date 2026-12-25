@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2071 named public theorems in 187 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2108 named public theorems in 191 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -379,6 +379,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CircleLens.jacobian_positive`](TriOctagon/CircleLens.lean#L207)
 - [`TriOctagon.CircleLens.endpoint_jacobians`](TriOctagon/CircleLens.lean#L214)
 
+## CircleWire · 12
+
+- [`TriOctagon.CircleWire.basis`](TriOctagon/CircleWire.lean#L45)
+- [`TriOctagon.CircleWire.unit_E`](TriOctagon/CircleWire.lean#L47)
+- [`TriOctagon.CircleWire.unit_T`](TriOctagon/CircleWire.lean#L51)
+- [`TriOctagon.CircleWire.unit_neg`](TriOctagon/CircleWire.lean#L55)
+- [`TriOctagon.CircleWire.along`](TriOctagon/CircleWire.lean#L57)
+- [`TriOctagon.CircleWire.local_gap`](TriOctagon/CircleWire.lean#L82)
+- [`TriOctagon.CircleWire.rate_continuous`](TriOctagon/CircleWire.lean#L88)
+- [`TriOctagon.CircleWire.line_rate`](TriOctagon/CircleWire.lean#L98)
+- [`TriOctagon.CircleWire.identity`](TriOctagon/CircleWire.lean#L137)
+- [`TriOctagon.CircleWire.curl`](TriOctagon/CircleWire.lean#L143)
+- [`TriOctagon.CircleWire.axial_distance`](TriOctagon/CircleWire.lean#L154)
+- [`TriOctagon.CircleWire.axial`](TriOctagon/CircleWire.lean#L161)
+
 ## Clock · 8
 
 - [`TriOctagon.Clock.initial`](TriOctagon/Clock.lean#L20)
@@ -555,6 +570,22 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CrystalGroup.complex_group`](TriOctagon/CrystalGroup.lean#L342)
 - [`TriOctagon.CrystalGroup.group_sizes`](TriOctagon/CrystalGroup.lean#L351)
 
+## CurlDisk · 13
+
+- [`TriOctagon.CurlDisk.linear`](TriOctagon/CurlDisk.lean#L30)
+- [`TriOctagon.CurlDisk.rate`](TriOctagon/CurlDisk.lean#L35)
+- [`TriOctagon.CurlDisk.radius_rate`](TriOctagon/CurlDisk.lean#L43)
+- [`TriOctagon.CurlDisk.angle_rate`](TriOctagon/CurlDisk.lean#L54)
+- [`TriOctagon.CurlDisk.rim`](TriOctagon/CurlDisk.lean#L72)
+- [`TriOctagon.CurlDisk.trace_free`](TriOctagon/CurlDisk.lean#L77)
+- [`TriOctagon.CurlDisk.curl`](TriOctagon/CurlDisk.lean#L82)
+- [`TriOctagon.CurlDisk.cont_L`](TriOctagon/CurlDisk.lean#L90)
+- [`TriOctagon.CurlDisk.cont_P`](TriOctagon/CurlDisk.lean#L98)
+- [`TriOctagon.CurlDisk.regular`](TriOctagon/CurlDisk.lean#L113)
+- [`TriOctagon.CurlDisk.green`](TriOctagon/CurlDisk.lean#L150)
+- [`TriOctagon.CurlDisk.field_disk`](TriOctagon/CurlDisk.lean#L188)
+- [`TriOctagon.CurlDisk.potential_disk`](TriOctagon/CurlDisk.lean#L202)
+
 ## CutBalance · 14
 
 - [`TriOctagon.CutBalance.short_arc`](TriOctagon/CutBalance.lean#L23)
@@ -654,6 +685,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Digits.truncated_weight`](TriOctagon/Digits.lean#L136)
 - [`TriOctagon.Digits.two_place`](TriOctagon/Digits.lean#L140)
 - [`TriOctagon.Digits.reversal`](TriOctagon/Digits.lean#L151)
+
+## Dipole · 10
+
+- [`TriOctagon.Dipole.axial_factor`](TriOctagon/Dipole.lean#L23)
+- [`TriOctagon.Dipole.equator`](TriOctagon/Dipole.lean#L33)
+- [`TriOctagon.Dipole.distance`](TriOctagon/Dipole.lean#L42)
+- [`TriOctagon.Dipole.clearance`](TriOctagon/Dipole.lean#L48)
+- [`TriOctagon.Dipole.region`](TriOctagon/Dipole.lean#L54)
+- [`TriOctagon.Dipole.center_term`](TriOctagon/Dipole.lean#L59)
+- [`TriOctagon.Dipole.remainder`](TriOctagon/Dipole.lean#L71)
+- [`TriOctagon.Dipole.far_field`](TriOctagon/Dipole.lean#L83)
+- [`TriOctagon.Dipole.projected`](TriOctagon/Dipole.lean#L100)
+- [`TriOctagon.Dipole.norm_bound`](TriOctagon/Dipole.lean#L124)
 
 ## Direction · 12
 
@@ -2079,6 +2123,11 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Snapshot.nonzero_pair`](TriOctagon/Snapshot.lean#L81)
 - [`TriOctagon.Snapshot.phase_circle`](TriOctagon/Snapshot.lean#L91)
 - [`TriOctagon.Snapshot.singleton`](TriOctagon/Snapshot.lean#L100)
+
+## SourcePotential · 2
+
+- [`TriOctagon.SourcePotential.derivative`](TriOctagon/SourcePotential.lean#L41)
+- [`TriOctagon.SourcePotential.identity`](TriOctagon/SourcePotential.lean#L99)
 
 ## Spatial · 8
 

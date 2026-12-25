@@ -65,6 +65,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Smooth sources | [Posed density](POSED_SOURCE.md) | Normalized radial profiles, mass and moment integrals of the adopted dictionary. |
 | Original turning trajectory | [Turn, capture and convergence](TURNING.md) | Certified mean increments, all 50 steps, a common cone and the tail estimate for nearby entrances. |
 | First entry | [The full perturbation box](FIRST_ENTRY.md) | First entry at 41 for all six coordinate perturbations up to 10⁻⁹, with the published tail still starting at 50. |
+| Circular source field | [Curl and dipole](DIPOLE.md) | The axial field, the disk identity and the uniform fifth-order remainder. |
 
 ## Reproduce the checks
 
@@ -88,5 +89,7 @@ The first run downloads the toolchain, pinned Lake packages and the mathlib cach
 A theorem verifies its formal statement. Connecting a definition to a particular paper, a Python function or a physical interpretation requires separate review. Multiple lemmas can establish one research claim, and some results here arose in the Lab outside the paper catalog. The [claim register](COVERAGE.md) preserves those distinctions across all 94 indexed papers. The numerical charts, hardware interpretations and empirical claims retain their original evidence status.
 
 ## Continuing the formalization
+
+The [remaining claims](FRONTIERS.md) are grouped by the kind of work needed to settle them. The [claim register](COVERAGE.md) gives each source location and its latest proof status.
 
 The [turning trajectory](TURNING.md) now has its own Lean enclosure and convergence proof. Further steps include deriving response matrices directly from the differentiable native map on its regular chart and connecting local polynomials to those derivatives. The [alternating branch](../notebook/045_Science_Atlas/PAPERS.md#alternating-branch) still needs separate certified interval and continuation arguments.

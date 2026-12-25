@@ -187,3 +187,7 @@ public import TriOctagon.ConeExclusion
 public import TriOctagon.ConeEntry
 public import TriOctagon.FirstEntry
 public import TriOctagon.EntryTail
+public import TriOctagon.CircleWire
+public import TriOctagon.CurlDisk
+public import TriOctagon.Dipole
+public import TriOctagon.SourcePotential
