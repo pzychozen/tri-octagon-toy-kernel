@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3479 named public theorems in 363 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3524 named public theorems in 369 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -816,6 +816,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Cover.normalized_lap`](TriOctagon/Cover.lean#L221)
 - [`TriOctagon.Cover.normalized_not_nonlinear`](TriOctagon/Cover.lean#L228)
 
+## CriticalCapture · 3
+
+- [`TriOctagon.CriticalCapture.parameter`](TriOctagon/CriticalCapture.lean#L33)
+- [`TriOctagon.CriticalCapture.capture`](TriOctagon/CriticalCapture.lean#L39)
+- [`TriOctagon.CriticalCapture.from_flight`](TriOctagon/CriticalCapture.lean#L47)
+
 ## CriticalGrid · 6
 
 - [`TriOctagon.CriticalGrid.outward`](TriOctagon/CriticalGrid.lean#L19)
@@ -833,6 +839,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CriticalHost.test`](TriOctagon/CriticalHost.lean#L40)
 - [`TriOctagon.CriticalHost.compare`](TriOctagon/CriticalHost.lean#L47)
 - [`TriOctagon.CriticalHost.bracket`](TriOctagon/CriticalHost.lean#L65)
+
+## CriticalProjection · 15
+
+- [`TriOctagon.CriticalProjection.admissible`](TriOctagon/CriticalProjection.lean#L43)
+- [`TriOctagon.CriticalProjection.included`](TriOctagon/CriticalProjection.lean#L47)
+- [`TriOctagon.CriticalProjection.checked`](TriOctagon/CriticalProjection.lean#L50)
+- [`TriOctagon.CriticalProjection.dot_bound`](TriOctagon/CriticalProjection.lean#L59)
+- [`TriOctagon.CriticalProjection.Data.hosted`](TriOctagon/CriticalProjection.lean#L71)
+- [`TriOctagon.CriticalProjection.Data.basis`](TriOctagon/CriticalProjection.lean#L74)
+- [`TriOctagon.CriticalProjection.Data.entry`](TriOctagon/CriticalProjection.lean#L79)
+- [`TriOctagon.CriticalProjection.Data.anchor_re`](TriOctagon/CriticalProjection.lean#L86)
+- [`TriOctagon.CriticalProjection.Data.anchor_im`](TriOctagon/CriticalProjection.lean#L93)
+- [`TriOctagon.CriticalProjection.Data.norm`](TriOctagon/CriticalProjection.lean#L97)
+- [`TriOctagon.CriticalProjection.Data.nonzero`](TriOctagon/CriticalProjection.lean#L102)
+- [`TriOctagon.CriticalProjection.Data.re`](TriOctagon/CriticalProjection.lean#L106)
+- [`TriOctagon.CriticalProjection.Data.im`](TriOctagon/CriticalProjection.lean#L116)
+- [`TriOctagon.CriticalProjection.Data.project`](TriOctagon/CriticalProjection.lean#L126)
+- [`TriOctagon.CriticalProjection.Data.saved`](TriOctagon/CriticalProjection.lean#L136)
 
 ## CriticalSeed · 5
 
@@ -1784,12 +1808,51 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 ## FlightEndData · 0
 
 
+## FlightHorner · 8
+
+- [`TriOctagon.Flight.scale_pos`](TriOctagon/FlightHorner.lean#L13)
+- [`TriOctagon.Flight.cast_S`](TriOctagon/FlightHorner.lean#L14)
+- [`TriOctagon.Flight.denominator`](TriOctagon/FlightHorner.lean#L15)
+- [`TriOctagon.Flight.term_step`](TriOctagon/FlightHorner.lean#L24)
+- [`TriOctagon.Flight.formula`](TriOctagon/FlightHorner.lean#L33)
+- [`TriOctagon.Flight.floor_error`](TriOctagon/FlightHorner.lean#L47)
+- [`TriOctagon.Flight.weight`](TriOctagon/FlightHorner.lean#L57)
+- [`TriOctagon.Flight.accuracy`](TriOctagon/FlightHorner.lean#L62)
+
 ## FlightMap · 0
 
 
 ## FlightRun · 1
 
 - [`TriOctagon.Flight.checked`](TriOctagon/FlightRun.lean#L21)
+
+## FlightStep · 6
+
+- [`TriOctagon.Flight.Contains.norm`](TriOctagon/FlightStep.lean#L13)
+- [`TriOctagon.Flight.Contains.live`](TriOctagon/FlightStep.lean#L17)
+- [`TriOctagon.Flight.Contains.length`](TriOctagon/FlightStep.lean#L22)
+- [`TriOctagon.Flight.Contains.relative`](TriOctagon/FlightStep.lean#L26)
+- [`TriOctagon.Flight.Contains.pre`](TriOctagon/FlightStep.lean#L42)
+- [`TriOctagon.Flight.Contains.output`](TriOctagon/FlightStep.lean#L58)
+
+## FlightTheorem · 8
+
+- [`TriOctagon.Flight.fourier`](TriOctagon/FlightTheorem.lean#L13)
+- [`TriOctagon.Flight.prestage`](TriOctagon/FlightTheorem.lean#L29)
+- [`TriOctagon.Flight.one`](TriOctagon/FlightTheorem.lean#L49)
+- [`TriOctagon.Flight.nested`](TriOctagon/FlightTheorem.lean#L58)
+- [`TriOctagon.Flight.include_cell`](TriOctagon/FlightTheorem.lean#L63)
+- [`TriOctagon.Flight.propagation`](TriOctagon/FlightTheorem.lean#L68)
+- [`TriOctagon.Flight.at_300`](TriOctagon/FlightTheorem.lean#L79)
+- [`TriOctagon.Flight.entrance`](TriOctagon/FlightTheorem.lean#L84)
+
+## FlightTurn · 5
+
+- [`TriOctagon.Flight.truncation`](TriOctagon/FlightTurn.lean#L15)
+- [`TriOctagon.Flight.midpoint_value`](TriOctagon/FlightTurn.lean#L28)
+- [`TriOctagon.Flight.argument`](TriOctagon/FlightTurn.lean#L54)
+- [`TriOctagon.Flight.sine_correct`](TriOctagon/FlightTurn.lean#L62)
+- [`TriOctagon.Flight.cosine_correct`](TriOctagon/FlightTurn.lean#L81)
 
 ## Flip · 3
 

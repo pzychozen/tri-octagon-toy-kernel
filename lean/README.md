@@ -102,6 +102,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Transport | [Global path and energy](TIME_CHART.md) | Spatial ports, time localization, two delay lines and exact storage at every forward time. |
 | Source records | [Historical operators and evidence](EVIDENCE.md) | The grid example, the 75-row census and separate checks for the saved records. |
 | Inverse problem | [Independent work](CALIBRATION.md) | All two-row fits, the remaining sign ambiguity and loss of sensitivity near neutrality. |
+| Fourier trajectory | [All 300 steps](FLIGHT.md) and [critical data](CRITICAL.md) | From the exact input through the trapping region and the limiting two-cycle. |
 
 ## Reproduce the checks
 

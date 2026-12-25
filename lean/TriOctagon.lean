@@ -363,3 +363,9 @@ public import TriOctagon.FlightBox
 public import TriOctagon.FlightMap
 public import TriOctagon.FlightEndData
 public import TriOctagon.FlightRun
+public import TriOctagon.FlightHorner
+public import TriOctagon.FlightTurn
+public import TriOctagon.FlightStep
+public import TriOctagon.FlightTheorem
+public import TriOctagon.CriticalProjection
+public import TriOctagon.CriticalCapture

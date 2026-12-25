@@ -2,11 +2,11 @@
 
 [Paper G, repaired M3](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_G/v0.1.1/source/paper_g.tex#L286) · [Accepted M3 data](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_ALTERNATING_BRANCH_CONNECTION_COMPANION/publication/v0.1/evidence/branch/submitted/sources/m3_accepted_support.json) · [Direct endpoint proof](STRIP.md)
 
-Run `lake build TriOctagon.EntranceReceipt` here. G-03 is **partial**. Lean proves the critical step from index 300 to 301, then convergence of the native orbit. The remaining propagation premise is the nonzero gauge anchor and membership of the projected normalized state at index 300 in the exact saved `qbox`. The accepted M2 host and eigenvalue enclosures enter through `StripCase.Seed`.
+Run `lake build TriOctagon.EntranceReceipt` here. [The full trajectory proof](FLIGHT.md) now discharges the seed, nonzero anchor and state-300 enclosure used here. This page isolates the final step and the subsequent convergence argument.
 
 ## Actual recurrence
 
-[EntranceReadout](TriOctagon/EntranceReadout.lean) uses the exact Fourier vector `Magnetic.input` of squared norm three. `initial_step` computes the first native update as multiplication of each coordinate by \(2/5+(k_i-1)/20\). All three prestages are nonzero and the harmonic-three kick vanishes. `initial_gauge` proves the imaginary anchor is positive at indices 0 and 1. This checks the selected normalization and the initial step. Updates from 1 to 300 remain to be enclosed.
+[EntranceReadout](TriOctagon/EntranceReadout.lean) uses the exact Fourier vector `Magnetic.input` of squared norm three. `initial_step` computes the first native update as multiplication of each coordinate by \(2/5+(k_i-1)/20\). All three prestages are nonzero and the harmonic-three kick vanishes. `initial_gauge` proves the imaginary anchor is positive at indices 0 and 1. This checks the selected normalization and the initial step. The [300-step induction](TriOctagon/FlightTheorem.lean) covers the earlier updates.
 
 [EntranceBox](TriOctagon/EntranceBox.lean) transcribes `values.exact_receipts.qbox` with common denominator \(2^{273}\). Its reflection belongs to a weighted rectangle around the unique exchanged root built in the endpoint proof. The weights are \((39,40,45,22,100)\) and the initial scalar radius is \(13/10^8\). Lean proves this entire rectangle lies strictly inside the original `Up`.
 
