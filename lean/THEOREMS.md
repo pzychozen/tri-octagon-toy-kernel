@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2433 named public theorems in 223 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2496 named public theorems in 228 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -173,6 +173,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bound.component`](TriOctagon/Bound.lean#L55)
 - [`TriOctagon.Bound.invariant`](TriOctagon/Bound.lean#L70)
 - [`TriOctagon.Bound.sharp`](TriOctagon/Bound.lean#L81)
+
+## BoundCurrent · 7
+
+- [`TriOctagon.BoundCurrent.mixed`](TriOctagon/BoundCurrent.lean#L24)
+- [`TriOctagon.BoundCurrent.continuity`](TriOctagon/BoundCurrent.lean#L36)
+- [`TriOctagon.BoundCurrent.term_integrable`](TriOctagon/BoundCurrent.lean#L53)
+- [`TriOctagon.BoundCurrent.term`](TriOctagon/BoundCurrent.lean#L59)
+- [`TriOctagon.BoundCurrent.component`](TriOctagon/BoundCurrent.lean#L77)
+- [`TriOctagon.BoundCurrent.moment`](TriOctagon/BoundCurrent.lean#L82)
+- [`TriOctagon.BoundCurrent.ensemble_moment`](TriOctagon/BoundCurrent.lean#L98)
 
 ## Boundary · 16
 
@@ -599,6 +609,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CurlDisk.field_disk`](TriOctagon/CurlDisk.lean#L188)
 - [`TriOctagon.CurlDisk.potential_disk`](TriOctagon/CurlDisk.lean#L202)
 
+## CurrentPotential · 8
+
+- [`TriOctagon.CurrentPotential.gap`](TriOctagon/CurrentPotential.lean#L23)
+- [`TriOctagon.CurrentPotential.weighted_int`](TriOctagon/CurrentPotential.lean#L29)
+- [`TriOctagon.CurrentPotential.weighted`](TriOctagon/CurrentPotential.lean#L37)
+- [`TriOctagon.CurrentPotential.scalar`](TriOctagon/CurrentPotential.lean#L70)
+- [`TriOctagon.CurrentPotential.cyclic`](TriOctagon/CurrentPotential.lean#L83)
+- [`TriOctagon.CurrentPotential.cross_cyclic`](TriOctagon/CurrentPotential.lean#L87)
+- [`TriOctagon.CurrentPotential.current`](TriOctagon/CurrentPotential.lean#L91)
+- [`TriOctagon.CurrentPotential.vector`](TriOctagon/CurrentPotential.lean#L99)
+
 ## CutBalance · 14
 
 - [`TriOctagon.CutBalance.short_arc`](TriOctagon/CutBalance.lean#L23)
@@ -846,6 +867,30 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Equivariance.unique_attachment`](TriOctagon/Equivariance.lean#L209)
 - [`TriOctagon.Equivariance.all_words`](TriOctagon/Equivariance.lean#L263)
 
+## ExteriorField · 21
+
+- [`TriOctagon.ExteriorField.direction`](TriOctagon/ExteriorField.lean#L21)
+- [`TriOctagon.ExteriorField.magnitude_diff`](TriOctagon/ExteriorField.lean#L33)
+- [`TriOctagon.ExteriorField.inv_diff`](TriOctagon/ExteriorField.lean#L37)
+- [`TriOctagon.ExteriorField.k_diff`](TriOctagon/ExteriorField.lean#L43)
+- [`TriOctagon.ExteriorField.grad_diff`](TriOctagon/ExteriorField.lean#L48)
+- [`TriOctagon.ExteriorField.hess_diff`](TriOctagon/ExteriorField.lean#L52)
+- [`TriOctagon.ExteriorField.dK`](TriOctagon/ExteriorField.lean#L57)
+- [`TriOctagon.ExteriorField.dGrad`](TriOctagon/ExteriorField.lean#L62)
+- [`TriOctagon.ExteriorField.dHess`](TriOctagon/ExteriorField.lean#L67)
+- [`TriOctagon.ExteriorField.d_eq`](TriOctagon/ExteriorField.lean#L72)
+- [`TriOctagon.ExteriorField.d_scale`](TriOctagon/ExteriorField.lean#L75)
+- [`TriOctagon.ExteriorField.trace`](TriOctagon/ExteriorField.lean#L80)
+- [`TriOctagon.ExteriorField.field_g`](TriOctagon/ExteriorField.lean#L89)
+- [`TriOctagon.ExteriorField.lap_g`](TriOctagon/ExteriorField.lean#L97)
+- [`TriOctagon.ExteriorField.dA`](TriOctagon/ExteriorField.lean#L106)
+- [`TriOctagon.ExteriorField.field_b`](TriOctagon/ExteriorField.lean#L126)
+- [`TriOctagon.ExteriorField.dipole`](TriOctagon/ExteriorField.lean#L136)
+- [`TriOctagon.ExteriorField.dB`](TriOctagon/ExteriorField.lean#L142)
+- [`TriOctagon.ExteriorField.curl_b`](TriOctagon/ExteriorField.lean#L152)
+- [`TriOctagon.ExteriorField.div_b`](TriOctagon/ExteriorField.lean#L159)
+- [`TriOctagon.ExteriorField.coulomb`](TriOctagon/ExteriorField.lean#L168)
+
 ## FacetStars · 6
 
 - [`TriOctagon.FacetStars.span_triple`](TriOctagon/FacetStars.lean#L26)
@@ -959,6 +1004,32 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.FourierBox.symmetric`](TriOctagon/FourierBox.lean#L244)
 - [`TriOctagon.FourierBox.unique_pair`](TriOctagon/FourierBox.lean#L259)
 - [`TriOctagon.FourierBox.positive_range`](TriOctagon/FourierBox.lean#L280)
+
+## FrozenFields · 23
+
+- [`TriOctagon.FrozenFields.d_smooth`](TriOctagon/FrozenFields.lean#L34)
+- [`TriOctagon.FrozenFields.d_cloud`](TriOctagon/FrozenFields.lean#L38)
+- [`TriOctagon.FrozenFields.d_sub`](TriOctagon/FrozenFields.lean#L41)
+- [`TriOctagon.FrozenFields.d_add`](TriOctagon/FrozenFields.lean#L47)
+- [`TriOctagon.FrozenFields.scale`](TriOctagon/FrozenFields.lean#L53)
+- [`TriOctagon.FrozenFields.scale_lap`](TriOctagon/FrozenFields.lean#L57)
+- [`TriOctagon.FrozenFields.gravity`](TriOctagon/FrozenFields.lean#L61)
+- [`TriOctagon.FrozenFields.curl_comp`](TriOctagon/FrozenFields.lean#L69)
+- [`TriOctagon.FrozenFields.curl_cloud`](TriOctagon/FrozenFields.lean#L73)
+- [`TriOctagon.FrozenFields.curl_curl`](TriOctagon/FrozenFields.lean#L78)
+- [`TriOctagon.FrozenFields.A_comp`](TriOctagon/FrozenFields.lean#L90)
+- [`TriOctagon.FrozenFields.potential_smooth`](TriOctagon/FrozenFields.lean#L93)
+- [`TriOctagon.FrozenFields.vector_poisson`](TriOctagon/FrozenFields.lean#L98)
+- [`TriOctagon.FrozenFields.coulomb`](TriOctagon/FrozenFields.lean#L104)
+- [`TriOctagon.FrozenFields.gauss`](TriOctagon/FrozenFields.lean#L120)
+- [`TriOctagon.FrozenFields.ampere`](TriOctagon/FrozenFields.lean#L124)
+- [`TriOctagon.FrozenFields.no_free_current`](TriOctagon/FrozenFields.lean#L132)
+- [`TriOctagon.FrozenFields.radial`](TriOctagon/FrozenFields.lean#L153)
+- [`TriOctagon.FrozenFields.far`](TriOctagon/FrozenFields.lean#L159)
+- [`TriOctagon.FrozenFields.gravity_decay`](TriOctagon/FrozenFields.lean#L166)
+- [`TriOctagon.FrozenFields.magnetic_decay`](TriOctagon/FrozenFields.lean#L173)
+- [`TriOctagon.FrozenFields.radial_laws`](TriOctagon/FrozenFields.lean#L197)
+- [`TriOctagon.FrozenFields.field_energy`](TriOctagon/FrozenFields.lean#L212)
 
 ## Fusion · 17
 
@@ -2885,6 +2956,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.encode_turns`](TriOctagon/Transport.lean#L230)
 - [`TriOctagon.Shell.transport_tangent`](TriOctagon/Transport.lean#L239)
 - [`TriOctagon.Shell.projected_rotation`](TriOctagon/Transport.lean#L248)
+
+## TransverseMode · 4
+
+- [`TriOctagon.TransverseMode.triple`](TriOctagon/TransverseMode.lean#L28)
+- [`TriOctagon.TransverseMode.gauss`](TriOctagon/TransverseMode.lean#L32)
+- [`TriOctagon.TransverseMode.ampere`](TriOctagon/TransverseMode.lean#L40)
+- [`TriOctagon.TransverseMode.solution`](TriOctagon/TransverseMode.lean#L44)
 
 ## TurnOpen · 7
 

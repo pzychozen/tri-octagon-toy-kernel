@@ -223,3 +223,8 @@ public import TriOctagon.OuterCases
 public import TriOctagon.OuterEnvelope
 public import TriOctagon.OuterLines
 public import TriOctagon.OuterTransition
+public import TriOctagon.BoundCurrent
+public import TriOctagon.TransverseMode
+public import TriOctagon.CurrentPotential
+public import TriOctagon.ExteriorField
+public import TriOctagon.FrozenFields

@@ -214,6 +214,7 @@ LINKS = {
     "OUTER-01": ("Exact", "OuterLines.coordinate OuterLines.bijective OuterTransition.surrounds OuterTransition.normalize OuterEnvelope.classification OuterEnvelope.inventory_eq OuterEnvelope.unique_interior_partition OuterCases.sizes", "Complete normalized supports of the closed A–B envelope with endpoint mergers and unique interior transition. Exact integer and radical signs cover the open chambers."),
     "OUTER-03": ("Exact", "OuterTransition.patches OuterTransition.regrouping OuterTransition.fold_equation OuterTransition.edge_iff OuterTransition.edge_counts OuterTransition.event_intersection OuterTransition.edge_intersection", "Six patch replacements with 38 retained facet label sets, using the finite supports and their actual sides."),
     "OUTER-04": ("Exact", "OuterEnvelope.classification OuterEnvelope.no_ten", "All maximal supports have fewer than ten distinct positions, including at the endpoints."),
+    "GM01:COND-01": ("Part", "BoundCurrent.continuity BoundCurrent.ensemble_moment TransverseMode.solution CurrentPotential.scalar CurrentPotential.vector ExteriorField.dipole FrozenFields.gravity_decay FrozenFields.magnetic_decay FrozenFields.radial_laws FrozenFields.field_energy", "Currents, nonzero transverse modes, radial potentials, exterior fields and decay. Interior laws assume a scalar Newton inverse. Its singular-kernel construction and all-space uniqueness remain open."),
 }
 
 
