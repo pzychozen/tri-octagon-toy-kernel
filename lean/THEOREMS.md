@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2108 named public theorems in 191 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2137 named public theorems in 193 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -814,6 +814,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Equivariance.scalar_equivariant`](TriOctagon/Equivariance.lean#L193)
 - [`TriOctagon.Equivariance.unique_attachment`](TriOctagon/Equivariance.lean#L209)
 - [`TriOctagon.Equivariance.all_words`](TriOctagon/Equivariance.lean#L263)
+
+## FacetStars · 6
+
+- [`TriOctagon.FacetStars.span_triple`](TriOctagon/FacetStars.lean#L26)
+- [`TriOctagon.FacetStars.actual`](TriOctagon/FacetStars.lean#L35)
+- [`TriOctagon.FacetStars.covered`](TriOctagon/FacetStars.lean#L38)
+- [`TriOctagon.FacetStars.closed_sound`](TriOctagon/FacetStars.lean#L95)
+- [`TriOctagon.FacetStars.corners_exist`](TriOctagon/FacetStars.lean#L101)
+- [`TriOctagon.FacetStars.complete`](TriOctagon/FacetStars.lean#L114)
 
 ## FadingDrive · 6
 
@@ -1902,6 +1911,32 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Returning.chord`](TriOctagon/Returning.lean#L165)
 - [`TriOctagon.Returning.angle`](TriOctagon/Returning.lean#L172)
 - [`TriOctagon.Returning.exclude_quarter`](TriOctagon/Returning.lean#L190)
+
+## RidgeClosure · 23
+
+- [`TriOctagon.RidgeClosure.neg_dot`](TriOctagon/RidgeClosure.lean#L41)
+- [`TriOctagon.RidgeClosure.sub_dot`](TriOctagon/RidgeClosure.lean#L42)
+- [`TriOctagon.RidgeClosure.add_dot`](TriOctagon/RidgeClosure.lean#L43)
+- [`TriOctagon.RidgeClosure.scalar_dot`](TriOctagon/RidgeClosure.lean#L44)
+- [`TriOctagon.RidgeClosure.orth_left`](TriOctagon/RidgeClosure.lean#L45)
+- [`TriOctagon.RidgeClosure.orth_right`](TriOctagon/RidgeClosure.lean#L46)
+- [`TriOctagon.RidgeClosure.triple`](TriOctagon/RidgeClosure.lean#L47)
+- [`TriOctagon.RidgeClosure.tangent_sub`](TriOctagon/RidgeClosure.lean#L51)
+- [`TriOctagon.RidgeClosure.separating`](TriOctagon/RidgeClosure.lean#L56)
+- [`TriOctagon.RidgeClosure.null_line`](TriOctagon/RidgeClosure.lean#L61)
+- [`TriOctagon.RidgeClosure.collinear`](TriOctagon/RidgeClosure.lean#L79)
+- [`TriOctagon.RidgeClosure.pairing_comm`](TriOctagon/RidgeClosure.lean#L85)
+- [`TriOctagon.RidgeClosure.pivot`](TriOctagon/RidgeClosure.lean#L90)
+- [`TriOctagon.RidgeClosure.perpendicular`](TriOctagon/RidgeClosure.lean#L123)
+- [`TriOctagon.RidgeClosure.improve_line`](TriOctagon/RidgeClosure.lean#L128)
+- [`TriOctagon.RidgeClosure.same_ray`](TriOctagon/RidgeClosure.lean#L151)
+- [`TriOctagon.RidgeClosure.expose`](TriOctagon/RidgeClosure.lean#L172)
+- [`TriOctagon.RidgeClosure.complete`](TriOctagon/RidgeClosure.lean#L196)
+- [`TriOctagon.RidgeClosure.two_incident`](TriOctagon/RidgeClosure.lean#L220)
+- [`TriOctagon.RidgeClosure.neighbour`](TriOctagon/RidgeClosure.lean#L247)
+- [`TriOctagon.RidgeClosure.connected`](TriOctagon/RidgeClosure.lean#L288)
+- [`TriOctagon.RidgeClosure.adjacent_side`](TriOctagon/RidgeClosure.lean#L320)
+- [`TriOctagon.RidgeClosure.ridge_closure`](TriOctagon/RidgeClosure.lean#L328)
 
 ## RingEstimate · 8
 

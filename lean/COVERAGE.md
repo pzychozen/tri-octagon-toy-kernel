@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 191** means Lean proves the stated mathematical result under the recorded premises.
+- **Exact · 192** means Lean proves the stated mathematical result under the recorded premises.
 - **Part · 0** identifies the narrower result shown in the row.
-- **Pending · 45** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Pending · 44** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -189,7 +189,7 @@ geometry · v0.1
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
 | [OUTER-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L164) | Pending | The closed A-B envelope has exactly one interior combinatorial transition at t=3 h_edge; the two chambers and transition have 56, 50 and 44 facets respectively. |  — |
-| [OUTER-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L153) | Pending | Closure under true ridge adjacency proves completeness of an actual maximal-facet list. |  — |
+| [OUTER-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L153) | Exact | Closure under true ridge adjacency proves completeness of an actual maximal-facet list. | [`RidgeClosure.two_incident`](TriOctagon/RidgeClosure.lean#L220), [`RidgeClosure.neighbour`](TriOctagon/RidgeClosure.lean#L247), [`RidgeClosure.adjacent_side`](TriOctagon/RidgeClosure.lean#L320), [`RidgeClosure.connected`](TriOctagon/RidgeClosure.lean#L288), [`RidgeClosure.ridge_closure`](TriOctagon/RidgeClosure.lean#L328), [`FacetStars.complete`](TriOctagon/FacetStars.lean#L114) Nonempty facet lists close under genuine supporting sides for finite generators with normalized supports. The specific A–B supports need their own verification. |
 | [OUTER-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L188) | Pending | Six symmetry-related patches regroup at the noncollision event while 38 facets retain their label sets. |  — |
 | [OUTER-04](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L202) | Pending | No maximal facet in the closed A-B family has ten distinct vertices. |  — |
 

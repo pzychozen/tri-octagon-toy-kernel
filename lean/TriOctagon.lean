@@ -191,3 +191,5 @@ public import TriOctagon.CircleWire
 public import TriOctagon.CurlDisk
 public import TriOctagon.Dipole
 public import TriOctagon.SourcePotential
+public import TriOctagon.RidgeClosure
+public import TriOctagon.FacetStars

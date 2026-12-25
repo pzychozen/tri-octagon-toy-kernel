@@ -1,0 +1,12 @@
+# Completeness by supporting sides (OUTER-02)
+
+[Outer envelope, closure lemma](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/TRIOCTAGON_OUTER_ENVELOPE_COMPANION/publication/v0.1/main.tex#L153) · [RidgeClosure.lean](TriOctagon/RidgeClosure.lean) · [FacetStars.lean](TriOctagon/FacetStars.lean)
+
+`TriOctagon.RidgeClosure` treats a finite family of points \(P_i\) in real three-space. Labels may coincide. Normalize support planes to \(x\cdot P_i\le1\), with the origin on the interior side. A `Facet` is a feasible plane whose active points span three linear dimensions. In a plane at level one this is precisely the condition of affine dimension two. A `Side` has two distinct active positions on a supporting line in that plane. Its nonzero functional is nonpositive on the facet and cannot vanish on the entire facet.
+
+- `ridge_closure` proves that a nonempty finite list of actual facets is complete when every true side of each listed facet belongs to two distinct listed facets. `complete` is the equivalent neighbour form.
+- `expose` builds a linear objective from a target facet's active generators. `pivot` and `improve_line` move a feasible improving direction onto a true side while preserving strict improvement. `same_ray` proves any distinct adjoining normalized facet there must improve the objective. A maximum over the listed facets therefore cannot miss the target.
+- `two_incident` proves uniqueness of the second facet. `neighbour` proves existence under `Surrounds`, which requires a generator strictly positive in each nonzero direction. `adjacent_side` converts shared distinct positions into actual sides. `connected` proves connectivity of the full facet graph under the same surrounding condition. Connectivity is a conclusion in this argument.
+- `TriOctagon.FacetStars.complete` specializes the proof to a finite incidence certificate. Two neighbouring support planes at a corner, each strictly separating the other side's witness, force spanning and account for every true side there. A proposed list must independently satisfy exact support and the incidence checks.
+
+The scope is normalized support geometry of finite generators. The proof does not construct an interior origin for an arbitrary input or certify a numerical hull by counting faces. The particular A–B chapter requires its own support calculations. Run `lake build TriOctagon.RidgeClosure TriOctagon.FacetStars` from the Lean directory.
