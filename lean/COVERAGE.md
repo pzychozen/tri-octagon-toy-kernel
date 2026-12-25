@@ -2,8 +2,8 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 216** means Lean proves the stated mathematical result under the recorded premises.
-- **Part · 15** identifies the narrower result shown in the row.
+- **Exact · 217** means Lean proves the stated mathematical result under the recorded premises.
+- **Part · 14** identifies the narrower result shown in the row.
 - **Pending · 5** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
@@ -327,7 +327,7 @@ exchange · v0.1
 
 | Source | Status | Atlas statement | Proof and scope |
 | --- | --- | --- | --- |
-| [RECEIVE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_CAPACITY_RECEIVING_RECOVERY/publication/v0.1/manuscript/theorem.tex#L31) | Part | The same episode has receiver storage above one quarter of joint capacity and later net native recovery above 24/25 relative to each specified intermediate external stock. | [`LaunchControl.rescaled`](TriOctagon/LaunchControl.lean#L27), [`LaunchControl.access`](TriOctagon/LaunchControl.lean#L61), [`ReceivingEpisode.primitive_bound`](TriOctagon/ReceivingEpisode.lean#L33), [`ReceivingEpisode.oscillator`](TriOctagon/ReceivingEpisode.lean#L120), [`ReceivingEpisode.reference`](TriOctagon/ReceivingEpisode.lean#L141), [`ReceivingEpisode.receiving`](TriOctagon/ReceivingEpisode.lean#L186), [`ReceivingEpisode.recovery`](TriOctagon/ReceivingEpisode.lean#L213) Registered drive bounds, quarter-capacity and 24/25 recovery with allocated intermediate stocks. Projected work, path linkage and strong estimates remain premises. |
+| [RECEIVE-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_CAPACITY_RECEIVING_RECOVERY/publication/v0.1/manuscript/theorem.tex#L31) | Exact | The same episode has receiver storage above one quarter of joint capacity and later net native recovery above 24/25 relative to each specified intermediate external stock. | [`LaunchTangent.lift_eq`](TriOctagon/LaunchTangent.lean#L70), [`LaunchEigen.link_rank`](TriOctagon/LaunchEigen.lean#L68), [`ReceiveError.estimate`](TriOctagon/ReceiveError.lean#L90), [`ReceiveStocks.recovery`](TriOctagon/ReceiveStocks.lean#L112), [`ReceiveFamily.feasible`](TriOctagon/ReceiveFamily.lean#L57), [`ReceiveFamily.preparation`](TriOctagon/ReceiveFamily.lean#L99) The full lifted exchange obeys the intermediate receiver and later recovery bounds for a feasible small coherent launch, at the stated rate and damping thresholds. |
 
 ## [CADENCE · Native Stepping and Exchange Cadence](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/manuscript/main.tex)
 

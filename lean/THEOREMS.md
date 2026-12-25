@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3757 named public theorems in 403 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3812 named public theorems in 410 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2468,6 +2468,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.EmptyLaunch.Setup.load_deriv`](TriOctagon/LaunchDebit.lean#L44)
 - [`TriOctagon.EmptyLaunch.Setup.early`](TriOctagon/LaunchDebit.lean#L52)
 
+## LaunchEigen · 14
+
+- [`TriOctagon.EmptyLaunch.Probe.g_small`](TriOctagon/LaunchEigen.lean#L40)
+- [`TriOctagon.EmptyLaunch.Probe.C_pos`](TriOctagon/LaunchEigen.lean#L49)
+- [`TriOctagon.EmptyLaunch.Probe.wp`](TriOctagon/LaunchEigen.lean#L52)
+- [`TriOctagon.EmptyLaunch.Probe.w_sq`](TriOctagon/LaunchEigen.lean#L55)
+- [`TriOctagon.EmptyLaunch.Probe.zero_drive`](TriOctagon/LaunchEigen.lean#L58)
+- [`TriOctagon.EmptyLaunch.Probe.link_one`](TriOctagon/LaunchEigen.lean#L65)
+- [`TriOctagon.EmptyLaunch.Probe.link_rank`](TriOctagon/LaunchEigen.lean#L68)
+- [`TriOctagon.EmptyLaunch.Probe.dual`](TriOctagon/LaunchEigen.lean#L88)
+- [`TriOctagon.EmptyLaunch.Probe.eigen`](TriOctagon/LaunchEigen.lean#L97)
+- [`TriOctagon.EmptyLaunch.Probe.ell_sq`](TriOctagon/LaunchEigen.lean#L104)
+- [`TriOctagon.EmptyLaunch.Probe.rate`](TriOctagon/LaunchEigen.lean#L114)
+- [`TriOctagon.EmptyLaunch.Probe.balance`](TriOctagon/LaunchEigen.lean#L119)
+- [`TriOctagon.EmptyLaunch.Probe.q_norm`](TriOctagon/LaunchEigen.lean#L125)
+- [`TriOctagon.EmptyLaunch.Probe.f_norm`](TriOctagon/LaunchEigen.lean#L132)
+
 ## LaunchFlow · 14
 
 - [`TriOctagon.EmptyLaunch.Setup.runs`](TriOctagon/LaunchFlow.lean#L15)
@@ -2499,6 +2516,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.LaunchLaw.variation`](TriOctagon/LaunchLaw.lean#L111)
 - [`TriOctagon.LaunchLaw.feedback_rate`](TriOctagon/LaunchLaw.lean#L128)
 - [`TriOctagon.LaunchLaw.forcing`](TriOctagon/LaunchLaw.lean#L148)
+
+## LaunchReference · 7
+
+- [`TriOctagon.EmptyLaunch.Probe.init`](TriOctagon/LaunchReference.lean#L28)
+- [`TriOctagon.EmptyLaunch.Probe.linear_ref`](TriOctagon/LaunchReference.lean#L33)
+- [`TriOctagon.EmptyLaunch.Probe.moving`](TriOctagon/LaunchReference.lean#L44)
+- [`TriOctagon.EmptyLaunch.Probe.y_ref`](TriOctagon/LaunchReference.lean#L49)
+- [`TriOctagon.EmptyLaunch.Probe.d_nativeRef`](TriOctagon/LaunchReference.lean#L55)
+- [`TriOctagon.EmptyLaunch.Probe.d_waveRef`](TriOctagon/LaunchReference.lean#L65)
+- [`TriOctagon.EmptyLaunch.Probe.reference`](TriOctagon/LaunchReference.lean#L79)
+
+## LaunchTangent · 4
+
+- [`TriOctagon.EmptyLaunch.Setup.rem_bound`](TriOctagon/LaunchTangent.lean#L23)
+- [`TriOctagon.EmptyLaunch.Setup.tan_skew`](TriOctagon/LaunchTangent.lean#L57)
+- [`TriOctagon.EmptyLaunch.Setup.tan_sub`](TriOctagon/LaunchTangent.lean#L63)
+- [`TriOctagon.EmptyLaunch.Setup.lift_eq`](TriOctagon/LaunchTangent.lean#L70)
 
 ## Lens · 21
 
@@ -3501,6 +3535,48 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.real_diagonal`](TriOctagon/RealClosure.lean#L86)
 - [`TriOctagon.NPC.real_symmetric`](TriOctagon/RealClosure.lean#L90)
 - [`TriOctagon.NPC.real_energy`](TriOctagon/RealClosure.lean#L94)
+
+## ReceiveError · 6
+
+- [`TriOctagon.EmptyLaunch.Probe.unit`](TriOctagon/ReceiveError.lean#L22)
+- [`TriOctagon.EmptyLaunch.Probe.residual`](TriOctagon/ReceiveError.lean#L31)
+- [`TriOctagon.EmptyLaunch.Probe.loss_bound`](TriOctagon/ReceiveError.lean#L42)
+- [`TriOctagon.EmptyLaunch.Probe.work`](TriOctagon/ReceiveError.lean#L58)
+- [`TriOctagon.EmptyLaunch.Probe.difference`](TriOctagon/ReceiveError.lean#L66)
+- [`TriOctagon.EmptyLaunch.Probe.estimate`](TriOctagon/ReceiveError.lean#L90)
+
+## ReceiveFamily · 5
+
+- [`TriOctagon.EmptyLaunch.Family.rp`](TriOctagon/ReceiveFamily.lean#L38)
+- [`TriOctagon.EmptyLaunch.Family.kp`](TriOctagon/ReceiveFamily.lean#L41)
+- [`TriOctagon.EmptyLaunch.Family.tp`](TriOctagon/ReceiveFamily.lean#L48)
+- [`TriOctagon.EmptyLaunch.Family.feasible`](TriOctagon/ReceiveFamily.lean#L57)
+- [`TriOctagon.EmptyLaunch.Family.preparation`](TriOctagon/ReceiveFamily.lean#L99)
+
+## ReceiveProfile · 11
+
+- [`TriOctagon.EmptyLaunch.Probe.yp`](TriOctagon/ReceiveProfile.lean#L21)
+- [`TriOctagon.EmptyLaunch.Probe.zp`](TriOctagon/ReceiveProfile.lean#L22)
+- [`TriOctagon.EmptyLaunch.Probe.y_sq`](TriOctagon/ReceiveProfile.lean#L23)
+- [`TriOctagon.EmptyLaunch.Probe.z_sq`](TriOctagon/ReceiveProfile.lean#L24)
+- [`TriOctagon.EmptyLaunch.Probe.yz`](TriOctagon/ReceiveProfile.lean#L26)
+- [`TriOctagon.EmptyLaunch.Probe.coefficient`](TriOctagon/ReceiveProfile.lean#L30)
+- [`TriOctagon.EmptyLaunch.Probe.A_sq`](TriOctagon/ReceiveProfile.lean#L44)
+- [`TriOctagon.EmptyLaunch.Probe.A_val`](TriOctagon/ReceiveProfile.lean#L56)
+- [`TriOctagon.EmptyLaunch.Probe.r_val`](TriOctagon/ReceiveProfile.lean#L66)
+- [`TriOctagon.EmptyLaunch.Probe.propagate`](TriOctagon/ReceiveProfile.lean#L74)
+- [`TriOctagon.EmptyLaunch.Probe.access`](TriOctagon/ReceiveProfile.lean#L95)
+
+## ReceiveStocks · 8
+
+- [`TriOctagon.EmptyLaunch.Probe.order`](TriOctagon/ReceiveStocks.lean#L19)
+- [`TriOctagon.EmptyLaunch.Probe.middle`](TriOctagon/ReceiveStocks.lean#L28)
+- [`TriOctagon.EmptyLaunch.Probe.margin`](TriOctagon/ReceiveStocks.lean#L33)
+- [`TriOctagon.EmptyLaunch.Probe.external_error`](TriOctagon/ReceiveStocks.lean#L47)
+- [`TriOctagon.EmptyLaunch.Probe.terminal`](TriOctagon/ReceiveStocks.lean#L54)
+- [`TriOctagon.EmptyLaunch.Probe.receive`](TriOctagon/ReceiveStocks.lean#L61)
+- [`TriOctagon.EmptyLaunch.Probe.balance_out`](TriOctagon/ReceiveStocks.lean#L103)
+- [`TriOctagon.EmptyLaunch.Probe.recovery`](TriOctagon/ReceiveStocks.lean#L112)
 
 ## Receiver · 8
 

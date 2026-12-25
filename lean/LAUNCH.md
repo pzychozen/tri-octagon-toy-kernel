@@ -13,4 +13,4 @@ At yaw \(\pi/4\), the coherent preparation \((1,e^{i\phi},1)\) has squared lengt
 
 [The original feedback law](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_FINITE_CAPACITY_ACCESS/publication/v0.1/manuscript/proof.tex) gives the bound on \(J\,\dot x\) using the weighted adjoint. `rescaled` derives the normalized derivative estimate \(\|d'(s)\|\le\|U(s)\|\) by the chain rule with \(s=\nu t\). The bound includes both native coupling factors.
 
-The strong solution, the bounds on the profile map and its reading, propagation and the identification of each comparison path with its measured work remain distinct inputs. These partial results do not yet certify all four episodes for the concrete PDE.
+For the concrete continuous exchange, the subsequent [strong launch](STRONG_LAUNCH.md), [transfer and credit](TRANSFER.md) and [receiving](RECEIVING.md) proofs discharge the solution, propagation and measurement obligations under the specified rate, damping and preparation hypotheses.

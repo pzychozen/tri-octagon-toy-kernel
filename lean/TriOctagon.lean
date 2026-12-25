@@ -403,3 +403,10 @@ public import TriOctagon.ABCRecords
 public import TriOctagon.ABCSmooth
 public import TriOctagon.ABCTerminal
 public import TriOctagon.ABCTests
+public import TriOctagon.LaunchTangent
+public import TriOctagon.LaunchEigen
+public import TriOctagon.LaunchReference
+public import TriOctagon.ReceiveProfile
+public import TriOctagon.ReceiveError
+public import TriOctagon.ReceiveStocks
+public import TriOctagon.ReceiveFamily

@@ -106,6 +106,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Flow bounds | [Full trapping region](TRAP.md) and [finite-time access](STRONG_LAUNCH.md) | Two-step contraction on U+ and the strong empty-launch trajectory. |
 | Native credit and recovery | [Same path](TRANSFER.md) | Debit, gain and the concentration window in the continuous exchange. |
 | Nonlinear branch | [M2 to M3](ABCGRAPH.md) | A normalized onset, 128 local patches and the independent terminal root. |
+| Receiver recovery | [Receiving episode](RECEIVING.md) | A single solution supplies all three measurement times and the stock comparisons. |
 
 ## Reproduce the checks
 
