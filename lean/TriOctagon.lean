@@ -326,3 +326,4 @@ public import TriOctagon.EntranceTail
 public import TriOctagon.EntranceBox
 public import TriOctagon.EntranceReadout
 public import TriOctagon.EntranceReceipt
+public import TriOctagon.AngleRatio

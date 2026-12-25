@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3252 named public theorems in 326 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3260 named public theorems in 327 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -78,6 +78,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Alternating.Trap.at_entry`](TriOctagon/AlternatingLimit.lean#L180)
 - [`TriOctagon.Alternating.repaired`](TriOctagon/AlternatingLimit.lean#L197)
 - [`TriOctagon.Alternating.reflected`](TriOctagon/AlternatingLimit.lean#L207)
+
+## AngleRatio · 8
+
+- [`TriOctagon.AngularWindow.divide`](TriOctagon/AngleRatio.lean#L14)
+- [`TriOctagon.AngularWindow.remove`](TriOctagon/AngleRatio.lean#L21)
+- [`TriOctagon.AngularWindow.denominator`](TriOctagon/AngleRatio.lean#L26)
+- [`TriOctagon.AngularWindow.ratio`](TriOctagon/AngleRatio.lean#L34)
+- [`TriOctagon.AngularWindow.small_error`](TriOctagon/AngleRatio.lean#L69)
+- [`TriOctagon.AngularWindow.safe`](TriOctagon/AngleRatio.lean#L73)
+- [`TriOctagon.AngularWindow.uniform`](TriOctagon/AngleRatio.lean#L79)
+- [`TriOctagon.AngularWindow.jets`](TriOctagon/AngleRatio.lean#L92)
 
 ## AngularChart · 3
 

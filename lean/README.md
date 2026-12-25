@@ -96,6 +96,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Return dynamics | [Clipping and chart identities](CA04.md#connecting-the-certificate-to-the-printed-map) | Exact schedule for all repeated blocks. |
 | Driven transport | [Boundary histories](DRIVEN.md) | Coupled sites, delayed arrival and within-interval work. |
 | Fourier entrance | [Step 301 and its tail](ENTRANCE.md) | Actual last update and convergence conditional on the preceding box. |
+| Angular limit | [Quotient estimates](ANGLE_RATIO.md) | Slow factor, uniform denominator bound and convergence of every fixed derivative order. |
 
 ## Reproduce the checks
 
