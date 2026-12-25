@@ -71,3 +71,8 @@ public import TriOctagon.NPC
 public import TriOctagon.RealClosure
 public import TriOctagon.Dictionary
 public import TriOctagon.RetainedImage
+public import TriOctagon.Profile
+public import TriOctagon.PreDescent
+public import TriOctagon.SyncEdges
+public import TriOctagon.Aligned
+public import TriOctagon.Descent

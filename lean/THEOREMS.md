@@ -1,8 +1,16 @@
 # Theorem index
 
-Lean checked **1043 named public theorems in 71 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1068 named public theorems in 76 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
+
+## Aligned · 5
+
+- [`TriOctagon.NPC.minimum_angle`](TriOctagon/Aligned.lean#L17)
+- [`TriOctagon.NPC.real_steady`](TriOctagon/Aligned.lean#L47)
+- [`TriOctagon.NPC.orbit_steady`](TriOctagon/Aligned.lean#L62)
+- [`TriOctagon.NPC.fixed_shape`](TriOctagon/Aligned.lean#L70)
+- [`TriOctagon.NPC.zero_increment`](TriOctagon/Aligned.lean#L83)
 
 ## Annulus · 16
 
@@ -312,6 +320,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Delayed.first_mean`](TriOctagon/Delayed.lean#L40)
 - [`TriOctagon.Delayed.first_independent`](TriOctagon/Delayed.lean#L45)
 - [`TriOctagon.Delayed.second_mean`](TriOctagon/Delayed.lean#L49)
+
+## Descent · 5
+
+- [`TriOctagon.NPC.sync_potential`](TriOctagon/Descent.lean#L14)
+- [`TriOctagon.NPC.descent`](TriOctagon/Descent.lean#L23)
+- [`TriOctagon.NPC.monotone_step`](TriOctagon/Descent.lean#L27)
+- [`TriOctagon.NPC.equality`](TriOctagon/Descent.lean#L32)
+- [`TriOctagon.NPC.fixed_circle`](TriOctagon/Descent.lean#L42)
 
 ## Dictionary · 8
 
@@ -761,6 +777,10 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PositiveRay.intensity_identifies`](TriOctagon/PositiveRay.lean#L168)
 - [`TriOctagon.PositiveRay.intensity_bijection`](TriOctagon/PositiveRay.lean#L173)
 
+## PreDescent · 1
+
+- [`TriOctagon.NPC.pre_decrease`](TriOctagon/PreDescent.lean#L86)
+
 ## Product · 13
 
 - [`TriOctagon.Product.overlap_left`](TriOctagon/Product.lean#L41)
@@ -776,6 +796,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Product.handoff`](TriOctagon/Product.lean#L127)
 - [`TriOctagon.Product.orthogonal_preparation`](TriOctagon/Product.lean#L134)
 - [`TriOctagon.Product.right_eigenvector_insufficient`](TriOctagon/Product.lean#L147)
+
+## Profile · 8
+
+- [`TriOctagon.NPC.stage_aligned`](TriOctagon/Profile.lean#L23)
+- [`TriOctagon.NPC.aligned_bounds`](TriOctagon/Profile.lean#L32)
+- [`TriOctagon.NPC.onsite_bounds`](TriOctagon/Profile.lean#L43)
+- [`TriOctagon.NPC.aligned_diff`](TriOctagon/Profile.lean#L56)
+- [`TriOctagon.NPC.aligned_mono`](TriOctagon/Profile.lean#L63)
+- [`TriOctagon.NPC.aligned_exists`](TriOctagon/Profile.lean#L70)
+- [`TriOctagon.NPC.aligned_compare`](TriOctagon/Profile.lean#L82)
+- [`TriOctagon.NPC.unique_profile`](TriOctagon/Profile.lean#L97)
 
 ## Quotient · 10
 
@@ -1168,6 +1199,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Symmetry.sync_mirror`](TriOctagon/Symmetry.lean#L70)
 - [`TriOctagon.Symmetry.iterate_mirror`](TriOctagon/Symmetry.lean#L79)
 - [`TriOctagon.Symmetry.no_imaginary_six`](TriOctagon/Symmetry.lean#L89)
+
+## SyncEdges · 6
+
+- [`TriOctagon.NPC.phase_sum`](TriOctagon/SyncEdges.lean#L15)
+- [`TriOctagon.NPC.slope_gap`](TriOctagon/SyncEdges.lean#L22)
+- [`TriOctagon.NPC.ordered_gap`](TriOctagon/SyncEdges.lean#L41)
+- [`TriOctagon.NPC.phase_cos`](TriOctagon/SyncEdges.lean#L50)
+- [`TriOctagon.NPC.lifted_edge`](TriOctagon/SyncEdges.lean#L64)
+- [`TriOctagon.NPC.sync_edge`](TriOctagon/SyncEdges.lean#L78)
 
 ## Tilt · 7
 

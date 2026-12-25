@@ -100,6 +100,7 @@ LINKS = {
     "NPC-03": ("Exact", "RetainedImage.joint_span NPC.recover_keep NPC.advance_keep NPC.retained_closed NPC.all_steps", "Three intensities and two signed areas at the fixed tuple. The joint arcsine span characterizes the admitted image."),
     "NPC-04": ("Exact", "NPC.matched NPC.trace_formula NPC.retention", "At each admitted state, including all matched edge energies."),
     "NPC-05": ("Exact", "RealClosure.real_fibres RealClosure.real_closed RealClosure.real_energy Dictionary.single_fails Dictionary.signed_minimum Dictionary.real_minimum", "Raw off-diagonal component dictionary with the three intensities already known."),
+    "NPC-02": ("Exact", "PreDescent.pre_decrease SyncEdges.sync_edge Descent.sync_potential Descent.descent Aligned.minimum_angle Profile.unique_profile Descent.equality Descent.fixed_circle", "At the specified tuple on the closed coherent domain. Exact decrease bound on the squared prestage increment. Equality precisely on the aligned fixed circle."),
 }
 
 
