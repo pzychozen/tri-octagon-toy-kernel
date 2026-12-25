@@ -1,67 +1,116 @@
 # Tri-Octagon Toy Kernel
 
-**TriOcta Lab** is Hilmir Frímann Halldórsson’s local scientific application for exploring the Tri-Octagon model. The Observatory renders one TORMENT state on two nested shells. Separate experiments let you compare the model with historical runs, vary the geometry, and inspect what a measurement retains or loses.
+**TriOcta Lab** is a Windows application for exploring how three coupled oscillators move together. In the Observatory, three octagonal panels fold into a shell. A clock hand on each panel shows the phase of one oscillator.
 
-[Lab manual](notebook/TriOcta_Lab/README.md) · [Research notebook](notebook/START_HERE.md) · [Science atlas](notebook/045_Science_Atlas/README.md) · [Lean proofs](lean/README.md) · [Verification records](notebook/TriOcta_Lab/VALIDATION.md)
+Play a recorded run, turn the geometry in 3D, or change the coupling and run your own experiment. The Lab runs locally and opens in your browser.
 
-![Twisted hex crystal and section measurements](notebook/045_Science_Atlas/Atlas.png)
+[Get started](#run-on-windows) · [Take the tour](#a-first-tour) · [Lab manual](notebook/TriOcta_Lab/README.md) · [Research notebook](notebook/START_HERE.md) · [Lean proofs](lean/README.md)
+
+![TriOcta Lab showing the three phase hands on nested teal and orange shells above the timeline for seed 24](docs/images/observatory.png)
 
 ## Run on Windows
 
-Clone to a short, writable directory. The repository contains the application, its runtime data, eleven completed example runs, and research folders 001–045. A normal clone does not require Git LFS. First launch restores the SIMS reference locally and checks its SHA-256 digest. Allow roughly 1.5 GB for the checkout, Git history and restored reference, plus space for Conda and any new runs.
+You’ll need **Git** and **Miniconda or Anaconda**. Allow about **1.5 GB** for the repository and its data, plus space for the Conda environment and your own runs.
 
-Open a Conda-enabled Command Prompt. If the `torment` environment already exists with the required packages, skip the environment creation line.
+Open **Anaconda Prompt** and run these commands once to download the Lab and install its dependencies. If you already have a compatible `torment` environment, skip the last command.
 
-~~~bat
+```bat
 git clone https://github.com/pzychozen/tri-octagon-toy-kernel.git
 cd tri-octagon-toy-kernel
 conda env create -f environment.yml
+```
+
+Start the Lab from the same prompt.
+
+```bat
 conda activate torment
 "Start Lab.cmd"
-~~~
+```
 
-The Lab opens in the default browser on a loopback address. Keep the console open during runs. Use **Quit** in the Lab to close the server. To select a port and keep the browser closed, run `python -B notebook\TriOcta_Lab\lab.py --no-browser --port 49739`.
+**Next time**, double-click `Start Lab.cmd` in the project folder. Keep the console open while you work. When your run finishes, select **Quit** in the Lab to stop the local server.
 
-## First experiments
+## A first tour
 
-| Workspace | Try this |
+### 1. Which parts of the picture belong to the model?
+
+The **Observatory** opens with a saved run. Drag the timeline to move the three hands, then leave the time fixed and move the **Inner** slider. The orange shell changes size while the phase readings stay put. Both shells show **one shared simulation state** from the TORMENT kernel.
+
+### 2. Why does a spinning cube change size?
+
+Select **Cubes ↗** below the model, then **Spin & resize**. Each cube changes size to stay in contact with its three panels. Select **30°** to pause where three edges touch. Choose **3D view** and drag to see the contacts from the side. At **60°**, the opposite corners take over.
+
+| Looking down the axis at 30° | The same contacts in 3D |
 |---|---|
-| Observatory | Load seed 24. Compare the shared phase state at the two shell sizes. |
-| Observations → Cube geometry | Turn the nested cubes through one corner transfer and watch the active contacts. [Geometry](notebook/TriOcta_Lab/CUBE.md) |
-| Math atlas → Twisted hex crystal | Choose **Cube turn**, then **Top**. Reset the view to check the height differences behind the planar match. [Derivation](notebook/045_Science_Atlas/RESEARCH.md) |
-| Math atlas → Cycle cover | Compare a decaying disturbance, a growing one and a small mixture at fixed starting norm. [Measurements](notebook/045_Science_Atlas/COVER.md) |
-| Math atlas → Sources | Search claims, formulas and source locations. The offline index links to the [pinned physics repository](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). |
-| Scans and Run library | Run a short scan, inspect recorded arrays, and export measurements. New run directories are ignored by Git. |
+| [![Three highlighted cube edges touching the panels in axial view](docs/images/cube-axis.png)](docs/images/cube-axis.png) | [![Side view of the nested cubes and the three edge contacts](docs/images/cube-side.png)](docs/images/cube-side.png) |
 
-## Check the installation
+### 3. Can two clocks have the same average drift and different outcomes?
 
-From the repository root in the activated environment, run these checks.
+Open **Math atlas → Clock return map**. Under **Compare presets**, switch from **Early exit** to **Rescue**. Watch the turquoise curve against the dashed zero line on the right.
 
-~~~bat
+| Preset | Turn drift | First-turn minimum | What happens |
+|---|---:|---:|---|
+| [Early exit](docs/images/early-exit.png) | 0.1415184 | −0.1346885 | The trajectory hits the boundary before completing one turn. |
+| [Rescue](docs/images/rescue.png) | 0.1415184 | +0.0710901 | The trajectory stays above the boundary and completes all four displayed turns. |
+
+The average describes a whole turn. The minimum tells you whether the clock can finish the first one. This experiment uses its own continuous clock and leaves the Observatory run unchanged.
+
+## Explore further
+
+| If you want to… | Start here |
+|---|---|
+| Compare runs or export measurements | Open **Scans** or browse the eleven examples in **Run library**. See the [Lab manual](notebook/TriOcta_Lab/README.md). |
+| See how the geometry controls contact | Follow the [cube construction](notebook/TriOcta_Lab/CUBE.md) and the [inner gate experiment](notebook/TriOcta_Lab/HARMONICS.md). |
+| Test what survives disconnection | [Portal gate](notebook/TriOcta_Lab/PORTAL_GATE.md) gives the inner and outer systems independent states in a separate experiment. |
+| Trace an equation to its source | Search **Math atlas → Sources**, browse the [14 instruments](notebook/TriOcta_Lab/ATLAS.md), or follow the [research map](notebook/045_Science_Atlas/README.md). |
+| Check a mathematical result | Start with the [folded shell](lean/README.md) or [local attraction along the alternating branch](lean/CORRIDOR.md). The [claim register](lean/COVERAGE.md) distinguishes complete, partial and pending proofs. |
+
+## Setup help and verification
+
+<details>
+<summary><strong>Launch options and troubleshooting</strong></summary>
+
+- **Windows reports a path error.** Choose a short folder path where you can write files, then clone the project there.
+- **Conda can’t find the environment.** Open Anaconda Prompt in the project folder and run `conda env list`. If `torment` is missing, run the environment creation command above.
+- **The browser tab closed.** Reopen the exact `http://127.0.0.1:…/` address printed in the console. Closing a tab leaves the server running.
+- **Choose a port without opening the browser.** Run `"Start Lab.cmd" --no-browser --port 49739` from the project folder.
+- **Reference data.** A normal clone includes the application, example runs and research folders 001–045. Git LFS is unnecessary. The first launch unpacks the SIMS reference locally. Each launch checks its SHA-256 digest. If the Lab reports unexpected SIMS data, move the file it names to a backup location and relaunch.
+
+</details>
+
+<details>
+<summary><strong>Check the application and sample data</strong></summary>
+
+From the project folder in Anaconda Prompt, run these checks.
+
+```bat
+conda activate torment
 cd notebook\TriOcta_Lab
 python -B release_data.py
 python -B tests\smoke.py live srg alignment
 python -B tests\sims_checks.py
 node tests\atlas_checks.mjs
-~~~
+```
 
-[Atlas tests](notebook/TriOcta_Lab/ATLAS.md#verification) cover all 14 instruments. Some optional source audits require the original desktop collections, external physics checkout or accepted reference manual. These inputs are separate from the runnable distribution. Historical reports preserve their original evidence paths and version information.
+See the [verification records](notebook/TriOcta_Lab/VALIDATION.md) for test coverage. Some optional source audits need the original research collections, the [pinned physics repository](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7) or the separate reference manual. The Lab runs without those external collections.
 
-## Check the mathematics with Lean
+</details>
 
-The optional [Lean 4 library](lean/README.md) starts with the geometry of the folded shell and the exact deterministic update. It includes proofs of the three-site half-turn, the sharp radius bound, the nonlinear cycle lift and the conditions for a phase return. Each result in the [theorem index](lean/THEOREMS.md) links to its formal statement and proof. The [claim register](lean/COVERAGE.md) identifies complete, partial and pending coverage across the paper catalog.
+<details>
+<summary><strong>Verify the mathematics with Lean 4</strong></summary>
 
-With Git, [elan](https://github.com/leanprover/elan) and Python 3.10+ installed, open a terminal at the repository root.
+The [proof library](lean/README.md) is optional. It checks theorems under their stated assumptions. The numerical simulations and Python implementation have separate tests.
 
-~~~text
+With Git, [elan](https://github.com/leanprover/elan) and Python 3.10 or later installed, open a new terminal in the project folder. Allow several additional GB for the first build.
+
+```bat
 cd lean
-python verify.py --prepare
-~~~
+python verify.py --prepare --staged
+```
 
-The check runs independently of the Lab. It verifies exact mathematical statements under their stated assumptions. Numerical experiments and the Python implementation retain their separate tests.
+On later runs, use `python verify.py` from the `lean` folder. Browse the [theorem index](lean/THEOREMS.md) or [GitHub verification runs](https://github.com/pzychozen/tri-octagon-toy-kernel/actions/workflows/lean.yml).
 
-## Evidence and scope
+</details>
 
-The repository distinguishes native recurrence, fixed geometry, historical reconstructions, new observational tools and proposed extensions. See the [research map](notebook/045_Science_Atlas/README.md) for numerical refinements, counterexamples and unresolved questions.
+## Author and materials
 
-This is a private project snapshot. The local research archive includes original manuscripts, provenance records and historical paths. Check applicable rights and contact details before redistributing any of those materials. No new licence is granted by this upload.
+Hilmir Frímann Halldórsson developed the Tri-Octagon research programme. The notebook preserves manuscripts, historical experiments and their original source references. This repository grants no new licence. Check the rights for individual materials before redistributing them.
