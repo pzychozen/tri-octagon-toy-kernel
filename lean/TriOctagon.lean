@@ -356,3 +356,10 @@ public import TriOctagon.GlobalTransport
 public import TriOctagon.AtlasCensus
 public import TriOctagon.OperatorHistory
 public import TriOctagon.Calibration
+public import TriOctagon.CriticalGrid
+public import TriOctagon.CriticalHost
+public import TriOctagon.CriticalSeed
+public import TriOctagon.FlightBox
+public import TriOctagon.FlightMap
+public import TriOctagon.FlightEndData
+public import TriOctagon.FlightRun

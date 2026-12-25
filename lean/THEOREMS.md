@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3447 named public theorems in 356 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3479 named public theorems in 363 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -815,6 +815,32 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Cover.normalized_energy`](TriOctagon/Cover.lean#L203)
 - [`TriOctagon.Cover.normalized_lap`](TriOctagon/Cover.lean#L221)
 - [`TriOctagon.Cover.normalized_not_nonlinear`](TriOctagon/Cover.lean#L228)
+
+## CriticalGrid · 6
+
+- [`TriOctagon.CriticalGrid.outward`](TriOctagon/CriticalGrid.lean#L19)
+- [`TriOctagon.CriticalGrid.bracket`](TriOctagon/CriticalGrid.lean#L29)
+- [`TriOctagon.CriticalGrid.sqrt`](TriOctagon/CriticalGrid.lean#L37)
+- [`TriOctagon.CriticalGrid.reciprocal`](TriOctagon/CriticalGrid.lean#L57)
+- [`TriOctagon.CriticalGrid.sound`](TriOctagon/CriticalGrid.lean#L95)
+- [`TriOctagon.CriticalGrid.enclose`](TriOctagon/CriticalGrid.lean#L132)
+
+## CriticalHost · 6
+
+- [`TriOctagon.CriticalHost.scale_pos`](TriOctagon/CriticalHost.lean#L14)
+- [`TriOctagon.CriticalHost.residual_value`](TriOctagon/CriticalHost.lean#L31)
+- [`TriOctagon.CriticalHost.point_mem`](TriOctagon/CriticalHost.lean#L36)
+- [`TriOctagon.CriticalHost.test`](TriOctagon/CriticalHost.lean#L40)
+- [`TriOctagon.CriticalHost.compare`](TriOctagon/CriticalHost.lean#L47)
+- [`TriOctagon.CriticalHost.bracket`](TriOctagon/CriticalHost.lean#L65)
+
+## CriticalSeed · 5
+
+- [`TriOctagon.CriticalSeed.test`](TriOctagon/CriticalSeed.lean#L26)
+- [`TriOctagon.CriticalSeed.seed`](TriOctagon/CriticalSeed.lean#L36)
+- [`TriOctagon.CriticalSeed.multiplier`](TriOctagon/CriticalSeed.lean#L39)
+- [`TriOctagon.CriticalSeed.critical_parameter`](TriOctagon/CriticalSeed.lean#L43)
+- [`TriOctagon.CriticalSeed.parameter`](TriOctagon/CriticalSeed.lean#L50)
 
 ## CrossEnergy · 10
 
@@ -1737,6 +1763,33 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.FirstEntry.through`](TriOctagon/FirstEntry.lean#L98)
 - [`TriOctagon.FirstEntry.first`](TriOctagon/FirstEntry.lean#L114)
 - [`TriOctagon.FirstEntry.early_turn`](TriOctagon/FirstEntry.lean#L122)
+
+## FlightBox · 14
+
+- [`TriOctagon.Flight.pos`](TriOctagon/FlightBox.lean#L11)
+- [`TriOctagon.Flight.positive`](TriOctagon/FlightBox.lean#L12)
+- [`TriOctagon.Flight.exactInt`](TriOctagon/FlightBox.lean#L32)
+- [`TriOctagon.Flight.In.add`](TriOctagon/FlightBox.lean#L33)
+- [`TriOctagon.Flight.In.sub`](TriOctagon/FlightBox.lean#L37)
+- [`TriOctagon.Flight.rounded`](TriOctagon/FlightBox.lean#L41)
+- [`TriOctagon.Flight.In.div`](TriOctagon/FlightBox.lean#L55)
+- [`TriOctagon.Flight.In.mul`](TriOctagon/FlightBox.lean#L77)
+- [`TriOctagon.Flight.In.pow2`](TriOctagon/FlightBox.lean#L90)
+- [`TriOctagon.Flight.In.pow3`](TriOctagon/FlightBox.lean#L92)
+- [`TriOctagon.Flight.fast_eq`](TriOctagon/FlightBox.lean#L104)
+- [`TriOctagon.Flight.sqrtBracket`](TriOctagon/FlightBox.lean#L117)
+- [`TriOctagon.Flight.radical`](TriOctagon/FlightBox.lean#L125)
+- [`TriOctagon.Flight.reciprocal`](TriOctagon/FlightBox.lean#L143)
+
+## FlightEndData · 0
+
+
+## FlightMap · 0
+
+
+## FlightRun · 1
+
+- [`TriOctagon.Flight.checked`](TriOctagon/FlightRun.lean#L21)
 
 ## Flip · 3
 
