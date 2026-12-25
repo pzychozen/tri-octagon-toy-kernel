@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3812 named public theorems in 410 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3874 named public theorems in 422 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -3803,6 +3803,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ReturnChart.half`](TriOctagon/ReturnChart.lean#L66)
 - [`TriOctagon.ReturnChart.coordinate_step`](TriOctagon/ReturnChart.lean#L88)
 
+## ReturnClock · 6
+
+- [`TriOctagon.ReturnClock.unit_bound`](TriOctagon/ReturnClock.lean#L50)
+- [`TriOctagon.ReturnClock.Represents.add`](TriOctagon/ReturnClock.lean#L65)
+- [`TriOctagon.ReturnClock.binary_bound`](TriOctagon/ReturnClock.lean#L72)
+- [`TriOctagon.ReturnClock.tick_bound`](TriOctagon/ReturnClock.lean#L88)
+- [`TriOctagon.ReturnClock.forcing_bound`](TriOctagon/ReturnClock.lean#L94)
+- [`TriOctagon.ReturnClock.at_frame`](TriOctagon/ReturnClock.lean#L108)
+
 ## ReturnData · 7
 
 - [`TriOctagon.ReturnData.small_test`](TriOctagon/ReturnData.lean#L25)
@@ -4817,6 +4826,95 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.TransverseMode.gauss`](TriOctagon/TransverseMode.lean#L32)
 - [`TriOctagon.TransverseMode.ampere`](TriOctagon/TransverseMode.lean#L40)
 - [`TriOctagon.TransverseMode.solution`](TriOctagon/TransverseMode.lean#L44)
+
+## TubeAttraction · 12
+
+- [`TriOctagon.Tube.surface_step`](TriOctagon/TubeAttraction.lean#L12)
+- [`TriOctagon.Tube.chart_continuous`](TriOctagon/TubeAttraction.lean#L15)
+- [`TriOctagon.Tube.schedule`](TriOctagon/TubeAttraction.lean#L25)
+- [`TriOctagon.Tube.blocks`](TriOctagon/TubeAttraction.lean#L37)
+- [`TriOctagon.Tube.Record.evidence`](TriOctagon/TubeAttraction.lean#L53)
+- [`TriOctagon.Tube.Record.maps`](TriOctagon/TubeAttraction.lean#L59)
+- [`TriOctagon.Tube.Record.common`](TriOctagon/TubeAttraction.lean#L67)
+- [`TriOctagon.Tube.Record.agrees`](TriOctagon/TubeAttraction.lean#L73)
+- [`TriOctagon.Tube.Record.iterates`](TriOctagon/TubeAttraction.lean#L76)
+- [`TriOctagon.Tube.Record.arrival`](TriOctagon/TubeAttraction.lean#L84)
+- [`TriOctagon.Tube.Record.limit`](TriOctagon/TubeAttraction.lean#L92)
+- [`TriOctagon.Tube.Record.recovered`](TriOctagon/TubeAttraction.lean#L98)
+
+## TubeBounds · 9
+
+- [`TriOctagon.Tube.scales`](TriOctagon/TubeBounds.lean#L22)
+- [`TriOctagon.Tube.contain`](TriOctagon/TubeBounds.lean#L25)
+- [`TriOctagon.Tube.origin`](TriOctagon/TubeBounds.lean#L33)
+- [`TriOctagon.Tube.enclose_input`](TriOctagon/TubeBounds.lean#L36)
+- [`TriOctagon.Tube.centre_output`](TriOctagon/TubeBounds.lean#L44)
+- [`TriOctagon.Tube.entered`](TriOctagon/TubeBounds.lean#L54)
+- [`TriOctagon.Tube.symmetric_bound`](TriOctagon/TubeBounds.lean#L64)
+- [`TriOctagon.Tube.bounded`](TriOctagon/TubeBounds.lean#L75)
+- [`TriOctagon.Tube.rows`](TriOctagon/TubeBounds.lean#L85)
+
+## TubeCert · 0
+
+
+## TubeCheck · 3
+
+- [`TriOctagon.Tube.derivative_cert`](TriOctagon/TubeCheck.lean#L282)
+- [`TriOctagon.Tube.centre_cert`](TriOctagon/TubeCheck.lean#L375)
+- [`TriOctagon.Tube.first_cert`](TriOctagon/TubeCheck.lean#L453)
+
+## TubeConclusion · 2
+
+- [`TriOctagon.Tube.checked`](TriOctagon/TubeConclusion.lean#L11)
+- [`TriOctagon.Tube.return_map`](TriOctagon/TubeConclusion.lean#L13)
+
+## TubeJet · 11
+
+- [`TriOctagon.Tube.correct`](TriOctagon/TubeJet.lean#L27)
+- [`TriOctagon.Tube.rt_eq`](TriOctagon/TubeJet.lean#L34)
+- [`TriOctagon.Tube.const`](TriOctagon/TubeJet.lean#L48)
+- [`TriOctagon.Tube.first`](TriOctagon/TubeJet.lean#L52)
+- [`TriOctagon.Tube.second`](TriOctagon/TubeJet.lean#L58)
+- [`TriOctagon.Tube.Tracks.add`](TriOctagon/TubeJet.lean#L64)
+- [`TriOctagon.Tube.Tracks.sub`](TriOctagon/TubeJet.lean#L73)
+- [`TriOctagon.Tube.Tracks.mul`](TriOctagon/TubeJet.lean#L82)
+- [`TriOctagon.Tube.Tracks.inv`](TriOctagon/TubeJet.lean#L91)
+- [`TriOctagon.Tube.Tracks.sqrt`](TriOctagon/TubeJet.lean#L101)
+- [`TriOctagon.Tube.Tracks.quick`](TriOctagon/TubeJet.lean#L114)
+
+## TubeJoin · 5
+
+- [`TriOctagon.Tube.split_path`](TriOctagon/TubeJoin.lean#L13)
+- [`TriOctagon.Tube.subset_box`](TriOctagon/TubeJoin.lean#L23)
+- [`TriOctagon.Tube.reassign`](TriOctagon/TubeJoin.lean#L28)
+- [`TriOctagon.Tube.through`](TriOctagon/TubeJoin.lean#L39)
+- [`TriOctagon.Tube.value_pass`](TriOctagon/TubeJoin.lean#L57)
+
+## TubeMap · 1
+
+- [`TriOctagon.Tube.compute`](TriOctagon/TubeMap.lean#L61)
+
+## TubePath · 4
+
+- [`TriOctagon.Tube.validated`](TriOctagon/TubePath.lean#L27)
+- [`TriOctagon.Tube.compose`](TriOctagon/TubePath.lean#L31)
+- [`TriOctagon.Tube.replay`](TriOctagon/TubePath.lean#L42)
+- [`TriOctagon.Tube.linear`](TriOctagon/TubePath.lean#L52)
+
+## TubeStart · 6
+
+- [`TriOctagon.Tube.start_check`](TriOctagon/TubeStart.lean#L41)
+- [`TriOctagon.Tube.input_bounds`](TriOctagon/TubeStart.lean#L48)
+- [`TriOctagon.Tube.on_input`](TriOctagon/TubeStart.lean#L54)
+- [`TriOctagon.Tube.trial_eq`](TriOctagon/TubeStart.lean#L65)
+- [`TriOctagon.Tube.trial_data`](TriOctagon/TubeStart.lean#L70)
+- [`TriOctagon.Tube.initial`](TriOctagon/TubeStart.lean#L88)
+
+## TubeSurface · 3
+
+- [`TriOctagon.Tube.direction`](TriOctagon/TubeSurface.lean#L19)
+- [`TriOctagon.Tube.remap_lift`](TriOctagon/TubeSurface.lean#L28)
+- [`TriOctagon.Tube.coordinate`](TriOctagon/TubeSurface.lean#L43)
 
 ## TurnOpen · 7
 

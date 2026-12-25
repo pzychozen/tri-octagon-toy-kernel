@@ -410,3 +410,15 @@ public import TriOctagon.ReceiveProfile
 public import TriOctagon.ReceiveError
 public import TriOctagon.ReceiveStocks
 public import TriOctagon.ReceiveFamily
+public import TriOctagon.ReturnClock
+public import TriOctagon.TubeJet
+public import TriOctagon.TubeMap
+public import TriOctagon.TubeSurface
+public import TriOctagon.TubeStart
+public import TriOctagon.TubeCert
+public import TriOctagon.TubePath
+public import TriOctagon.TubeJoin
+public import TriOctagon.TubeCheck
+public import TriOctagon.TubeBounds
+public import TriOctagon.TubeAttraction
+public import TriOctagon.TubeConclusion
