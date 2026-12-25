@@ -309,3 +309,5 @@ public import TriOctagon.D1Factors
 public import TriOctagon.D1Quotient
 public import TriOctagon.D1NoQuartic
 public import TriOctagon.D1Signs
+public import TriOctagon.LaunchLaw
+public import TriOctagon.LaunchControl

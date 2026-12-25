@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3125 named public theorems in 309 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3140 named public theorems in 311 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1719,6 +1719,27 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Route.receiver_gain`](TriOctagon/Launch.lean#L76)
 - [`TriOctagon.Route.positive`](TriOctagon/Launch.lean#L90)
 - [`TriOctagon.Route.before_arrival`](TriOctagon/Launch.lean#L107)
+
+## LaunchControl · 3
+
+- [`TriOctagon.LaunchControl.actual`](TriOctagon/LaunchControl.lean#L16)
+- [`TriOctagon.LaunchControl.rescaled`](TriOctagon/LaunchControl.lean#L27)
+- [`TriOctagon.LaunchControl.access`](TriOctagon/LaunchControl.lean#L61)
+
+## LaunchLaw · 12
+
+- [`TriOctagon.LaunchLaw.split`](TriOctagon/LaunchLaw.lean#L18)
+- [`TriOctagon.LaunchLaw.lagrange`](TriOctagon/LaunchLaw.lean#L23)
+- [`TriOctagon.LaunchLaw.components`](TriOctagon/LaunchLaw.lean#L30)
+- [`TriOctagon.LaunchLaw.norm_reg`](TriOctagon/LaunchLaw.lean#L46)
+- [`TriOctagon.LaunchLaw.port_bound`](TriOctagon/LaunchLaw.lean#L58)
+- [`TriOctagon.LaunchLaw.derivative`](TriOctagon/LaunchLaw.lean#L74)
+- [`TriOctagon.LaunchLaw.radius`](TriOctagon/LaunchLaw.lean#L90)
+- [`TriOctagon.LaunchLaw.power`](TriOctagon/LaunchLaw.lean#L95)
+- [`TriOctagon.LaunchLaw.size`](TriOctagon/LaunchLaw.lean#L104)
+- [`TriOctagon.LaunchLaw.variation`](TriOctagon/LaunchLaw.lean#L111)
+- [`TriOctagon.LaunchLaw.feedback_rate`](TriOctagon/LaunchLaw.lean#L128)
+- [`TriOctagon.LaunchLaw.forcing`](TriOctagon/LaunchLaw.lean#L148)
 
 ## Lens · 21
 
