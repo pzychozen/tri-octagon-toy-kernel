@@ -55,6 +55,14 @@ LINKS = {
     "SGO-01": ("Exact", "PositiveRay.output_intensity PositiveRay.intensity_difference PositiveRay.intensity_bijection PositiveRay.area_axial_zero", "Positive ray with the SPR settings. This is a one-dimensional inverse."),
     "SGO-02": ("Exact", "Snapshot.accounting Snapshot.record_iff Snapshot.sign_pair Snapshot.nonzero_pair Snapshot.phase_circle Snapshot.singleton", "Exact mathematical fields. The phase circle requires a nonzero state with zero complex bilinear square."),
     "MEASURE-01": ("Exact", "MeasureRay.derivative MeasureRay.gain_strict MeasureRay.equal_ratio MeasureRay.fixed_fibres MeasureRay.attainable", "Prescribed equal-radius lens gain on the closed ratio interval with fixed nonzero extraction."),
+    "NRG-01": ("Exact", "Contraction.parseval Contraction.amplitude_modes Contraction.phase_modes Contraction.normal_test", "Homogeneous linear blocks on each nonempty finite ring. Phase excludes the constant mode."),
+    "NRG-02": ("Exact", "Quotient.entry_from_stages Balance.cycle Balance.factorization Balance.positivity_at_reference Balance.local_balance", "Positive diagonal weights near a strictly stable equal triad. The explicit test also works with the stated off-diagonal signs."),
+    "NRG-04": ("Exact", "Quotient.differences Quotient.quotient_poly Quotient.metric Quotient.nonnegative Quotient.repeated Quotient.roots Quotient.unbalanced", "Positive radii in the difference quotient. Diagonal balance can fail even with real roots."),
+    "SRG-GEO-01": ("Exact", "Neighbors.distance_derivative Neighbors.normalized_derivative Neighbors.row_derivative", "Fixed selected list and differentiable positive distances. Includes the normalization derivative."),
+    "SRG-GEO-02": ("Exact", "Neighbors.side_limit Neighbors.candidate_limit Neighbors.exchange_contrast Neighbors.exchange_jump Neighbors.no_jump", "One isolated exchange with prescribed limiting candidate terms, including the list enhancement."),
+    "SRG-GEO-03": ("Exact", "Plateaus.log_branch Plateaus.continuous_nonzero Plateaus.same_plateau Plateaus.interior_difference Plateaus.jump_limit", "Signed compression on distinct, nonzero limiting inputs."),
+    "SRG-EQUAL-01": ("Exact", "Splitting.active_equal Splitting.all_active", "Common frequencies, common input amplitude, all rows active."),
+    "SRG-EQUAL-02": ("Exact", "Splitting.two_agree Splitting.singleton_agrees Splitting.three_positions Splitting.common_split Splitting.active_bands Splitting.both_enhanced Splitting.bands_split Splitting.source_splits", "Three-particle active/skip mechanism and a separate two-band all-active witness."),
 }
 
 

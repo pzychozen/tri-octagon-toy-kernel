@@ -21,6 +21,8 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Raw coherence and return periods | [Coherence](COHERENCE.md) | A return is assumed when deriving its phase remainder and repetitions. |
 | Chirality, intensity, harmonic sampling, reciprocal pairs and signed grids | [Readouts](READOUTS.md) | Staged observations and committed historical averages are separate. |
 | Six-site linear response | [Response](RESPONSE.md) | The supplied linearization and chosen parameter interval matter. |
+| Finite-ring contraction and positive triad | [Normal modes and balance](NORMAL.md) | Linearized blocks with the current update order. |
+| Selected neighbours, compression and amplitude splitting | [Local response](NEIGHBORS.md) | These SRG research passes use different state variables and guards from the native kernel. |
 | Product map and extraction | [Product](PRODUCT.md) | The left eigenfunctional condition is essential. |
 | Input strength, snapshot fibres and lens geometry | [Readout inverses](RAYS.md) | The positive ray uses fixed coefficients. The snapshot theorem works on arbitrary complex triads. |
 | Continuous clock and transverse threshold | [Clock guide](CLOCK.md) | These follow from a separate continuous field and its stated polynomial. |

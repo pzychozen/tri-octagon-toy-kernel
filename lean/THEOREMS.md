@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **657 named public theorems in 40 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **738 named public theorems in 46 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -43,6 +43,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Attachment.step_identity`](TriOctagon/Attachment.lean#L161)
 - [`TriOctagon.Attachment.conjugacy`](TriOctagon/Attachment.lean#L167)
 - [`TriOctagon.Attachment.iterates`](TriOctagon/Attachment.lean#L171)
+
+## Balance · 6
+
+- [`TriOctagon.Balance.cycle`](TriOctagon/Balance.lean#L15)
+- [`TriOctagon.Balance.factorization`](TriOctagon/Balance.lean#L39)
+- [`TriOctagon.Balance.equal_entry`](TriOctagon/Balance.lean#L45)
+- [`TriOctagon.Balance.positivity_at_reference`](TriOctagon/Balance.lean#L51)
+- [`TriOctagon.Balance.triad`](TriOctagon/Balance.lean#L58)
+- [`TriOctagon.Balance.local_balance`](TriOctagon/Balance.lean#L68)
 
 ## Bound · 9
 
@@ -121,6 +130,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Coherence.repeat_regular`](TriOctagon/Coherence.lean#L135)
 - [`TriOctagon.Coherence.regular_return_iff`](TriOctagon/Coherence.lean#L143)
 - [`TriOctagon.Coherence.full_return_iff`](TriOctagon/Coherence.lean#L160)
+
+## Contraction · 7
+
+- [`TriOctagon.Contraction.conjugate`](TriOctagon/Contraction.lean#L16)
+- [`TriOctagon.Contraction.parseval`](TriOctagon/Contraction.lean#L21)
+- [`TriOctagon.Contraction.transform`](TriOctagon/Contraction.lean#L49)
+- [`TriOctagon.Contraction.amplitude_modes`](TriOctagon/Contraction.lean#L77)
+- [`TriOctagon.Contraction.phase_modes`](TriOctagon/Contraction.lean#L84)
+- [`TriOctagon.Contraction.contraction`](TriOctagon/Contraction.lean#L97)
+- [`TriOctagon.Contraction.normal_test`](TriOctagon/Contraction.lean#L130)
 
 ## Cover · 15
 
@@ -386,6 +405,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Native.graph_only`](TriOctagon/Native.lean#L123)
 - [`TriOctagon.Native.overshoot`](TriOctagon/Native.lean#L130)
 
+## Neighbors · 12
+
+- [`TriOctagon.Neighbors.distance_derivative`](TriOctagon/Neighbors.lean#L31)
+- [`TriOctagon.Neighbors.mean_normalized`](TriOctagon/Neighbors.lean#L59)
+- [`TriOctagon.Neighbors.homogeneous`](TriOctagon/Neighbors.lean#L66)
+- [`TriOctagon.Neighbors.raw_derivative`](TriOctagon/Neighbors.lean#L70)
+- [`TriOctagon.Neighbors.normalized_derivative`](TriOctagon/Neighbors.lean#L81)
+- [`TriOctagon.Neighbors.row_derivative`](TriOctagon/Neighbors.lean#L97)
+- [`TriOctagon.Neighbors.equal_response`](TriOctagon/Neighbors.lean#L111)
+- [`TriOctagon.Neighbors.side_limit`](TriOctagon/Neighbors.lean#L119)
+- [`TriOctagon.Neighbors.exchange_contrast`](TriOctagon/Neighbors.lean#L125)
+- [`TriOctagon.Neighbors.candidate_limit`](TriOctagon/Neighbors.lean#L136)
+- [`TriOctagon.Neighbors.exchange_jump`](TriOctagon/Neighbors.lean#L145)
+- [`TriOctagon.Neighbors.no_jump`](TriOctagon/Neighbors.lean#L152)
+
 ## Panel · 19
 
 - [`TriOctagon.Interference.axis_agreement`](TriOctagon/Panel.lean#L31)
@@ -417,6 +451,28 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Scaffold.paperC`](TriOctagon/Placement.lean#L73)
 - [`TriOctagon.Scaffold.endpoints`](TriOctagon/Placement.lean#L88)
 - [`TriOctagon.Scaffold.host_gap`](TriOctagon/Placement.lean#L92)
+
+## Plateaus · 19
+
+- [`TriOctagon.Plateaus.eps_pos`](TriOctagon/Plateaus.lean#L28)
+- [`TriOctagon.Plateaus.u_pos`](TriOctagon/Plateaus.lean#L29)
+- [`TriOctagon.Plateaus.u_lt_v`](TriOctagon/Plateaus.lean#L30)
+- [`TriOctagon.Plateaus.edges`](TriOctagon/Plateaus.lean#L32)
+- [`TriOctagon.Plateaus.f_pos`](TriOctagon/Plateaus.lean#L41)
+- [`TriOctagon.Plateaus.log_branch`](TriOctagon/Plateaus.lean#L49)
+- [`TriOctagon.Plateaus.cap_pos`](TriOctagon/Plateaus.lean#L55)
+- [`TriOctagon.Plateaus.zero`](TriOctagon/Plateaus.lean#L58)
+- [`TriOctagon.Plateaus.positive`](TriOctagon/Plateaus.lean#L60)
+- [`TriOctagon.Plateaus.negative`](TriOctagon/Plateaus.lean#L61)
+- [`TriOctagon.Plateaus.odd`](TriOctagon/Plateaus.lean#L63)
+- [`TriOctagon.Plateaus.floor_iff`](TriOctagon/Plateaus.lean#L69)
+- [`TriOctagon.Plateaus.ceiling_iff`](TriOctagon/Plateaus.lean#L77)
+- [`TriOctagon.Plateaus.unclipped`](TriOctagon/Plateaus.lean#L85)
+- [`TriOctagon.Plateaus.cap_equal`](TriOctagon/Plateaus.lean#L89)
+- [`TriOctagon.Plateaus.same_plateau`](TriOctagon/Plateaus.lean#L110)
+- [`TriOctagon.Plateaus.interior_difference`](TriOctagon/Plateaus.lean#L125)
+- [`TriOctagon.Plateaus.continuous_nonzero`](TriOctagon/Plateaus.lean#L139)
+- [`TriOctagon.Plateaus.jump_limit`](TriOctagon/Plateaus.lean#L150)
 
 ## PositiveRay · 17
 
@@ -453,6 +509,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Product.handoff`](TriOctagon/Product.lean#L127)
 - [`TriOctagon.Product.orthogonal_preparation`](TriOctagon/Product.lean#L134)
 - [`TriOctagon.Product.right_eigenvector_insufficient`](TriOctagon/Product.lean#L147)
+
+## Quotient · 10
+
+- [`TriOctagon.Balance.entry_from_stages`](TriOctagon/Quotient.lean#L23)
+- [`TriOctagon.Balance.differences`](TriOctagon/Quotient.lean#L30)
+- [`TriOctagon.Balance.invariants`](TriOctagon/Quotient.lean#L42)
+- [`TriOctagon.Balance.quotient_poly`](TriOctagon/Quotient.lean#L48)
+- [`TriOctagon.Balance.metric`](TriOctagon/Quotient.lean#L60)
+- [`TriOctagon.Balance.square_split`](TriOctagon/Quotient.lean#L73)
+- [`TriOctagon.Balance.nonnegative`](TriOctagon/Quotient.lean#L82)
+- [`TriOctagon.Balance.repeated`](TriOctagon/Quotient.lean#L89)
+- [`TriOctagon.Balance.roots`](TriOctagon/Quotient.lean#L119)
+- [`TriOctagon.Balance.unbalanced`](TriOctagon/Quotient.lean#L126)
 
 ## Readouts · 24
 
@@ -689,6 +758,36 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Spectrum.eigen_lift`](TriOctagon/Spectrum.lean#L177)
 - [`TriOctagon.Spectrum.eigen_neg`](TriOctagon/Spectrum.lean#L185)
 - [`TriOctagon.Spectrum.spectrum_twelve`](TriOctagon/Spectrum.lean#L202)
+
+## Splitting · 27
+
+- [`TriOctagon.Splitting.same_frequency`](TriOctagon/Splitting.lean#L41)
+- [`TriOctagon.Splitting.active_equal`](TriOctagon/Splitting.lean#L53)
+- [`TriOctagon.Splitting.all_active`](TriOctagon/Splitting.lean#L62)
+- [`TriOctagon.Splitting.one_neighbor`](TriOctagon/Splitting.lean#L73)
+- [`TriOctagon.Splitting.two_agree`](TriOctagon/Splitting.lean#L92)
+- [`TriOctagon.Splitting.singleton_agrees`](TriOctagon/Splitting.lean#L102)
+- [`TriOctagon.Splitting.close_weight`](TriOctagon/Splitting.lean#L105)
+- [`TriOctagon.Splitting.close_active`](TriOctagon/Splitting.lean#L108)
+- [`TriOctagon.Splitting.three_positions`](TriOctagon/Splitting.lean#L113)
+- [`TriOctagon.Splitting.skipped`](TriOctagon/Splitting.lean#L119)
+- [`TriOctagon.Splitting.sine_bounds`](TriOctagon/Splitting.lean#L125)
+- [`TriOctagon.Splitting.interior`](TriOctagon/Splitting.lean#L129)
+- [`TriOctagon.Splitting.common_split`](TriOctagon/Splitting.lean#L143)
+- [`TriOctagon.Splitting.phi_bounds`](TriOctagon/Splitting.lean#L165)
+- [`TriOctagon.Splitting.lo_bounds`](TriOctagon/Splitting.lean#L171)
+- [`TriOctagon.Splitting.frequency_order`](TriOctagon/Splitting.lean#L177)
+- [`TriOctagon.Splitting.log_bounds`](TriOctagon/Splitting.lean#L182)
+- [`TriOctagon.Splitting.ratio_logs`](TriOctagon/Splitting.lean#L188)
+- [`TriOctagon.Splitting.active_bands`](TriOctagon/Splitting.lean#L196)
+- [`TriOctagon.Splitting.enhancement_bounds`](TriOctagon/Splitting.lean#L212)
+- [`TriOctagon.Splitting.guard_open`](TriOctagon/Splitting.lean#L219)
+- [`TriOctagon.Splitting.tower_tests`](TriOctagon/Splitting.lean#L224)
+- [`TriOctagon.Splitting.both_enhanced`](TriOctagon/Splitting.lean#L251)
+- [`TriOctagon.Splitting.bands_split`](TriOctagon/Splitting.lean#L259)
+- [`TriOctagon.Splitting.H_zero`](TriOctagon/Splitting.lean#L291)
+- [`TriOctagon.Splitting.source_gain`](TriOctagon/Splitting.lean#L295)
+- [`TriOctagon.Splitting.source_splits`](TriOctagon/Splitting.lean#L323)
 
 ## Stability · 10
 

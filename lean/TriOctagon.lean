@@ -40,3 +40,9 @@ public import TriOctagon.CrystalGroup
 public import TriOctagon.PositiveRay
 public import TriOctagon.Snapshot
 public import TriOctagon.MeasureRay
+public import TriOctagon.Contraction
+public import TriOctagon.Balance
+public import TriOctagon.Quotient
+public import TriOctagon.Neighbors
+public import TriOctagon.Plateaus
+public import TriOctagon.Splitting
