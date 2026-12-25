@@ -161,3 +161,5 @@ public import TriOctagon.DiskSource
 public import TriOctagon.DiskBundle
 public import TriOctagon.ReceiverBound
 public import TriOctagon.Contour
+public import TriOctagon.ArcTraces
+public import TriOctagon.WeakWork

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1837 named public theorems in 161 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1858 named public theorems in 163 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -74,6 +74,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.exact_history`](TriOctagon/Arc.lean#L297)
 - [`TriOctagon.Bearings.exact_overlap`](TriOctagon/Arc.lean#L301)
 - [`TriOctagon.Bearings.exact_nonidentity`](TriOctagon/Arc.lean#L306)
+
+## ArcTraces · 10
+
+- [`TriOctagon.ArcTraces.pairing`](TriOctagon/ArcTraces.lean#L28)
+- [`TriOctagon.ArcTraces.traces`](TriOctagon/ArcTraces.lean#L37)
+- [`TriOctagon.ArcTraces.periodic`](TriOctagon/ArcTraces.lean#L43)
+- [`TriOctagon.ArcTraces.energy_ac`](TriOctagon/ArcTraces.lean#L47)
+- [`TriOctagon.ArcTraces.energy_integral`](TriOctagon/ArcTraces.lean#L58)
+- [`TriOctagon.ArcTraces.restricted`](TriOctagon/ArcTraces.lean#L75)
+- [`TriOctagon.ArcTraces.arc_eq`](TriOctagon/ArcTraces.lean#L94)
+- [`TriOctagon.ArcTraces.arc_ac`](TriOctagon/ArcTraces.lean#L100)
+- [`TriOctagon.ArcTraces.arc_ae`](TriOctagon/ArcTraces.lean#L105)
+- [`TriOctagon.ArcTraces.arc_integrated`](TriOctagon/ArcTraces.lean#L115)
 
 ## Attachment · 18
 
@@ -2283,6 +2296,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Response.jordan`](TriOctagon/Unfolding.lean#L132)
 - [`TriOctagon.Response.background_pos`](TriOctagon/Unfolding.lean#L149)
 - [`TriOctagon.Response.fixed_background`](TriOctagon/Unfolding.lean#L154)
+
+## WeakWork · 11
+
+- [`TriOctagon.WeakWork.ac_apply`](TriOctagon/WeakWork.lean#L16)
+- [`TriOctagon.WeakWork.ac_inner`](TriOctagon/WeakWork.lean#L39)
+- [`TriOctagon.WeakWork.mult`](TriOctagon/WeakWork.lean#L51)
+- [`TriOctagon.WeakWork.self_adjoint`](TriOctagon/WeakWork.lean#L55)
+- [`TriOctagon.WeakWork.weighted`](TriOctagon/WeakWork.lean#L63)
+- [`TriOctagon.WeakWork.spatial`](TriOctagon/WeakWork.lean#L72)
+- [`TriOctagon.WeakWork.tested_eq`](TriOctagon/WeakWork.lean#L93)
+- [`TriOctagon.WeakWork.tested_ac`](TriOctagon/WeakWork.lean#L110)
+- [`TriOctagon.WeakWork.tested_diff`](TriOctagon/WeakWork.lean#L120)
+- [`TriOctagon.WeakWork.weak_derivative`](TriOctagon/WeakWork.lean#L148)
+- [`TriOctagon.WeakWork.distributional`](TriOctagon/WeakWork.lean#L172)
 
 ## Work · 14
 
