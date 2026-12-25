@@ -23,7 +23,7 @@ The selected model uses \(\epsilon=1/20\), \(g=1/5\) and the terminating well co
  |\rho-(1-4\sigma\mu)|\le (8K+9\sigma^2)\mu^2.
 \]
 
-Here \(\rho\) is the cycle's two-step derivative. The host spectrum, slaved cubic jet, native center-manifold reduction, leading nonzero W and transverse attraction still need independent verification. No numerical upper extent for the onset regime is inferred.
+Here \(\rho\) is the cycle's two-step derivative. The [native onset argument](ATTRACTION.md) supplies the full quotient attraction and leading axial magnitude separately. No numerical upper extent for the onset regime is inferred.
 
 ## ABC-01 · Joining patches
 
@@ -33,7 +33,7 @@ Here \(\rho\) is the cycle's two-step derivative. The host spectrum, slaved cubi
 
 [Strip](TriOctagon/Strip.lean) starts from the 25 intervals in the receipt's `stability.D_Fhat`, expressed with denominator \(2^{240}\), and the prescribed Q and approximate inverse R with denominator \(10^{19}\). `checked` evaluates exact integer interval products and row sums by kernel reduction. `defect` and `transformed` relate the calculations to real matrices. They bound the inverse defect by \(10^{-12}\) and the infinity norm of \(R(HD)^2Q\) by 0.96004.
 
-[StripLimit](TriOctagon/StripLimit.lean) proves Q bijective, and `similarity` bounds the transformed two-step operator norm by 0.96005, strictly below 0.9601. `twice` derives the two-step derivative using the exchange equation and symmetry. `local_attraction` and `BranchChart.shape_limit` prove convergence under repeated quotient pairs in a neighborhood of the exchanged point. The remaining certificate obligation is to establish the input derivative enclosure for the selected root throughout \(4999/10^6\le\mu\le1/200\). No stability inference is made for the rest of the connected interval.
+[StripLimit](TriOctagon/StripLimit.lean) proves Q bijective, and `similarity` bounds the transformed two-step operator norm by 0.96005, strictly below 0.9601. `twice` derives the two-step derivative using the exchange equation and symmetry. `local_attraction` and `BranchChart.shape_limit` prove convergence under repeated quotient pairs in a neighborhood of the exchanged point. [The strip proof](STRIP.md) supplies this derivative enclosure. [An independent weighted estimate](CORRIDOR.md) now covers the entire positive interval.
 
 ## G-03 · Capture after entry
 

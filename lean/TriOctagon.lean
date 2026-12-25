@@ -604,3 +604,14 @@ public import TriOctagon.PhaseScaleUniform
 public import TriOctagon.PhaseScaleVector
 public import TriOctagon.PhaseScaleWindow
 public import TriOctagon.TowerZeta
+public import TriOctagon.ABCDynamicFrame
+public import TriOctagon.ABCDynamicLine
+public import TriOctagon.ABCDynamicBasis
+public import TriOctagon.ABCDynamic
+public import TriOctagon.ABCMetric
+public import TriOctagon.ABCMetricScan
+public import TriOctagon.ABCMetricRows
+public import TriOctagon.ABCMetricRate
+public import TriOctagon.ABCMetricLift
+public import TriOctagon.ABCBoth
+public import TriOctagon.ABCCorridor

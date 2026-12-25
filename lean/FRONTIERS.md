@@ -4,9 +4,9 @@ The [previous register](https://github.com/pzychozen/tri-octagon-toy-kernel/blob
 
 ## Where the Fourier launch ends
 
-[The continuation theorem](ABCGRAPH.md) shows that the pair approached by the Fourier launch at μ = 0.005 belongs to the same continuous family as the pair born at μ = 0. Every positive parameter through the endpoint has a nontrivial period-two orbit on that branch. Lean checked 4,480 scalar enclosures and all 127 joins. It derives attraction near zero and throughout 0.004999 ≤ μ ≤ 0.005. Stability in the intervening interval remains a separate question.
+[The continuation theorem](ABCGRAPH.md) shows that the pair approached by the Fourier launch at μ = 0.005 belongs to the same continuous family as the pair born at μ = 0. Every positive parameter through the endpoint has a nontrivial period-two orbit on that branch. Lean checked 4,480 scalar enclosures and all 127 joins. A [subsequent proof of attraction](CORRIDOR.md) covers both members of the pair throughout 0 < μ ≤ 0.005, including the previously open middle. It gives a local result modulo common rotation. The derivative estimate weakens toward the flip.
 
-## Exact coverage added
+## Exact coverage and extensions
 
 | Claim IDs | Result and scope |
 |---|---|

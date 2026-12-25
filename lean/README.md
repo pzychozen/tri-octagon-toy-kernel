@@ -119,6 +119,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Onset | [Local nonlinear branch](ONSET.md) | Joint smooth division, five-coordinate exchange and a separate scalar stability theorem. |
 | Supercritical flip | [Native attraction](ATTRACTION.md) | The attracting pair, common phase, signed readouts and actual two-step multiplier. |
 | Nonlinear continuation | [Full connection theorem](TriOctagon/ABCCompleted.lean) | Midpoint values, parameter derivatives and state Jacobians on the original domains. |
+| Full interval | [Local attraction](CORRIDOR.md) | The reflected native derivative contracts in scaled coordinates at every positive point of the connected branch. |
 | Observer tests | [Historical comparisons](HISTORY_TESTS.md) | Clock rounding, hidden EMA sign, binary64 cancellation, Tower II and the frozen census. |
 | Static response and switches | [Carrier and source tests](SOURCE_TESTS.md) | Mechanical response under prescribed laws and witnesses for the missing donor and feedback rules. |
 
@@ -147,4 +148,4 @@ A theorem verifies its formal statement. Connecting a definition to a particular
 
 The [proof progress and open questions](FRONTIERS.md) cover the 10 claims that began this pass with partial proofs. The [claim register](COVERAGE.md) gives each source location and proof status. [Separate record checks](EVIDENCE.md) compare the source tables and saved evidence with the pinned physics tree.
 
-[The Fourier trajectory](FLIGHT.md) reaches the trapping region at update 301. [The onset proof](ATTRACTION.md) establishes local attraction for sufficiently small positive μ. [The continuation proof](ABCGRAPH.md) connects that pair to the Fourier limit and derives attraction on [the terminal strip](STRIP.md). Attraction throughout the intervening interval remains open.
+[The Fourier trajectory](FLIGHT.md) reaches the trapping region at update 301. [The onset proof](ATTRACTION.md) establishes local attraction for sufficiently small positive μ. [The continuation proof](ABCGRAPH.md) connects that pair to the Fourier limit and derives attraction on [the terminal strip](STRIP.md). [The full attraction proof](CORRIDOR.md) covers every positive parameter through the endpoint with one limiting rotation for the two subsequences.

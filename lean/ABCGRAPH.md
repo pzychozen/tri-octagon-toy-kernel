@@ -38,7 +38,7 @@ The source decimals and rational strings were interpreted as fractions during tr
 
 [ABCTerminal](TriOctagon/ABCTerminal.lean) maps the independently derived physical endpoint estimate back into patch 127. The exact repaired trap and its uniqueness theorem identify the endpoint in the given positive parity. `terminal_strip` identifies the same family throughout the previously proved terminal strip.
 
-`ABCConnection` proves the graph has the M2 normalized limit and \(a^2/\mu\to9m_1/c_{\rm nf}\). Every positive exchange germ with that limit agrees eventually. `identify_local` also accepts the alternative M2 premise of local uniqueness in any neighborhood of the host. State uniqueness away from the germ is confined to the tested regions. Root-equation contraction alone implies no dynamical attraction or uniform basin for the full corridor.
+`ABCConnection` proves the graph has the M2 normalized limit and \(a^2/\mu\to9m_1/c_{\rm nf}\). Every positive exchange germ with that limit agrees eventually. `identify_local` also accepts the alternative M2 premise of local uniqueness in any neighborhood of the host. State uniqueness away from the germ is confined to the tested regions. Root-equation contraction alone implies no dynamical attraction or uniform basin. [The dynamical extension](CORRIDOR.md) reuses the residual derivatives to prove local attraction at every positive parameter on this same family.
 
 ## Why no separate continuity input is needed
 
