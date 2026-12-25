@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TriOcta Lab • TORMENT</title>
+<link rel="stylesheet" href="/water.css">
+<link rel="stylesheet" href="/sims.css">
+<link rel="stylesheet" href="/flow.css">
+<link rel="stylesheet" href="/time.css">
+<link rel="stylesheet" href="/ordering.css">
+<link rel="stylesheet" href="/probe.css">
+<link rel="stylesheet" href="/seeds.css">
+<link rel="stylesheet" href="/cube.css">
+<link rel="stylesheet" href="/harmonics.css">
+<link rel="stylesheet" href="/portal-gate.css">
+<link rel="stylesheet" href="/atlas.css">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/observers.css"><link rel="stylesheet" href="/srg.css"><script type="module" src="/app.js"></script></head>
+<body>
+<header>
+<div class="brand"><img src="/mark.svg" alt="">TriOcta <b>Lab</b></div>
+<nav><button data-tab="observe" class="on">Observatory</button><button data-tab="observations">Observations</button><button data-tab="atlas">Math atlas</button><button data-tab="srg" disabled>SRG replay</button><button data-tab="water" disabled>Water &amp; Z</button><button data-tab="sims" disabled>SIMS</button><button data-tab="flow" disabled>Flow lab</button><button data-tab="timeLab">Recursive time</button><button data-tab="scan">Scans</button><button data-tab="archive">Run library <span id="runCount">0</span></button></nav>
+<div class="host"><i></i>TORMENT <span>LOCAL</span></div><button class="plain" id="about">Guide</button><button class="plain" id="exit">Quit</button>
+</header>
+<div id="activity" hidden><i></i><button id="activityText"></button><span id="activityDetail"></span><button class="danger" id="stop">Stop run</button></div>
+<main id="atlas" hidden aria-label="Math atlas"></main>
+<main id="observe">
+<aside class="panel controls"><div class="subhead"><h2>Experiment</h2><button id="reset" class="plain">Reset</button></div>
+<div class="scroller">
+<label>Load preset<select id="presets"></select></label>
+<form id="liveFields"></form>
+</div>
+<div class="action"><button id="start" class="primary">▶ &nbsp; Run model</button><small id="dirty">One shared TORMENT state</small></div></aside>
+<section class="middle">
+<div class="panel viewport">
+<div class="bar"><div class="modes"><button data-view="shell" class="on">Nested shells</button><button data-view="torus">Torus</button><button data-view="trail">Z paths</button><button data-view="spec">RSB</button></div>
+<button id="home" title="Restore camera" class="plain">↺ Reset view</button></div>
+<div class="stage"><canvas id="space" aria-label="Interactive spatial view. Drag to orbit and scroll to zoom."></canvas>
+<div class="overlay" id="spacelabel"></div><div class="hint" id="gesture">Drag to orbit &nbsp;·&nbsp; Scroll to zoom</div>
+<div id="empty">Preparing shared state…</div></div>
+<div class="bar viewcontrols" id="shellOptions">
+<label><input type="checkbox" id="outer" checked><em></em>Outer 1.00</label>
+<label><input type="checkbox" id="inner" checked><em class="warm"></em>Inner <output id="scaleLabel">0.84</output></label>
+<input type="range" id="scale" aria-label="Inner scale" min="0.5" max="0.99" value="0.84" step="0.01">
+<button class="plain" id="cubeJump">Cubes ↗</button>
+<label><input type="checkbox" id="arrows" checked>Phase</label></div>
+<div id="viewNote" class="bar" hidden></div>
+</div>
+<div class="panel timeline">
+<div class="bar"><select id="measure" aria-label="Plot measurement"></select><div id="legend"></div></div>
+<div class="chart"><canvas id="trace" aria-label="History, click to select a sample"></canvas></div>
+<div class="bar playback">
+<button id="play" title="Play or pause">▶</button><button id="back" title="Previous sample">‹</button><button id="next" title="Next sample">›</button>
+<input type="range" id="time" aria-label="Sample index" min="0" value="0" max="1">
+<span id="clock">t —</span><select id="speed" aria-label="Playback speed in samples per second"><option value="10">10 / s</option><option value="50" selected>50 / s</option><option value="200">200 / s</option><option value="750">750 / s</option></select>
+</div></div></section>
+<aside class="panel readings">
+<div class="subhead"><h2>State</h2><span class="tag" id="step">—</span></div>
+<div id="readouts"></div>
+<div class="action"><button id="inspect">Run details &amp; export ↗</button></div>
+</aside>
+</main>
+<main id="observations" hidden>
+<div class="bar obsHead">
+<div class="modes"><button id="optMode" class="on">Dual tetrahedra</button><button id="fbMode">Forward–backward</button><button id="orderMode">Settling order</button><button id="probeMode">Three-body probe</button><button id="seedMode">SRG instruments</button><button id="rhythmMode">Rhythm</button><button id="planarMode">Dual planes</button><button id="portalMode">Portal geometry</button><button id="cubeMode">Cube geometry</button></div>
+<span id="obsSource"></span><button id="goScan">Persistence scan ↗</button><button id="odBack" hidden>Recursive time ↗</button>
+</div>
+<p class="panel" id="obsStatus" role="status">Open a recorded trajectory to observe it here.</p>
+<section id="cubeLab" hidden></section>
+<section id="seedLab" hidden aria-busy="false">
+ <form class="panel controls" id="sdForm">
+  <div class="subhead"><h2 id="sdTitle">SRG instruments</h2><button type="button" class="plain" id="sdReset">Reset</button></div>
+  <div class="scroller" id="sdInputs"></div>
+  <div class="action"><button class="primary" id="sdRun">Run</button><small id="sdMode">Observation only</small></div>
+ </form>
+ <div class="middle">
+  <section class="panel viewport">
+   <div class="bar"><div class="modes" id="sdTabs"><button data-seed="fingerprint">Fingerprint</button><button data-seed="memory">Seed memory</button><button data-seed="grid">Operators</button><button data-seed="tower">Golden tower</button>
+    <button data-seed="harmonics" hidden>Harmonics</button><button data-seed="attractors" hidden>Attractors</button><button data-seed="averaging" hidden>Phase averaging</button>
+    <button data-seed="planes" hidden>Geometry scan</button><button data-seed="growth" hidden>Growth</button><button data-seed="matching" hidden>Seed matching</button><button data-seed="saturation" hidden>Saturation</button>
+    <button data-seed="portal" hidden>Portal pair</button><button data-seed="stability" hidden>Stability map</button><button data-seed="phase-probe" hidden>Phase probe</button><button data-seed="after-link" hidden>After disconnection</button>
+    <button data-seed="carrier-study" hidden>Carrier study</button><button data-seed="channel-swap" hidden>Channel swap</button></div><button id="sdHelp" class="plain">Methods</button></div>
+   <div class="bar sdMeta"><span id="sdCaption"></span><button id="pgJump" hidden>Portal gate ↗</button><select id="sdView" aria-label="Change instrument display"></select></div>
+   <div class="sdCanvas"><canvas id="sdImage" aria-label="Instrument diagram"></canvas></div>
+   <div id="sdHint"></div>
+  </section>
+  <section class="panel timeline">
+   <div class="bar"><select id="sdMetric" aria-label="Trace metric"></select><span id="sdLegend"></span></div>
+   <div class="sdCanvas"><canvas id="sdChart" aria-label="Time history"></canvas></div>
+   <div class="bar playback"><button id="sdPlay" aria-label="Play or pause">▶</button><button id="sdPrev" aria-label="Previous">‹</button><button id="sdNext" aria-label="Next">›</button><input id="sdSlider" aria-label="Time cursor" type="range" min="0" max="1" value="0"><input type="number" id="sdStep" aria-label="Sample or pass"></div>
+  </section>
+  <div id="sdBusy" role="status" hidden></div>
+ </div>
+ <aside class="panel readings"><div class="subhead"><h2>Measurements</h2><span class="tag" id="sdTag"></span></div>
+  <div id="sdResults" class="scroller"></div>
+  <div class="action"><button id="sdCSV">Export trace ↓</button><button id="sdMore">Export details ↓</button><button id="sdConfig" class="plain">Settings JSON ↓</button></div>
+ </aside>
+</section>
+<dialog id="sdDialog"><div class="subhead"><h2 id="sdMethodName"></h2><button id="sdDone">Close</button></div><div class="scroller" id="sdText"></div></dialog>
+<section id="probe" hidden aria-busy="true">
+ <aside class="panel controls">
+  <div class="subhead"><h2>Three-body probe</h2><button class="plain" id="pbReset">Reset</button></div>
+  <div class="scroller" id="pbSetup">
+   <label>Recording<select id="pbSource"><option value="archive">January · archived pair</option><option value="fresh">New · January core</option><option value="live">New · Observatory core</option></select></label>
+   <small id="pbInfo"></small>
+   <form id="pbBuild" hidden>
+    <div class="fields">
+     <label>Last step<input id="pbN" type="number" min="1" max="59999" value="1200" required></label>
+     <label>Turn above °<input id="pbTurn" type="number" min="0" max="180" step="any" value="15" required></label>
+     <label>Norm floor<input id="pbFloor" type="number" min="1e-20" max="1e9" step="any" value="1e-10" required></label>
+     <label>Gravity G<input id="pbG" type="number" min="0" max="5" step="any" value="1" required></label>
+     <label>Start event<input id="pbAfter" type="number" min="1" max="60000" value="400" required></label>
+     <label>Substeps<select id="pbSub"><option>1</option><option selected>2</option><option>4</option><option>8</option><option>16</option></select></label>
+    </div>
+    <label>Wall rule<select id="pbWall"><option value="fold">Repeated reflection</option><option value="once">Historical · single fold</option></select></label>
+    <button class="primary pbWide" id="pbRun" type="submit">Run receiver pair</button>
+   </form>
+   <div id="pbNav">
+    <label>Read headings from<select id="pbWorld"><option value="1">Gravity run</option><option value="0">Free run</option></select></label>
+    <h3>Jump to step</h3>
+    <div class="pbJumps"><button id="pbOn">Gravity starts<b></b></button><button id="pbClean">All three match<b></b></button><button id="pbLast">Last reset<b></b></button><button id="pbExit">First box failure<b></b></button></div>
+    <div class="pbSeek"><button id="pbPrevEvent" aria-label="Previous reset">‹</button><input aria-label="Step" id="pbStep" type="number" min="1" required><button id="pbNextEvent" aria-label="Next reset">›</button></div>
+    <small>Arrows jump between resets.</small>
+    <button id="pbComponents" class="pbWide">Inspect components ↗</button>
+    <button id="pbRelease" class="pbWide">Release at last reset</button>
+   </div>
+   <div id="pbExperiment" hidden>
+    <h3>Stop all resets</h3>
+    <small id="pbAnchorInfo"></small>
+    <label>Release step<input id="pbAnchor" type="number" min="1" required></label>
+    <small>Choose a reset before any escape. Start after its recorded update.</small>
+    <label id="pbPrepLabel">Refine integration from<select id="pbPrep"><option value="fixed">Saved release state</option><option value="history">Gravity onset · #400</option></select></label>
+    <label>Observation horizon<select id="pbHorizon"><option>30</option><option selected>120</option><option>300</option></select></label>
+    <button id="pbStudy" class="pbWide primary">Run release study</button>
+    <label>Follow trajectory<select id="pbTrial"></select></label>
+    <div class="pbJumps"><button id="pbLoss">First miss<b></b></button><button id="pbReturn">First return<b></b></button></div>
+    <button id="pbOriginal" class="pbWide">Back to release step</button>
+    <button id="pbFine" class="pbWide">Export substeps ↓</button>
+   </div>
+  </div>
+  <div class="action"><button id="pbSave">Export trace ↓</button><button id="pbReport" class="plain">Response table ↓</button></div>
+ </aside>
+ <section class="middle">
+  <section class="panel viewport">
+   <div class="bar pbBar"><div id="pbViews" class="modes"><button data-probe="compass">Compass</button><button data-probe="gate">Gates</button><button data-probe="pair">Paired replay</button><button data-probe="response">Response</button><button data-probe="release">Retention</button></div><button id="pbHelp" class="plain">Methods</button></div>
+   <div class="bar pbMeta"><span id="pbTitle"></span>
+    <select id="pbOverlay" aria-label="Compass overlay"><option value="pair">Opposing triangles</option><option value="body">Body labels</option><option value="six">Six rays</option><option value="twelve">Twelve rays</option></select>
+    <select id="pbTrail" aria-label="Trail length" hidden><option value="0">No trails</option><option value="12">12 steps</option><option value="48" selected>48 steps</option><option value="160">160 steps</option></select>
+    <select id="pbMetric" aria-label="Lag comparison" hidden><option value="correct">Orientation</option><option value="shape">All three</option><option value="six">Six rays</option><option value="hits">Assigned · 2D</option><option value="space">Assigned · 3D</option><option value="twelve">Twelve rays</option></select>
+    <input type="number" id="pbLag" aria-label="Response lag" min="0" max="120" value="0" hidden>
+    <span id="pbBadge"></span>
+   </div>
+   <div class="chart"><canvas id="pbTop" aria-label="Probe view"></canvas><div id="pbWait" role="status">Reading the archive…</div></div>
+   <div id="pbNote"></div>
+  </section>
+  <section class="panel timeline">
+   <div class="bar pbBar">
+    <select id="pbGraph" aria-label="Time series"><option value="err">Three-way error</option><option value="delta">Orientation offset</option><option value="mag">Magnitude |H₃|</option><option value="extent">Box extent</option><option value="dv">Velocity jump</option><option value="norm">Total Z norm</option><option value="turn">Z turn</option></select>
+    <span id="pbLegend"></span>
+    <select id="pbZoom" aria-label="Timeline span"><option value="7">7 samples</option><option value="24">24 samples</option><option value="120" selected>120 samples</option><option value="840">840 samples</option><option value="0">Full record</option></select>
+   </div>
+   <div class="chart"><canvas id="pbBottom" aria-label="Timeline. Click to select a step."></canvas></div>
+   <div class="bar playback"><button id="pbPlay" aria-label="Play or pause">▶</button><button id="pbPrev" aria-label="One step back">‹</button><button id="pbNext" aria-label="One step ahead">›</button>
+    <input id="pbSlider" type="range" min="1" max="59999" aria-label="Receiver sample"><span id="pbTime"></span>
+    <select id="pbRate" aria-label="Steps per second"><option>2</option><option selected>10</option><option>50</option><option>500</option><option>2000</option></select>
+   </div>
+  </section>
+ </section>
+ <aside class="panel readings"><div class="subhead"><h2 id="pbHeading">Receiver</h2><span class="tag" id="pbTag"></span></div><div class="scroller" id="pbResults"></div></aside>
+</section>
+<dialog id="pbMethods"><div class="subhead"><h2>Three-body probe · 037</h2><button id="pbClose">Close</button></div>
+<h3>One-way experiment</h3>
+<p>The January pair contains 59,999 recorded steps per run, seed 1234, Δt = 0.05. Both use the same saved internal history. Each reset sets the velocities of three unit masses to speed 0.20 at azimuths 30°q + 120°b, b = 0, 1, 2. The receiver integrates and checks the walls before the recorded observation. No receiver updates the source.</p>
+<p>A stage change triggers a reset. A total Z turn strictly above 15° can also trigger it when both adjacent norms reach 10⁻¹⁰. New experiments reuse the January starting positions with your chosen saved core. The core clock stays fixed. Only the external velocity-Verlet step is subdivided. Softening is 0.01. The gravity switch takes effect on the indicated event.</p>
+<h3>Compass and replay</h3>
+<p>Triple each planar heading φ and average exp(3iφ) to obtain H₃. The closest of 1, i, −1, −i predicts q modulo four. A gap ≤ 10⁻¹² between the top scores is unresolved. Compare the prediction with the last commanded triangle. The signed offset is the phase error divided by three. Beyond ±15° the class changes. The three-way error minimizes the worst azimuth error over all six body assignments. Shape passes at ≤ 10°. Fixed rays are measured from 0° every 60° or 30°.</p>
+<p>Drag the paired boxes to orbit. A broken wall check flags the entire subsequent trajectory. The original single fold fails at step 773. Raw coordinates stay accessible in the trace. Repeated reflection folds every overshoot back into [−1,1] per axis and reverses the corresponding velocity on odd crossings.</p>
+<h3>Response and retention</h3>
+<p>Lag zero is the post-update sample on each reset. Later lags end at the next reset, first escape or record end. Free counts cover all resets. Gravity counts start with the switch. Counts are eligible triples. Heading percentages use three bodies per triple.</p>
+<p>Retention copies the gravity branch at a selected reset, freezes the target and issues no new resets. It retains the active G and uses repeated reflections. Fine loss and fine return are measured at substeps. The jump buttons use the original sampling interval. An unresolved vote counts as a miss. A match at release is required to claim retention. A later match is a return. All times are in model units.</p>
+<p>By default every refinement starts at the same release state. For January resets from 400 onward, choose Gravity onset to recompute the approach from saved step 399 at each resolution. The starting orientations can then differ. Coast and single fold always use the saved release state. These are single-trajectory checks.</p>
+</dialog>
+<section id="settling" hidden>
+ <aside class="panel controls">
+  <div class="subhead"><h2>Settling order</h2><button class="plain" id="odReset">Reset</button></div>
+  <div class="scroller" id="odSetup">
+   <div id="odSetupSignal">
+    <label>Recording<select id="odSource"><option value="control">Notebook 036 · controls</option><option value="live">Current Observatory run</option><option value="january">January · probe core</option></select></label>
+    <button id="odProbe" class="odWide" hidden>Return to probe at cursor ↗</button>
+    <div class="fields" id="odControl">
+     <label>Coupling g<select id="odG"><option>0.10</option><option>0.15</option><option>0.20</option></select></label>
+     <label>k₃ scale<select id="odK"><option>0.8</option><option>1.0</option><option>1.2</option></select></label>
+     <label>Seed<select id="odSeed"></select></label>
+    </div>
+    <small id="odRunDetails" hidden></small>
+    <div class="fields"><label>Samples<input id="odN" type="number" min="2" max="600" value="300" required></label><label>Horizon<select id="odLength"></select></label></div>
+    <div class="odLine"><h3>Phase turn</h3><output id="odDegrees">0°</output></div>
+    <input id="odAngle" type="range" aria-label="Observation angle in degrees" min="-180" max="180" step="1" value="0">
+    <div id="odPresets"><button data-angle="-90">−90°</button><button data-angle="0">0°</button><button data-angle="90">+90°</button><button data-angle="180">180°</button></div>
+    <label>Settling rule<select id="odMethod"><option value="v5">Historical v5</option><option value="centered">v5 · two-pass variance</option><option value="hold">Paper · finite hold</option><option value="suffix">Paper · through end</option></select></label>
+    <label class="odCheck"><input id="odPin" type="checkbox">Pin window sizes</label>
+    <div class="fields" id="odInputs">
+     <label>Window w<input type="number" required id="odW" value="30" min="2" max="5000"></label>
+     <label>Hold h<input type="number" required id="odH" value="7" min="1" max="50000"></label>
+     <label>Tail L<input type="number" required id="odL" value="60" min="1" max="50000"></label>
+     <label>Paper δ<input id="odDelta" type="number" required value="1e-8" min="1e-24" max="1e12" step="any"></label>
+    </div>
+    <small id="odRuleHint"></small>
+    <button class="odWide" id="odExample">200-sample reversal</button>
+   </div>
+   <div id="odSetupAtlas" hidden>
+    <h3>27 Jan 2026 · archive</h3>
+    <small>Original rows · 1,089 points<br>32 seeds per point · 300 samples<br>Δt 0.05 · historical v5</small>
+    <label>Map color<select id="odMetric"><option value="delay">Mean delay · J − Z</option><option value="J_first">J first · fraction</option><option value="Z_first">Z first · fraction</option><option value="ties">Ties · fraction</option><option value="n">Eligible pairs</option><option value="finite">Finite runs</option><option value="missing">Finite, missing time</option><option value="failed">Nonfinite runs</option></select></label>
+    <label>Coupling slice g<select id="odSlice"></select></label>
+    <input type="range" id="odGRange" min="0" max="10" value="0" aria-label="Coupling slice index">
+    <div class="fields"><label>Update ε<select id="odEps"></select></label><label>k₃ scale<select id="odScale"></select></label></div>
+    <h3>Find a cell</h3>
+    <button class="odWide" id="odMost">Most Z-first cases</button>
+    <button class="odWide" id="odMissing">Missing times</button>
+    <button class="odWide" id="odMixed">Mixed finiteness</button>
+    <h3>All 34,848 records</h3>
+    <div id="odTotals"></div>
+    <small>Changing the observer never alters the archived rows.</small>
+   </div>
+  </div>
+  <div class="action"><button id="odSave">Export trace ↓</button><button id="odSummary" class="plain">Detector summary ↓</button></div>
+ </aside>
+ <section class="middle">
+  <section class="panel viewport">
+   <div class="bar odNav"><div class="modes" id="odViews"><button data-order="timeline">Components</button><button data-order="turn">Quarter-turn</button><button data-order="detectors">Detectors</button><button data-order="atlas">Ordering atlas</button></div><button class="plain" id="odHelp">Methods</button></div>
+   <div class="bar odMeta"><span id="odTitle"></span><span id="odSub"></span></div>
+   <div class="chart"><canvas id="odTop" tabindex="0" aria-label="Settling order plot"></canvas></div>
+   <div id="odNote"><span id="odHint"></span><button id="odSwap" hidden></button></div>
+  </section>
+  <section class="panel timeline">
+   <div class="bar odNav"><select id="odChart" aria-label="Detail graph"><option value="variance">Variance / threshold</option><option value="signal">Signal</option><option value="projection">J and quadrature</option></select><select id="odChannel" aria-label="Detail channel"><option value="C">Chiral</option><option value="J" selected>J</option><option value="M">Macro</option><option value="Z">Total Z</option></select><span id="odLegend"></span></div>
+   <div class="chart"><canvas id="odBottom" aria-label="Detail graph. Click to inspect a sample or seed."></canvas></div>
+   <div class="bar playback"><button id="odPlay" aria-label="Play or pause">▶</button><button id="odPrev" aria-label="Previous">‹</button><button id="odNext" aria-label="Next">›</button>
+   <input type="range" id="odSlider" min="0" max="299" value="0" aria-label="Sample"><span id="odIndex"></span>
+   <select id="odSpeed" aria-label="Samples per second"><option>5</option><option selected>25</option><option>100</option><option>500</option></select></div>
+  </section>
+ </section>
+ <aside class="panel readings">
+  <div class="subhead"><h2 id="odResultTitle">Timing</h2><span class="tag" id="odTag"></span></div>
+  <div class="scroller" id="odResults"><div id="odStats"></div>
+   <section id="odEvents"><h3>Inspect event</h3><div id="odJumps"></div><button id="odConfirm" class="odWide">Go to confirmation</button></section>
+   <section id="odCohort"><h3>Compare controls</h3><div class="modes"><button id="od24">At this g · 24</button><button id="od72">All 72</button></div><div id="odCounts"></div><button id="odCohortCSV" class="plain">Download comparison ↓</button></section>
+   <section id="odOther"></section>
+  </div>
+ </aside>
+</section>
+<dialog id="odMethods"><div class="subhead"><h2>Settling order · 036</h2><button id="odClose">Close</button></div>
+<h3>Sources and readouts</h3>
+<p>Notebook 036 contains 72 local control trajectories, with ε = 0.02, Δt = 0.05 and 600 stored samples each. The initial view uses the first 300. Choose Current Observatory run to inspect its stored finite prefix. Times are in model units. Each prefix ends at sample N − 1. Initial vector buffers are preserved.</p>
+<p>P = Ω₁ conjugate(Ω₂) Ω₃. A common phase turn ψ gives Jψ = cos ψ Im P + sin ψ Re P. At +90° this is Re P. Pair products and the recorded observer clock stay fixed. The other readings are ‖β C‖, ‖α M‖ and ‖α M + β C‖ from the stored vectors. The turn affects the observation alone.</p>
+<h3>Detectors</h3>
+<p>Historical v5 uses a zero-padded centered window, max(0, mean of squares − squared mean), and a threshold of twice the median of the last L variance values plus 10⁻²⁰. The current variance and the mean of the next h values including it must be at or below threshold. The historical loop excludes its final possible start. Two-pass uses squared deviations in the same windows to check sensitivity to cancellation.</p>
+<p>The two paper rules use trailing population variance strictly below the absolute threshold δ. Finite hold requires h consecutive endpoints, corresponding to m + 1 in Eq. 8. Through end requires every remaining endpoint. Only finite hold can be confirmed before the prefix ends. A circle marks the estimate and a diamond the earliest confirmation. A missing event does not imply a tie.</p>
+<p>Automatic sizes use 10% of N for w (minimum 20), 20% for L (minimum 50), both capped at N, and max(5, floor(w/4)) for h. Pin sizes to hold them fixed across changes. In the 200-sample reversal, switch between w / h / L of 20 / 5 / 50 and 30 / 7 / 60 below the detector plot. This changes the rule on the same 24 recordings at g = 0.10. Comparisons use valid pairs only. A time of zero means the first window qualified under that rule.</p>
+<h3>January archive</h3>
+<p>The atlas contains 34,848 historical seed summaries, independent of the control replays. Δ = tJ − tZ. Negative means J first. A tie is counted separately. Fractions, mean delay and two-sided 95% Clopper–Pearson intervals for Z first use finite runs with both times. Empty cells are hatched. The chart keeps failed runs and missing times separate. The archive has summary rows only, so changing the detector requires a recording.</p>
+</dialog>
+<div id="optics" hidden>
+<aside class="panel geo">
+<div class="subhead"><h2>Construction</h2><button class="plain" id="axis">↺ Axial view</button></div>
+<select id="geometry" aria-label="Construction to inspect"><option value="dual">Inverted tetrahedra</option><option value="hinge">45° outward triangles</option></select>
+<div class="stage"><canvas id="shape" aria-label="Drag to orbit the two constructions"></canvas><div class="hint">Drag to orbit</div></div>
+<p id="geoNote"></p>
+<div class="obsInputs">
+<h3>Optical input</h3>
+<select id="optInput" aria-label="Input for the optical observer"><option value="run">Recorded Ω</option><option value="aligned">Control · aligned</option><option value="spiral">Control · 120° steps</option></select>
+<div id="triadAngles"></div>
+<label><input id="conjugate" type="checkbox"> Reverse phases (Ω*)</label>
+<p>Both fields use the inverted faces. The construction viewer and camera are independent.</p>
+</div></aside>
+<section class="panel fieldsPanel">
+<div class="bar"><h2>Opposing faces</h2><small>5800 K · CIE 1931 2° · fixed exposure</small></div>
+<div id="detectors">
+<article><div class="bar"><b><i></i>Face A</b><output id="ya"></output></div><div class="fieldBox"><canvas id="faceA" aria-label="A interference pattern. Click to set horizontal detector offset."></canvas></div><div class="fieldData" id="aData"></div></article>
+<article><div class="bar"><b><em class="warm"></em>Face B</b><output id="yb"></output></div><div class="fieldBox"><canvas id="faceB" aria-label="B interference pattern. Click to set horizontal detector offset."></canvas></div><div class="fieldData" id="bData"></div></article>
+</div>
+<div class="bar probe"><label for="offset">Detector x</label><input type="range" min="-2.6" max="2.6" value="1" step="any" id="offset"><output id="probeValue"></output>
+<button id="center">Center</button><button id="matched">x = 1</button><span>y = 0</span></div>
+</section>
+<section class="panel opticalChart">
+<div class="bar"><div class="modes"><button class="on" id="specMode">Spectrum</button><button id="historyMode">History</button></div><span id="plotTitle"></span><span id="plotKey"></span><button id="saveOpt">↓ CSV</button></div>
+<div class="chart"><canvas id="optPlot" aria-label="Wavelength spectrum or recorded luminance by time"></canvas></div>
+<div class="bar stats"><span id="chiralRef" title="Normalized projection of Re Ω × Im Ω"></span><span id="monoGap"></span><span id="lumGap"></span><span id="xyGap"></span></div>
+</section>
+<div class="panel bar scrub" id="optTime">
+<button id="optPlay" title="Play or pause">▶</button><button id="optBack" aria-label="Previous sample">‹</button><button id="optNext" aria-label="Next sample">›</button>
+<input type="range" id="optIndex" aria-label="Observatory sample" min="0" max="1"><output id="optClock"></output>
+<button id="peak">Peak |ΔY|</button><button id="goObs">Observatory ↗</button>
+</div>
+</div>
+<div id="returns" hidden>
+<div id="returnIntro"><h2>Return interference</h2><p>Each return combines its rotated amplitude with a feed from the visible channel. The signed cross term measures the power gained or lost at that combination.</p></div>
+<div class="returnCards"><article id="long" class="panel"></article><article id="short" class="panel"></article></div>
+<section class="panel fbGraph"><div class="bar"><h2>Cross term by RSB step</h2><span><i></i>Long &nbsp; <em class="warm"></em>Short</span><button id="saveFB">↓ CSV</button></div>
+<div class="chart"><canvas id="fbPlot" aria-label="Signed interference by RSB step"></canvas></div>
+<div class="bar scrub"><button id="fbBack" aria-label="Previous RSB step">‹</button><button id="fbNext" aria-label="Next RSB step">›</button>
+<input id="fbIndex" type="range" aria-label="RSB step" min="0" max="1" value="0"><output id="fbClock"></output><button id="minLong">Min long</button><button id="minShort">Min short</button></div></section>
+<p>Each point uses a saved ψ on the independent RSB clock. Powers sum over 12 phases and both helicities before normalization. The two returns have no assigned tetrahedral face or shell.</p>
+</div>
+</main>
+<main id="timeLab" hidden>
+<aside class="panel controls">
+ <div class="subhead"><h2>Recursive time</h2><button class="plain" id="rtReset">Reset</button></div>
+ <div class="scroller" id="rtSetup">
+  <section id="rtDiscrete">
+   <label>Reconstruction<select id="rtCase"></select></label>
+   <h3>Clock rule · peak gain</h3><div id="rtRules"></div>
+   <label class="rtCheck"><input type="checkbox" id="rtKeep"> Keep step when switching</label>
+   <label id="rtAlignLabel" class="rtCheck"><input type="checkbox" id="rtAlign"> Start at individual offsets</label>
+   <h3>Pair parameters</h3>
+   <div class="fields" id="rtParams"></div>
+   <small>E₀ = 0.24476 and the original grid are inferred from the figures.</small>
+  </section>
+  <section id="rtGrid" hidden>
+   <label>κ samples<select id="rtRows"><option>24</option><option>93</option><option>369</option><option>1473</option></select></label>
+   <div class="fields" id="rtBounds"></div>
+   <button id="rtRefine">Refine around cell</button>
+   <button id="rtOriginal">Original bounds</button>
+   <h3>Gain threshold</h3>
+   <div class="fields"><label>Minimum ×<input id="rtThreshold" type="number" min="1" max="100000000" step="any" value="100"></label><label>Quick pick<select id="rtLevels"><option>10</option><option>30</option><option selected>100</option><option value="">Custom</option></select></label></div>
+   <h3>Own offset · 24 frequencies</h3>
+   <small id="rtFixed"></small>
+   <button id="rtBest">Select largest gain</button>
+   <button id="rtRun" class="primary">Scan grid</button>
+   <small id="rtProgress" role="status"></small>
+  </section>
+  <section id="rtSmooth" hidden>
+   <label>Initial position<select id="rtOrbit"><option value="center">Near center</option><option value="saddle">Near saddle</option><option value="running">Running phase</option><option value="custom">Custom</option></select></label>
+   <div class="fields" id="rtIC"></div>
+   <h3>Smooth drive</h3>
+   <div class="fields" id="rtFlowParams"></div>
+   <button id="rtCopy">Use paired parameters</button>
+   <button id="rtAveraging">Phase averaging ↗</button>
+   <h3>Local spectra</h3>
+   <small>Map q = ½ tr exp(hJ) to B at A = π. The interval h changes only this comparison.</small>
+  </section>
+ </div>
+ <div class="action"><button id="rtExport">Export CSV ↓</button><small>Independent of the triad</small></div>
+</aside>
+<section class="middle rtMiddle">
+ <section class="panel viewport">
+  <div class="bar rtNav"><div class="modes" id="rtTabs"><button data-rt="pair">Paired clocks</button><button data-rt="burst">Burst replay</button><button data-rt="atlas">Gain atlas</button><button data-rt="smooth">Continuous flow</button></div><button id="rtOrdering" class="plain">Settling order ↗</button><button class="plain" id="rtInfo">Methods</button></div>
+  <div class="bar rtMeta"><span id="rtTitle"></span><span id="rtHead"></span></div>
+  <div class="chart"><canvas id="rtTop" tabindex="-1"></canvas></div>
+  <div id="rtCaption"></div>
+ </section>
+ <section class="panel timeline">
+  <div class="bar rtNav"><select id="rtMeasure" aria-label="Timeline measure"></select><div id="rtKeys"></div><button class="plain" id="rtWindow">Full run</button></div>
+  <div class="chart"><canvas id="rtBottom" aria-label="Select a sample on the graph"></canvas></div>
+  <div class="bar playback rtTrack">
+   <button id="rtStart" aria-label="Return to start" title="Return to start">|‹</button><button id="rtPlay" aria-label="Play or pause">▶</button><button id="rtPrev" aria-label="Previous sample">‹</button><button id="rtNext" aria-label="Next sample">›</button>
+   <input type="range" min="0" max="12000" value="0" id="rtSlider" aria-label="Sample">
+   <span id="rtIndex"></span>
+   <select id="rtSpeed" aria-label="Samples per second"><option value="5">5 / s</option><option value="20" selected>20 / s</option><option value="60">60 / s</option><option value="300">300 / s</option></select>
+   <button class="primary" id="rtToBurst" hidden>Replay cell ↗</button>
+  </div>
+ </section>
+</section>
+<aside class="panel readings">
+ <div class="subhead"><h2 id="rtStatsTitle">Clock pair</h2><span class="tag" id="rtTag"></span></div>
+ <div class="scroller" id="rtResults"><div id="rtStats"></div><section id="rtEvents"><h3>Jump to event</h3><div id="rtJumps"></div></section><section id="rtExtra"></section>
+ <section id="rtLinks" hidden><h3>Reciprocal locks</h3><button id="rtCenter">Center → Locks</button><button id="rtSaddle">Saddle → Locks</button><small id="rtLockHelp"></small></section></div>
+</aside>
+</main>
+<dialog id="rtMethods">
+<div class="subhead"><h2>Recursive time · notebook 035</h2><button id="rtClose">Close</button></div>
+<h3>Discrete clocks</h3>
+<p>Start both states at ρ* ± δ. The update is ρ′ = clip[ρ + ν(1 − ρ) sin(E₀ + A sin φ), 0, 1]. The warp W = κ tan(ρ − ρ*) stays inside the paper’s tan cap of 20. All phases are in radians.</p>
+<p>External uses ωt. Shared replay adds W from a third, unperturbed trajectory to ωt for both clocks. Own offset uses each state’s W. Accumulated adds ω + W to the previous phase using the old state, with a common zero start or individual initial offsets. This last rule is a unit-step control.</p>
+<p>Hands show phase modulo 2π. The dashed hand follows the reference. The middle bar scales signed Δφ to its largest magnitude. Gain is |ρ+ − ρ−|/(2δ), including the initial 1×. Positive values below 0.01× share the bottom log tick. Exact zeros sit on their own row.</p>
+<h3>Events and scans</h3>
+<p>The atlas stops each pair at the first exactly equal ρ values or the horizon. After equality the offset pair stays together. Replay runs the full horizon and can show a later clip affecting both states. Roundoff can shift the equality step and whether a clip was observed by then.</p>
+<p>Δφ is unwrapped. The signed reference tick goes from t to t+1. Reversal is its first negative value. A clip records arrival after either raw state falls below zero. Recovery is the first gain ≤ 1 after a peak above 1. Equality uses the browser’s floating-point states and can be temporary for accumulated clocks. A dash means the event was absent or undefined.</p>
+<p>The inferred grid uses linear κ and geometric ω. The white line joins first sampled crossings. The list includes disjoint intervals in the selected column. When rows outnumber pixels each strip shows its largest gain. Use the lower plot, arrows or slider to select individual rows. Refinement scans a neighborhood. Export retains all coordinates and blank missing events.</p>
+<h3>Smooth interior</h3>
+<p>ρ̇ = ν(1 − ρ) sin(E₀ + A sin φ) and φ̇ = ω + κ tanh[α(ρ − ρ*)]/tanh α. RK4 advances by 0.005 with samples every 0.1 through 120. Each trajectory stops on leaving 0 &lt; ρ &lt; 1. Gain uses two perturbations around the starting ρ. The plotted phase window follows the current turn.</p>
+<p>H = ∫ from ρ* to ρ of φ̇(s)/(1 − s) ds − ν ∫ from 0 to φ of sin(E₀ + A sin v) dv. Independent quadrature measures the sampled drift from H(0). The unwrapped phase matters. The orange contour goes through the saddle. The violet line marks zero clock speed.</p>
+<p>With local rate magnitude σ, sample interval h gives q = cos(hσ) at the center and cosh(hσ) at the saddle. Reciprocal Locks opens at A = π, B = (π + 1)q, δ = 0. Only the local multipliers correspond. These experiments never change TORMENT dynamics or saved runs.</p>
+</dialog>
+<main id="flow" hidden>
+ <aside class="panel controls">
+  <div class="subhead"><h2 id="flLeft">Recording</h2><button id="flAbout" class="plain">Methods</button></div>
+  <div class="scroller">
+   <div id="flObservation">
+    <label>Source<select id="flSource">
+     <option value="24">Seed 24 · Alternation</option><option value="62">Seed 62 · No hit</option><option value="308">Seed 308 · High ΔZ</option>
+     <option value="live">Observatory · loaded run</option><option value="sims" disabled>From SIMS</option>
+    </select></label>
+    <small id="flContext"></small>
+    <h3>Interference</h3>
+    <label>Separate<select id="flFilter"><option value="sector">Common / transverse</option><option value="channels">Three channels</option></select></label>
+    <div class="row">Retain η <b id="flAmount"></b></div>
+    <input type="range" id="flEta" aria-label="Interference retained" min="0" max="100" value="0">
+    <div class="flPair"><button id="flZero">Separate</button><button id="flOne">Original</button></div>
+    <small id="flMeaning"></small>
+    <h3>Sample</h3>
+    <label>Visible span<select id="flWindow"><option value="15">15 samples</option><option value="41">41 samples</option><option value="201">201 samples</option><option value="0">Full history</option></select></label>
+    <div class="flPair"><button id="flHit">Last v ≥ 0.8</button><button id="flPairEnd">Final pair</button></div>
+    <div id="flMatrixControls">
+     <h3>Matrix display</h3>
+     <label>Coordinates<select id="flBasis"><option value="modes">Common / transverse</option><option value="channels">Channels 1, 2, 3</option></select></label>
+     <label>Compare filtered with<select id="flCompare"><option value="raw">Original sample</option><option value="pair">Two-sample mean</option></select></label>
+    </div>
+    <div id="flOptControls"><h3>Companion plot</h3>
+     <select id="flPlot" aria-label="Companion plot"><option value="zoom">Faces at x = 1 · fit</option><option value="faces">Faces at x = 1 · full</option><option value="error">Mean minus filtered</option><option value="sector">Center &amp; channel 1</option></select>
+    </div>
+   </div>
+   <div id="flLockInputs" hidden>
+    <label>Starting geometry<select id="flLockPreset">
+     <option value="original">π and e · original</option>
+     <option value="cross">Cross the unit circle</option>
+     <option value="custom" disabled>Custom</option>
+    </select></label>
+    <div id="flLockParams"></div>
+    <h3>Quarter-turn</h3>
+    <div class="flPair" id="flSign" role="group" aria-label="Sign convention">
+     <button id="flScan" aria-pressed="true">Scan −Bx²</button><button id="flPaper" aria-pressed="false">Paper +Bx²</button>
+    </div>
+    <label class="flOverlay"><input id="flGhost" type="checkbox" checked>Show other convention</label>
+    <h3>Perturbation</h3>
+    <label>Control path<select id="flPath">
+     <option value="b">B only · B + δ</option><option value="anti">Antisymmetric · A + δ, B − δ</option>
+     <option value="fixed">Fixed ratio · B / (A + 1)</option>
+    </select></label>
+    <div class="flPair"><button id="flBaseline">Baseline</button><button id="flControl">δ = 0.100</button></div>
+    <small id="flPathHint"></small>
+    <button id="flAttractors">Iterate current A, B · +Bx² ↗</button>
+    <div id="flCheckpoints">
+     <div class="row">Saved controls · δ</div>
+     <div class="flJump"><button data-jump="1">0.001</button><button data-jump="10">0.010</button><button data-jump="100">0.100</button></div>
+    </div>
+    <label>Compare<select id="flLockPlot">
+     <option value="angles">Angular change</option><option value="radial">Radial drift</option>
+     <option value="estimate">Angle from stiffness</option><option value="slopes">Both stiffnesses</option>
+    </select></label>
+   </div>
+   <div id="flModalInputs" hidden>
+    <label>Mode preset<select id="flPreset">
+     <option value="pair">Decaying spiral</option><option value="flip">Golden flip</option><option value="grow">Growing spiral</option><option value="repeat">Repeated root</option><option value="decay">Real decay</option><option value="custom" disabled>Custom</option>
+    </select></label>
+    <h3>Memory feedback</h3><div id="flModeParams"></div>
+    <div class="fields"><label>Initial x<input id="flX" type="number" value="1" step="any" min="-10" max="10" required></label><label>Initial m<input id="flM" type="number" value="0" step="any" min="-10" max="10" required></label></div>
+    <div class="flPair"><button id="flEdge">Set edge</button><button id="flGold">Set κ = φ</button></div>
+    <small>Real spatial eigenvalue a. The linearized state and memory advance together.</small>
+   </div>
+   <div id="flDualInputs" hidden>
+    <label>Flow preset<select id="flRay">
+     <option value="mix">Mixed flow</option><option value="transport">Transport only</option><option value="gradient">Selection only</option><option value="gold">Golden slope</option><option value="custom" disabled>Custom</option>
+    </select></label>
+    <h3>Two time parameters</h3><div id="flTimeParams"></div>
+    <div class="flPair"><button id="flGoldenRay">Set r = φ</button><button id="flReverse">Reverse λ</button></div>
+    <small>The ray uses t = b h and τ = d h. Each chart sample advances h by π/90. The start is (1, 0).</small>
+   </div>
+   <div id="flClosureInputs" hidden>
+    <h3>Compare closures</h3>
+    <label>Experiment<select id="flFamily"><option value="mode">Memory · κ</option><option value="dual">Dual time · r</option></select></label>
+   </div>
+  </div>
+  <div class="action"><button id="flGo" class="primary">Coherence matrix ↗</button></div>
+ </aside>
+ <section class="flMiddle">
+  <div class="panel flMain">
+   <div class="bar flNav"><div class="modes" id="flTabs">
+    <button data-flow="interference">Interference</button><button data-flow="matrix">Matrix</button><button data-flow="modes">Modes</button><button data-flow="locks">Reciprocal locks</button><button data-flow="dual">Dual time</button><button data-flow="closure">φ closure</button>
+   </div><span id="flStatus" class="tag" role="status"></span></div>
+   <div class="bar flTitle"><h2 id="flTitle"></h2><div class="flKeys" id="flKeys"></div></div>
+   <div class="chart" id="flStage">
+    <canvas id="flTop" aria-label="Optical powers or phase portrait"></canvas>
+    <div id="flMatrices" hidden></div><div id="flClosures" hidden></div>
+   </div>
+   <div id="flCaption"></div>
+  </div>
+  <div class="panel flSecond">
+   <div class="bar flTitle"><h2 id="flSub"></h2><div class="flKeys" id="flKeys2"></div></div>
+   <div class="chart"><canvas id="flBottom" aria-label="Sample history"></canvas></div>
+   <div class="bar flTrack">
+    <button id="flPlay" aria-label="Play or pause">▶</button><button id="flPrev" aria-label="Previous sample">‹</button><button id="flNext" aria-label="Next sample">›</button>
+    <input id="flTime" type="range" min="0" max="1" value="0" aria-label="Current sample">
+    <output id="flIndex"></output><button id="flStart">Start</button><button id="flEnd">End</button>
+   </div>
+  </div>
+ </section>
+ <aside class="panel controls">
+  <div class="subhead"><h2 id="flHeading">Readings</h2><button id="flCSV" class="plain">CSV ↓</button></div>
+  <div class="scroller" id="flStats"></div>
+  <div class="action"><button id="flReset">Reset view</button><small id="flScope"></small></div>
+ </aside>
+</main>
+<dialog id="flMethods"><div class="subhead"><h2>Flow lab methods</h2><button id="flClose">Close</button></div>
+<section id="flLockHelp" hidden>
+<h3>Reciprocal locks</h3>
+<p>For the scan, f(x) = (Ax⁴ − Bx² + 1)/(x⁴ − Bx² + A). The paper changes both minus signs to plus signs. Multiplying x by i turns the scan points through 90° into the paper points. The faint marks show the other convention. Only the endpoints represent the two formulas.</p>
+<p>The left dial shows f(x) = −1. Opposite points share a color because they have the same square. For q = ±B/(A + 1), positive sign for the scan, z = x² solves z² − 2qz + 1 = 0. On the right these are the two eigenvalues of Modes with a = 2q, ρ = 0, γ = −1. Open in Modes copies those settings with initial (1,0).</p>
+<p>For |q| &lt; 1 the radius is exactly one and the first-quadrant angle θ is ½ arccos q. At x = 1 the plus stiffness is S₊ = 4(A − 1)/|(A + 1)(1 − q)|. At the minus lock S₋ = 4(A + 1)/[(A − 1)|x|]. The slope estimate arcsin √(8/(S₊ S₋)) applies only on the unit circle. Both readings are calculated from the same model.</p>
+<p>At |q| = 1 the candidate minus roots give 0/0 and are omitted. Outside, two reciprocal radii split along the real or imaginary axis. S₋ then uses the outer pair. Drift is the distance of each radius from 1. The dashed circles on rescaled dials mark radius 1.</p>
+<p>Playback sweeps δ from 0 to 0.1 in steps of 0.001. Angular change is control minus baseline. Fixed ratio increases A by δ and scales B to preserve B/(A + 1). This additional control holds the angle fixed. The sweep is calculated locally in double precision and leaves the recorded triad untouched.</p>
+<p>Saved controls use the paired log slopes from experiments 1 and 2 in the original archive. These three points per path match the grid for π, e in Scan. The angle recovered from those logs is checked against the model in radians. Other settings have no matching archived controls.</p>
+</section>
+<h3>Interference</h3><p>For a finite nonzero Ω, make a unit copy u. Let P project onto (1,1,1) and Q onto its orthogonal complement. The isolated graph step at g = ⅔ gives R = P − Q. At η = 0 the sector filter averages the powers for u and Ru. At η = 1 it returns the original. Each measured pair averages powers at j and j+1, normalized separately. The last sample therefore has no pair.</p>
+<p>At 550 nm, y = 0, the x = 1 faces are transverse. The x = 1.5 faces coincide. Their sector prediction is (4p₁ + 6I − c)/9 using channel 1 share p₁, original power I and center power c. The full model can differ from this control. The three-channel filter instead suppresses every off-diagonal entry in channel coordinates. All equally weighted face powers then approach ⅓.</p>
+<h3>Matrix</h3><p>D = u u†. The sector filter preserves PDP and QDQ and multiplies PDQ + QDP by η. The alternative coordinates are C = (1,1,1)/√3, T1 = (2,−1,−1)/√6 and T2 = (0,1,−1)/√2. Changing coordinates only changes the display. Each cell shows a complex entry. Color intensity follows magnitude. Purity is Tr(D²). The pair matrix is the mean of adjacent projectors. A dash marks undefined data. The filter represents a mathematical measurement on classical model amplitudes.</p>
+<h3>Modes</h3><p>For the real spatial eigenvalue a, x′ = a x + γ m and m′ = (1−ρ)x + ρm. Both right sides use the previous step. The eigenvalue plot uses a unit circle. A negative root can alternate without a complex pair. Stability applies to the origin of this linearized memory system. Repeated unit roots can grow even with spectral radius one.</p>
+<h3>Dual time</h3><p>On an isotropic plane the generator J turns vectors counterclockwise by 90°. With curvature λ the solution has angle λt and radius exp(λτ). Independent rates b and d select a ray. For b &gt; 0 the slope is r = d/b. This exact linear experiment needs no assumption of commuting nonlinear flows.</p>
+<h3>Golden closure</h3><p>For memory, compare your gain to the discriminant boundary γ = −(a−ρ)²/[4(1−ρ)] and imposed γ = φ(1−ρ). For dual time, compare the chosen slope with φ at the same transport rate. A zero transport rate has no defined slope. Only an extra self-similar balance assumption selects φ. All five tools are independent of the native update.</p>
+<p>Select a legend entry to isolate it, then select it again to restore the other lines. CSV exports the complete history for the displayed experiment.</p></dialog>
+<main id="sims" hidden>
+<aside class="panel controls">
+ <div class="subhead"><h2>SIMS study</h2><button class="plain" id="smAbout">Methods</button></div>
+ <div class="scroller">
+  <label>Ensemble<select id="smSource"></select></label>
+  <div class="fields">
+   <label id="smGridLabel">Grid<select id="smGrid"><option value="zoom">Zoom</option><option value="focus">Focus</option></select></label>
+   <label>Update ε<select id="smEps"></select></label>
+   <label>Coupling g<select id="smG"></select></label>
+   <label>Seed<select id="smSeed"></select></label>
+  </div>
+  <small id="smInfo"></small>
+  <h3>Observation rules</h3>
+  <div class="fields">
+   <label>Velocity ≥<select id="smTheta"><option value="08">0.8</option><option value="09">0.9</option></select></label>
+   <label>Max loss α<select id="smAlpha"><option value="0">0%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option><option value="0.5">50%</option></select></label>
+   <label>Low |S| &lt;<input id="smCut" type="number" min="0" max="1" step="any" value="0.5" required></label>
+   <label title="Consecutive low samples needed to confirm loss">Dwell (steps)<input id="smDwell" type="number" min="1" max="50000" step="1" value="8" required></label>
+  </div>
+  <label>Boundary criterion<select id="smRule"><option value="radius_exit">Finite Z radius</option><option value="omega_exit">Finite Ω</option><option value="joint_exit">Joint survival</option></select></label>
+  <h3>Reference examples</h3>
+  <button class="smExample" id="sm24"><b>24</b> Alternating power</button>
+  <button class="smExample" id="sm308"><b>308</b> Z keeps v high</button>
+  <button class="smExample" id="sm1"><b>1</b> Z before Ω</button>
+ </div>
+ <div class="action"><button class="primary" id="smScan">New ensemble ↗</button></div>
+</aside>
+<section class="smMiddle">
+ <div class="panel smMain">
+  <div class="bar smTabs">
+   <div class="modes" id="smViews"><button data-sm="ensemble">Ensemble</button><button data-sm="velocity">Velocity</button><button data-sm="alternation">Alternation</button><button data-sm="optics">Optics</button><button data-sm="coherence">Coherence</button></div>
+   <span id="smStatus" class="tag" role="status"></span>
+  </div>
+  <div class="bar smTitle"><h2 id="smTitle"></h2>
+    <select aria-label="Distribution" id="smMetric"><option value="time">Last hit · t</option><option value="coverage">Finite Z fraction</option></select>
+    <select id="smLight" aria-label="Optical band" hidden><option value="">550 nm</option><option value="Y">Broadband Y</option></select>
+    <div id="smKeys" class="smKeys"></div>
+  </div>
+  <div class="chart"><canvas id="smTop" aria-label="Seed distribution or seed time series"></canvas></div>
+  <div class="bar smFoot" id="smHint"></div>
+ </div>
+ <div class="panel smSecond">
+  <div class="bar smTitle"><h2 id="smSub"></h2><div id="smKeys2" class="smKeys"></div></div>
+  <div class="chart"><canvas id="smBottom" aria-label="Survival or companion time series"></canvas></div>
+  <div class="bar smTrack">
+   <button id="smPrev" aria-label="Previous sample">‹</button><button id="smNext" aria-label="Next sample">›</button>
+   <input type="range" id="smTime" min="0" aria-label="Selected sample"><output id="smIndex"></output>
+   <select aria-label="Visible samples" id="smZoom"><option value="0">Full</option><option value="201">201 steps</option><option value="41">41 steps</option><option value="15" selected>15 steps</option></select>
+   <button id="smEnd">End</button>
+  </div>
+ </div>
+</section>
+<aside class="panel controls">
+ <div class="subhead"><h2 id="smHeading">Selected group</h2><button id="smExport" class="plain">CSV ↓</button></div>
+ <div class="scroller" id="smStats"></div>
+ <div class="action"><button id="smLast">Open last hit ↗</button><button id="smFlow" class="plain" hidden>Open in Flow lab ↗</button><button id="smLoad" class="plain" hidden>Copy to Observatory ↗</button></div>
+</aside>
+</main>
+<dialog id="smMethods"><div class="subhead"><h2>Reading the SIMS study</h2><button id="smClose">Close</button></div>
+<p>The January 10 reference has two matched grids per ε. Zoom uses 400 seeds at eight couplings. Focus uses 200 at five. The 800 overlapping rows agree. All 7,600 distinct replays matched the archived last hits, counts, finite Z fraction and late velocity median. First exits, phases and optical signals come from replay. The historical selector left the third coefficient at its default, equivalent to scale 1 in this lab.</p>
+<h3>Ensemble</h3>
+<p>Click a coupling or a seed dot. Last-hit time includes zero for never active. A hit at the end leaves the window open. The ribbon spans the 10th–90th percentiles. The slider sets the survival horizon. The distribution above always uses the full record.</p>
+<p>The boundary is the greatest tested g with losses ≤ α through the selected sample. The range shows the middle 80% of 500 paired bootstrap draws with a qualifying g. Each draw resamples the same seed IDs at every coupling. Empty draws are counted separately. No extrapolation beyond the grid.</p>
+<h3>Survival and coherence</h3>
+<p>Ω exits on a nonfinite channel. Z exits on a nonfinite radius using the scan arithmetic. |S| = |mean exp(3i arg Ω)| requires three nonzero finite channels. A low spell counts at its final confirming sample, including a spell that starts at zero. An undefined phase ends observation. The editable cutoff and dwell are lab choices.</p>
+<p>“|S| intact” counts seeds with continuous phase observations and no confirmed low spell. Joint survival additionally requires finite Ω and Z radius. Coherence shows the cumulative fractions with a confirmed spell or a phase record ending first. A dash means unavailable. Tap a recorded exit to inspect it.</p>
+<p>Initial counts a first confirmed spell starting at sample zero. Later counts first confirmed spells starting after zero. A spell may end and coherence may recover. Curves count first events only. Seed 1 illustrates how the Z radius can overflow one sample before Ω.</p>
+<h3>One seed, four views</h3>
+<p>Velocity combines Z step, absolute phase step and half the corridor indicator in quadrature. A transition is indexed by its ending sample. Compare center power with ½ as a guide near g = ⅔. In Alternation, large one-step and small two-step changes in the channel shares suggest alternating motion. The summaries use up to 100 transitions ending at the cursor.</p>
+<p>Optics uses both dual tetrahedron faces at y = 0. Mean = (A + B)/2 and signed = A − B. At 550 nm the x = 1.5 faces agree even when their common power oscillates. Broadband Y uses the lab’s existing spectrum. Click any line label to isolate overlapping signals. These probes do not enter the TORMENT update.</p></dialog>
+<main id="water" hidden>
+<aside class="panel controls">
+<div class="subhead"><h2>Water &amp; Z</h2><button class="plain" id="wtHelp">Methods</button></div>
+<div class="scroller">
+<label>Observe<select id="wtSource"></select></label>
+<div id="wtRing">
+<label>Rule at cursor<select id="wtRule"><option value="0">Historical · +μ</option><option value="1">Restoring · −μ</option></select></label>
+<div class="row">Domain <output id="wtSite"></output></div>
+<input type="range" id="wtDomain" aria-label="Domain" min="0" max="199">
+<div class="wtPair"><button id="wtPrevZero">‹ Neutral</button><button id="wtNextZero">Neutral ›</button></div>
+<div id="wtStats"></div>
+<button id="wtFiles" class="plain">Run details &amp; export ↗</button>
+</div>
+<div id="wtOther" hidden><p id="wtOrigin"></p><label id="wtWeightLabel">Optical weights<select id="wtWeights"><option>Unit phases</option><option>Recorded amplitudes</option></select></label><button id="wtLocate">Show in Observatory ↗</button></div>
+<div class="wtBreak"><h3>New water pair</h3>
+<form id="wtForm">
+<label>Preset<select id="wtPreset"></select></label>
+<label>Seed<input type="number" required min="0" max="4294967295" step="1" value="24" id="wtSeed"></label>
+<small id="wtParams"></small>
+<button class="primary" id="wtRun">Run &amp; save pair</button>
+</form></div></div></aside>
+<div class="middle">
+<section class="panel viewport">
+<div class="bar"><div class="modes" id="wtModes">
+<button data-wview="maps" class="on">Domains</button><button data-wview="sheet">Emergent Z</button><button data-wview="cycle">Symmetry cycle</button></div>
+<select id="wtMetric" aria-label="Map measure"><option>Polarity</option><option>Neutral faces</option><option>Coherence</option><option>Regime</option></select>
+<select id="wtSurface" aria-label="Surface" hidden><option>Mean sheet</option><option>Phase 1</option><option>Phase 2</option><option>Phase 3</option><option>Mean square × 2</option></select>
+<select id="wtStage" aria-label="Cycle stage" hidden></select></div>
+<div class="stage"><canvas id="wtCanvas" aria-label="Selected phase observation"></canvas></div>
+<div id="wtBottom"><div class="bar" id="wtMapLegend"></div>
+<div class="bar" id="wtSheetBar" hidden><label>Directions <select id="wtN"><option>6</option><option selected>8</option><option>12</option><option>24</option></select></label><span id="wtRank"></span><button id="wtCamera">Reset view</button></div>
+<div id="wtCycleBar" hidden><div class="bar"><button id="wtBack">‹</button><input type="range" id="wtBlur" aria-label="Angular blur in degrees" min="0" max="60" value="20"><span id="wtDegree"></span><button id="wtForward">›</button></div><p id="wtExplanation"></p></div>
+</div></section>
+<section class="panel timeline"><div class="bar"><h2 id="wtTrack"></h2><div class="modes" id="wtAxis" hidden><button id="wtHistory" class="on">History</button><button id="wtProfile">Angle</button></div><div id="wtLegend"></div></div>
+<div class="chart"><canvas id="wtPlot" aria-label="Phase measures over time"></canvas></div>
+<div class="bar playback"><button id="wtPlay" aria-label="Play or pause">▶</button><button id="wtLeft" aria-label="Previous">‹</button><button id="wtRight" aria-label="Next">›</button>
+<input type="range" min="0" max="1" id="wtTime" aria-label="Observation cursor"><output id="wtNum"></output><select id="wtSpeed" aria-label="Playback speed"><option value="1">1 / s</option><option value="10">10 / s</option><option value="50" selected>50 / s</option><option value="200">200 / s</option></select></div>
+</section></div>
+<aside class="panel controls"><div class="subhead"><h2>Phase order</h2><button id="wtCSV" class="plain">Trace ↓</button></div>
+<div class="scroller"><div class="stage wtCompass"><canvas id="wtArrows" aria-label="Phase directions and triple angles"></canvas></div>
+<div id="wtValues"></div>
+<div class="wtBreak"><h3>Dual tetrahedra · 550 nm</h3><div id="wtDetector"><div class="stage"><canvas id="wtTriangle" aria-label="Two optical faces and center"></canvas></div><div id="wtFaces"></div></div><small id="wtBound"></small></div>
+<div class="wtBreak"><h3>Probe controls</h3><label><input type="checkbox" id="wtSwap"> Swap channels 2 and 3</label><label><input type="checkbox" id="wtRotate"> Rotate all phases 60°</label><small>Changes the probe and trace only.</small></div>
+</div></aside>
+</main>
+<dialog id="wtGuide"><div class="subhead"><h2>Reading Water &amp; Z</h2><button id="wtClose">Close</button></div>
+<p>Click either map to select a rule, domain and update. Neutral jumps search all sites in time order and wrap. The slider follows one domain. The two rings start together and receive the same drift and noise. Only the sign of μ sin(6θ) changes. At a target angle the isolated historical multiplier is 1.72, versus 0.28 in the proposed control.</p>
+<p>White on the polarity map means |Σ exp(iθ)| &lt; 0.3. Tripling the three angles gives coherence |S| above 0.901 at every such sample. With unit amplitudes one face receives over 97.76% of the three-mode power at x = 1, y = 0, 550 nm. Face order depends on channel order. These are optical model outputs.</p>
+<p>Regime tests use the displayed angles, after the update. The next step uses that classification. The ring is a toy model of orientation. Balanced SRG uses the positive row with helicity flip off. Recorded Ω follows the loaded Observatory run. Neither the probes nor the water simulation feed back into the kernel.</p>
+<p>Drag the sheet to orbit. Each phase supplies h = sin(3(α + θ − 0.244)). Height is 0.618(1 − ρ)⁰·⁵⁷⁷ h. The center is open because angle is undefined there. The squared view shows the normalized mean of 2h², equal to the sixfold deviation at α = 0.244. The markers sample an interior ring. Six directions lose one component. The displayed error uses the ordinary two-component reconstruction.</p>
+<p>In Emergent Z choose Angle. Click the profile to move the white marker around the ring. Angle is measured relative to the lock. At 0° the orange curve for the three-channel mean equals d₆. In a single channel view both curves describe that channel. The small triangles identify A and B by their optical power. Their placement is schematic.</p>
+<p>The cycle is an illustrated hypothesis. Use the arrows to visit the stages and change angular blur to see what survives coarse resolution. No sequence of stages is forced on the data.</p>
+</dialog>
+<main id="srg" hidden>
+<aside class="panel controls">
+<div class="subhead"><h2>SRG replay</h2><button id="sgReset" class="plain">Reset</button></div>
+<div class="scroller">
+<h3>November 2025 · 6 states</h3>
+<form id="sgSettings">
+<label>Corridor start<select id="sgLaunch"></select></label>
+<label>Initial helicity<select id="sgSector"></select></label>
+<div class="fields"><label>Transfers<input type="number" required min="3" max="120" step="1" id="sgSteps"></label><label title="Half-life of the optional memory observer in transfer steps">Half-life<input type="number" required min=".25" max="120" step="any" id="sgLife"></label></div>
+</form>
+<label class="sgSwitch"><input type="checkbox" id="sgFlip" checked>Helicity flip <output id="sgBeta"></output></label>
+<div class="sgTrackHead"><h3>Inside the step</h3><small>Raw norm</small></div>
+<div id="sgStages"></div><p id="sgExplain"></p>
+<button class="plain" id="sgMethod">Model &amp; controls ↗</button>
+</div>
+<div class="action"><button class="primary" id="sgSave" disabled>Save both controls</button><small>Independent of TORMENT</small></div></aside>
+<section class="panel sgScene">
+<div class="bar"><div class="modes"><button id="sgDual" class="on">Dual core</button><button id="sgGrid">3 × 2 grid</button><button id="sgFields">Color fields</button></div><span class="tag" id="sgFrame"></span></div>
+<div id="sgDiagram" aria-label="Six corridor and helicity states"></div>
+<div id="sgScreens" hidden>
+<div class="sgPair">
+<article><div class="bar"><b><i></i>Face A</b><output id="sgYA"></output></div><canvas id="sgA" aria-label="Face A, both sectors"></canvas></article>
+<article><div class="bar"><b><em class="warm"></em>Face B</b><output id="sgYB"></output></div><canvas id="sgB" aria-label="Face B, both sectors"></canvas></article>
+</div>
+<div class="bar"><small>5800 K · CIE 1931 2° · x = 1</small><output id="sgYDiff"></output></div>
+<p>Each sector interferes across three corridors. Both sectors contribute power to each face.</p>
+</div>
+<div class="bar sgSelection"><select id="sgNode" aria-label="Inspect state"></select><span id="sgRaw"></span><span id="sgArg"></span></div>
+</section>
+<aside class="panel sgTotals">
+<div class="bar"><h2>State weights</h2><span class="tag" id="sgNorm"></span></div>
+<div id="sgMeters"></div>
+</aside>
+<section class="panel sgHistory">
+<div class="bar sgHistoryHead"><div class="modes" id="sgModes"><button data-sg="helicity" class="on">Helicity</button><button data-sg="corridor">Corridors</button><button data-sg="modes">Optics</button><button data-sg="norm">Raw norm</button><button data-sg="memory">Memory</button></div><div id="sgKey"></div></div>
+<div class="chart"><canvas id="sgTrace" aria-label="Completed transfers, click a point to inspect it"></canvas></div>
+<div class="bar sgDescription"><span id="sgCaption"></span><output id="sgCompare"></output></div>
+<div class="bar sgScrub"><button id="sgPlay" aria-label="Play or pause replay">▶</button><button id="sgBack" aria-label="Previous transfer">‹</button><button id="sgNext" aria-label="Next transfer">›</button>
+<input id="sgIndex" type="range" min="0" max="24" value="3" aria-label="Transfer step"><output id="sgStep"></output>
+<button id="sgThird" title="Move to the next multiple of three">Next return</button>
+<select id="sgSpeed" aria-label="Playback rate"><option value="1">1 / s</option><option value="2" selected>2 / s</option><option value="5">5 / s</option><option value="10">10 / s</option></select></div>
+</section>
+<div id="sgStatus" hidden role="status"></div>
+</main>
+<dialog id="sgHelp">
+<div class="subhead"><h2>How to read the SRG replay</h2><button id="sgClose">Close</button></div>
+<p>Start with Corridor 0 at transfer 3. The corridor returns while both helicities can be occupied. Toggle the flip and compare the same step. Choose Balanced to follow the optical cycle from center to B to A and back.</p>
+<p>Both starting sectors use the same ordered transfer. RPCO partially projects toward the symmetric core. Flip mixes opposite helicities within each corridor. TGMO applies phase shifts. REFU amplifies the core and damps its complement. Select a stage to inspect intermediate values. The chart tracks completed steps.</p>
+<p>The triangle tips pair opposite helicities by corridor. Circle area encodes normalized power and the spoke shows phase. The two triangles are schematic. Use the grid to read the same six values in the original basis order.</p>
+<p>Core weight measures the coherent equal-phase mode in each sector. Optical A and B are Fourier powers summed over helicities using the lab’s 550 nm detector convention at x = 1, y = 0. The center reads core weight. Optical preference can change while the flip is off.</p>
+<p>Color fields uses the same two virtual detectors across 360–830 nm. With the balanced start, step forward to see the directional signal swap faces. Toggling the flip leaves these fields unchanged because each detector adds both sector powers. The controls preserve the same total power in each corridor mode.</p>
+<p>Raw amplitudes keep their magnitude. The memory probe starts at zero and smooths completed core weights with the chosen half-life in transfers. This optional readout has no feedback. It is a separate approximation motivated by the chamber paper.</p>
+<p>Save both controls writes the two histories, settings and raw stage amplitudes to Run library. SRG transfers have their own step count. Neither the shared Ω nor the RSB history is used as an input.</p>
+</dialog>
+<main id="scan" hidden><aside class="panel menu"><div class="subhead"><h2>Scan catalog</h2></div>
+<div id="choices"></div></aside>
+<section class="panel workspace"><div id="scanIntro"></div><form id="scanFields"></form>
+<div class="submitrow"><button id="submitScan" class="primary">▶ &nbsp; Start scan</button><button id="scanReset">Reset</button><span id="estimate"></span></div>
+<div id="recent"></div></section></main>
+<main id="archive" hidden><aside class="panel menu"><div class="subhead"><h2>Run library</h2><button class="plain" id="refresh">Refresh</button></div><div id="saved"></div></aside>
+<section class="panel workspace" id="detail"></section></main>
+<dialog id="guide"><div class="subhead"><h2>Using TriOcta Lab</h2><button id="close">Close</button></div>
+<p><b>Math atlas</b> opens independent mathematical experiments. Presets restore all parameters. Drag the 3D views, point at the charts or export the numbers. Sources searches the pinned science collection, including formulas, premises and original line references. These tools do not start runs or write to the kernel.</p>
+<p>The outer shell has unit width. Its inner copy scales around the same centroid. Both follow the same Ω at the same instant. Moving the slider only changes the drawing.</p>
+<p>Choose Cubes in the Observatory or Cube geometry under Observations. Your drawing shows the square guides. Square on rim gives them depth. Spin &amp; resize counter-rotates the shells and cubes. Choose Spinning contact from Placement for the fixed-shell version. At 30° three edges touch. At 60° the other tetrahedron takes over. The sphere, channel and boundary views are independent of recorded runs.</p>
+<p>In Cube geometry, open Inner gate. At inner scale 0.84 compare 28.5°, 30° and 31.5° on panel 0. Pink marks a crossing, gold marks a touch. Point samples compares two angular grids. Triple onset and 3 arcs jump to the threshold and a six-cut example.</p>
+<p>Open Portal gate from Cube geometry or Portal geometry. Replay a write, isolate carriers, test fresh preparations and change the receiver arrangement. Twin faces reads a relative phase after 4,096 free updates. Return trip resets both inner faces. Compare 113 closed ticks with Constant · centered at 3° per tick. These isolated experiments leave the Observatory unchanged.</p>
+<p>Panel return adds a joint reading of both outer faces. At 4,096 ticks compare Panel 1 with Original two links, then exchange D between signs. A 0% score on the exchange means every decision followed the other phase. The new broadcast is confined to this experiment.</p>
+<p>Cube modes compares spatial outlines with signals over a turn. Rotating rings and Height &amp; sampling test the readout against known fields. Corridors replays two measurements on the same path. Transfer test adds an explicit link to a separate receiver. Export JSON saves the current measurements and settings.</p>
+<p>Drag the folded octagons to orbit. The spokes display phase on each face using its local horizontal edge and the vertical axis. This is a visualization convention. TORMENT receives no geometry feedback.</p>
+<p>Choose a seed 24 preset to revisit the v4.0 cases. Use the time slider or click the plot to inspect a sample. Settings apply on Run model. The history starts before the first update. Playback ends with the last finite alignment sample.</p>
+<p>Δ is alignment with the macro corridor minus alignment with the chiral vector. The original v4.0 code returns zero for a direction with norm below 10⁻¹². A flat zero alone does not establish orthogonality. The separate directional velocity masks small vectors.</p>
+<p>RSB runs downstream of the finite history. Linked mode derives effective α, μ and γ from J. The RSB view has its own step axis.</p>
+<p>Observations reads the open recording. In Dual tetrahedra, try Peak |ΔY| and Reverse phases. Each inverted face receives the same three complex channels in vertex order. The top vertex is inactive. The 45° drawing shows an earlier construction. Orbiting either drawing leaves the virtual detector fixed.</p>
+<p>Each field is a proposed three-point interference model. Its relative delays span x from −2.6 to +2.6. At x = 1 and 550 nm the signed A − B difference measures the normalized chiral projection. The CIE color approximation uses a 5800 K source, fixed exposure and clipped sRGB. CIE 2019, DOI 10.25039/CIE.DS.xvudnb9b, CC BY-SA 4.0.</p>
+<p>Forward–backward separates the cross term in each saved RSB input. Structural persistence compares the signed reference with intensity and luminance over a saved run. Scan inputs always use recorded phases. Results appear in the Run library.</p>
+<p>SRG replay runs the November 2025 six-state transfer independently. Open Model &amp; controls for the diagram, the flip comparison and the memory readout.</p>
+<p>Water &amp; Z pairs the two water rules. Select Neutral ›, then compare Emergent Z with the face marked A or B. Methods explains the shared probe and the seven-stage symmetry illustration.</p>
+<p>Scan lists accept commas or spaces. Each job uses a new local output folder. Start small for long sweeps. Stop run retains any partial files. Run library lets you reopen a trajectory or reuse its exact inputs.</p>
+<p>SIMS opens the historical plasticity grids and new paired sweeps. Click a coupling, pick a seed and open Last hit. Compare the two-step intensity change and the optical mean at x = 1.5. Methods gives the survival definitions.</p>
+<p>Observations → Settling order compares four readings of an existing recording. Use the quarter-turn and detector settings to test timing sensitivity. Ordering atlas contains the January scan summaries.</p>
+<p>Observations → Three-body probe replays the January pair. Choose Retention to release the receiver at the last reset and compare the first lost orientation across time steps.</p>
+<p>Observations → SRG instruments compares rotated fingerprints, group identity during exchange, paired compression laws and the golden tower. Under Operators, choose Half-turn to revisit Research 032.</p>
+<p>Observations → Rhythm compares harmonic markers on one recording, iterates reciprocal pairs and compares equal-angle and equal-time averages. Methods explains each calculation. The map and phase model have independent controls.</p>
+<p>Observations → Dual planes reads 2,400 archived runs. Compare seed 24 with seed 5 in Seed matching, inspect the Geometry scan and Growth, or try the independent Saturation reference.</p>
+<p>Observations → Portal geometry runs two historical machines independently of the Observatory. Replay a map cell, turn or reflect A in Phase probe, then compare B’s memory against a free copy after disconnection.</p>
+<p>Recursive time compares four phase rules on the same pair of initial states. Choose Burst replay to inspect the gap and clock reversals. Scan the Gain atlas to find narrow peaks. Continuous flow tracks a separate conserved quantity and sends local spectra to Reciprocal locks.</p>
+<p>Flow lab compares the original triad with a filtered copy and the two-sample mean. Select Matrix to see which terms survive. Open any SIMS seed and choose Open in Flow lab to inspect that recording. Reciprocal locks compares a quartic with its quarter-turn and maps the squared roots into Modes. Modes, Dual time and φ closure are separate linear experiments.</p>
+<p>Quit shuts down the local service. Closing a tab leaves it running in the console.</p></dialog>
+<div role="status" id="notice" hidden></div>
+</body></html>

@@ -1,0 +1,41 @@
+{
+  "commit": "83a7c0f5e21e1314a7fcf542dafebd2556433ff7",
+  "roots": {
+    "SRG_REDISCOVERY": 1580,
+    "kernel_physics": 84,
+    "papers": 4014,
+    "research": 240,
+    "Desktop/1": 3,
+    "Desktop/2": 2,
+    "Desktop/3": 2,
+    "Desktop/4": 262
+  },
+  "files": 6187,
+  "unique_bytes": 5023,
+  "duplicate_groups": 624,
+  "members": 13797,
+  "member_checks": {
+    "read": 13797
+  },
+  "standalone_matches": 9488,
+  "pdf_unique": 187,
+  "pdf_total": 219,
+  "pdf_pages_unique": 1751,
+  "issues": {},
+  "editions": {
+    "identical": 760
+  },
+  "locators": {
+    "markdown_heading": 725,
+    "latex_label": 3397,
+    "markdown_result": 4,
+    "latex_section": 77,
+    "markdown_equation": 3,
+    "markdown_equation_tag": 262
+  },
+  "verified_locators": 4468,
+  "matched_papers": 94,
+  "linked_claims": 236,
+  "candidate_displays": 13653,
+  "distinct_normalized_displays": 7145
+}

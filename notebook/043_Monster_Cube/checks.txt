@@ -1,0 +1,27 @@
+Archive SHA256 9f1243882fffcb26f2027df89f8caf152808145533aeb1a47387a9162c744dbc
+Manifest matches 160 entries excluding manifest.
+Paper I 12 pages, matches 1e7939dbc5da674744df85858cd7547924a15486af716232e11f563d55e9bb17
+Paper II 12 pages, matches e1e9da06ff7257a7c8be070958322a53ba9114b1952941b139aa45305487f4e2
+Paper III 14 pages, matches 1a55c51a7cf686da14dea5808899d277fe7d2d936e4aa66341cb57f609f01a9b
+Paper IV 11 pages, matches 0eac36906146c9eea8a88447c29c590d17bab1c14a57b7f35b4a97aaa81a5440
+CP02 spherical candidate {'h': '1/sqrt(3)', 'circle_count_global': 6, 'circle_count_relevant_to_each_patch': 5, 'vertices': 8, 'arcs': 24, 'double_lenses': 12, 'single_regions': 6, 'Euler_characteristic': 2, 'arc_midpoints': 24, 'midpoints_per_coordinate_plane': 8, 'arc_midpoint_circular_gaps_degrees_approx': [19.47122063449069, 70.52877936550931]}
+Lab tetrahedra in supplied order [0, 6, 5, 3] [7, 1, 2, 4]
+Oriented graph matches CP06, same-start and reverse edges 24 12
+Sign 1 unmarked code, words 4096 both repeated tetrahedra weight 12
+Sign -1 unmarked code, words 4096 both repeated tetrahedra weight 12
+Port-pair octads 3 -> 15 across all four diagonal choices in both hands
+label exchange 0/2 same-start 24 reverse 0 words shared with + and - 4096 1024
+Block exchange 0/2 preserves each of the two complete word sets
+spatial 120 degrees same-start 24 reverse 12 words shared with + and - 4096 1024
+mirror 0/2 same-start 24 reverse 0 words shared with + and - 1024 4096
+2x2x2 all 256 hand fields normal (total, hidden, boundary) (49, 1, 48)
+2x2x2 all 256 hand fields star d=0 (total, hidden, boundary) (53, 5, 48)
+Proposed world frame, columns are cube axes (det = +1)
+[[-0.70710678  0.          0.70710678]
+ [ 0.40824829 -0.81649658  0.40824829]
+ [ 0.57735027  0.57735027  0.57735027]]
+Dual observer chart determinant -1.0000000000000002 (display convention)
+Shell center-to-panel distance 0.28867513459481287 cube-only contact radius 0.30618621784789724
+At s=.84 and outer radius d, cube support minus inner panel distance 0.029678413916265894
+Nesting with radii s*d and s²*d 0.2424871130596428 0.20368917497009992
+Minimum outer cube edge clearance to inner panel planes 0.013868070399879506

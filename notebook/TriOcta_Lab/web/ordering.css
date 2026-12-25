@@ -1,0 +1,85 @@
+#settling{display:grid;grid-template-columns:246px minmax(0,1fr) 240px;gap:12px;min-height:0}
+#settling .middle{grid-template-rows:minmax(0,1.45fr) minmax(240px,1fr);min-width:0;gap:12px}
+#settling .viewport{grid-template-rows:auto auto minmax(0,1fr) auto;background:radial-gradient(ellipse at 45% 45%,#132b3b,#0c1622 85%)}
+#settling .odNav{border-bottom:1px solid var(--line);flex-wrap:wrap;gap:6px}
+#settling .odMeta{font:12px var(--mono);color:var(--quiet);padding:9px 14px 2px;flex-wrap:wrap}
+#odTitle{color:#cee0f4}
+#odNote{padding:9px 12px;border-top:1px solid var(--line);font-size:12px;color:#b1c5db;text-align:center}
+#odNote:has(#odSwap:not([hidden])){display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 15px;padding:6px 10px}
+#odSwap{font-size:12px;padding:5px 10px;color:var(--teal);border-color:#38696d;background:#153138}
+#odSwap:hover{background:#1b4348}
+#odTop,#odBottom{touch-action:none}
+#settling[data-view=turn][aria-busy=true] .chart:has(#odTop){opacity:1}
+#odViews{flex-wrap:wrap}
+#odTop,#odBottom{cursor:crosshair}
+#odTop:focus-visible{outline:1px solid var(--teal);outline-offset:-1px}
+#settling[data-view=turn] #odTop{cursor:grab}
+#odLegend,#odIndex{font:12px var(--mono);color:#bccde2}
+#odLegend{white-space:pre-wrap}
+#odSlider{flex:1;margin:0 6px;min-width:44px}
+#odPlay{color:var(--teal);width:35px}
+#odIndex{min-width:62px}
+#odSetup>div>label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#b9cde1;margin-bottom:9px}
+#odSetup>div>label select{font:13px "Segoe UI",sans-serif}
+#odSetup>div>label.odCheck{flex-direction:row;gap:8px;align-items:center;margin:12px 0}
+#odSetup .fields{gap:8px;margin:10px 0}
+#odSetup .fields input,#odSetup .fields select{font-size:13px;padding:7px 4px}
+#odSetup .fields input:disabled{color:#a5bbd6;background:#152231}
+#odSetup #odControl{grid-template-columns:1fr 1fr .87fr}
+#odSetup h3{margin:16px 0 8px}
+#odSetup small,#odResults small{display:block;color:var(--quiet);line-height:1.55;margin:6px 0 12px}
+#odSetup small[hidden]{display:none}
+#odSetup .odLine{display:flex;align-items:center;justify-content:space-between;padding:12px 0 7px;border-top:1px solid var(--line);margin-top:14px}
+#odSetup .odLine h3{margin:0}
+#odAngle,#odGRange{width:100%}
+#observations #odDegrees{color:var(--teal)}
+#odPresets{display:flex;gap:5px;margin:5px 0 13px}
+#odPresets button,#odCohort button{font-size:12px;flex:1;padding:6px 3px}
+#odPresets button.on,#odJumps button.on{border-color:#3b7978;background:#183640;color:var(--teal)}
+#settling .odWide{width:100%;padding:7px 4px;margin-top:6px;font-size:12px}
+#odResults{padding:0}
+#odResults section{border-bottom:1px solid var(--line);padding:12px 14px}
+#odResults h3{margin-bottom:6px}
+#odResults .reading{font-size:23px}
+#odResults .row b{font-size:12px}
+#odJumps{display:grid;gap:4px}
+#odJumps button{display:flex;align-items:center;justify-content:space-between;font-weight:450;font-size:12px;padding:6px 8px;color:#d7e2f3}
+#odJumps button b{font:12px var(--mono)}
+#odCounts{margin-top:5px}
+#odCohortCSV{width:100%;text-align:left;color:var(--teal)}
+#odMethods h3{margin-top:17px}
+#odMethods p{font-size:13px;line-height:1.58;color:#c4d7eb}
+#settling .action{padding:10px 13px 6px}
+#settling .action button{font-size:13px}
+#settling[aria-busy=true] .chart,#settling[aria-busy=true] #odResults{opacity:.58}
+#settling[aria-busy=true] #odResults,#settling[aria-busy=true] .playback{pointer-events:none}
+#odBack{margin-left:auto}
+#rtOrdering,#odBack{color:var(--teal)}
+@media(max-width:1250px){
+ #settling{grid-template-columns:220px minmax(0,1fr) 210px;gap:8px}
+ #odResults section{padding:9px 10px}
+ #settling .bar{padding:7px 8px;gap:5px}
+ #odSetup .fields select{font-size:12px}
+ #odViews button{font-size:12px;padding:6px}
+ #odLegend{font-size:11px}
+ #odCohort button{font-size:11px}
+}
+@media(max-width:1070px){
+ #observations:has(#settling:not([hidden])){height:auto!important}
+ #settling{grid-template-columns:224px minmax(0,1fr);grid-template-rows:765px auto}
+ #settling aside:last-child{grid-column:1/-1}
+ #odResults{display:flex;flex-wrap:wrap}
+ #odStats{display:contents}
+ #odResults section{flex:1 1 205px}
+}
+@media(max-width:790px){
+ #settling{display:flex;flex-direction:column}
+ #settling .middle{order:-1;grid-template-rows:470px 310px}
+ #odSlider{min-width:100%;margin:3px 0;order:5}
+ #odNote,#settling .odMeta{font-size:11px}
+ #odViews{display:grid;grid-template-columns:1fr 1fr;flex:1}
+ #odLegend{width:100%}
+ #observations .obsHead .modes{flex-wrap:wrap}
+ #odSetup .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #odResults section{flex-basis:100%}
+}

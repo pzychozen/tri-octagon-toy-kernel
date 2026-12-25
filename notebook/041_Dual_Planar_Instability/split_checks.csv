@@ -1,0 +1,7 @@
+field,digits,splits,candidates,min_correct,max_correct,mean_correct,median_correct,mean_shuffled
+E_tr,full,1000,80,0.0,4.0,1.143,1.0,1.023
+E_tr,4,1000,80,0.0,4.0,1.143,1.0,1.022
+E_tr,3,1000,80,0.0,4.0,1.1635,1.0,1.0212
+SpecPeak_tr,full,1000,80,79.0,80.0,79.188,79.0,0.974
+SpecPeak_tr,4,1000,80,73.0,80.0,75.943,76.0,0.9755
+SpecPeak_tr,3,1000,80,56.83333333333333,70.0,63.50066666666667,63.5,0.9851666666666665

@@ -1,0 +1,107 @@
+main#atlas{display:block;min-height:0;height:auto;padding:0 20px 24px;max-width:1900px}
+body:has(#activity:not([hidden])) main#atlas{height:auto}
+#atlas button,#atlas select,#atlas input{font-size:12px;padding:6px 10px}
+#atlas button{white-space:normal}
+.ma-head,.ma-flex,.ma-legend,.ma-field,.ma-camera,.ma-preset,.ma-searchbar{display:flex;align-items:center;gap:9px}
+.ma-head{padding:15px 0;gap:18px}
+.ma-head>.ma-flex:first-child{width:191px}
+.ma-head h2{font-size:18px}
+.ma-head .ma-status{font:11px var(--mono)}
+.ma-head>.ma-flex:first-child small{color:var(--teal);border:1px solid #275750;background:#0e2528;padding:1px 6px;border-radius:4px;font:11px var(--mono)}
+.ma-download{margin-left:auto}
+#atlas #maJSON{color:var(--teal);border-color:#2a5d5b;background:#102b2c}
+.ma-body{display:grid;grid-template-columns:195px minmax(0,1fr);gap:18px;align-items:start}
+.ma-sidebar{padding:2px 7px 16px;position:sticky;top:8px}
+.ma-sidebar h3{margin:20px 9px 7px;font-size:10px}
+#atlas .ma-sidebar button{display:block;width:100%;text-align:left;background:none;color:#bdccde;border:0;font-weight:450;padding:9px 10px;font-size:13px;margin:2px 0}
+#atlas .ma-sidebar button:hover{background:#172839}
+#atlas .ma-sidebar button.on{background:#143338;color:#6ff3de;box-shadow:inset 2px 0 var(--teal);font-weight:600}
+#atlas #maPicker{display:none}
+.ma-intro{padding:1px 1px 13px}
+.ma-intro p{color:#b1c3d9;margin:3px 0 10px;font-size:13px}
+.ma-eq,.ma-tex{font:14px/1.55 var(--mono);color:#a2e8e1;overflow-wrap:anywhere}
+.ma-layout{display:grid;gap:12px;grid-template-columns:218px minmax(0,1fr);align-items:start}
+.ma-params{padding:13px 14px 17px}
+.ma-params .ma-flex{justify-content:space-between;margin-bottom:15px}
+#atlas #maReset{background:none;border:0;padding:3px 0;color:var(--teal)}
+#maFields{display:grid;gap:14px;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.ma-field{justify-content:space-between}
+#maFields label{display:block;color:#c1cede;font-size:12px;overflow-wrap:anywhere}
+#maFields input[type=range]{width:100%;margin:6px 0 0;padding:0;height:12px;display:block}
+#maFields input[type=number],#maFields select{background:#09121e;padding:6px;border-color:#27394e;max-width:100%}
+#maFields input[type=number]{width:82px;flex:none;font:12px var(--mono)}
+#maFields select{margin-top:6px;width:100%}
+.ma-preset{flex-wrap:wrap;margin-top:9px;gap:6px}
+#atlas .ma-preset button{font-size:11px;padding:6px 8px;font-weight:500}
+.ma-results{min-width:0;display:grid;gap:12px}
+#maStats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));padding:11px 0;row-gap:12px}
+#maStats>div{padding:1px 15px;overflow-wrap:anywhere}
+#maStats>div+div{border-left:1px solid var(--line)}
+#maStats small{display:block;font-size:11px;margin-bottom:4px}
+#maStats b{font:15px/1.3 var(--mono)}
+#maStats>div:first-child b{color:var(--teal)}
+#maStats>div:nth-child(2) b{color:var(--warm)}
+.ma-panels{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ma-panels.with3d{grid-template-columns:minmax(0,1.13fr) minmax(0,1fr)}
+.ma-chart{display:flex;flex-direction:column;height:clamp(360px,45vh,485px);padding:11px 6px 8px}
+.with3d .ma-chart{height:clamp(222px,25vh,325px)}
+.ma-chart h2{font-size:13px;margin:0 9px;line-height:1.3}
+.ma-chart>div:last-child{position:relative;flex:1;min-height:118px}
+.ma-chart canvas{cursor:crosshair}
+.ma-legend{padding:5px 9px 3px;flex-wrap:wrap;gap:2px 12px;font-size:11px;color:#c4d1e0}
+.ma-legend i{margin-right:4px;width:6px;height:6px}
+.ma-space{grid-row:span 2;position:relative;background:radial-gradient(ellipse at 50% 47%,#1a3549,#0b1522 82%)}
+.ma-space canvas{inset:36px 0 30px;height:calc(100% - 66px);cursor:grab}
+.ma-space canvas:active{cursor:grabbing}
+.ma-camera{position:absolute;top:10px;left:12px;gap:5px}
+#atlas .ma-camera button{padding:5px 10px;font-size:11px;background:#101e2ddd}
+#atlas .ma-camera button:hover{background:#23374c}
+#maCaption{position:absolute;bottom:9px;left:12px;right:10px;font-size:11px;color:#acc3d9;pointer-events:none}
+.ma-below{margin-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1.6fr 1fr;gap:25px;padding:15px 2px 6px;color:#b7c8db;font-size:12px}
+.ma-below h3{margin-bottom:8px}
+#maNotes p,#maRefs>div{margin:5px 0;overflow-wrap:anywhere}
+#maRefs a,.ma-ref a{text-decoration:none}
+#maRefs a:hover,.ma-ref a:hover{text-decoration:underline}
+#maRefs small{display:block;font-size:11px}
+#maIndex{max-width:1180px;margin:4px auto}
+#maQ{flex:1;min-width:100px;background:#0d1826}
+#maIndex .ma-searchbar>*{font-size:14px;padding:10px}
+#maCount{margin:16px 0 5px;color:#9ee4da;font-size:13px}
+.ma-info{color:#99aec6;font-size:12px}
+#maHits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px auto;overflow-wrap:anywhere}
+#maHits article{padding:18px 20px}
+#maHits strong,#maHits button{display:block;margin:8px 0}
+#maHits p{font-size:13px;margin:7px 0;color:#c1d2e3}
+#maHits .ma-info{color:#a2b5ce;font-size:12px}
+.ma-ref{font:12px/1.55 var(--mono);margin-top:12px}
+.ma-ref details:first-of-type{margin:8px 0 0;padding:5px 0}
+.ma-ref summary{font-size:10px}
+@media(max-width:1260px){
+  .ma-body{grid-template-columns:minmax(0,1fr)}
+  .ma-sidebar{display:none}
+  #atlas #maPicker{display:block;width:100%;margin-bottom:12px;font-size:14px}
+  .ma-head>.ma-flex:first-child{width:auto}
+  .ma-head .ma-status{display:none}
+}
+@media(max-width:1020px){
+  main#atlas{padding:0 12px 20px}
+  .ma-layout{grid-template-columns:195px minmax(0,1fr)}
+  .ma-panels,.ma-panels.with3d{grid-template-columns:minmax(0,1fr)}
+  .ma-chart,.with3d .ma-chart{height:280px}
+  .ma-space{height:380px}
+}
+@media(max-width:760px){
+  .ma-layout,.ma-below,#maHits{grid-template-columns:minmax(0,1fr)}
+  .ma-head,.ma-searchbar{flex-wrap:wrap;gap:8px}
+  #maFields{grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}
+  .ma-head .ma-download{margin-left:0}
+  .ma-head>.ma-flex:first-child{display:none}
+  #atlas .ma-head button{font-size:11px;padding:5px 7px}
+  .ma-intro h1{font-size:22px}
+  .ma-eq{font-size:12px}
+  #maIndex #maQ{flex-basis:100%}
+  .ma-searchbar select{flex:1}
+  .ma-params{padding:10px}
+  .ma-below{gap:12px}
+  .ma-field{flex-wrap:wrap;gap:4px}
+}

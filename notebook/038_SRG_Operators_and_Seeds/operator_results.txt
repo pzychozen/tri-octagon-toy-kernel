@@ -1,0 +1,27 @@
+   input  paper  signed
+0   -2.0    0.5    -2.0
+1   -0.5    2.0    -0.5
+2    0.0    1.0     0.0
+3    0.5    0.5     0.5
+4    2.0    2.0     2.0
+grid / triad maximum residual 8.881784197001252e-16
+six-state C and R both checked against the triad matrix
+sampled and one-step RMS at 10 520.2447450943243 133.3535736683127
+gain into and from 10 1.4164481179699873 1.406148027294869
+uniform .5 falsely indicates saturation True
+15-step upper bound from .1 0.11257694299692647
+N=20 rates [[0.22999999999999998, 0.2], [0.24999999999999997, 0.4], [0.26999999999999996, 0.8], [0.29, 1.0]]
+{'merged': 14, 'independent': 1}
+compass 1141 1.1796119636642288e-15
+kick residual 9.930136612989092e-16
+six-state TGMO rotation residual 1.5543741876503828e-15
+gamma 13.817580227176492 0.08699474751703501 0.07237157183521863 90 45 44 -0.16012940601139525
+relative errors n>=3, n=3 (%) 0.11584219009654895 0.2008392826082117
+steps/octave, units of 1/12 octave per step 1.4404200904125564 8.330902963567409
+tower_height 30 [ 2  3  4  5  6  8 10 12 16 20] 1.0
+tower_phase_diagram 25 [ 2  4  6  8 12] 1.0
+Infinity 200 {'pass': 200.0, 'R_max': 0.17632905865276288, 'R_mean': 0.15120339574262398, 'R_std': 0.020441937084602013, 'dark_matter_ratio': 3.712091178241488e-05} 0.00041787279177082703
+heartbeat {0.095: 6, 0.005: 2} 0.5746469584795145 0.5375330092455136
+4 indexed drives [0.09319971 0.15080029 0.244      0.39480029] nearest bins [0.09428571 0.15142857 0.24285714 0.39428571]
+breathing 1
+All operator and archive checks passed.

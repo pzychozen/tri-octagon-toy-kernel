@@ -1,0 +1,4 @@
+script,seed,domains,steps,samples,P_minus,P_zero,P_plus,zero_with_absS_ge_09,zero_with_absS_ge_099,zero_in_middle,hex,oct,middle,absS_ge_09,flip_pairs,flip_pairs_via_zero,flip_pairs_direct,sites_with_absP1_run_ge100,max_minus_run,max_plus_run,all_minus_times,hex_next_hex,hex_before_next,max_delta_error
+polarity_over_time.py,24,100,1000,100000,99546,24,430,24,3,24,1011,1226,97763,11108,62,5,57,100,1000,38,951,161,1011,6.661338147750939e-16
+variant_1.py,24,200,1500,300000,144185,3811,152004,3811,438,3488,6408,6326,287266,26692,12360,700,11660,186,340,474,0,859,6404,6.661338147750939e-16
+variant_2.py,24,200,2000,400000,191008,5252,203740,5252,561,4999,5187,5320,389493,34636,6594,557,6037,190,438,587,0,1009,5184,6.661338147750939e-16

@@ -1,0 +1,13 @@
+Completed 8 cases
+Completed 16 cases
+Completed 24 cases
+Completed 32 cases
+Completed 40 cases
+Completed 48 cases
+Completed 56 cases
+Completed 64 cases
+Completed 72 cases
+Completed 80 cases
+Completed 88 cases
+Completed 96 cases
+Full trace reproduced, including original shell control. Sham max 2.220446049250313e-16

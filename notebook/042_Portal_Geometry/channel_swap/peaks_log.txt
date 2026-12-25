@@ -1,0 +1,18 @@
+original csv 24576 / 24576 stronger with same sign
+original {'21': 96} min gap 1.3877787807814457e-17 min relative gap 0.00019758940920766647
+swapped {'23': 96} min gap 1.3877787807814457e-16 min relative gap 0.00039452919516044186
+separation {'24': 71, '23/24': 18, '23': 7} min gap 0.0 min relative gap 0.0
+original replay 24576 / 24576 stronger with same sign
+original {'21': 96} min gap 2.3367625489454918e-17 min relative gap 0.0003913371148743571
+swapped {'23': 96} min gap 1.3461051392284745e-16 min relative gap 0.0004514885331358217
+separation {'24': 96} min gap 6.1147168768022055e-18 min relative gap 2.5860266398962538e-05
+Max engine error by trace [4.57006289e-16 4.72404170e-16 7.90255946e-16]
+fresh csv 24576 / 24576 stronger with same sign
+original {'21': 95, '21/22': 1} min gap 0.0 min relative gap 0.0
+swapped {'23': 96} min gap 1.1102230246251565e-16 min relative gap 0.00037593984962406017
+separation {'23/24': 25, '24': 69, '23': 2} min gap 0.0 min relative gap 0.0
+fresh replay 24576 / 24576 stronger with same sign
+original {'21': 96} min gap 2.0629019391283254e-17 min relative gap 0.0003915559325042866
+swapped {'23': 96} min gap 1.1885941093590993e-16 min relative gap 0.0004516716835358542
+separation {'24': 96} min gap 5.448373381804514e-18 min relative gap 2.6082334321437462e-05
+Max engine error by trace [6.09289906e-16 7.44064062e-16 1.04093666e-15]

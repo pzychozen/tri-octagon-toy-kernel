@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>043 · The cube and the folded shell</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#61e3cf;--gold:#ffb26d;--sky:#99b9ff;--line:#283c52;--muted:#a5bbd1}
+body{max-width:1310px;padding:26px 30px;margin:auto;background:#09101a;color:#e7f1ff;font:14px/1.5 "Segoe UI",sans-serif}
+header,nav,.split,.legend,.row,label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.split,.row{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:15px}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,3vw,34px);letter-spacing:-1px;font-weight:620}h2{font-size:19px}a,label,p{color:var(--muted)}
+a:hover,em,.tag{color:var(--mint)}.gold{color:var(--gold)}em{font-style:normal}
+.tag,.row b,output,.legend{font:13px Consolas,monospace}.tag{letter-spacing:1px;font-size:12px}
+nav{margin:20px 0 14px;gap:6px}
+button,select{border:1px solid #33495f;background:#132235;color:#d7e6f6;padding:8px 13px;border-radius:7px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true]{color:var(--mint);border-color:#449a96;background:#143538}
+select{width:100%}input[type=range]{width:100%;margin:12px 0 0}input{accent-color:var(--mint)}
+input[type=checkbox]{width:16px;height:16px;margin:0}
+main{display:grid;grid-template-columns:minmax(0,1fr) 318px;gap:15px}
+.frame,aside{background:#0f1927;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.frame{display:flex;flex-direction:column}
+#stage{flex:1;position:relative;min-height:470px;background:radial-gradient(ellipse,#163048,#0c1726 73%)}
+canvas{width:100%;height:100%;position:absolute;inset:0;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.legend{position:absolute;left:18px;top:16px;pointer-events:none;color:var(--muted);font-size:12px}
+#bar{font-size:13px;border-top:1px solid var(--line);padding:11px 14px;color:var(--muted)}
+#bar button{padding:5px 10px}section{padding:17px 19px}section+section{border-top:1px solid var(--line)}
+section>*+*{margin-top:10px}
+.row{color:#bbcede;font-size:13px}.row b{color:#f1f7ff}
+.pair{display:flex;gap:10px} .pair label{flex:1;gap:4px}
+#margin{font:24px Consolas,monospace}
+[hidden]{display:none!important}
+footer{margin-top:16px;font-size:13px;color:var(--muted)}
+@media(max-width:870px){main{grid-template-columns:1fr}#stage{min-height:clamp(335px,95vw,490px)}body{padding:15px}nav button{padding:7px 9px;font-size:12px}.legend{font-size:10px;gap:9px}}
+</style>
+<header><div><div class="tag">TRIOCTA LAB  /  RESEARCH 043</div><h1>The cube and the folded shell</h1></div><a href="README.md">Read study notes ↗</a></header>
+<nav aria-label="Geometry view"><button aria-pressed="true" data-mode="0">Nested cubes</button><button data-mode="1">Dual tetrahedra</button><button data-mode="2">24 oriented arcs</button></nav>
+<main>
+<div class="frame"><div id="stage"><canvas id="view" tabindex="0" aria-label="Proposed three-dimensional placement. Drag to orbit or use the arrow keys."></canvas><div class="legend" id="legend"></div></div>
+<div class="split" id="bar"><span>Drag to orbit · Scroll to zoom</span><div><button id="above">Along 0–7</button> <button id="side">Side</button> <button id="reset">Reset view</button></div></div></div>
+<aside>
+<section id="nest"><div class="tag">PLACEMENT PROPOSAL</div><h2>One center, two scales</h2>
+<label>Fit convention<select id="fit"><option value="inside">Fit inside both shells</option><option value="paired">Match each sphere to its shell</option><option value="vertex">Match each cube to its shell</option></select></label>
+<div><label class="split" for="scale">Inner scale s <output id="sv"></output></label><input id="scale" type="range" min="0.50" max="0.99" step="0.01" value="0.84"></div>
+<div class="row">Outer radius <b id="outer"></b></div>
+<div class="row">Inner radius <b id="inner"></b></div>
+<div class="row">Inner panel distance <b id="dist"></b></div>
+<p>Outer cube clearance to inner panel planes</p><div id="margin"></div><p id="rule"></p>
+</section>
+<section id="tet" hidden><div class="tag">PAPER I · §2</div><h2>One cube, two parities</h2>
+<p>Each tetrahedron uses four alternating cube corners. Inversion sends every label v to 7 − v.</p>
+<div class="row"><em>A · even</em><b>0, 6, 5, 3</b></div><div class="row"><span class="gold">B · odd</span><b>7, 1, 2, 4</b></div>
+<p>These are the original mapper vertices in their original order, normalized to one radius. Try <em>Along 0–7</em> to see the opposing triangles.</p>
+<p>The two binary masks are 105 and 150. Both occur in both path spans.</p></section>
+<section id="arc" hidden><div class="tag">PAPER I · FIGURE 2</div><h2>Three flags per corner</h2>
+<div class="pair"><label>Channel<select id="ch"></select></label><label>Vertex<select id="v"></select></label></div>
+<div class="row">Flag 8j + v <b id="flag"></b></div><div class="row">Outgoing <b id="out"></b></div>
+<div class="row">Partner flag <b id="rev"></b></div><div class="row">Gray slot k <b id="slot"></b></div>
+<div class="row">Historical angle <b id="ang"></b></div>
+<button id="switch">Follow partner ↔</button>
+<p>Two arcs bound one lens. The bright arc starts at the selected vertex. Its partner follows a different circle back. The angle is a label in the planar construction.</p></section>
+<section>
+<div class="tag">LAYERS</div><label><input type="checkbox" id="shell" checked>Folded panels</label>
+<label id="copyLabel"><input type="checkbox" id="second" checked>Smaller pair</label>
+<label><input type="checkbox" id="labels" checked>Corner numbers</label>
+<label id="circlesLabel"><input type="checkbox" id="circles">Six cap circles</label>
+</section>
+</aside></main>
+<footer>Static construction study · Unit panel width · The body diagonal 0–7 follows the shell axis. The placement and scale choices are proposed here. No oscillator state or port matching is applied.</footer>
+<script>
+const G=__SCENE__, $=id=>document.getElementById(id),cn=$('view'),ctx=cn.getContext('2d')
+const teal='#60e7d1',gold='#ffb36c',blue='#95b4ff',white='#eff7ff',colors=[teal,gold,blue]
+const mul=(p,s)=>p.map(a=>a*s),add=(a,b)=>a.map((x,k)=>x+b[k])
+let az=.73,el=.48,zoom=1,mode=0,drag
+const arcs=G.flags.map(([label,j,start,end,rev,k])=>{
+ const i=3-j-k
+ const component=(m,q)=>G.R.map(r=>r[m]*Math.sign(G.U[start][m])*q)
+ const points=Array.from({length:41},(_,n)=>{
+  const t=Math.PI*(20-n)/80
+  return add(component(k,1/Math.sqrt(3)),add(component(j,Math.sqrt(2/3)*Math.cos(t)),component(i,Math.sqrt(2/3)*Math.sin(t))))
+ })
+ for(const [a,b] of [[points[0],G.Q[start]],[points.at(-1),G.Q[end]]])
+  if(Math.hypot(...a.map((x,i)=>x-b[i]))>1e-12)throw Error('Arc endpoint mismatch')
+ return points
+})
+function draw(){
+ const w=cn.clientWidth,h=cn.clientHeight,r=window.devicePixelRatio||1
+ cn.width=w*r;cn.height=h*r;ctx.scale(r,r)
+ const s=+$('scale').value, fit=$('fit').value
+ const R=fit==='inside'?G.d*s:fit==='paired'?G.d:G.d*3/Math.sqrt(8)
+ const clearance=s*G.d-R*Math.sqrt(8)/3
+ $('sv').value=s.toFixed(2)
+ for(const [k,v] of [['outer',R],['inner',s*R],['dist',s*G.d]])$(k).textContent=v.toFixed(5)
+ $('margin').textContent=(clearance>0?'+':'')+clearance.toFixed(5)
+ $('margin').style.color=clearance<0?gold:teal
+ $('rule').textContent=({inside:'The outer sphere touches the inner panels. Both cubes clear the panels.',
+ paired:'Each sphere touches its own three panel centers.',vertex:'Corners 6, 5 and 3 touch their matching panels. The cap spheres extend past the planes.'})[fit]+(clearance<0?' The outer cube crosses the smaller shell.':'')
+ const id=8*+$('ch').value + +$('v').value
+ const [label,j,start,end,rev,k,slot,ang]=G.flags[id]
+ for(const [key,val] of Object.entries({flag:label,out:start+' → '+end,rev:rev+'   ('+end+' → '+start+')',slot,ang:ang+'°'}))$(key).textContent=val
+ const ca=Math.cos(az),sa=Math.sin(az),ce=Math.cos(el),se=Math.sin(el)
+ const panels=$('shell').checked,both=$('second').checked&&mode===0
+ const scale=zoom*Math.min(w,h-28)*(panels ? .66 : .408/R)
+ const center=[w/2,h/2+10]
+ const p=([x,y,z])=>[center[0]+scale*(x*ca-y*sa),center[1]-scale*(z*ce+(x*sa+y*ca)*se),z*se-(x*sa+y*ca)*ce]
+ ctx.lineCap='round';ctx.lineJoin='round'
+ function line(points,color,width=1,dash=[],fill){
+  ctx.beginPath();points.map(p).forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y))
+  if(fill){ctx.fillStyle=fill;ctx.fill()}
+  ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash);ctx.stroke();ctx.setLineDash([])
+ }
+ function point(v,color,size){
+  const [x,y]=p(v);ctx.beginPath();ctx.arc(x,y,size,0,2*Math.PI);ctx.fillStyle=color;ctx.fill()
+ }
+ if(panels){
+  line([[0,0,-.67],[0,0,.67]],'#9ab3db66',1,[4,6])
+  for(const a of both?[1,s]:[1])G.faces.forEach((f,i)=>{
+    line([...f,f[0]].map(k=>mul(G.shell[k],a)),a===1?'#86a9d399':'#ffb36c7a',1.25,a===1?[]:[4,4],'#b2daff05')
+    point(mul(G.N[i],a*G.d),colors[i],2.2)
+  })
+ }
+ const q=G.Q.map(x=>mul(x,R))
+ function cube(a,col){
+  const edges=[]
+  q.forEach((pt,i)=>[1,2,4].forEach(b=>{if(!(i&b))edges.push([mul(pt,a),mul(q[i^b],a)])}))
+  edges.sort((a,b)=>p(add(...a))[2]-p(add(...b))[2])
+  for(const e of edges){
+    const back=p(add(...e))[2]<0
+    line(e,col+(mode===0?(back?'92':'ff'):'57'),mode===0?(back?1.35:2.25):1.1)
+  }
+  if(a!==1)for(const x of q)point(mul(x,a),gold,2.6)
+ }
+ if(both)cube(s,gold)
+ cube(1,mode?white:teal)
+ if(mode===1)G.groups.forEach((g,k)=>{
+   for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)line([q[g[i]],q[g[j]]],(k?gold:teal)+'de',2)
+ })
+ if(mode===2||$('circles').checked){
+   arcs.forEach((pts,i)=>line(pts.map(x=>mul(x,R)),mode===2?colors[Math.floor(i/8)]+'92':'#9abaff6b',1.3))
+   if(mode===2)for(const a of [rev,id]){
+     const pts=arcs[a].map(x=>mul(x,R)),c=a===id?white:colors[Math.floor(a/8)]
+     line(pts,c,3.2)
+     const [x,y]=p(pts[20]),[u,v]=p(pts[21])
+     ctx.save();ctx.translate(x,y);ctx.rotate(Math.atan2(v-y,u-x));ctx.beginPath()
+     ctx.moveTo(7,0);ctx.lineTo(-6,-5);ctx.lineTo(-6,5);ctx.closePath();ctx.fillStyle=c;ctx.fill();ctx.restore()
+   }
+ }
+ const axial=Math.abs(ce)<.002
+ q.forEach((a,i)=>{
+   const [x,y]=p(a),col=mode===1?(G.groups[0].includes(i)?teal:gold):mode===2?(i===start?white:i===end?gold:'#9ab3db'):teal
+   point(a,col,mode===2&&i===start?6:3.8)
+   if(!$('labels').checked||axial&&i===7)return
+   let t=Math.atan2(y-center[1],x-center[0])
+   if(axial&&i===0)t=-Math.PI/2
+   const tx=x+16*Math.cos(t),ty=y+16*Math.sin(t)
+   ctx.font='bold 13px Consolas, monospace';ctx.textAlign='center';ctx.textBaseline='middle'
+   ctx.lineWidth=4;ctx.strokeStyle='#0c1726';ctx.fillStyle=col
+   const name=axial&&i===0?'0 / 7':i
+   ctx.strokeText(name,tx,ty);ctx.fillText(name,tx,ty)
+ })
+}
+function change(which){
+ mode=which
+ for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',+b.dataset.mode===mode)
+ ;['nest','tet','arc'].forEach((k,i)=>$(k).hidden=mode!==i)
+ $('shell').checked=mode===0;$('copyLabel').hidden=mode!==0;$('circlesLabel').hidden=mode===2
+ $('legend').innerHTML=['<em>● Outer cube</em><span class="gold">● Inner cube</span> · Folded panels','<em>● Even vertices</em><span class="gold">● Odd vertices</span>','<em>● Channel 0</em><span class="gold">● Channel 1</span><span style="color:#95b4ff">● Channel 2</span>'][mode]
+ zoom=1;draw()
+}
+for(const [k,n] of [['ch',3],['v',8]])for(let j=0;j<n;j++)$(k).add(new Option(j,j))
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>change(+b.dataset.mode)
+for(const x of document.querySelectorAll('input,select'))x.oninput=draw
+$('switch').onclick=()=>{const t=G.flags[8*+$('ch').value + +$('v').value][4];$('ch').value=t>>3;$('v').value=t%8;draw()}
+$('above').onclick=()=>{az=0;el=Math.PI/2;draw()}
+$('side').onclick=()=>{az=.23;el=0;draw()}
+$('reset').onclick=()=>{az=.73;el=.48;zoom=1;draw()}
+cn.onpointerdown=e=>{drag=[e.clientX,e.clientY];cn.setPointerCapture(e.pointerId)}
+cn.onlostpointercapture=()=>drag=null
+cn.onpointermove=e=>{if(drag){az+=(e.clientX-drag[0])*.009;el=Math.max(-1.57,Math.min(1.57,el+(e.clientY-drag[1])*.009));drag=[e.clientX,e.clientY];draw()}}
+cn.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();az+=.09*((e.key==='ArrowRight')-(e.key==='ArrowLeft'));el+=.09*((e.key==='ArrowUp')-(e.key==='ArrowDown'));draw()}}
+cn.onwheel=e=>{e.preventDefault();zoom=Math.min(3.8,Math.max(.5,zoom*Math.exp(-e.deltaY*.001)));draw()}
+change(0);new ResizeObserver(draw).observe(cn)
+</script></html>

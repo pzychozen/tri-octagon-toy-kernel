@@ -1,0 +1,104 @@
+{
+  "sources": {
+    "../001_TriOctagon/TriOctagon.pdf": "851d69441a227fc9015e5581c395fa5743d6ced3125ba956a7c61689bf6a3ba4",
+    "TriOctagon_D24-CP-Octant-Ridge.pdf": "624111d01f327519bb3f8764b68c87e8925a622ef7c4f5183cfa40c1cfff751b"
+  },
+  "python": "3.11.15",
+  "numpy": "2.4.4",
+  "tolerance": 1e-12,
+  "randomness": "none",
+  "frame": "001 p.20 and 002 p.3, x dot y = 0, Hermitian inner product",
+  "rotation_tests": "24 angles, linear exchange and full conjugation checked separately",
+  "columns": {
+    "test_angles_degrees": {
+      "psi": 30,
+      "phi": 15,
+      "theta": 90,
+      "alpha": 0.6,
+      "charged_phase": 0
+    },
+    "rows": [
+      {
+        "version": "section 4",
+        "epsilon_rad": 0.0,
+        "overlap_squared_sum": 2.760954964357124e-33,
+        "gram_error": 7.443331805584433e-16,
+        "gram_error_after_R12": 6.346810165755788e-16
+      },
+      {
+        "version": "appendix A",
+        "epsilon_rad": 0.0,
+        "overlap_squared_sum": 2.129678652595015e-33,
+        "gram_error": 5.472009511668989e-16,
+        "gram_error_after_R12": 5.491420155035404e-16
+      },
+      {
+        "version": "section 4",
+        "epsilon_rad": 0.1,
+        "overlap_squared_sum": 0.009966711079379176,
+        "gram_error": 0.14118577179998823,
+        "gram_error_after_R12": 0.14118577179998837
+      },
+      {
+        "version": "appendix A",
+        "epsilon_rad": 0.1,
+        "overlap_squared_sum": 0.009966711079379173,
+        "gram_error": 0.1411857717999882,
+        "gram_error_after_R12": 0.14118577179998829
+      },
+      {
+        "version": "section 4",
+        "epsilon_rad": -0.1,
+        "overlap_squared_sum": 0.00996671107937919,
+        "gram_error": 0.14118577179998834,
+        "gram_error_after_R12": 0.14118577179998817
+      },
+      {
+        "version": "appendix A",
+        "epsilon_rad": -0.1,
+        "overlap_squared_sum": 0.009966711079379192,
+        "gram_error": 0.14118577179998837,
+        "gram_error_after_R12": 0.14118577179998823
+      }
+    ],
+    "zero_tilt_psi0_phi0_theta90": {
+      "e3_squared": 0.33333333333333315,
+      "p7_leading_value": 0.0,
+      "quartet": -0.09622504486493764,
+      "appendix_B_product": 0.0
+    },
+    "R12_first_order_remainder_Frobenius": 7.754269934250568e-05,
+    "mu3_squared_derivative_per_radian": -0.333333333333333
+  },
+  "grid": {
+    "actions": 48,
+    "rotations": 24,
+    "step_deg": 15,
+    "p10_scalar_angle_fixed_deg": [
+      135,
+      315
+    ],
+    "p13_exponential_solutions_deg": [
+      90,
+      270
+    ],
+    "p13_following_congruence_deg": [
+      0,
+      180
+    ],
+    "grids_containing_90_deg": [
+      24,
+      12,
+      8
+    ]
+  },
+  "spectral_spacing": {
+    "energy_GeV": 2.5,
+    "L_km": 1300,
+    "dm2_eV2": 0.00244,
+    "vacuum_spacing_magnitude_GeV": 0.40617364879325096,
+    "exact_signed_step_for_positive_phase_increment_GeV": -0.34940586650930916,
+    "A_using_printed_coefficient": 0.10844262295081968,
+    "eq12_substitution_magnitude_GeV": 0.452867325521714
+  }
+}

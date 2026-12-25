@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After the gate closes · TriOcta Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1350px;padding:26px 4% 42px;background:#09111c;color:#eaf4ff;font:15px/1.48 'Segoe UI',sans-serif;--t:#63e6ce;--b:#7ec6ff;--g:#ffbd7f;--m:#a6bdd1;--line:#273b50}
+a{color:var(--t)}header,nav,.header,.options{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:19px;border-bottom:1px solid var(--line);font-weight:600;color:var(--t);letter-spacing:.04em}header small{color:var(--m)}
+h1{font-size:clamp(28px,4vw,43px);letter-spacing:-1.5px;margin:19px 0 0}p{color:var(--m);margin:4px 0 13px}h2{margin:0;font-size:18px}.intro{max-width:800px;font-size:16px}.tabs{display:flex;gap:6px;flex-wrap:wrap}select,button{padding:8px 13px;font:inherit;font-size:14px;color:#c9dbed;background:#101d2c;border:1px solid #35495f;border-radius:7px;cursor:pointer}button[aria-pressed=true]{color:#071722;background:var(--t);border-color:var(--t);font-weight:600}button:hover,select:hover{border-color:var(--t)}.tiles,.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}.pair{grid-template-columns:1.4fr 1fr}section,article{padding:18px;background:#101c2a;border:1px solid var(--line);border-radius:12px}article{padding:14px 18px}article b{display:block;font:600 27px/1.5 Consolas,monospace;color:var(--t)}small,label,article span{font-size:13px;color:var(--m)}article span{display:block}nav{margin-top:20px}small strong{color:var(--t)}select{max-width:100%;margin-left:6px}.options{justify-content:start;margin-top:12px}.key{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}.key i{display:inline-block;width:9px;height:9px;border-radius:8px;margin-right:6px}.chart{display:block;width:100%;min-width:0;margin:9px auto}svg text{font:12px 'Segoe UI',sans-serif;fill:#acc2d6}.bar{display:grid;grid-template-columns:135px 1fr 60px;align-items:center;gap:9px;font-size:13px;margin:14px 0}.bar b{font:14px Consolas;text-align:right}.bar i{display:block;height:8px;background:#253549;border-radius:8px;position:relative}.bar i:after{position:absolute;left:50%;top:-4px;height:16px;width:1px;background:#bfcede;content:''}.bar u{display:block;height:100%;border-radius:8px}section p,.foot{font-size:13px;margin:12px 0 0}.proof{margin-top:14px}.left{color:var(--g)}[hidden]{display:none!important}b{font-weight:600}.foot{display:flex;gap:15px;flex-wrap:wrap;color:var(--m)}
+@media(max-width:840px){.pair{grid-template-columns:1fr}.tiles{gap:7px}article{padding:8px}article b{font-size:20px}article span,article small{font-size:12px}section{padding:14px}.bar{grid-template-columns:118px 1fr 54px}select{margin:4px 0}svg text{font-size:15px}}
+@media(max-width:530px){.tiles{grid-template-columns:1fr}article b{float:right;margin-left:6px}nav{align-items:start}.bar{grid-template-columns:110px 1fr 52px}.tabs button{font-size:13px}}
+</style>
+<header>TRIOCTA LAB　/　042 × 043 × 044 <small>ISOLATED EXPERIMENT　 ·　 NO KERNEL FEEDBACK</small></header>
+<h1>After the gate closes</h1>
+<p class="intro">Two independent triads. A changes once. The inner arcs open a path to B for seven updates. At 32° we remove A and follow B alone.</p>
+<nav><div class="tabs"><button id="trace" aria-pressed="true">Receiver-only recovery</button><button id="tilt" aria-pressed="false">Phase arrangement</button></div>
+<label>Sender and message <select id="case"><option value="HZ">Historical A · ±0.025 rad</option><option value="IZ">Instantaneous A · ±0.025 rad</option><option value="ZZp">Clamped A · ±0.025 rad</option><option value="ZZ">Clamped A · ±1% norm</option></select></label></nav>
+<p id="branch"></p>
+<div id="first">
+<div class="tiles" id="cards"></div>
+<div class="pair"><section><div class="header"><h2>Can B still tell the sign?</h2><label>Readout noise <select id="noise"><option value="0">None</option><option>1e-12</option><option>1e-10</option><option>1e-9</option><option>1e-8</option><option>1e-7</option></select></label></div>
+<div id="curve"></div><div class="key"><span><i style="background:var(--t)"></i>Current B</span><span><i style="background:var(--g)"></i>Shuffled signs · clean</span></div><p>Free updates since cutoff. The seven measured checkpoints are equally spaced on screen. The band shows a conservative 95% bound for each point. Noise is one Gaussian draw per measured coordinate.</p></section>
+<section><div class="header"><h2>Which measurements help?</h2><label>Lag <select id="lag"><option>0</option><option>1</option><option>4</option><option>16</option><option selected>60</option><option>128</option><option>256</option></select></label></div>
+<div id="bars"></div><p>Clean readings. The white tick marks 50%. Shell means B’s own position and velocity in the 042 equations. The imposed cube angle never enters the decoder.</p></section></div>
+<section class="proof"><h2 id="count"></h2><p id="caption"></p><p>Each sign is compared with nearby labelled calibration examples using B’s current clock residue. The decoder also knows the elapsed lag. No stored B, twin, sender or incoming tape is supplied at test time. Paired differences below are diagnostic only.</p><p id="diag"></p></section></div>
+<div id="second" hidden>
+<div class="tiles" id="cards2"></div><div class="pair"><section><h2>Mirror the starting angles</h2><div id="angle"></div><p>Median signed difference in B’s common phase at lag 256, in radians. Each of the 128 pairs receives the same delivered gain and spring inputs across layouts. Positive and negative offsets exchange the two outer arrow directions.</p></section>
+<section><h2>Can B alone read the phase?</h2><div class="options"><label>Initial counters <select id="clocks"><option value="matched">Matched</option><option value="independent">Independent</option></select></label></div><div id="late"></div><p>One fixed phase threshold per B counter, calibrated on clean starts. Each row adds initial orientation jitter to B in radians. Here A starts within ±0.001 rad of a known bearing. B starts at a known bearing before jitter, with channel offsets (+0.30, 0, −0.30).</p></section></div>
+<section class="proof"><h2>What survived?</h2><p>Once the relative angles and amplitudes settled, a difference in the collective direction could remain. Reading a difference against a twin is easier than identifying a sign from a single receiver with an unknown original direction. The phase experiment above uses a tighter preparation than the main test.</p><p>Both tilted and straight controls keep B’s accumulator at zero. The 55-digit check follows one pair through 4,096 free updates. It tests a finite trajectory and does not set an infinite lifetime.</p></section></div>
+<div class="foot"><a href="README.md">Methods and findings</a><a href="local_scores.csv">Blind scores</a><a href="transplants.csv">Carrier tests</a><a href="registration.csv">Preparation tests</a><a href="precision.csv">Precision check</a></div>
+<script>
+const data=/*DATA*/
+const $=x=>document.getElementById(x),teal='#63e6ce',gold='#ffbd7f',blue='#7ec6ff'
+const pct=v=>(100*v).toFixed(2)+'%',sci=x=>Number(x).toExponential(2).replace('e-','e−')
+const card=(title,n,cap)=>'<article><b>'+n+'</b><small>'+title+'</small><span>'+cap+'</span></article>'
+const bar=(n,v,c)=>'<div class="bar"><span>'+n+'</span><i><u style="width:'+v*100+'%;background:'+c+'"></u></i><b>'+pct(v)+'</b></div>'
+const svg=s=>'<svg class="chart" viewBox="0 0 550 240">'+s+'</svg>'
+const txt=(x,y,v,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+v+'</text>'
+const line=(p,c,w=2.5)=>'<polyline points="'+p.join(' ')+'" stroke="'+c+'" fill="none" stroke-width="'+w+'"/>'
+const dot=(x,y,c)=>'<circle cx="'+x+'" cy="'+y+'" r="4.5" fill="'+c+'" stroke="#101c2a"/>'
+function chart(r,control,tilt){
+ const X=i=>tilt?68+380*(r[i].angle+.6):68+76*i, M=tilt?Math.max(...r.map(a=>Math.abs(a.median)))*1.15:1
+ const Y=v=>tilt?110-95*v/M:202-185*v
+ let s=''
+ for(const v of (tilt?[-1,-.5,0,.5,1]:[0,.25,.5,.75,1])){
+   let y=Y(v*M)
+   s+=line([[61,y],[535,y]],(tilt?v===0:v===.5)?'#5d7894':'#2a3e53',1)+txt(55,y+4,tilt?(v?sci(v*M):'0'):v*100+'%','end')
+ }
+ if(!tilt){
+   const p=r.map((a,i)=>[X(i),Y(a.lo)]).concat(r.map((a,i)=>[X(i),Y(a.hi)]).reverse())
+   s+='<polygon fill="#63e6ce20" points="'+p.join(' ')+'"/>'
+ }
+ for(let i=0;i<r.length;i++)s+=txt(X(i),226,tilt?r[i].angle:r[i].lag)
+ for(const [series,c] of [[control,gold],[r,teal]]){
+   if(!series)continue
+   const p=series.map((a,i)=>[X(i),Y(tilt?a.median:a.accuracy)])
+   s+=line(p,c)+p.map(v=>dot(...v,c)).join('')
+ }
+ return svg(s)
+}
+function draw(){
+ const pick=$('case').value,key=pick.slice(0,2),msg=pick==='ZZ'?'norm':'phase',lag=+$('lag').value
+ const subset=q=>q.condition===key&&q.msg===msg
+ const series=(readout,noise=0)=>data.scores.filter(q=>subset(q)&&q.readout===readout&&+q.noise_sd===noise)
+ const r=series('standard',+$('noise').value),ctrl=series('shuffle'),hit=r.find(q=>+q.lag===lag)
+ $('tilt').disabled=pick==='ZZp'
+ $('branch').textContent='B’s memory accumulator stays at zero throughout. '+({HZ:'A keeps its historical smoother.',IZ:'A uses its current bounded signed product directly. This is a model variant.',ZZp:'Both accumulators are clamped. The phase turn fails to change the donor signals. Choose another sender to explore phase arrangement.',ZZ:'Both accumulators are clamped. A norm change directly alters the donor signal.'})[pick]
+ $('cards').innerHTML=card('At cutoff',pct(r[0].accuracy),'After 7 gated steps')+card('At lag '+lag,pct(hit.accuracy),'512 fresh paired trials')+card('At lag 256',pct(r[6].accuracy),r[6].unresolved+' unresolved signs')
+ $('curve').innerHTML=chart(r,ctrl,false)
+ $('bars').innerHTML=[['standard','Full readout'],['shell','Position + velocity'],['position','Position'],['velocity','Velocity'],['oscillators','Norm + ratio'],['shuffle','Shuffled signs']].map(([k,n],i)=>bar(n,+series(k).find(q=>+q.lag===lag).accuracy,i===5?gold:i>1?blue:teal)).join('')
+ $('count').textContent='Lag '+lag+'  ·  '+hit.right+' correct, '+hit.wrong+' incorrect, '+hit.unresolved+' unresolved'
+ $('caption').textContent='Each unresolved sign scores half. The 95% interval is '+pct(hit.lo)+' to '+pct(hit.hi)+'. A score of 50% may mean every reading is unresolved.'
+ $('diag').textContent='Median absolute separation of opposite messages in the first test cohort at this lag  ·  '+data.gaps.filter(q=>subset(q)&&+q.lag===lag).map(q=>q.field+'  '+sci(q.median_abs)).join('     /     ')
+ const angles=data.angles.filter(q=>q.key===key)
+ $('cards2').innerHTML=[1,3,5].map(i=>card('Offset '+angles[i].angle+' rad',sci(angles[i].median),'Paired phase gap · rad')).join('')
+ $('angle').innerHTML=chart(angles,null,true)
+ $('late').innerHTML=data.late.filter(q=>subset(q)&&q.clock===$('clocks').value&&+q.tilt===.3).map(q=>bar(+q.preparation_sd?'σ '+q.preparation_sd:'Clean',+q.accuracy,+q.preparation_sd?blue:teal)).join('')
+}
+function tab(second){
+ if(second&&$('case').value==='ZZp')return
+ $('case').options[2].disabled=second
+ $('first').hidden=second;$('second').hidden=!second
+ $('trace').setAttribute('aria-pressed',!second);$('tilt').setAttribute('aria-pressed',second)
+ draw()
+}
+$('trace').onclick=()=>tab(false);$('tilt').onclick=()=>tab(true)
+for(const e of document.querySelectorAll('select'))e.onchange=draw
+draw()
+</script></html>

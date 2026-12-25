@@ -1,0 +1,78 @@
+{
+  "preset": "High noise",
+  "seed": 24,
+  "script": "variant_1.py",
+  "domains": 200,
+  "steps": 1500,
+  "noise": 0.15,
+  "coupling": 0.07,
+  "bias": 0.0,
+  "rules": [
+    "Historical",
+    "Restoring"
+  ],
+  "axes": [
+    "rule",
+    "update",
+    "domain",
+    "phase"
+  ],
+  "dtype": "<f8",
+  "samples": "post-update, radians, update 1 at index 0",
+  "shape": [
+    2,
+    1500,
+    200,
+    3
+  ],
+  "header": 128,
+  "numpy": "2.4.4",
+  "rng": "RandomState MT19937",
+  "mu": [
+    0.12,
+    -0.12
+  ],
+  "kappa": 0.25,
+  "eta6": 0.2,
+  "eta8": 0.2,
+  "neutral_cutoff": 0.3,
+  "phi0": 0.0,
+  "drift": [
+    -0.1,
+    0.1
+  ],
+  "summary": [
+    {
+      "rule": "Historical",
+      "samples": 300000,
+      "neutral": 3811,
+      "A": 1811,
+      "B": 2000,
+      "min_neutral_S": 0.9018419057970476,
+      "min_neutral_peak": 0.9778163193264919,
+      "negative": 144185,
+      "positive": 152004,
+      "octagonal": 6326,
+      "hexagonal": 6408,
+      "middle": 287266,
+      "direct": 11660,
+      "via_neutral": 700
+    },
+    {
+      "rule": "Restoring",
+      "samples": 300000,
+      "neutral": 3515,
+      "A": 1578,
+      "B": 1937,
+      "min_neutral_S": 0.9011779531530564,
+      "min_neutral_peak": 0.9776639493670259,
+      "negative": 148673,
+      "positive": 147812,
+      "octagonal": 6399,
+      "hexagonal": 8392,
+      "middle": 285209,
+      "direct": 11498,
+      "via_neutral": 631
+    }
+  ]
+}

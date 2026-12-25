@@ -1,0 +1,3 @@
+Saved both helicity controls. Shared corridor and Fourier columns in summary.csv use the flip-on data.
+stages.csv contains independent values for each condition. Raw amplitudes retained.
+Finished SRG control pair

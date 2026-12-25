@@ -1,0 +1,62 @@
+#seedLab{display:grid;grid-template-columns:244px minmax(0,1fr) 245px;gap:12px;min-height:0}
+#seedLab .middle{position:relative;min-width:0;grid-template-rows:minmax(420px,1.85fr) minmax(225px,1fr);gap:12px}
+#seedLab .viewport{grid-template-rows:auto auto minmax(0,1fr) auto}
+#seedLab .viewport>.bar:first-child{border-bottom:1px solid var(--line)}
+#seedLab .bar,#sdTabs{flex-wrap:wrap;gap:4px}
+#sdTabs button{padding:7px 10px}
+#seedLab .sdMeta{color:#b9d1e6;font:12px var(--mono);padding-bottom:3px}
+#sdCaption{color:#cde5fc}
+#sdView,#sdMetric{max-width:100%}
+.sdCanvas{position:relative;min-width:0;min-height:0}
+.sdCanvas canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#sdChart{cursor:crosshair;touch-action:none}
+#sdImage.pick{cursor:crosshair}
+#sdInputs button:disabled{opacity:.5;cursor:default}
+#sdInputs label select{max-width:100%}
+#sdHint{padding:9px 14px;border-top:1px solid var(--line);color:#afc4d9;font-size:12px;text-align:center}
+#sdBusy{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:20px;border-radius:12px;background:#0a131ff2;color:#c7deef}
+#sdInputs label{font-size:12px;display:flex;flex-direction:column;gap:5px;color:#bbcee0;margin-bottom:12px}
+#sdInputs .fields{gap:0 10px}
+#sdInputs select,#sdInputs input{width:100%;font-size:13px}
+#seedLab small{display:block;margin:7px 0;line-height:1.55}
+#sdInputs button{width:100%;margin-bottom:6px;font-size:12px}
+#sdInputs h3,#sdResults h3{margin:14px 0 10px}
+#sdResults{padding:0 15px}
+#sdResults section+section{border-top:1px solid var(--line);margin-top:14px}
+#sdResults .row{font-size:12px;justify-content:space-between;gap:5px;color:#c3d4e6;margin:8px 0;flex-wrap:wrap}
+#sdResults b{font:13px var(--mono);color:#edf5ff}
+#sdResults strong{color:var(--teal);font:24px var(--mono);display:block;margin-bottom:6px}
+#seedLab .action{padding:12px}
+#seedLab .action button{font-size:13px;white-space:normal}
+#sdMore{margin:6px 0 0}
+#sdConfig{padding-bottom:0}
+#sdLegend{display:flex;gap:10px;flex-wrap:wrap;color:#c5daef;font:12px var(--mono)}
+#sdSlider{flex:1;min-width:40px;margin:0 4px}
+#sdStep{width:76px;padding:5px;font:13px var(--mono)}
+#sdPlay,#sdTag{color:var(--teal)}
+#sdDialog{width:min(600px,94vw);color:var(--ink);padding:0;max-height:85vh;overflow:auto}
+#sdText{padding:20px;color:#bbcee5;line-height:1.6}
+#sdText p+p{margin-top:12px}
+#seedLab [data-active=true]{border-color:var(--teal);color:var(--teal)}
+#sdMode.pending{color:var(--warm)}
+@media(max-width:1250px){#seedLab{grid-template-columns:210px minmax(0,1fr) 210px;gap:8px}#sdTabs button{padding:6px}#sdInputs,#sdResults{padding:10px}#seedLab .bar{padding:7px 9px}}
+@media(max-width:1090px){
+ #observations:has(#seedLab:not([hidden])){height:auto!important}
+ #seedLab{grid-template-columns:215px minmax(0,1fr);grid-template-rows:795px auto}
+ #seedLab .readings{grid-column:1/-1}
+ #sdResults{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px}
+ #sdResults section+section{border:0;margin:0}
+ #seedLab .readings .action{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+ #seedLab .readings .action button{margin:0;flex:1 1 130px}
+}
+@media(max-width:760px){
+ #seedLab{display:flex;flex-direction:column}
+ #seedLab .middle{order:-1;grid-template-rows:480px 265px}
+ #sdTabs{flex:1 1 255px}
+ #sdTabs button{font-size:11px;flex:auto}
+ #sdInputs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ #sdInputs>*{min-width:0}#sdInputs .fields,#sdInputs h3,#sdInputs small{grid-column:1/-1}
+ #sdHint{font-size:11px;padding:8px}
+ #seedLab .bar select{font-size:11px}
+ #sdCaption{font-size:11px}
+}

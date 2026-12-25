@@ -1,0 +1,66 @@
+stage changes [1, 4, 7, 10] 4 turns 769 overlap 3
+events 770 steps 1 770 last valid pair 770
+ step     t  q  stage  stage_change       Z_norm       chiral        macro  gate_open   turn_deg  event  omega_norm
+  767 38.35 11      6         False 1.078867e-10 3.925231e-17 1.078867e-10       True  21.090576   True    3.040258
+  768 38.40  0      6         False 1.166562e-10 3.925231e-17 1.166562e-10       True 158.909399   True    3.040258
+  769 38.45  1      6         False 1.018378e-10 3.925231e-17 1.018378e-10       True  21.090586   True    3.040258
+  770 38.50  2      6         False 1.101157e-10 3.925231e-17 1.101157e-10       True 158.909461   True    3.040258
+  771 38.55  3      6         False 9.612805e-11 3.925231e-17 9.612807e-11      False        NaN  False    3.040258
+  772 38.60  4      6         False 1.039418e-10 3.925231e-17 1.039418e-10      False        NaN  False    3.040258
+  773 38.65  5      6         False 9.073849e-11 3.925231e-17 9.073847e-11      False        NaN  False    3.040258
+ step       t  q  stage  stage_change       Z_norm       chiral  macro  gate_open  turn_deg  event  omega_norm
+59999 2999.95 11      6         False 3.925231e-17 3.925231e-17    0.0      False       NaN  False    3.040258
+box first, number of bad rows, bad steps, maximum 773 118454 59227 43577.035385808456
+first bad {'step': 773, 'body': 0, 'x': 0.07041838367381281, 'y': -1.555535416914012, 'z': 0.034010460211932485, 'vx': -15.767783722805852, 'vy': -54.75403241197243, 'vz': 19.607874908614647}
+largest change {'step': 773.0, 'event': 0.0, 'body': 2.0, 'dv': 120.5245089583932, 'extent': 1.373342537473131, 'd6': 13.994613507828035}
+largest event change {'step': 401.0, 'event': 1.0, 'body': 1.0, 'dv': 60.29682341435375, 'extent': 0.9169231915046367, 'd6': 18.130683757316334}
+last aligned outside events [771]
+body 0 y before reflection, after one, after two 3.555535416914012 -1.555535416914012 -0.4444645830859879
+reset_group sector  rows  six_ray  assigned  any_twelve  median_error_deg  assigned_3d
+       free    all  2310     1155      2310        2310          0.000000         2310
+       free   even  1155     1155      1155        1155          0.000000         1155
+       free    odd  1155        0      1155        1155          0.000000         1155
+   switched    all  1113      387       659         799          8.160226          389
+   switched   even   558      335       321         393          8.613940          182
+   switched    odd   555       52       338         406          7.774201          207
+free all three within 10 degrees 770 also matching 770
+template free 770 matches 770 minimum margin 0.999999999999998 minimum magnitude 1.0
+col_0    0    1    2    3
+row_0                    
+0      192    0    0    0
+1        0  193    0    0
+2        0    0  193    0
+3        0    0    0  192
+gravity all three within 10 degrees 73 also matching 73
+template gravity 371 matches 329 minimum margin 0.000505421900746243 minimum magnitude 0.007985264602470737
+col_0   0   1   2   3
+row_0                
+0      83   5   1   4
+1       9  79   4   1
+2       0   6  83   4
+3       6   1   1  84
+score with template + 0 329
+score with template + 1 19
+score with template + 2 3
+score with template + 3 20
+last 300 valid angles 21.090576214684127 158.90946061102846
+tail fit 21.090581178999095
+     run                      group  steps   rows  aligned  fraction      mean_d6      max_d12  mean_speed     max_dv  outside
+    free                        all  59999 179997   178842  0.993583 1.925032e-01 5.684342e-14    0.200000   0.400000        0
+    free                     events    770   2310     1155  0.500000 1.500000e+01 5.684342e-14    0.200000   0.103528        0
+    free                 non_events  59229 177687   177687  1.000000 1.657581e-14 5.684342e-14    0.200000   0.400000        0
+    free                gravity_off  59999 179997   178842  0.993583 1.925032e-01 5.684342e-14    0.200000   0.400000        0
+    free     non_events_before_exit      2      6        6  1.000000 1.657933e-14 4.973799e-14    0.200000   0.000000        0
+    free            from_first_exit  59227 177681   177681  1.000000 1.657581e-14 5.684342e-14    0.200000   0.400000        0
+switched                        all  59999 179997      985  0.005472 1.702417e+01 1.499388e+01   39.662224 120.524509   118454
+switched                     events    770   2310      984  0.425974 1.515672e+01 1.499388e+01    0.312746  60.296823        0
+switched                 non_events  59229 177687        1  0.000006 1.704845e+01 1.497600e+01   40.173782 120.524509   118454
+switched                gravity_off    399   1197      597  0.498747 1.503759e+01 5.684342e-14    0.200000   0.103528        0
+switched                 gravity_on  59600 178800      388  0.002170 1.703747e+01 1.499388e+01   39.926409 120.524509   118454
+switched             gravity_events    371   1113      387  0.347709 1.528483e+01 1.499388e+01    0.434000  60.296823        0
+switched        gravity_events_even    186    558      335  0.600358 9.715177e+00 1.498972e+01    0.426327  36.471605        0
+switched         gravity_events_odd    185    555       52  0.093694 2.088459e+01 1.499388e+01    0.441715  60.296823        0
+switched gravity_events_before_exit    371   1113      387  0.347709 1.528483e+01 1.499388e+01    0.434000  60.296823        0
+switched     non_events_before_exit      2      6        1  0.166667 1.276758e+01 1.497600e+01   29.974216  89.792029        0
+switched            from_first_exit  59227 177681        0  0.000000 1.704859e+01 1.399461e+01   40.174126 120.524509   118454
+config {'n_steps': 60000, 'dt': 0.05, 'seed': 1234, 'v0': 0.2, 'spawn_spread': 0.15, 'event_turn_deg': 15.0, 'enable_gravity': True, 'events_before_gravity': 400, 'G': 1.0, 'soft': 0.01, 'grav_dt': None, 'out_dir': 'outputs/threebody_probe', 'run_id': '20260130_155315_b755fe2a', 'd24_steps': 12}

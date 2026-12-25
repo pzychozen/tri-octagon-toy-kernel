@@ -1,0 +1,40 @@
+{
+  "s": 0.84,
+  "decay": 0.98,
+  "noise": 0.15,
+  "pulse": true,
+  "seed": 42,
+  "cut": 720,
+  "read": 60,
+  "pairs": 64,
+  "test": [
+    {
+      "rule": "Disconnected",
+      "during": 0.5,
+      "after": 0.5,
+      "gap": 0,
+      "opens": 0
+    },
+    {
+      "rule": "Always",
+      "during": 1,
+      "after": 0.9765625,
+      "gap": 3.0492895860762994,
+      "opens": 1
+    },
+    {
+      "rule": "Gate",
+      "during": 1,
+      "after": 0.9453125,
+      "gap": 1.76002575600465,
+      "opens": 0.057421875
+    },
+    {
+      "rule": "Shift 30°",
+      "during": 0.5,
+      "after": 0.5,
+      "gap": 0,
+      "opens": 0.057421875
+    }
+  ]
+}

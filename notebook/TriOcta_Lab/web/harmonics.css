@@ -1,0 +1,49 @@
+#cubeLab .hgGroup{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#cubeLab .hgGroup button{flex:auto}
+#cubeLab.hgWorkspace .scroller>.hgGroup{margin:7px 0 11px}
+#cubeLab.hgWorkspace .scroller .hgCheck{display:flex;flex-direction:row;gap:8px;align-items:center}
+#cubeLab [data-hg=export],#cubeLab [data-hg=return],#cubeLab #cuGate{color:var(--teal)}
+#cubeLab .hgGroup button.picked,#cubeLab .hgGroup [data-hg=play]{background:#64e7cd;color:#071820}
+#cubeLab [data-hg=play]{min-width:76px}
+.hgMiddle{display:grid;min-width:0;min-height:0;gap:10px;grid-template-rows:minmax(0,1.15fr) minmax(0,1fr) auto}
+.hgPlot{display:grid;grid-template-rows:auto minmax(0,1fr);min-width:0}
+.hgPlot>div:last-child{position:relative;min-height:0;background:radial-gradient(ellipse at center,#12293d,#0a1522 85%)}
+.hgPlot .bar{font-size:12px;flex-wrap:wrap;gap:5px;border-bottom:1px solid var(--line);color:var(--quiet)}
+.hgPlot .bar b{color:var(--ink);font-size:13px;font-weight:600}
+.hgTransport{background:var(--card);border:1px solid var(--line);padding:10px 13px;border-radius:12px}
+.hgTransport .hgGroup+.hgGroup{margin-top:9px}
+#cubeLab .hgTransport .hgGroup:first-child button{flex:0 0 auto}
+#hgSeek{flex:auto;width:65px}
+#cubeLab .hgTransport output{width:71px;text-align:right;color:var(--teal)}
+#cubeLab .hgTransport .hgGroup:last-child button{font:12px var(--mono);padding:4px 5px}
+#cubeLab.hgWorkspace .cuSide .subhead{flex-wrap:wrap;gap:4px}
+#cubeLab.hgWorkspace h2{font-size:15px}
+#cubeLab.hgWorkspace .reading{font-size:20px}
+#cubeLab.hgWorkspace .row{flex-wrap:wrap;gap:1px 4px}
+#cubeLab.hgWorkspace .row b{font-size:12px}
+#cubeLab.hgWorkspace table{border-collapse:collapse;font:12px/1.8 var(--mono);width:100%;margin:9px 0;color:#dbe9f7}
+#cubeLab.hgWorkspace th{font:11px/2 'Segoe UI',sans-serif;color:#93adc7}
+#cubeLab.hgWorkspace td,#cubeLab.hgWorkspace th{text-align:right;border-bottom:1px solid #243449;padding:1px 2px}
+#cubeLab.hgWorkspace td:first-child,#cubeLab.hgWorkspace th:first-child{text-align:left}
+#hgB{cursor:crosshair}
+.hgStatus{padding:24px;grid-column:1/-1}
+@media(max-width:1230px){
+ #cubeLab.hgWorkspace table{font-size:11px}
+ #cubeLab.hgWorkspace .hgGroup button{padding:5px 6px}
+ #cubeLab.hgWorkspace .cuTop button{font-size:11px;padding:5px 6px}
+}
+@media(max-width:940px){
+ .hgMiddle{min-height:670px}
+ #cubeLab.hgWorkspace .cuSide{min-height:0}
+ #hgStats{columns:2;column-gap:30px}
+ #hgStats>*{break-inside:avoid}
+}
+@media(max-width:710px){
+ #cubeLab.hgWorkspace .hgMiddle{order:-1;min-height:635px;grid-template-rows:260px 235px auto}
+ #cubeLab.hgWorkspace .cuTop .modes{width:100%;grid-template-columns:repeat(3,1fr)}
+ #cubeLab.hgWorkspace .cuTop .modes button{white-space:normal}
+ #cubeLab.hgWorkspace .hgTransport{padding:8px}
+ #hgStats{columns:auto}
+ #cubeLab.hgWorkspace table{font-size:12px}
+ .hgPlot .bar{font-size:11px}
+}

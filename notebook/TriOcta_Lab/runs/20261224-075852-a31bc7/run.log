@@ -1,0 +1,53 @@
+case_001  g = 0.66   ε = 0.003   λ = 0.0
+[ok] wrote: case_001\bottomlid_summary.csv
+[ok] plots + npz in: case_001
+case_002  g = 0.66   ε = 0.003   λ = 0.02
+[ok] wrote: case_002\bottomlid_summary.csv
+[ok] plots + npz in: case_002
+case_003  g = 0.6625   ε = 0.003   λ = 0.0
+[ok] wrote: case_003\bottomlid_summary.csv
+[ok] plots + npz in: case_003
+case_004  g = 0.6625   ε = 0.003   λ = 0.02
+[ok] wrote: case_004\bottomlid_summary.csv
+[ok] plots + npz in: case_004
+case_005  g = 0.665   ε = 0.003   λ = 0.0
+C:\Users\Notandi\miniconda3\envs\torment\Lib\site-packages\numpy\linalg\_linalg.py:2767: RuntimeWarning: overflow encountered in dot
+  sqnorm = x.dot(x)
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:52: RuntimeWarning: overflow encountered in multiply
+  nonlinear = eps * Omega * (k_vals - np.abs(Omega) ** 2)
+C:\Users\Notandi\miniconda3\envs\torment\Lib\site-packages\numpy\linalg\_linalg.py:2765: RuntimeWarning: overflow encountered in dot
+  sqnorm = x_real.dot(x_real) + x_imag.dot(x_imag)
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:83: RuntimeWarning: overflow encountered in scalar multiply
+  [float(np.imag(np.conj(O2) * O3)),
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:83: RuntimeWarning: invalid value encountered in scalar multiply
+  [float(np.imag(np.conj(O2) * O3)),
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:84: RuntimeWarning: invalid value encountered in scalar multiply
+  float(np.imag(np.conj(O3) * O1)),
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:85: RuntimeWarning: invalid value encountered in scalar multiply
+  float(np.imag(np.conj(O1) * O2))], dtype=float
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\v40\su3_basis.py:17: RuntimeWarning: overflow encountered in square
+  w = np.abs(Omega)**2
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\v40\su3_basis.py:20: RuntimeWarning: invalid value encountered in divide
+  w = w / s
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:52: RuntimeWarning: invalid value encountered in multiply
+  nonlinear = eps * Omega * (k_vals - np.abs(Omega) ** 2)
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:52: RuntimeWarning: overflow encountered in square
+  nonlinear = eps * Omega * (k_vals - np.abs(Omega) ** 2)
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:53: RuntimeWarning: invalid value encountered in dot
+  coupling = g * self.L.dot(Omega)
+[ok] wrote: case_005\bottomlid_summary.csv
+[ok] plots + npz in: case_005
+case_006  g = 0.665   ε = 0.003   λ = 0.02
+[ok] wrote: case_006\bottomlid_summary.csv
+[ok] plots + npz in: case_006
+case_007  g = 0.6675   ε = 0.003   λ = 0.0
+[ok] wrote: case_007\bottomlid_summary.csv
+[ok] plots + npz in: case_007
+case_008  g = 0.6675   ε = 0.003   λ = 0.02
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:84: RuntimeWarning: overflow encountered in scalar multiply
+  float(np.imag(np.conj(O3) * O1)),
+C:\TORMENT\TRIOCTAGON_new\research\NGI_PAPER_BY_PAPER_20261224_01\TriOcta_Lab\kernel_torment\core.py:85: RuntimeWarning: overflow encountered in scalar multiply
+  float(np.imag(np.conj(O1) * O2))], dtype=float
+[ok] wrote: case_008\bottomlid_summary.csv
+[ok] plots + npz in: case_008
+Finished Geometric dominance

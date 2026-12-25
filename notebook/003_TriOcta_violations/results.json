@@ -1,0 +1,444 @@
+{
+  "sources": {
+    "../001_TriOctagon/TriOctagon.pdf": "851d69441a227fc9015e5581c395fa5743d6ced3125ba956a7c61689bf6a3ba4",
+    "../002_D24/TriOctagon_D24-CP-Octant-Ridge.pdf": "624111d01f327519bb3f8764b68c87e8925a622ef7c4f5183cfa40c1cfff751b",
+    "TriOcta_violations.pdf": "f3c5e0030edc82b233585d40c7dd42ae4046a4c5a81576e798511b4eeee5af87"
+  },
+  "python": "3.11.15",
+  "sympy": "1.14.0",
+  "method": "Exact integer and symbolic checks. Decimals for display only. No random inputs.",
+  "discrete": {
+    "rotation_nodes_deg": [
+      0,
+      30,
+      60,
+      90,
+      120,
+      150,
+      180,
+      210,
+      240,
+      270,
+      300,
+      330
+    ],
+    "steps": [
+      {
+        "n": 0,
+        "advance_deg": 0,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "0"
+      },
+      {
+        "n": 1,
+        "advance_deg": 15,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 2,
+        "advance_deg": 30,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "2*lambda0"
+      },
+      {
+        "n": 3,
+        "advance_deg": 45,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "3*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 4,
+        "advance_deg": 60,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "4*lambda0"
+      },
+      {
+        "n": 5,
+        "advance_deg": 75,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "5*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 6,
+        "advance_deg": 90,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "6*lambda0"
+      },
+      {
+        "n": 7,
+        "advance_deg": 105,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "7*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 8,
+        "advance_deg": 120,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "8*lambda0"
+      },
+      {
+        "n": 9,
+        "advance_deg": 135,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "9*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 10,
+        "advance_deg": 150,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "10*lambda0"
+      },
+      {
+        "n": 11,
+        "advance_deg": 165,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "11*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 12,
+        "advance_deg": 180,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "12*lambda0"
+      },
+      {
+        "n": 13,
+        "advance_deg": 195,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "13*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 14,
+        "advance_deg": 210,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "14*lambda0"
+      },
+      {
+        "n": 15,
+        "advance_deg": 225,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "15*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 16,
+        "advance_deg": 240,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "16*lambda0"
+      },
+      {
+        "n": 17,
+        "advance_deg": 255,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "17*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 18,
+        "advance_deg": 270,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "18*lambda0"
+      },
+      {
+        "n": 19,
+        "advance_deg": 285,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "19*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 20,
+        "advance_deg": 300,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "20*lambda0"
+      },
+      {
+        "n": 21,
+        "advance_deg": 315,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "21*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 22,
+        "advance_deg": 330,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "22*lambda0"
+      },
+      {
+        "n": 23,
+        "advance_deg": 345,
+        "modulation": "-cos(12*phi)",
+        "log_scale_ratio": "23*lambda0 + lambda1*cos(12*phi)"
+      },
+      {
+        "n": 24,
+        "advance_deg": 360,
+        "modulation": "cos(12*phi)",
+        "log_scale_ratio": "24*lambda0"
+      }
+    ],
+    "scope": "Only the printed phase and curvature updates. No identity map or threshold assumed."
+  },
+  "phase": {
+    "derivative": "-12*sin(12*phi)",
+    "stationary": [
+      {
+        "phi_deg": "0",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -90
+      },
+      {
+        "phi_deg": "15",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -60
+      },
+      {
+        "phi_deg": "30",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -30
+      },
+      {
+        "phi_deg": "45",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 0
+      },
+      {
+        "phi_deg": "60",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 30
+      },
+      {
+        "phi_deg": "75",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 60
+      },
+      {
+        "phi_deg": "90",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 90
+      },
+      {
+        "phi_deg": "105",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 120
+      },
+      {
+        "phi_deg": "120",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 150
+      },
+      {
+        "phi_deg": "135",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -180
+      },
+      {
+        "phi_deg": "150",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -150
+      },
+      {
+        "phi_deg": "165",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -120
+      },
+      {
+        "phi_deg": "180",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -90
+      },
+      {
+        "phi_deg": "195",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -60
+      },
+      {
+        "phi_deg": "210",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -30
+      },
+      {
+        "phi_deg": "225",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 0
+      },
+      {
+        "phi_deg": "240",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 30
+      },
+      {
+        "phi_deg": "255",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 60
+      },
+      {
+        "phi_deg": "270",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 90
+      },
+      {
+        "phi_deg": "285",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 120
+      },
+      {
+        "phi_deg": "300",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": 150
+      },
+      {
+        "phi_deg": "315",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -180
+      },
+      {
+        "phi_deg": "330",
+        "cos12phi": "1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -150
+      },
+      {
+        "phi_deg": "345",
+        "cos12phi": "-1",
+        "slope_per_radian": "0",
+        "delta_CP_principal_deg": -120
+      }
+    ],
+    "printed_family": [
+      {
+        "phi_deg": "-15/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": -105
+      },
+      {
+        "phi_deg": "45/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": -45
+      },
+      {
+        "phi_deg": "105/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": 15
+      },
+      {
+        "phi_deg": "165/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": 75
+      },
+      {
+        "phi_deg": "225/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": 135
+      },
+      {
+        "phi_deg": "285/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": -165
+      },
+      {
+        "phi_deg": "345/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": -105
+      },
+      {
+        "phi_deg": "405/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": -45
+      },
+      {
+        "phi_deg": "465/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": 15
+      },
+      {
+        "phi_deg": "525/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": 75
+      },
+      {
+        "phi_deg": "585/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": 135
+      },
+      {
+        "phi_deg": "645/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": -165
+      }
+    ],
+    "printed_distinct_CP_angles": [
+      -165,
+      -105,
+      -45,
+      15,
+      75,
+      135
+    ],
+    "angles_for_proposed_pair": [
+      {
+        "phi_deg": "-15/2",
+        "cos12phi": "0",
+        "slope_per_radian": "12",
+        "delta_CP_principal_deg": -105
+      },
+      {
+        "phi_deg": "15/2",
+        "cos12phi": "0",
+        "slope_per_radian": "-12",
+        "delta_CP_principal_deg": -75
+      }
+    ]
+  },
+  "continuous": {
+    "exponent": "12/pi",
+    "exponent_decimal": "3.81971863421",
+    "p_minus_11_over_3": "0.153051967539",
+    "mean_factor": "1",
+    "mean_rhs": "A*kappa**(12/pi)",
+    "mean_rhs_log_slope": "12/pi",
+    "local_slope": "12*(-pi*dphi_dlogkappa*eta*sin(12*phi) + eta*cos(12*phi) + 1)/(pi*(eta*cos(12*phi) + 1))",
+    "modulation_bounds_by_eta": {
+      "0": [
+        "1",
+        "1"
+      ],
+      "19/20": [
+        "1/20",
+        "39/20"
+      ]
+    },
+    "scope": "Uniform phase average at fixed positive scale. No time averaging or PDE simulation."
+  }
+}

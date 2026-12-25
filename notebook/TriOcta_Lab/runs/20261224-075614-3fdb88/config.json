@@ -1,0 +1,17 @@
+{
+  "key": "theta",
+  "params": {
+    "alpha": [
+      0.25,
+      0.5,
+      1.0,
+      1.5
+    ],
+    "steps": 200,
+    "dt": 0.05
+  },
+  "title": "Theta ladder",
+  "created": "2026-12-24T07:56:14",
+  "kernel": "kernel_torment 0.1.0",
+  "shared_state": true
+}

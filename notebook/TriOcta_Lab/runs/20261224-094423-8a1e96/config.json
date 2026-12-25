@@ -1,0 +1,13 @@
+{
+  "key": "srg",
+  "params": {
+    "launch": "Balanced",
+    "sector": "Positive",
+    "steps": 120,
+    "half_life": 3.0
+  },
+  "title": "SRG control pair",
+  "created": "2026-12-24T09:44:23",
+  "kernel": "November 2025 SRG transfer",
+  "shared_state": false
+}

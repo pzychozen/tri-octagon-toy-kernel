@@ -1,0 +1,23 @@
+{
+  "key": "sims_ensemble",
+  "params": {
+    "eps": [
+      0.0002
+    ],
+    "g": [
+      0.6668,
+      0.667,
+      0.6672
+    ],
+    "seed_lo": 0,
+    "seed_hi": 5,
+    "steps": 2000,
+    "dt": 0.02776,
+    "k3_scale": 1.0,
+    "lambda_phase": 0.001
+  },
+  "title": "SIMS ensemble",
+  "created": "2026-12-24T10:39:30",
+  "kernel": "kernel_torment 0.1.0 · paired seeds",
+  "shared_state": false
+}

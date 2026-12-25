@@ -1,0 +1,83 @@
+================================================================================
+PORTAL STABILITY MAP — Parameter Sweep
+================================================================================
+
+--- Phase Diagram 1: throat_k vs damping (α=0.03, mutual=0.10) ---
+
+   tk\damp      0.50      0.70      0.80      0.90      0.95
+------------------------------------------------------------
+      0.00         ★         ★         ★         ★         ★
+      0.02         ★         ★         ★         ★         ★
+      0.05         ★         ★         ★         ★         ★
+      0.10         ★         ★         ★         ★         ★
+      0.15         ★         ★         ★         ★         ★
+      0.20         ★         ★         ★         ★         ★
+      0.30         ★         ★         ★         ★         ★
+
+  ★=Stable  ~=Oscillatory  ↗=Escape  ✗=Chirality leak  ◇=Weak leak  ?=Mixed
+
+  Regime counts: {'STABLE': 35}
+
+
+--- Phase Diagram 2: alpha vs throat_k (damping=0.8, mutual=0.10) ---
+
+      α\tk      0.00      0.02      0.05      0.10      0.15      0.20      0.30
+--------------------------------------------------------------------------------
+      0.00         ★         ★         ★         ★         ★         ★         ★
+      0.01         ★         ★         ★         ★         ★         ★         ★
+      0.03         ★         ★         ★         ★         ★         ★         ★
+      0.05         ★         ★         ★         ★         ★         ★         ★
+      0.10         ★         ★         ★         ★         ★         ★         ★
+
+  Regime counts: {'STABLE': 35}
+
+
+--- Phase Diagram 3: mutual_k vs throat_k (α=0.03, damping=0.8) ---
+
+     mk\tk      0.00      0.02      0.05      0.10      0.15      0.20      0.30
+--------------------------------------------------------------------------------
+      0.00         ↗         ↗         ★         ★         ★         ★         ★
+      0.02         ↗         ★         ★         ★         ★         ★         ★
+      0.05         ★         ★         ★         ★         ★         ★         ★
+      0.10         ★         ★         ★         ★         ★         ★         ★
+      0.15         ★         ★         ★         ★         ★         ★         ★
+
+  Regime counts: {'ESCAPE': 3, 'STABLE': 32}
+
+
+================================================================================
+BOUNDARY ANALYSIS — Where do regime transitions happen?
+================================================================================
+
+--- Minimum throat_k for stability (α=0.03, mutual=0.10) ---
+  damping=0.50: min throat_k = 0.00 (energy=3.5542, drift=0.0822)
+  damping=0.70: min throat_k = 0.00 (energy=3.5544, drift=0.0822)
+  damping=0.80: min throat_k = 0.00 (energy=3.5545, drift=0.0822)
+  damping=0.90: min throat_k = 0.00 (energy=3.5546, drift=0.0822)
+  damping=0.95: min throat_k = 0.00 (energy=3.5546, drift=0.0822)
+
+--- Does the portal work WITHOUT amplitude coupling? (α=0) ---
+  throat_k=0.00: STABLE (E=3.5480)
+  throat_k=0.02: STABLE (E=3.5778)
+  throat_k=0.05: STABLE (E=3.6018)
+  throat_k=0.10: STABLE (E=3.6203)
+  throat_k=0.15: STABLE (E=3.6288)
+  throat_k=0.20: STABLE (E=3.6333)
+  throat_k=0.30: STABLE (E=3.6378)
+
+--- Stability basin summary ---
+  Total configurations tested: 105
+  Stable portal: 102 (97.1%)
+  Shell escape:  3 (2.9%)
+  Chirality leak: 0 (0.0%)
+  Other: 0
+
+  → BROAD BASIN: Portal is stable over majority of parameter space
+
+================================================================================
+The portal stability map is complete.
+================================================================================
+sweep_slots Counter({'STABLE': 102, 'ESCAPE': 3}) fallback 9 opposed 105
+sweep_unique Counter({'STABLE': 88, 'ESCAPE': 3}) fallback 9 opposed 91
+Outside STABLE [(0.03, 0.0, 0.0, 0.8), (0.03, 0.02, 0.0, 0.8), (0.03, 0.0, 0.02, 0.8)]
+largest cancellation residual 0.0

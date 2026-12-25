@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tri-Octagon · Face centers</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 Arial,"DejaVu Sans",sans-serif;color:#132f42;margin:0;background:#f4f6f3}main{max-width:1120px;margin:auto;padding:26px}
+header{border-bottom:1px solid #b8c7c6;display:flex;justify-content:space-between;align-items:center;padding-bottom:14px} .eyebrow,header,legend{font:700 12px/1.4 Arial,"DejaVu Sans",sans-serif;letter-spacing:.085em;text-transform:uppercase;color:#086c64}
+h1{font:normal clamp(28px,4.2vw,46px)/1.1 Georgia,serif;margin:25px 0 12px}p{margin:8px 0 18px}button,select{font:600 14px/1.4 Arial,"DejaVu Sans",sans-serif;background:#fff;border:1px solid #c2cdcf;color:#243f4c;padding:9px 13px;border-radius:8px;cursor:pointer;min-height:40px}button:hover,select:hover{border-color:#00796d;background:#eff9f7}button.on{border-color:var(--c,#00796d);background:var(--c,#00796d);color:white}button:focus-visible,select:focus-visible,svg:focus-visible{outline:3px solid #e69834;outline-offset:3px}section{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(315px,1fr);gap:16px;margin:20px 0}
+article,aside{background:#fff;border:1px solid #dae1e1;border-radius:14px;padding:20px}article{display:flex;flex-direction:column;justify-content:space-between}aside{background:#fbfcfb}
+svg{width:100%;max-height:54vh;min-height:280px;cursor:grab;touch-action:none;user-select:none}svg:active{cursor:grabbing}
+.row{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}.options,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}label{cursor:pointer;display:flex;align-items:center;gap:5px;font-size:14px}input{width:16px;height:16px;accent-color:#00796d}fieldset{border:0;border-top:1px solid #ccd7d9;padding:10px 0;margin:13px 0 0}legend{padding:0 7px 0 0}
+small,.muted,footer{color:#4c6270;font-size:13px}#pair>div{display:grid;grid-template-columns:32px 1fr 1fr;gap:7px;align-items:center;margin:6px 0}#pair span{font-weight:bold;color:var(--c)}
+#result{background:#e8f5f1;color:#155a51;border-radius:8px;padding:12px 14px;font-size:14px;margin:8px 0}#result.minus{background:#fff1e6;color:#943c27}#result strong{display:block;margin-bottom:5px;font-size:16px}
+#viewbar{justify-content:center}.guide{line-height:1.55;margin-top:10px;font-size:14px}footer{margin:14px 0}.key{font-weight:bold;font-size:13px} .key b{display:inline-block;min-width:9px;height:9px;border-radius:50%;margin:0 5px 0 0}#axis{font:15px monospace;color:#173d50}
+@media(max-width:770px){main{padding:14px}section{grid-template-columns:1fr}article,aside{padding:14px}svg{max-height:45vh}header{font-size:10px}.key{font-size:12px}button{font-size:13px;padding:8px}h1{margin:17px 0 10px}}
+@media(max-width:770px){header{gap:12px}header span:last-child{text-align:right}}
+</style>
+<main>
+<header><span>NGI &nbsp; / &nbsp; PAPER 01</span><span>Independent geometric construction</span></header>
+<h1>One face from three octets</h1>
+<p>Choose one endpoint from each diameter. The filled triangle joins those three roots. Its center belongs to one of the two tetrahedra. Change a single endpoint to switch between them.</p>
+<section>
+<article>
+<div class="row"><span class="key"><b style="background:#00796d"></b>Positive product</span><span class="key"><b style="background:#b04b31"></b>Negative product</span><button id="reset">Reset</button></div>
+<svg id="scene" viewBox="-235 -223 470 446" role="img" aria-label="Rotatable local geometry. Drag or use the arrow keys to change direction." tabindex="0"></svg>
+<div id="viewbar" class="options"><button id="oblique">Oblique view</button><button id="along">Look along u</button><button id="across">Side view</button></div>
+<p class="muted" style="text-align:center;margin:9px 0 0">Drag the figure or focus it and use the arrow keys. Dashed lines are construction guides.</p>
+</article>
+<aside>
+<div class="row"><span class="eyebrow">Local center</span><select id="frame" aria-label="Root group"><option>+q₁ · indices 1–4</option><option>-q₁ · indices 1–4</option><option>+q₂ · indices 5–8</option><option>-q₂ · indices 5–8</option></select></div>
+<fieldset><legend>Choose the face</legend><div id="pair"></div><small>12 means e₁ + e₂. The signs on a, b and c are measured from the local center.</small></fieldset>
+<div id="result" aria-live="polite"></div>
+<fieldset><legend>Apply a symmetry</legend>
+<div class="actions"><button id="S">Cycle S</button><button id="D">Invert D</button><button id="J">Swap J</button><button id="K">Both K</button></div>
+<div class="guide" id="explain" aria-live="polite"></div></fieldset>
+<fieldset><legend>Show construction</legend>
+<div class="options"><label><input id="oct" type="checkbox" checked>Octahedron</label><label><input id="tet" type="checkbox" checked>Tetrahedra</label><label><input id="ax" type="checkbox" checked>Axis u</label><label><input id="lab" type="checkbox" checked>Labels</label></div></fieldset>
+</aside></section>
+<p class="guide"><b>Try the side view.</b> With +a, +b, +c selected, each endpoint has the same signed height along u. Choose Invert D to move all three to the other side. Look along u to see the sideways components cancel. Change just one endpoint and the three components no longer cancel about this same axis.</p>
+<footer>Based on the 24 roots in Eqs. (4)–(6). This view recenters one six-root group at a time. It shows actual relative lengths within that group. The face centers are derived points. The view does not assume a Coxeter projection, octagon edge order or physical motion.</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), svg=$('scene'), C=['#00796d','#b04b31','#3553a3'], navy='#132f42';
+const pairs=[['12','34'],['13','24'],['14','23']], signs=[1,-1], unit=[[1,0,0],[0,1,0],[0,0,1]], U=[1,1,1].map(x=>x/Math.sqrt(3)), zero=[0,0,0];
+const scale=(p,r)=>p.map(x=>x*r),dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0),prod=s=>s[0]*s[1]*s[2];
+const faces=signs.flatMap(a=>signs.flatMap(b=>signs.map(c=>[a,b,c])));
+let theta,tilt,selection,drag;
+function root(j,s){
+ let fr=$('frame').selectedIndex,neg=fr%2,block=fr>1?4:0;
+ return (neg?'-':'')+[...pairs[j][Number(s*(neg?-1:1)<0)]].map(n=>+n+block).join('');
+}
+function view(a,b){theta=a;tilt=b;render()}
+function project(p){let [a,b,c]=p,x=Math.cos(theta)*a-Math.sin(theta)*b,y=Math.sin(theta)*a+Math.cos(theta)*b;return [164*x,164*(Math.sin(tilt)*y-Math.cos(tilt)*c),Math.cos(tilt)*y+Math.sin(tilt)*c]}
+function render(){
+ let list=[];
+ function el(type,att,layer=0,content=''){list.push([layer,'<'+type+' '+Object.entries(att).map(([k,v])=>k+'="'+v+'"').join(' ')+'>'+content+'</'+type+'>'])}
+ function segment(a,b,color,width=1,dashed=false,layer=0){let [x1,y1,z]=project(a),[x2,y2,w]=project(b);el('line',{x1,y1,x2,y2,stroke:color,'stroke-width':width,'stroke-dasharray':dashed?'5 4':'none','stroke-linecap':'round'},layer+.25*(z+w))}
+ function point(a,color,r,l,edge='white'){let [cx,cy,z]=project(a);el('circle',{cx,cy,r,fill:color,stroke:edge,'stroke-width':1.6},l+z)}
+ function text(a,label,col,off=0){let [x,y]=project(a);el('text',{x,y:y+off+5,fill:col,'text-anchor':'middle','font-size':16,'font-weight':600,stroke:'white','stroke-width':4,'paint-order':'stroke'},15,label)}
+ const tri=selection.map((s,i)=>scale(unit[i],s)),center=scale(selection,1/3),tcol=prod(selection)>0?C[0]:C[1];
+ let p=unit.concat(unit.map(a=>scale(a,-1)));
+ if($('ax').checked){segment(scale(U,-1.13),scale(U,1.13),navy,1.2,true,-3);let u=project(U);if(Math.hypot(u[0],u[1])>10)text(scale(U,1.2),'u',navy);point(zero,navy,3,-2)}
+ if($('oct').checked)p.forEach((a,i)=>p.slice(i+1).forEach(b=>{if(!dot(a,b))segment(a,b,'#91a6ae',1.35,false,-1)}));
+ el('polygon',{points:tri.map(p=>project(p).slice(0,2).join(',')).join(' '),fill:tcol,'fill-opacity':0.12,stroke:tcol,'stroke-width':2},0);
+ tri.forEach(a=>segment(a,center,navy,1,true,1));
+ if($('tet').checked)faces.forEach((s,i)=>{
+  let a=scale(s,1/3),col=prod(s)>0?C[0]:C[1];
+  faces.slice(i+1).forEach(t=>{if(prod(t)===prod(s))segment(a,scale(t,1/3),col,2.3,false,3)});
+  point(a,col,4.6,5)
+ });
+ p.forEach((a,i)=>{
+  let j=i%3,s=i<3?1:-1;
+  point(a,C[j],selection[j]===s?6:4.3,7);
+  if($('lab').checked){let q=scale(a,1.16);text(q,(s>0?'+':'-')+'abc'[j],C[j],Math.abs(project(a)[1])<15?-10:0)}
+ });
+ point(center,'white',8,10,tcol);point(center,tcol,4.4,12,tcol);
+ svg.innerHTML=list.sort((a,b)=>a[0]-b[0]).map(a=>a[1]).join('');
+ selection.forEach((s,i)=>signs.forEach(t=>{
+   const b=$('b'+i+'_'+t);b.textContent=(t>0?'+':'-')+'abc'[i]+'   ·   '+root(i,t);
+   b.className=s===t?'on':'';b.setAttribute('aria-pressed',String(s===t))
+ }));
+ const n=selection.reduce((v,a)=>v+a,0);
+ $('result').className=prod(selection)>0?'':'minus';
+ $('result').innerHTML='<strong>'+selection.map((s,i)=>root(i,s)).join(' , ')+' &nbsp; · &nbsp; '+(prod(selection)>0?'Positive':'Negative')+' product</strong>Face center &nbsp; ('+selection.map(s=>s>0?'1':'-1').join(', ')+') / 3<br>Height along u &nbsp; '+(n/(3*Math.sqrt(3))).toFixed(4)+'<br>Length of sideways sum &nbsp; '+Math.sqrt(Math.max(0,3-n*n/3)).toFixed(4);
+}
+unit.forEach((_,i)=>{let row=document.createElement('div');row.style.setProperty('--c',C[i]);row.innerHTML='<span>'+'ABC'[i]+'</span>';signs.forEach(t=>{let b=document.createElement('button');b.id='b'+i+'_'+t;b.onclick=()=>{selection[i]=t;$('explain').textContent='Toggle one sign to move across an edge to the adjacent face.';render()};row.appendChild(b)});$('pair').appendChild(row)});
+const ops={S:([a,b,c])=>[c,a,b],D:s=>scale(s,-1),J:([a,b,c])=>[b,a,c],K:([a,b,c])=>[-b,-a,-c]};
+const notes={S:'S sends a to b, b to c and c to a. It preserves the sign product.',D:'D reverses all three signs and exchanges the tetrahedra. It commutes with S.',J:'J swaps a and b. It preserves each tetrahedron and reverses the cycle.',K:'K combines D and J. It exchanges the tetrahedra and reverses the cycle.'};
+Object.keys(ops).forEach(k=>$(k).onclick=()=>{let t=ops[k](selection);$('explain').textContent=notes[k]+(t.every((x,i)=>x===selection[i])?' This face maps to itself.':'');selection=t;render()});
+['frame','oct','tet','ax','lab'].forEach(id=>$(id).onchange=render);
+$('oblique').onclick=()=>view(.93,.225);
+$('along').onclick=()=>view(Math.PI/4,Math.asin(1/Math.sqrt(3)));
+$('across').onclick=()=>view(.23,-Math.atan(Math.sin(.23)+Math.cos(.23)));
+$('reset').onclick=()=>{selection=[1,1,1];$('frame').selectedIndex=0;['oct','tet','ax','lab'].forEach(id=>$(id).checked=true);$('explain').textContent='The initial face maps to itself under S. Change one sign, then cycle three times to return to that face.';$('oblique').click()};
+svg.onpointerdown=e=>{svg.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,theta,tilt]};
+svg.onpointermove=e=>{if(drag)view(drag[2]-(e.clientX-drag[0])*.009,drag[3]+(e.clientY-drag[1])*.009)};
+svg.onlostpointercapture=svg.onpointercancel=svg.onpointerup=()=>drag=null;
+svg.onkeydown=e=>{let d={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,.12],ArrowDown:[0,-.12]}[e.key];if(d){e.preventDefault();view(theta+d[0],tilt+d[1])}};
+$('reset').click();
+</script>
+</html>

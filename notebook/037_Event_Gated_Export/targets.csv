@@ -1,0 +1,7 @@
+reset_group,sector,rows,six_ray,assigned,any_twelve,median_error_deg,assigned_3d
+free,all,2310,1155,2310,2310,0.0,2310
+free,even,1155,1155,1155,1155,0.0,1155
+free,odd,1155,0,1155,1155,0.0,1155
+switched,all,1113,387,659,799,8.1602260547578,389
+switched,even,558,335,321,393,8.61393963701596,182
+switched,odd,555,52,338,406,7.774200688913538,207

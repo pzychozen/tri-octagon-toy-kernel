@@ -1,0 +1,3 @@
+rule,samples,neutral,A,B,min_neutral_S,min_neutral_peak,negative,positive,octagonal,hexagonal,middle,direct,via_neutral
+Historical,100000,24,17,7,0.9027922281814355,0.9780329726209279,99546,430,1226,1011,97763,57,5
+Restoring,100000,29,19,10,0.9026485543021441,0.9780020682835233,99491,480,1190,3700,95110,56,8

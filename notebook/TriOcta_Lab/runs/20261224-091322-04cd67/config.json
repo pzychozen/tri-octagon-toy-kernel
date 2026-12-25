@@ -1,0 +1,21 @@
+{
+  "key": "persistence",
+  "params": {
+    "source": "20261224-075609-de3726",
+    "offsets": [
+      0.0,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "stride": 1,
+    "threshold": 1e-06
+  },
+  "title": "Structural persistence",
+  "created": "2026-12-24T09:13:22",
+  "kernel": "kernel_torment 0.1.0",
+  "shared_state": true
+}

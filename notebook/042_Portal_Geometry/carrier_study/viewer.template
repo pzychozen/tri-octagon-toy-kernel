@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriOcta • What survives the reset?</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1130px;padding:35px 23px 26px;background:#0b1421;color:#e6eefb;font:15px/1.5 "Segoe UI",Arial,sans-serif}
+h1{margin:7px 0;font-size:clamp(26px,4vw,39px);letter-spacing:-.9px}h2{font-size:17px;margin:0 0 13px}p{color:#b1c5d9;margin:7px 0}
+small,header{color:#60dfcc;font:600 12px/1.5 Consolas,monospace;letter-spacing:1.5px}main{display:grid;grid-template-columns:285px minmax(0,1fr);gap:16px;margin-top:24px}
+aside,article{padding:21px;border:1px solid #304359;border-radius:14px;background:#111f30}
+label{display:flex;align-items:center;gap:10px;margin:12px 0}input{accent-color:#60dfcc}input[type=checkbox]{width:16px;height:16px}
+select,button{font:inherit;border:1px solid #3e5065;color:#deedff;background:#0e1928;border-radius:7px;padding:7px;cursor:pointer}
+select{width:100%;margin:5px 0 14px}button{font-size:13px;padding:8px 13px}button:hover{border-color:#60dfcc}
+hr{border:none;border-top:1px solid #2a3d53;margin:19px 0}
+article>div,footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:13px 0 9px;color:#b1c5d9}
+.metrics b{display:block;font:27px/1.4 Consolas,monospace;color:#60dfcc}
+.metrics span:nth-child(2) b{color:#ffb477}.metrics span:nth-child(3) b{color:#c6dcf2}
+#chart{width:100%;height:274px;display:block;cursor:crosshair;touch-action:none}#lag{width:100%;margin:6px 0 12px}
+#tick,#median{color:#f4fbff;font:16px Consolas,monospace}#median{color:#75e5d6}
+footer{margin-top:20px;color:#a8bdd3;font-size:13px}a{color:#86ece0}
+#note{min-height:47px;color:#bed2e7;font-size:14px}#scale{font-size:13px;color:#a8bdd3}
+@media(max-width:740px){main{grid-template-columns:1fr}body{padding:16px}aside,article{padding:15px}aside label{margin:6px 0}#chart{height:238px}.metrics{font-size:12px}#median{font-size:14px}}
+</style></head><body>
+<header>TRIOCTA LAB &nbsp; / &nbsp; 042 &nbsp; • &nbsp; CARRIER STUDY</header>
+<h1>What survives the reset?</h1>
+<p>96 signed trials · 64 connected ticks · Both links off after the cut · All memory differences start at zero.</p>
+<main><aside>
+<h2>Keep from B</h2>
+<select id="choice" aria-label="Choose a carrier"></select>
+<div id="switches">
+<label><input type="checkbox" value="1">Total norm</label>
+<label><input type="checkbox" value="2">Relative magnitudes</label>
+<label><input type="checkbox" value="4">Common phase (channel 0)</label>
+<label><input type="checkbox" value="8">Relative phases</label>
+</div>
+<p>Each unchecked property comes from the unturned twin.</p>
+<hr>
+<small>READOUT</small>
+<label for="floor">Absolute threshold</label>
+<select id="floor"><option value="0">10⁻⁹ · original</option><option value="1">10⁻¹⁰</option><option value="2">10⁻¹¹</option><option value="3">10⁻¹²</option><option value="4">10⁻¹³</option><option value="5">10⁻¹⁴ · exploratory</option></select>
+<button id="restore">Restore original test</button>
+</aside><article>
+<div><h2 id="name"></h2><small id="tick"></small></div>
+<div class="metrics"><span>Same sign<b id="same"></b></span><span>Opposite sign<b id="opp"></b></span><span>Unresolved<b id="blank"></b></span></div>
+<div><span id="scale">Signed Δ memory · all trials</span><span id="median"></span></div>
+<canvas id="chart" aria-label="Median and range of memory difference times donor sign by tick"></canvas>
+<input type="range" min="0" max="256" step="1" value="23" id="lag" aria-label="Ticks since reset">
+<div><button id="norm">Norm only</button><button id="shape">Relative only</button><button id="tiny">Inspect small response</button></div>
+<p id="note"></p>
+</article></main>
+<footer><span>Recorded simulations · no added noise · local only</span><span><a href="README.md">Study notes</a> &nbsp; <a href="memory_traces.csv" download>Signed traces CSV</a></span></footer>
+<script>
+const data=/*DATA*/
+const names=['Unturned twin','Norm only','Relative magnitudes only','All magnitudes','Common phase only','Norm + common phase','Shape + common phase','Magnitudes + common phase','Relative phases only','Norm + relative phases','Relative geometry','Magnitudes + relative phases','All phases','Norm + all phases','Normalized configuration','Full oscillator state']
+const $=s=>document.getElementById(s), boxes=[...document.querySelectorAll('#switches input')], el=$('chart')
+for(const i of [15,3,12,1,14,10,2,8,4,0,5,6,7,9,11,13])$('choice').add(new Option(names[i],i))
+function choose(i){$('choice').value=i;for(const b of boxes)b.checked=!!(+b.value&i);paint()}
+const fmt=x=>x===0?'0':x.toExponential(2)
+function paint(){
+ const i=+$('choice').value, j=+$('lag').value,f=+$('floor').value,th=10**(-9-f)
+ const d=data[i], a=d.counts[f][0][j],b=d.counts[f][1][j]
+ $('same').textContent=a;$('opp').textContent=b;$('blank').textContent=96-a-b
+ $('name').textContent=names[i];$('tick').textContent='TICK '+j
+ $('median').textContent='Median '+fmt(d.median[j])
+ const peak=Math.max(1e-15,...d.hi,...d.lo.map(Math.abs))
+ $('note').textContent='The line is the median of (B − twin) × turn sign. The band covers all 96 cases. '+(peak<th?'All samples lie below this threshold.':'Orange values point against the original decoder.')+' The vertical scale adjusts to the selected carrier.'
+ const g=el.getContext('2d'),w=el.clientWidth,h=el.clientHeight,r=window.devicePixelRatio||1
+ el.width=w*r;el.height=h*r;g.scale(r,r)
+ const l=60,R=w-17,t=26,B=h-31,X=v=>l+(R-l)*v/256,Y=v=>(B+t)/2-v/peak*(B-t)/2
+ g.font='11px Consolas,monospace';g.textBaseline='middle'
+ function line(x,y,a,b,col){g.strokeStyle=col;g.beginPath();g.moveTo(x,y);g.lineTo(a,b);g.stroke()}
+ g.textAlign='right'
+ for(const v of [-peak,0,peak]){
+  line(l,Y(v),R,Y(v),v?'#2e455f':'#64798b')
+  g.fillStyle='#acc3d8';g.fillText(fmt(v),l-6,Y(v))
+ }
+ g.textAlign='center'
+ for(let k=0;k<=256;k+=64){line(X(k),t,X(k),B,'#293d53');g.fillText(k,X(k),B+16)}
+ if(th<peak){g.fillStyle='#d2e4ff0d';g.fillRect(l,Y(th),R-l,Y(-th)-Y(th));g.setLineDash([3,4])
+ for(const v of [-th,th])line(l,Y(v),R,Y(v),'#8299b2');g.setLineDash([])}
+ g.beginPath();d.hi.forEach((v,k)=>g.lineTo(X(k),Y(v)));for(let k=256;k>=0;k--)g.lineTo(X(k),Y(d.lo[k]))
+ g.closePath();g.fillStyle='#87ade333';g.fill()
+ g.lineWidth=2
+ for(let k=1;k<=256;k++)line(X(k-1),Y(d.median[k-1]),X(k),Y(d.median[k]),d.median[k]<0?'#ffb477':'#60dfcc')
+ g.lineWidth=1;line(X(j),t,X(j),B,'#dce8ff')
+ g.beginPath();g.arc(X(j),Y(d.median[j]),4,0,2*Math.PI);g.fillStyle='white';g.fill()
+}
+$('choice').onchange=()=>choose(+$('choice').value)
+for(const b of boxes)b.onchange=()=>choose(boxes.reduce((m,x)=>m+(x.checked?+x.value:0),0))
+$('floor').onchange=$('lag').oninput=paint
+$('restore').onclick=()=>{$('floor').value=0;$('lag').value=23;choose(15)}
+$('norm').onclick=()=>choose(1);$('shape').onclick=()=>choose(2)
+$('tiny').onclick=()=>{$('floor').value=5;$('lag').value=23;choose(2)}
+function seek(e){$('lag').value=Math.round((e.clientX-el.getBoundingClientRect().left-60)/(el.clientWidth-77)*256);paint()}
+el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);seek(e)};el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId))seek(e)}
+window.addEventListener('resize',paint);choose(15)
+</script></body></html>

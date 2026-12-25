@@ -1,0 +1,339 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriOcta Lab • Research 043 • Cube placement and contact</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112c3c;--mid:#385468;--sub:#4e6879;--teal:#006d64;--line:#cbdadd;--navy:#0e2031;--mint:#69f2cd;--blue:#49bdff;--orange:#ffab60}
+body{font:16px/1.44 'Open Sans',Arial,sans-serif;color:var(--ink);margin:0;padding:0 0 22px;background:#e2eaed;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,p,figure{margin:0} h1,h2,h3,b,strong,th{font-weight:700}
+h1,h2{font-size:38px;line-height:1.14;letter-spacing:-1.5px;margin:21px 0 12px}
+h3{font-size:19px;letter-spacing:-.42px;line-height:1.3;margin-bottom:6px}
+p{color:var(--mid)}p+p{margin-top:8px}strong,b{color:var(--ink)}
+.mast,.foot,.kicker,.key,nav,button,.micro{font:700 12px/1.4 'Open Sans',Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase}
+.mast,.foot,nav,.spread{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.mast{color:var(--teal);padding-bottom:13px;border-bottom:2px solid var(--teal)}
+.mast span:last-child{color:var(--sub)}
+.foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-weight:600;color:var(--sub);letter-spacing:.65px;font-size:11.4px}
+.foot strong{color:var(--teal)}
+.page,.live{max-width:900px;min-height:1273px;margin:24px auto 0;padding:36px 46px 30px;background:white;border-radius:4px;box-shadow:0 10px 30px #15313b10;display:flex;flex-direction:column;scroll-margin-top:60px}
+.lead{font-size:18.5px;line-height:1.46;letter-spacing:-.19px}
+.two,.three{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.three{grid-template-columns:repeat(3,1fr);gap:12px}
+.plates{margin:22px 0 20px}
+.art{border-radius:7px;background:var(--navy);overflow:hidden}
+.art img,.art svg{display:block;width:100%;height:auto}
+.reference{background:black}
+figcaption{font-size:13.5px;margin-top:9px;color:var(--sub);line-height:1.42}
+figcaption b{display:block;font-size:14.5px;margin-bottom:2px}
+.rule{border-top:1px solid var(--line);padding-top:17px}
+.kicker{color:var(--teal);font-weight:700;margin-bottom:6px;font-size:11.8px}
+.note{background:#eaf6f3;border-left:4px solid var(--teal);padding:14px 17px;font-size:15px;color:#224b4c;margin:18px 0}
+.note b{color:#095d54}
+.body{font-size:15.4px}
+.eq,.num,.dial{font-family:Consolas,'DejaVu Sans Mono',monospace;font-variant-numeric:tabular-nums}
+.eq{font-size:16px;color:var(--teal);letter-spacing:-.25px;margin:8px 0;font-weight:600}
+.nums{font-variant-numeric:tabular-nums}
+.table{width:100%;font-size:14.5px;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;line-height:1.4}
+th,td{padding:6px 9px;border-bottom:1px solid #d4e0e2}
+th{background:#e9f1f4;color:#213e4b;font-size:13px}
+td.num{font-size:13.5px}
+tr.hot td{background:#e8f8f3;color:#075a53;font-weight:bold}
+.box{margin:12px 0 14px;background:#edf5f6;padding:12px 17px}
+.box .eq{line-height:1.6;margin:0}
+.small{font-size:13.8px;line-height:1.46}
+.sm{font-size:14.7px;line-height:1.44}
+.caption3{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:16px;color:#466272;font-size:13px;align-items:center}
+.legend{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:9px;display:inline-block;background:var(--c);border-radius:2px}
+nav{position:sticky;z-index:3;top:0;background:#102537;color:white;justify-content:center;gap:6px;padding:9px 6px;letter-spacing:.5px}
+nav a{color:#bbd5e1;text-decoration:none;padding:7px 13px;border-radius:6px}nav a:hover,nav a:focus{background:#264359;color:white}
+nav a:nth-child(2){color:#72f2cf}
+.live{min-height:0;color:#f3f8fc;background:var(--navy);padding-bottom:34px}
+.live .kicker,.live b{color:var(--mint)}
+.live h2{font-size:30px;margin:6px 0 10px}
+.live p{color:#bdd0dc}
+.preview{display:grid;grid-template-columns:1.48fr 1fr;gap:25px;align-items:center;margin:12px 0}
+#view{display:block;width:100%;max-width:500px;margin:auto}
+label{font-size:14px;font-weight:600}
+input{accent-color:var(--mint)}
+input[type=range]{width:100%;margin:12px 0 14px}input[type=checkbox]{vertical-align:middle}
+button{background:#1b374b;color:#eefcff;cursor:pointer;border:1px solid #436071;border-radius:6px;letter-spacing:0;text-transform:none;padding:8px 10px;font-size:13px}
+button:hover,button:focus{background:#2b576d}
+button.chosen,#play{background:var(--mint);border-color:var(--mint);color:var(--navy)}
+.buttons{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 18px}
+.dial{color:#8ef2da;font-size:14px}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:15px;margin:0 0 13px;padding-top:17px;border-top:1px solid #365364}
+.metrics .micro{color:#abc2d1;font-size:11px}
+.metrics .dial{display:block;font-size:22px;margin-top:4px}
+.live .small{color:#adc7d3}
+#hits{color:white;font-size:15px;line-height:1.65;margin:16px 0 0}
+#restore{margin-left:6px}
+.buttons.smaller button{padding:5px 10px}
+.ly{margin-top:14px}
+@media(max-width:760px){
+ .page,.live{padding:24px 16px;margin:10px auto;min-height:0}
+ .two,.preview{grid-template-columns:1fr;gap:18px}.three{gap:6px}
+ h1,h2{font-size:30px}.lead{font-size:17px}.mast,.foot{font-size:10px}.foot{margin-top:20px}
+ .metrics{grid-template-columns:1fr 1fr}.metrics .dial{font-size:18px}
+ .table{font-size:12px}td.num,th{font-size:11px}th,td{padding:5px 4px}.eq{font-size:14px}
+ nav{font-size:10px;gap:0}nav a{padding:7px}
+ .three figcaption{font-size:12px}.three figcaption b{font-size:12.5px}
+ .plates img{max-height:460px;object-fit:contain}
+}
+@media(max-width:510px){.three{display:flex;flex-direction:column;gap:14px}.three figure{display:grid;grid-template-columns:56% 1fr;gap:13px;align-items:center}.three figcaption b{font-size:14px}}
+@page{size:900px 1273px;margin:0}
+@media print{body{padding:0;background:white}.page{margin:0;break-inside:avoid;height:1272px;min-height:0;box-shadow:none;border-radius:0}.page:last-child{break-before:page}nav,.live{display:none}}
+#angles button{padding:7px 7px}.modes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.modes button{padding:8px 15px}.live p.expl{min-height:50px}.live .metrics .dial{font-size:20px}@media print{.box{margin:10px 0 11px}.sm{font-size:14.5px}.page{padding-bottom:24px}.plate{margin-bottom:14px}#placement .note{margin-top:24px}#placement .plates{margin-bottom:27px;margin-top:26px}} </style></head><body>
+<nav><a href="#placement">01 · Placement</a><a href="#motion">▶ Rotate the cubes</a><a href="#contact">02 · Contact rule</a></nav>
+<section class="page" id="placement">
+<div class="mast"><span>TRIOCTA LAB &nbsp; / &nbsp; RESEARCH 043 &nbsp; / &nbsp; GEOMETRY</span><span>Codex addendum &nbsp; 01 / 02</span></div>
+<h1>Two cubes on one axis</h1>
+<p class="lead">Pair the blue cube with the outer Tri-Octagon and the orange cube with the smaller one. Give both pairs a common center, a common axis and the same starting orientation. Let each shell set the size of its own cube.</p>
+<div class="two plates">
+<figure><div class="art reference"><img alt="Hilmir’s original image with a red outer rim, blue and orange square outlines, nested triangular panels and the existing small cube." src="data:image/webp;base64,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" width="586" height="548"></div>
+<figcaption><b>01 &nbsp; Hilmir’s reference, as supplied</b>The large blue and orange squares show the intended scale. The small wireframes show the earlier preview.</figcaption></figure>
+<figure><div class="art" id="sketch"></div><figcaption><b>02 &nbsp; Proposed interpretation of the outlines</b>Each square has its corners on its own shell’s projected rim. The outer rim passes through the three outer tips.</figcaption></figure>
+</div>
+<div class="two rule body">
+<div><div class="kicker">Opening view</div><h3>Match the drawing first</h3>
+<p>Use an orthographic view along the shell axis. Center the squares on the projected 0–7 line and keep their top edges parallel to the upper panel. Keep the red circle as a guide.</p>
+<p>For panel width <i>w</i>, the triangular outline has rim radius <b>w / √3</b>. Inscribe the square to get its side length.</p>
+<div class="eq">L = w √(2/3)</div>
+<p class="small">With outer width 1 and inner scale 0.84, the square sides are <b>0.81650</b> and <b>0.68586</b>. These are proposed dimensions inferred from the drawing. In this view, use a cube edge length of L.</p></div>
+<div><div class="kicker">Spatial placement</div><h3>Keep the diagonal through 0 and 7</h3>
+<p>For spinning contact, use the right-handed frame from Research 043. Put vertex 0 above the center, 7 below it, and aim corners 6, 5 and 3 toward the three outward panel normals in order.</p>
+<p>Use one adjustable scale <i>s</i> for the inner shell and cube. Start at the preview’s <b>0.84</b> and allow <b>0.78</b>. Adjusting <i>s</i> leaves the outer pair fixed. Allow the outer cube to cross the inner panels. Keep both shell shapes fixed while the cubes spin.</p></div>
+</div>
+<div class="note"><b>Keep the two views distinct.</b> A cube seen along a body diagonal projects to a hexagon. Use the squares as size guides in that view. For literal square faces, point a face normal along the axis. At this scale each square can rotate on its projected rim and cross the panels. For three simultaneous panel contacts, switch to the smaller diagonal fit on page 2.</div>
+<div class="foot"><span>Hilmir’s drawing &nbsp; / &nbsp; Research 043 placement notes and checks</span><strong>24 December 2026</strong></div>
+</section>
+<section class="live" id="motion">
+<div class="kicker">Interactive figure &nbsp; / &nbsp; Diagonal contact</div>
+<h2>Follow the contact around the rim</h2>
+<div class="modes"><button id="contactMode" class="chosen" aria-pressed="true">Diagonal · panel contact</button><button id="squareMode" aria-pressed="false">Face-on · sketch scale</button></div><p id="expl" class="expl"></p>
+<div class="preview">
+<div id="view"></div>
+<div>
+<div class="spread"><label for="angle">Relative spin</label><output id="angval" class="dial" for="angle"></output></div>
+<input type="range" id="angle" min="0" max="360" step="0.1" value="0">
+<div class="buttons" id="angles"></div>
+<div class="spread"><label for="scale">Inner scale</label><output class="dial" for="scale" id="sval"></output></div>
+<input type="range" id="scale" min="0.5" max="0.98" step="0.01" value="0.84">
+<div class="buttons smaller" id="scales"></div>
+<div class="spread"><label for="tilt">Tilt the view</label><output class="dial" id="tval" for="tilt"></output></div>
+<input type="range" id="tilt" min="0" max="77" step="1" value="0">
+<div class="spread" style="margin-bottom:18px"><label><input id="labels" type="checkbox" checked> Corner IDs</label><label><input id="inner" type="checkbox" checked> Inner pair</label></div>
+<button id="play">Play one turn</button><button id="restore">Reset view</button>
+<p id="hits"></p></div>
+</div>
+<div class="metrics">
+<div><div id="metric1" class="micro">Outer radius</div><output class="dial" style="color:var(--blue)" id="outerR"></output></div>
+<div><div id="metric2" class="micro">Inner radius</div><output class="dial" style="color:var(--orange)" id="innerR"></output></div>
+<div><div id="metric3" class="micro">Max. panel plane error</div><output class="dial" id="gap"></output></div>
+</div>
+<p class="small" id="hint"></p>
+</section>
+<section class="page" id="contact">
+<div class="mast"><span>TRIOCTA LAB &nbsp; / &nbsp; RESEARCH 043 &nbsp; / &nbsp; GEOMETRY</span><span>Codex addendum &nbsp; 02 / 02</span></div>
+<h2>How the cubes keep contact</h2>
+<p class="lead">Spin both cubes by the same angle relative to their shells. Each expands by <b>15.47%</b> over the first 30° and contracts to its starting size by 60°. A shell and cube turning together at equal speed keep a fixed relative angle.</p>
+<div class="three" style="margin-top:18px">
+<figure><div class="art" id="d0"></div><figcaption><b>0° &nbsp;·&nbsp; Three corners</b>Vertices 6, 5 and 3 touch. All belong to tetrahedron A.</figcaption></figure>
+<figure><div class="art" id="d30"></div><figcaption><b>30° &nbsp;·&nbsp; Three edges</b>Edges 6–2, 5–4 and 3–1 lie in the three panel planes.</figcaption></figure>
+<figure><div class="art" id="d60"></div><figcaption><b>60° &nbsp;·&nbsp; Opposite corners</b>Vertices 2, 4 and 1 touch. All belong to tetrahedron B.</figcaption></figure>
+</div>
+<div class="caption3"><span class="legend"><i style="--c:#178ede"></i>Outer cube</span><span class="legend"><i style="--c:#f38031"></i>Inner cube</span><span class="legend"><i style="--c:#36c4a5"></i>Panel contact</span><span>Looking from 0 toward 7 &nbsp;·&nbsp; positive spin is counterclockwise</span></div>
+<div class="ly rule">
+<h3>Set the radius from the relative angle</h3>
+<p class="sm">Use panel widths <b>w = 1</b> and <b>w = s</b>. Panel distance is <b>d = w√3 / 6</b>. For cube circumradius <i>r</i>, the farthest corner projects <b>(2√2 / 3) r cos δ</b> onto each panel normal. Set that projection equal to <i>d</i>.</p>
+<div class="box">
+<div class="eq">δ = θ − 60° floor((θ + 30°) / 60°)<br>r(θ,w) = w√6 / (8 cos δ) &nbsp; &nbsp; r<sub>inner</sub> = s r<sub>outer</sub></div>
+<p class="small">Wrap only the angle for sizing. Convert δ to radians for cosine. Rotate every labeled vertex by the full θ about 0–7. Scale the original unit vertices each frame.</p>
+</div>
+</div>
+<table class="table">
+<thead><tr><th>Spin θ</th><th>Outer radius</th><th>Inner at 0.84</th><th>Inner at 0.78</th><th>Contact</th></tr></thead>
+<tbody id="lookup"></tbody>
+</table>
+<div class="two ly sm">
+<div><h3>What repeats?</h3><p>Size repeats every 60°. At 120° the original corner set returns with labels cycled. All labels return at 360°. Keep the frame right-handed.</p></div>
+<div><h3>What to check in the lab</h3><p>For each layer and normal, verify the maximum vertex projection equals <i>d</i>. Then check the contact points and edges against the finite octagon polygons. Test the cube wires separately from the spherical arcs.</p></div>
+</div>
+<div class="foot"><span>Proposed geometric constraint &nbsp; / &nbsp; No new dynamics or coupling assumed</span><strong>TriOcta Lab &nbsp; 043</strong></div>
+</section>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),D=Math.PI/180,rt=Math.sqrt,cos=Math.cos,sin=Math.sin;
+const blue="#4bbfff",orange="#ffab5b",mint="#82ffcf",navy="#0e2031",line="#aec6dc",red="#e9596b";
+const svg=(w,h,alt,inner)=>'<svg viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+alt+'"><title>'+alt+'</title>'+inner+'</svg>';
+const pts=vs=>vs.map(p=>p.slice(0,2).join(',')).join(' ');
+const path=(vs,c,w=1,opacity=1,dash='',fill='none')=>'<polyline points="'+pts(vs)+'" stroke="'+c+'" stroke-width="'+w+'" opacity="'+opacity+'" stroke-dasharray="'+dash+'" stroke-linejoin="round" stroke-linecap="round" fill="'+fill+'"/>';
+const polygon=(vs,c,w=1,opacity=1,dash='',fill='none')=>path([...vs,vs[0]],c,w,opacity,dash,fill);
+const dot=(p,c,r,w=0,stroke='none')=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+w+'"/>';
+const txt=(x,y,t,c,size=12)=>'<text x="'+x+'" y="'+y+'" font-family="Open Sans,Arial,sans-serif" font-size="'+size+'" text-anchor="middle" fill="'+c+'" font-weight="600" stroke="'+navy+'" stroke-width="3.6" paint-order="stroke">'+t+'</text>';
+const unit=(a,r=1)=>[r*cos(D*a),r*sin(D*a),0];
+const normals=[210,330,90].map(a=>unit(a)),diag=[1,2,4],dist=rt(3)/6;
+function sketch(){
+ let c=[293,268],r=229,shape=(a,k)=>a.map(theta=>[c[0]+k*r*cos(D*theta),c[1]-k*r*sin(D*theta)]),g='';
+ g+=dot(c,'none',r,2.6,red);
+ for(let s of [1,.84]){
+   g+=polygon(shape([30,150,270],s),line,2,s===1?.9:.72,s===1?'':'6 5');
+   g+=polygon(shape([45,135,225,315],s),s===1?blue:orange,4.5);
+   for(let p of shape([45,135,225,315],s))g+=dot(p,s===1?blue:orange,4.7);
+ }
+ g+=path([c,shape([45],1)[0]],'#cee0e9',1.6,.65,'5 6');
+ g+=dot(c,mint,4.4)+txt(293,294,'0 / 7',mint,19);
+ g+=txt(293,81,'Outer square',blue,18)+txt(293,205,'Inner square',orange,18);
+ g+=txt(293,529,'Common center  ·  s = 0.84',line,17);
+ return svg(586,548,'Projected shell rims and the two inscribed square guides',g)
+}
+function radius(theta,w=1){
+ const delta=theta-60*Math.floor((theta+30)/60);
+ return w*rt(6)/(8*cos(delta*D));
+}
+function vertices(th,w=1){
+ const r=radius(th,w),out=[],a=cos(th*D),b=sin(th*D);
+ for(let i=0;i<8;i++){
+   const signs=diag.map(j=>(i&j)?-1:1);
+   const [x,y]=[0,1].map(k=>rt(2)/3*r*normals.reduce((t,n,j)=>t+n[k]*signs[j],0));
+   out.push([x*a-y*b,y*a+x*b,r*signs.reduce((s,t)=>s+t,0)/3]);
+ }
+ return out;
+}
+function contacts(X,w){
+ return normals.map(n=>{
+  let values=X.map(p=>p[0]*n[0]+p[1]*n[1]),far=Math.max(...values);
+  return {error:Math.abs(far-dist*w),ids:values.flatMap((v,i)=>Math.abs(v-far)<1e-12?[i]:[])};
+ });
+}
+const edgeList=Array.from({length:8},(_,i)=>diag.filter(b=>!(i&b)).map(b=>[i,i+b])).flat();
+function render(theta,s,tilt=0,compact=false,labels=true,inner=true){
+ const W=compact?306:500,H=compact?252:490,k=compact?244:427,
+ cx=W/2,cy=compact?95:188+45*sin(tilt*D),proj=([x,y,z])=>[cx+k*x,cy-k*(cos(tilt*D)*y+sin(tilt*D)*z),z*cos(tilt*D)-sin(tilt*D)*y];
+ let g='',tops=[],endLabels='',layers=inner?[s,1]:[1],q=compact?1:1.24;
+ for(const w of layers){
+  let triangle=[30,150,270].map(a=>unit(a,2*w*dist)),primary=w===1;
+  if(tilt>0){
+   const at=(p,z)=>proj([p[0],p[1],z*w]);
+   triangle.forEach((v,i)=>{
+    const u=triangle[(i+1)%3];
+    g+=polygon([at(v,.145),at(u,.145),at(u,-.145),at(v,-.145)],'#436078',1,.32,'','#213f55')
+   });
+  }
+  g+=polygon(triangle.map(proj),line,primary?1.6:1.2,primary?.9:.65,primary?'':'4 4');
+ }
+ for(const w of layers){
+  const primary=w===1,clr=primary?blue:orange,X=vertices(theta,w),u=X.map(proj),hits=contacts(X,w);
+  let ordered=[...edgeList].sort(([a,b],[c,d])=>u[a][2]+u[b][2]-u[c][2]-u[d][2]);
+  ordered.forEach(([i,j])=>{
+   let back=u[i][2]+u[j][2]<-1e-8;
+   g+=path([u[i],u[j]],clr,(back?1.05:1.95)*q,back?.64:.95,back?'4 3':'');
+  });
+  for(const p of u)g+=dot(p,clr,2.5*q);
+  for(let h of hits){
+   let p=h.ids.map(i=>u[i]);
+   if(p.length===2)tops.push(path(p,mint,3.45*q));
+   tops.push(...p.map(z=>dot(z,mint,4*q,1.2,navy)));
+  }
+  if(primary&&labels){
+    for(let i=1;i<=6;i++){
+      let p=u[i],dx=p[0]-cx,dy=p[1]-cy,m=Math.hypot(dx,dy)||1,offset=compact?14:18;
+      endLabels+=txt(p[0]+offset*dx/m,p[1]+offset*dy/m+4.5,i,'#edfaff',compact?13.8:16);
+    }
+    if(tilt>9)endLabels+=txt(cx+13,u[0][1]+6,0,blue,16)+txt(cx+13,u[7][1]+6,7,blue,16);
+    else endLabels+=txt(cx,cy+5,'0 / 7',line,compact?12:15);
+  }
+ }
+ return svg(W,H,'Cube pair at '+theta+' degrees of relative spin',g+tops.join('')+endLabels);
+}
+$('sketch').innerHTML=sketch();
+for(const a of [0,30,60])$('d'+a).innerHTML=render(a,.84,0,true);
+const rows=[[0,'A corners'],[15,'A corners'],[30,'Edges'],[45,'B corners'],[60,'B corners'],[90,'Edges'],[120,'A corners']];
+$('lookup').innerHTML=rows.map(([a,what])=>'<tr class="'+(what==='Edges'?'hot':'')+'"><td>'+a+'°</td>'+[1,.84,.78].map(s=>'<td class="num">'+radius(a,s).toFixed(6)+'</td>').join('')+'<td>'+what+'</td></tr>').join('');
+function squareView(theta,s,tilt,labels,inner){
+ const W=500,H=490,k=tilt===0?383:318,cy=245;
+ const proj=([x,y,z])=>[250+k*x,cy-k*(cos(tilt*D)*y+sin(tilt*D)*z),z*cos(tilt*D)-sin(tilt*D)*y];
+ let g='';
+ for(const w of inner?[1,s]:[1]){
+   let tr=[30,150,270].map(a=>proj(unit(a,2*w*dist)));
+   const clr=w===1?blue:orange;
+   g+=polygon(tr,line,1.5,w===1?.85:.72,w===1?'':'5 4');
+   if(w===1)g+=polygon(Array.from({length:120},(_,j)=>proj(unit(3*j,2*w*dist))),red,2);
+   const h=w/rt(6),X=Array.from({length:8},(_,i)=>{
+     let [x,y,z]=diag.map(b=>i&b?-h:h);
+     return [x*cos(theta*D)-y*sin(theta*D),x*sin(theta*D)+y*cos(theta*D),z];
+   });
+   const v=X.map(proj);
+   for(const [a,b] of [...edgeList].sort(([a,b],[c,d])=>v[a][2]+v[b][2]-v[c][2]-v[d][2])){
+     let back=v[a][2]+v[b][2]<0;g+=path([v[a],v[b]],clr,back?1.4:2.6,back?.65:1,back?'5 4':'');
+   }
+   for(const p of v)g+=dot(p,clr,3.4);
+   if(labels&&w===1){
+    for(const [i,p] of v.entries()){
+     if(i>=4&&tilt<5)continue;
+     const dx=p[0]-250,dy=p[1]-cy,l=Math.hypot(dx,dy)||1;
+     g+=txt(p[0]+dx/l*17,p[1]+dy/l*17+5,tilt<5?i+' / '+(i+4):i,'#eefaff',14)
+    }
+   }
+ }
+ return svg(W,H,'Face-on cube placement. Rotation '+theta+' degrees',g)
+}
+
+let face=false;
+function refresh(){
+ const theta=+$('angle').value,s=+$('scale').value,t=+$('tilt').value,interior=$('inner').checked;
+ $('angval').textContent=theta.toFixed(1)+'°';$('sval').textContent=s.toFixed(2);$('tval').textContent=t+'°';
+ $('outerR').textContent=radius(theta).toFixed(6);
+ $('innerR').textContent=interior?radius(theta,s).toFixed(6):'Off';
+ const h=contacts(vertices(theta),1),j=interior?contacts(vertices(theta,s),s):[];
+ const e=Math.max(...[...h,...j].map(a=>a.error));
+ $('gap').textContent=e<1e-15?'< 10⁻¹⁵':e.toExponential(2);
+ $('hits').textContent=(h[0].ids.length===2?'Edges ':'Corners ')+h.map(a=>a.ids.join('–')).join('  ·  ');
+
+ $('metric1').textContent=face?'Outer edge':'Outer radius';
+ $('metric2').textContent=face?'Inner edge':'Inner radius';
+ $('metric3').textContent=face?'Outer rim radius':'Max. panel plane error';
+ $('expl').textContent=face?'Here the blue and orange squares are actual cube faces. At zero tilt, their corners follow the projected circular rims. Use Tilt to see the cubes in depth.':'Both cubes spin together relative to the panels. The mint marks show which corners or edges touch the panel planes of each shell.';
+ $('hint').textContent=face?'Panel crossing is intentional in this placement. The red circle passes through the three outer tips. At zero tilt the front and back corner labels coincide in pairs.':'Triangles mark the panel planes at the shell midsection. Tilt adds short guide surfaces. The actual finite octagons still need a mesh check. Corner numbers belong to the outer cube. Outer panel width is one.';
+ if(face){
+   $('outerR').textContent=rt(2/3).toFixed(6);$('innerR').textContent=interior?(s*rt(2/3)).toFixed(6):'Off';
+   $('gap').textContent=(2*dist).toFixed(6);$('hits').textContent='Fixed size · projected rim';
+ }
+ $('view').innerHTML=face?squareView(theta,s,t,$('labels').checked,interior):render(theta,s,t,false,$('labels').checked,interior);
+ for(const id of ['contactMode','squareMode']){
+   const active=(id==='squareMode')===face;
+   $(id).classList.toggle('chosen',active);$(id).setAttribute('aria-pressed',String(active))
+ }
+ document.querySelectorAll('#angles button').forEach(el=>el.classList.toggle('chosen',theta===+el.value));
+ document.querySelectorAll('#scales button').forEach(el=>el.classList.toggle('chosen',s===+el.value));
+}
+$('contactMode').onclick=()=>{face=false;halt();refresh()};
+$('squareMode').onclick=()=>{face=true;halt();$('tilt').value=0;$('angle').value=0;refresh()};
+let running=false,anim,base,time;
+function halt(){
+ running=false;cancelAnimationFrame(anim);$('play').textContent='Play one turn';
+}
+function step(now){
+ if(!running)return;
+ if(time===null)time=now;
+ let v=Math.min(360,base+(now-time)*.018);
+ $('angle').value=v.toFixed(1);refresh();
+ if(v>=360){halt();return}
+ anim=requestAnimationFrame(step);
+}
+$('play').onclick=()=>{
+ if(running)return halt();
+ running=true;time=null;base=+$('angle').value%360;$('play').textContent='Pause';anim=requestAnimationFrame(step)
+};
+for(const [target,item,values] of [['angles','angle',[0,15,30,45,60,90,120]],['scales','scale',[.78,.84]]]){
+ for(let a of values){
+  const b=document.createElement('button');
+  b.textContent=a+(item==='angle'?'°':'');b.value=a;
+  b.onclick=()=>{halt();$(item).value=a;refresh()};$(target).appendChild(b);
+ }
+}
+for(let id of ['angle','tilt','scale','labels','inner'])$(id).oninput=()=>{if(id==='angle')halt();refresh()};
+$('restore').onclick=()=>{halt();$('angle').value=0;$('scale').value=.84;$('tilt').value=0;$('labels').checked=true;$('inner').checked=true;refresh()};
+refresh();
+
+</script></body></html>

@@ -1,0 +1,78 @@
+#cubeLab{display:grid;grid-template-columns:clamp(235px,19%,306px) minmax(0,1fr) clamp(264px,21%,345px);grid-template-rows:auto minmax(0,1fr);gap:10px 12px;min-width:0;min-height:0}
+#cubeLab .cuTop,#cubeLab .cuStrip,#cuLegend,#cuTransport,#cuStops,.cuGroup{display:flex;align-items:center;gap:7px}
+#cubeLab .cuTop{grid-column:1/-1;justify-content:space-between;flex-wrap:wrap}
+.cuTop .modes,.cuGroup,#cuStops,#cuLegend,.cuStrip{flex-wrap:wrap}
+#cubeLab button,#cubeLab select{font-size:12px;padding:6px 9px}
+#cubeLab .cuAccent,#cuExport{color:var(--teal)}
+#cubeLab #cuPlay{min-width:76px;color:#09201c;background:var(--teal)}
+#cubeLab .cuSide{display:flex;flex-direction:column}
+#cubeLab .subhead{min-height:48px;padding:10px 14px}
+#cubeLab .scroller{padding:14px}
+#cubeLab .scroller>label,#cuFooter>label{display:block;font-size:12px;color:#b6c9df;margin:0 0 13px}
+#cubeLab .scroller select,#cubeLab label input[type=range]{display:block;width:100%;margin:6px 0 0}
+#cubeLab .scroller select{font-size:13px;padding:8px}
+#cubeLab output{float:right;color:var(--teal)}
+#cubeLab p{font:12px/1.55 'Segoe UI',sans-serif;color:#a5bad3;margin-top:11px}
+#cubeLab h3{padding-top:14px;border-top:1px solid var(--line);margin:15px 0 8px}
+#cubeLab h3:first-child{padding:0;border:0;margin:0 0 8px}
+#cubeLab .scroller .cuGroup{margin:0 0 14px}
+#cubeLab .scroller .cuGroup button{flex:auto}
+.cuChecks{display:grid;grid-template-columns:1fr 1fr;gap:11px 4px}
+.cuCheck{font-size:12px;color:#c8d9ea;display:flex;gap:7px;align-items:center}
+#cuMiddle{display:flex;flex-direction:column;min-height:0}
+#cuMiddle>.bar{border-bottom:1px solid var(--line);min-height:47px;flex-wrap:wrap;padding:8px 13px}
+#cuStage{position:relative;flex:auto;min-height:260px;background:radial-gradient(ellipse at center,#153249 0,#102338 44%,#0b1523 85%)}
+#cuCanvas{cursor:grab}
+#cuCanvas:active{cursor:grabbing}
+#cuLegend{justify-content:center;gap:17px;padding:7px;color:#9ab1ca;font-size:11px;background:#0b1523}
+#cuLegend i{background:#54bcff}
+#cuFooter{padding:11px 16px 13px;border-top:1px solid var(--line)}
+#cuFooter .cuStrip{justify-content:space-between;color:#aec4dd;font:12px var(--mono)}
+#cuFooter b,#cuGain{color:var(--teal);font-weight:500}
+#cuTrace{position:relative;height:62px;margin:5px 0 8px;cursor:crosshair}
+#cuTheta{flex:auto;min-width:40px}
+#cuStops{margin-top:9px}
+#cuStops button{padding:3px 5px;flex:1;font:12px var(--mono);color:#c9d7e9}
+#cuFlags,#cuCells{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:9px 0}
+#cuCells{grid-template-columns:repeat(4,minmax(0,1fr))}
+#cuFlags button,#cuCells button{padding:5px 1px;font:12px var(--mono)}
+#cuFlags button:nth-child(-n+8){color:#65efd8}
+#cuFlags button:nth-child(n+9):nth-child(-n+16){color:#ffa75a}
+#cuFlags button:nth-child(n+17){color:#b4a3ff}
+#cubeLab button.cuActive{color:#071f21;background:#68e4cd}
+#cubeLab button.cuPartner{border-color:#ffa75a}
+#cuInfo .row{flex-wrap:wrap}
+#cuInfo .reading{font-size:22px}
+#cubeJump{color:var(--teal)}
+@media(max-width:1140px){
+ #cubeLab{gap:9px;grid-template-columns:214px minmax(0,1fr) 231px}
+ #cubeLab .scroller{padding:11px}
+ #cuInfo .row b{font-size:12px}
+ #cubeLab button{padding:5px 7px}
+ #cuFlags{gap:2px}
+ #cuFlags button{padding:5px 0}
+}
+@media(max-width:940px){
+ #observations:has(#cubeLab:not([hidden])){height:auto;display:flex;flex-direction:column}
+ #cubeLab{grid-template-columns:225px minmax(0,1fr);grid-template-rows:auto auto auto}
+ #cuInfo{columns:2;column-gap:34px}
+ #cuInfo>*{break-inside:avoid}
+ #cubeLab aside{grid-column:1/-1}
+ #cuStage{min-height:385px}
+}
+@media(max-width:710px){
+ #cubeLab{display:flex;flex-direction:column}
+ #cuMiddle{order:-1}
+ #cubeLab .cuTop{order:-2}
+ #cuStage{min-height:clamp(340px,95vw,540px)}
+ #cubeLab .scroller{max-height:none}
+ #cuInfo{columns:auto}
+ #cuFooter{padding:10px}
+ #cuLegend{gap:7px}
+ #cubeLab .cuTop button{font-size:11px;padding:5px}
+ #cubeLab .cuTop .modes{display:grid;grid-template-columns:1fr 1fr}
+ #cuFooter .cuStrip{font-size:11px}
+ #cuStops{gap:4px}
+ #cuStops button{font-size:11px}
+ #cubeJump{padding:2px}
+}

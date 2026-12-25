@@ -1,0 +1,89 @@
+body header nav{gap:clamp(2px,calc(6vw - 72px),14px)}
+@media(max-width:1290px){body header nav button{padding:0 6px}body header .brand{margin-right:3px}}
+@media(max-width:1190px){body header .host{display:none}body header #about{margin-left:auto}body header{padding:0 10px;gap:5px}}
+@media(max-width:1040px){body header nav button{padding:0 4px;font-size:12px}}
+@media(max-width:900px){body header nav{gap:7px}body header nav button{padding:0 7px}}
+#smFlow{color:var(--teal);margin-top:5px}
+#flow .flMiddle{min-width:0;min-height:0;display:grid;gap:12px;grid-template-rows:minmax(0,1.43fr) minmax(0,1fr)}
+#flow .flMain,#flow .flSecond{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto}
+#flow .flMain{background:radial-gradient(ellipse at 46% 52%,#142839,#0c1623 80%)}
+#flow .flSecond{grid-template-rows:auto minmax(0,1fr) auto}
+#flow .flNav{border-bottom:1px solid var(--line)}
+#flow #flTabs{flex-wrap:wrap;max-width:100%}
+#flow #flTabs button{padding-inline:clamp(6px,calc(2.7vw - 26px),11px)}
+#flow #flSign button[aria-pressed=true]{border-color:#52bcb3;background:#163936;color:#80f3e2}
+#flow #flSign #flPaper[aria-pressed=true]{border-color:#a48add;background:#30294a;color:#dccdff}
+#flow .flOther{color:#c5a5ff}
+#flow #flLockInputs .flOverlay{flex-direction:row;align-items:center;margin:10px 0}
+#flow #flLockInputs .flOverlay input{margin:0;accent-color:var(--teal)}
+#flow #flLockInputs input[type=number]{width:155px;font-size:12px;appearance:textfield}
+#flow #flLockInputs input[type=number]::-webkit-inner-spin-button{appearance:none}
+#flow #flLockInputs .flParam .row span{font:14px var(--mono)}
+#flow #flCheckpoints{margin:10px 0 12px}
+#flow .flJump{display:flex;gap:5px}
+#flow .flJump button{flex:1;font:12px var(--mono);padding:6px 2px}
+#flow .flJump button[aria-pressed=true]{background:#1c3e43;color:#7feadb;border-color:#377873}
+#flow #flLockInputs h3{margin:11px 0 10px;padding-top:12px}
+#flow[data-page=locks] #flTop{cursor:pointer;touch-action:pan-y}
+#flow[data-page=locks] #flStatus{color:var(--teal)}
+#flow[data-page=locks] .flMain{background:radial-gradient(ellipse at 27% 56%,#142e3e,transparent 53%),radial-gradient(ellipse at 74% 56%,#19283e,transparent 53%),#0c1623}
+#flow[data-page=locks] #flStats h3:not(:first-child){margin-top:12px;padding-top:12px}
+@media(min-width:791px) and (max-width:1240px){
+  #flow #flTabs button{padding-inline:4px}
+  #flow .flNav .tag{font-size:11px}
+}
+@media(max-width:560px){
+  #flow #flTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  #flow #flTabs button{padding-inline:1px;font-size:11px}
+  #flow[data-page=locks] .flMiddle{grid-template-rows:410px 305px}
+}
+#flow .bar{flex-wrap:wrap;gap:6px}
+#flow .flTitle h2{font-size:14px}
+#flow .flKeys{display:flex;gap:9px;font:12px var(--mono);color:#c0d2e8;flex-wrap:wrap}
+#flow .flKeys button{font:inherit;color:inherit;background:none;border:none;padding:1px}
+#flow .flKeys .off{opacity:.45;text-decoration:line-through}
+#flow .flTrack,#flCaption{border-top:1px solid var(--line);color:#b7cbe1;font-size:12px}
+#flCaption{padding:10px 15px;min-height:40px}
+#flow .flTrack input{flex:1;min-width:68px;margin:0 8px}
+#flow canvas{cursor:crosshair}
+#flIndex{font:12px var(--mono)}
+#flow #flPlay{width:34px;color:var(--teal)}
+#flow .scroller label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#afc1d6;margin-bottom:12px}
+#flow select{font:13px "Segoe UI",sans-serif}
+#flow .scroller h3,#flMethods h3{margin:18px 0 10px;border-top:1px solid var(--line);padding-top:15px}
+#flow .scroller small{display:block;line-height:1.55;margin:8px 0}
+#flow .scroller .row b{font:13px var(--mono);text-align:right;overflow-wrap:anywhere}
+#flow #flStats h3:first-child,#flMethods h3:first-of-type{margin-top:0;padding-top:4px;border:none}
+#flow .scroller input[type=range]{width:100%;margin:7px 0 12px}
+#flow .scroller input[type=number]{padding:6px;font:13px var(--mono);background:#0b1420}
+#flow .flParam input[type=number]{width:96px}
+#flow .flPair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#flow .flPair button{font-size:12px;padding:7px 3px}
+#flow .reading{font-size:23px;overflow-wrap:anywhere}
+#flContext{white-space:pre-line;font-family:var(--mono)}
+#flMatrices,#flClosures{display:flex;height:100%;align-items:center;justify-content:center;gap:18px;overflow:auto;padding:4px 16px}
+#flMatrices section{flex:1;max-width:470px}
+#flMatrices h3{margin-bottom:12px;text-align:center}
+#flow #flMatrices h3{text-transform:none;font-size:12px}
+#flow #flMatrixControls h3{margin:12px 0 8px;padding-top:10px}
+#flow #flObservation label{margin-bottom:8px}
+#flow #flObservation h3{margin:14px 0 8px;padding-top:10px}
+#flow #flObservation .flPair{margin-bottom:7px}
+#flow #flObservation small{margin:7px 0}
+#flow .flArray{display:grid;grid-template-columns:24px repeat(3,minmax(0,1fr));align-items:center;text-align:center;color:#aac2d9;font:12px var(--mono);gap:4px}
+#flow .flArray div{display:flex;flex-direction:column;justify-content:center;min-height:clamp(46px,7.4vh,85px);border-radius:6px;background:#223142;color:#f0f8ff;font:14px/1.4 var(--mono)}
+#flow .flArray small{font:12px var(--mono);color:#ccdae9}
+#flClosures{flex-direction:column}
+#flow .flTable{width:100%;border-collapse:collapse;text-align:right;font:13px/1.5 var(--mono);color:#d8e6fb}
+#flow .flTable td,#flow .flTable th{border-bottom:1px solid var(--line);padding:12px 7px}
+#flow .flTable th{font:12px "Segoe UI",sans-serif;color:var(--quiet)}
+#flow .flTable td:first-child,#flow .flTable th:first-child{text-align:left}
+#flow .flTable tr:last-child td{border:none}
+#flow .flTable td:last-child{color:var(--teal)}
+#flow .flFormula{font:14px var(--mono);color:var(--warm);padding:6px 0;text-align:center}
+#flMethods p{color:#c8d8eb;font-size:13px;margin-top:9px;line-height:1.6}
+#flow[aria-busy=true] .flMiddle,#flow[aria-busy=true] #flStats{opacity:.5;pointer-events:none}
+@media(max-width:1210px){#flow .bar{padding:7px 9px}#flow .flArray div{font-size:12px}#flow .flArray small{font-size:11px}#flMatrices{gap:8px;padding:3px 8px}#flow .modes button{padding:6px 5px}#flow .flTable{font-size:12px}}
+@media(max-width:1010px){main#flow{grid-template-columns:220px minmax(0,1fr);grid-template-rows:780px auto;height:auto}#flow aside:last-child{grid-column:1/-1}#flow .flTable td,#flow .flTable th{padding:10px 3px}}
+@media(max-width:790px){main#flow{display:flex;flex-direction:column;height:auto}#flow .flMiddle{order:-1;grid-template-rows:470px 338px}#flTabs{width:100%;justify-content:space-around;flex-wrap:wrap}#flow .flTrack input{order:2;min-width:100%;margin:3px 0}#flCaption{font-size:11px;padding:7px 10px}#flow .flKeys{font-size:11px}#flow .flTable{font-size:11px}#flow .flTable th{font-size:11px}#flClosures{padding:4px 7px}#flow .flFormula{font-size:12px}}
+@media(max-width:560px){#flow[data-page=matrix] .flMiddle{grid-template-rows:625px 325px}#flMatrices{flex-direction:column;align-items:stretch;gap:12px}#flow .flArray div{min-height:47px}#flMatrices h3{margin:3px 0}#flMatrices section{max-width:none;flex:0}#flow .flTable tr>*:nth-child(4){display:none}#flow .flTable td:first-child i{display:none}#flow .flTable td,#flow .flTable th{padding:10px 2px}#flow .flTrack{gap:3px}#flow #flIndex{font-size:11px}}

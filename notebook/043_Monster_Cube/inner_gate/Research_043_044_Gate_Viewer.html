@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>043 × 044 | When does the gate open?</title>
+<style>
+:root{color-scheme:dark;--sub:#a8bfd1;--fg:#f0f5fb;--mint:#69e4cd;--pink:#ff9aba;--orange:#ffc073;--line:#294153;--bg:#0f1c2a;--card:#102131;--blue:#8bbfff}*{box-sizing:border-box}body{margin:0;background:#08131f;color:var(--fg);font:15px/1.5 "Open Sans",Arial,sans-serif}main{max-width:1180px;margin:auto;padding:26px 30px 30px}header,.row,.mini,.group,.top,.key{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.top,header{justify-content:space-between}header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:17px;color:var(--mint);font-size:13px;letter-spacing:1.6px;font-weight:750}.muted,p{color:var(--sub)}h1{font-size:clamp(26px,3.8vw,38px);margin:8px 0;line-height:1.18;letter-spacing:-1px}h2{font-size:18px;margin:0}p{margin:6px 0 0}button{background:#162c40;color:var(--fg);padding:7px 11px;border-radius:6px;border:1px solid #385265;font:inherit;font-weight:600;font-size:14px;cursor:pointer}button:hover{background:#284459}button[aria-pressed=true],#play{background:var(--mint);color:#092932;border-color:var(--mint)}button:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:4px}input{accent-color:var(--mint);cursor:pointer;margin:0}input[type=range]{flex:1;min-width:110px;height:25px}article,.controls{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}.controls{margin:21px 0 14px;padding:15px 20px}.controls strong{font-variant-numeric:tabular-nums;min-width:145px}.group{flex:1;min-width:215px;margin-right:16px}.units{font-size:13px;font-weight:500;color:var(--sub)}.grid{display:grid;grid-template-columns:4fr 6fr;gap:14px;margin-bottom:14px}.kpi{display:grid;grid-template-columns:1.12fr 1fr 1fr;gap:6px;margin-top:12px}.kpi div{border-left:1px solid var(--line);padding-left:14px}.kpi div:first-child{padding:0;border:0}.kpi b,#state,#angleText,#sText{font-size:20px;color:var(--mint);font-variant-numeric:tabular-nums;display:inline-block}.kpi span,.small{display:block;font-size:13px;color:var(--sub)}.key{justify-content:center;font-size:13px;color:var(--sub);gap:14px}.key b{font-weight:500}svg{display:block;width:100%;height:auto;font:14px "Open Sans",Arial,sans-serif}#plot{margin-top:3px;touch-action:none;cursor:crosshair}#lens{max-width:370px;margin:0 auto}.point{width:9px;height:9px;display:inline-block;border-radius:50%;margin-right:5px}.readout{font-size:14px;min-height:2.8em;color:var(--sub);margin:10px 0 0}.mini{margin-top:10px;gap:6px}.mini button{padding:6px 9px;font-size:13px}.mini label{font-size:14px;display:flex;align-items:center;gap:6px}.mini #play{min-width:105px}.speed{margin-left:auto}.tab{overflow:auto}table{width:100%;text-align:right;font-variant-numeric:tabular-nums;font-size:14px;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 7px;border-bottom:1px solid var(--line)}th{color:var(--sub);font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:0}td:nth-child(3){color:var(--blue)}td:nth-child(4){color:var(--pink)}.out{margin:12px 0 2px}.callout{color:var(--fg);padding-left:12px;border-left:3px solid var(--mint);margin-top:16px}footer{font-size:13px;color:var(--sub);margin-top:15px}details{margin-top:12px}summary{cursor:pointer;color:var(--mint)}.line{display:flex;align-items:center;gap:14px;margin-top:4px}#angleText{min-width:80px;text-align:right}.top button{font-size:12px}.small strong{color:var(--fg)}@media(max-width:880px){.grid{grid-template-columns:1fr}main{padding:16px}.controls .group{flex-basis:100%;margin:0}.controls button{padding:6px 8px}#lens{max-width:345px}.readout{min-height:0}#plot{max-width:640px;margin:auto}}@media(max-width:490px){main{padding:14px 10px}article,.controls{padding:14px 12px}.kpi div{padding-left:8px}.kpi b,#state,#angleText,#sText{font-size:17px}.kpi span{font-size:11px}h2{font-size:16px}.speed{margin-left:0}.top .units{font-size:12px}header{font-size:11px;gap:3px}.mini button{font-size:12px}.readout{font-size:13px}.key{gap:8px;font-size:12px}#plot text{font-size:18px}td,th{padding:7px 6px;font-size:12px}}
+</style></head><body><main>
+<header><span>TRIOCTA &nbsp; / &nbsp; 043 × 044</span><span class="muted">GEOMETRY STUDY &nbsp; · &nbsp; 24 DEC 2026</span></header>
+<h1>When does the gate open?</h1>
+<p>Follow the inner cube’s arcs as they reach an outer Tri-Octagon panel. The gate opens when any arc extends beyond the panel. A tangent touch alone leaves it closed.</p>
+<div class="controls row"><div class="group"><strong><label for="scale">Inner scale &nbsp;</label><output id="sText"></output></strong><input id="scale" type="range" min=".75" max=".99" step=".0001" value=".84"></div>
+<div class="row" id="preset"><button value="0.78">0.78</button><button value="0.84">0.84</button><button value="0.97">0.97</button></div><span class="units" id="regime"></span></div>
+<div class="grid">
+<article><div class="top"><h2>Outer panel 0</h2><b id="state"></b></div>
+<p class="small">Face-on detail of the central region</p>
+<svg id="lens" viewBox="0 0 380 274" role="img" aria-label="Projection onto outer panel showing the inner arcs that cross it"></svg>
+<div class="key"><b><i class="point" style="background:var(--mint)"></i>−Y arc</b><b><i class="point" style="background:var(--blue)"></i>+X arc</b><b><i class="point" style="background:var(--pink)"></i>Beyond panel</b></div>
+<p id="what" class="readout"></p>
+</article>
+<article><div class="top"><h2>One 60° interval</h2><button id="zoom">Zoom near 30°</button></div>
+<div class="kpi"><div><span>Peak gap / width</span><b id="gap"></b></div><div><span>Open by angle</span><b id="byA"></b></div><div><span>Open by time</span><b id="byT"></b></div></div>
+<svg id="plot" viewBox="0 0 600 204" aria-label="Maximum signed gap against relative turn. The part above zero is open."></svg>
+<div class="line"><label for="ang">Turn</label><input id="ang" type="range" min="0" max="60" step=".001" value="28.5"><output id="angleText"></output></div>
+<div class="mini"><button id="play">Play interval</button><button data-a="28.5">28.5°</button><button data-a="30">30°</button><button data-a="31.5">31.5°</button><label class="speed"><input type="checkbox" id="ease"> Ease turns</label></div>
+<p id="duration" class="small out"></p></article></div>
+<article><div class="top"><h2>What can 144 samples miss?</h2><button id="samplePreset">Show 0.84 example</button></div>
+<p>Sample a full turn every 2.5°. Shift the second grid by half a step. Both use the same geometry and sample uniformly in angle.</p>
+<div class="tab"><table><thead><tr><th>Offset</th><th>Closed</th><th>1 arc</th><th>2 arcs</th><th>3 arcs</th><th>Open</th><th>Mean arcs</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="callout" id="result"></p>
+<details><summary>Geometry and measurement notes</summary>
+<p>The reconstruction uses the normalized basis of 043. Each of the 24 arcs is a quarter-circle. The signed gap is the largest projection along the panel normal minus the panel distance, divided by the current outer panel width. The plot traces the maximum over all arcs. The projection shows the two arcs joining 2 and 6 in color, with other arcs in gray. Labels 2 and 6 mark the projected endpoints. Faint portions are clipped to this detail view.</p>
+<p>Open means a positive gap greater than the numerical tolerance of 1e-12. The first contact scale is 2(√2 − 1) ≈ 0.82842712. For scales above 4/(1 + √10) ≈ 0.96101229 there is always at least one crossing. The percentage of time uses the full interval at a mean speed of 15°/s. Easing advances phase p uniformly and maps the relative angle to p + (30/π) sin(πp/30) degrees. Counts repeat every 60° while labels change. Playback covers the first interval only.</p>
+<p>Research 044 used a 144-bin histogram for corridors. Here we borrow its spacing for a new point-sampling test on the cube. The independent variable is relative spin angle. The ring harmonics in 044 use spatial azimuth.</p></details>
+</article>
+<footer>Standalone reconstruction from the supplied 043 geometry and 044 notebook. The display has no connection to TORMENT. No transfer or memory is simulated.</footer>
+<script>
+'use strict';
+const {cos,sin,PI,sqrt,hypot,abs,atan2,acos}=Math;
+const d=sqrt(3)/6, r3=sqrt(3), h=[1/r3,1/r3,1/r3],pi2=PI/2;
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+function rotate(p,A) {
+ const a=A*PI/180;
+ return p.map((x,i)=>x*cos(a)+h[i]*(1-cos(a))*dot(p,h)+sin(a)*(p[(i+2)%3]-p[(i+1)%3])/r3);
+}
+const normals=[0,1,2].map(i=>[0,1,2].map(j=>(i==j?2:-1)/sqrt(6)));
+const axes=[[1,0,0],[0,1,0],[0,0,1]];
+const arcs=[];
+for(let j=0;j<3;j++) for(let sign of [-1,1])for(let m of [-1,1])for(let l of [-1,1]){
+ // Adjacent points on the fixed face of the unit cube, endpoints one bit apart.
+ const a=[0,0,0],b=[0,0,0],c=[0,0,0];
+ a[j]=sign/r3;
+ b[(j+1)%3]=m/r3;b[(j+2)%3]=l/r3;
+ c[(j+1)%3]=-l/r3;c[(j+2)%3]=m/r3;
+ arcs.push([a,b,c]);
+}
+const $=id=>document.getElementById(id),mint='#69e4cd',blue='#8bbfff',pink='#ff9aba',fg='#eef5fe',mild='#a9bfd3',eps=1e-12;
+let angle=28.5,s=.84,zoom=false,run=false,request,base,startTime,cache,half,atime,ttime;
+function evaluate(A){
+ const n=rotate(normals[0],-A),R=s*d*r3/n.reduce((x,y)=>x+abs(y),0);
+ let gap=-1,ids=[],cut=[];
+ arcs.forEach(([P,U,V],j)=>{
+  const a=R*dot(P,n),b=R*dot(U,n),c=R*dot(V,n),m=hypot(b,c);
+  const g=a+((b>0&&c>0)?m:Math.max(b,c))-d;
+  if(g>gap)gap=g;
+  if(g>eps){let f=atan2(c,b),delta=acos(Math.max(-1,Math.min(1,(d-a)/m)));ids.push(j);cut.push([j,f-delta,f+delta])}
+ });
+ return {R,gap,ids,cut}
+}
+function invert(fn,x){
+ let l=0,r=60;
+ for(let i=0;i<53;i++){let m=(l+r)/2;if(fn(m)<x)l=m;else r=m}
+ return (l+r)/2
+}
+const ease=p=>p+30/PI*sin(PI*p/30),pct=x=>(100*x).toFixed(2)+'%';
+function summary(){
+ let left=0;
+ if(evaluate(30).gap<=eps)left=30;
+ else if(evaluate(0).gap<0){let l=0,r=30;for(let i=0;i<51;i++){let m=(l+r)/2;if(evaluate(m).gap<=0)l=m;else r=m}left=(l+r)/2}
+ half=30-left;atime=half/30;ttime=$('ease').checked&&atime!==0&&atime!==1?1-invert(ease,left)/30:atime;
+ $('byA').textContent=pct(atime);$('byT').textContent=pct(ttime);$('sText').textContent=s.toFixed(4).replace(/0{1,2}$/,'');
+ $('regime').textContent=half===0?'Always closed':half===30?'Always open':'Six windows per turn';
+ $('duration').textContent=(half===0?'Closed throughout.':half===30?'Open throughout.':'Open from '+left.toFixed(5)+'° to '+(60-left).toFixed(5)+'°.')+' Open for '+(ttime*4).toFixed(3)+' s of 4 s at 15°/s average relative speed.';
+ document.querySelectorAll('#preset button').forEach(b=>b.setAttribute('aria-pressed',+b.value===s));
+ const table=[0,1.25].map(off=>{
+  let bins=[0,0,0,0],num=0;for(let i=0;i<144;i++){let n=evaluate(i*2.5+off).ids.length;bins[n]++;num+=n}
+  return {bins,num,off}
+ });
+ $('rows').innerHTML=table.map(({bins,num,off})=>'<tr><td>'+off+'°</td>'+bins.map(n=>'<td>'+n+'</td>').join('')+'<td>'+pct(1-bins[0]/144)+'</td><td>'+(num/144).toFixed(5)+'</td></tr>').join('');
+ $('result').textContent=s===.84?'Both grids count 12 arc appearances. The first sees six pairs. The second sees twelve singles. The true open fraction by angle is 5.73%.':half===0?'Every sample is closed for this scale.':half===30?'All sampled angles are open. The number of arcs can still vary.':'The continuous opening covers '+pct(atime)+' of a turn. The table counts only the chosen angles.';
+ plotBase()
+}
+function path(ps,c,w,opacity=1,dash='none'){return '<polyline points="'+ps.map(p=>p[0].toFixed(2)+','+p[1].toFixed(2)).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" opacity="'+opacity+'" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="'+dash+'"/>'}
+const text=(x,y,t,c=mild,align='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" fill="'+c+'" font-weight="500">'+t+'</text>';
+const pt=(p,c,r)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'" stroke="#0f1c2a" stroke-width="1.6"/>';
+function lens(res){
+ const axis=rotate([0,Math.SQRT1_2,-Math.SQRT1_2],-angle);
+ const px=Math.min(810,125/sqrt(Math.max(.0001,s*s/8-d*d)));
+ const point=(j,t)=>{
+   const [P,U,V]=arcs[j],v=P.map((p,i)=>p+U[i]*cos(t)+V[i]*sin(t));
+   return [190+px*res.R*dot(v,axis),137-px*res.R*dot(v,h)]
+ };
+ const arcLine=(j,a,b,k=36)=>Array.from({length:k+1},(_,i)=>point(j,a+(b-a)*i/k));
+ let out='<defs><clipPath id="lensClip"><rect x="2" y="5" width="376" height="264" rx="8"/></clipPath></defs><g clip-path="url(#lensClip)">';
+ out+=path([[190,8],[190,266]],'#243b50',1)+path([[8,137],[372,137]],'#243b50',1);
+ for(let j=0;j<24;j++)if(j!==5&&j!==11)out+=path(arcLine(j,0,pi2),'#698399',1.3,.45);
+ const p=point(5,0),q=point(5,pi2);
+ out+=path([p,q],mild,1.3,.6,'5 5')+path(arcLine(11,0,pi2),mint,3)+path(arcLine(5,0,pi2),blue,3);
+ for(let [j,a,b] of res.cut)out+=path(arcLine(j,a,b),pink,6)+pt(point(j,a),pink,4.5)+pt(point(j,b),pink,4.5);
+ out+=pt(p,fg,4.5)+pt(q,fg,4.5)+'</g>';
+ for(let [xy,lab,off] of [[p,2,-15],[q,6,15]])out+=text(Math.max(11,Math.min(369,xy[0]+off)),xy[1]+5,lab,fg);
+ $('lens').innerHTML=out
+}
+function plotBase(){
+ const a=zoom?27:0,b=zoom?33:60,step=(b-a)/240,vals=Array.from({length:241},(_,i)=>evaluate(a+i*step).gap);
+ const hi=Math.max(.001,...vals),lo=Math.min(-.001,...vals),X=v=>85+492*(v-a)/(b-a),Y=v=>25+137*(hi-v)/(hi-lo);
+ let out='';const base=Y(0);
+ for(let i=0;i<=6;i++){let ang=a+i*(b-a)/6,x=X(ang);out+=path([[x,17],[x,171]],'#203649',1)+text(x,194,ang+'°')}
+ let labels=[hi,lo];if(Math.min(base-25,162-base)>21)labels.push(0);
+ for(let v of labels)out+=text(73,Y(v)+5,v===0?'0':(v>0?'+':'')+v.toFixed(4),mild,'end');
+ if(labels.length===2)out+=text(589,base+5,'0',fg);
+ out+=path([[85,base],[577,base]],'#abc2d6',1.4,.78,'4 4');
+ out+=path(vals.map((v,i)=>[X(a+i*step),Y(v)]),mint,3);
+ if(half>0){
+ const L=Math.max(a,30-half),R=Math.min(b,30+half);
+ const points=Array.from({length:161},(_,i)=>{let x=L+(R-L)*i/160;return [X(x),Y(evaluate(x).gap)]});
+ out+='<polygon fill="'+pink+'" opacity=".15" points="'+[[X(L),base],...points,[X(R),base]].map(p=>p.join(',')).join(' ')+'"/>'+path(points,pink,3.4)
+ }
+ cache={X,Y,out};
+ $('zoom').textContent=zoom?'Show full interval':'Zoom near 30°'
+}
+function refresh(){
+ const res=evaluate(angle),N=res.ids.length;
+ $('ang').value=angle;$('angleText').textContent=angle.toFixed(2)+'°';
+ $('state').textContent=N?'Open · '+N+(N===1?' arc':' arcs'):'Closed';
+ $('state').style.color=N?pink:mint;
+ $('gap').textContent=(res.gap>0?'+':'')+res.gap.toFixed(5);$('gap').style.color=N?pink:mint;
+ const left=res.ids.includes(11),right=res.ids.includes(5),extra=N-Number(left)-Number(right);
+ let what=left&&right?'Both arcs of lens 2–6 cross.':left?'The −Y arc of lens 2–6 crosses.':right?'The +X arc of lens 2–6 crosses.':'Neither arc of lens 2–6 crosses.';
+ if(extra)what+=' '+extra+(extra===1?' other arc crosses.':' other arcs cross.');
+ $('what').textContent=what+' '+(2*N)+' intersection points.';
+ lens(res);
+ const {X,Y,out}=cache,x=X(angle),y=Y(res.gap);
+ $('plot').innerHTML=out+path([[x,13],[x,170]],fg,1.2,.8)+pt([x,y],N?pink:mint,6);
+}
+function halt(){run=false;cancelAnimationFrame(request);$('play').textContent='Play interval'}
+function update(a){halt();angle=a;if(zoom&&(a<27||a>33)){zoom=false;plotBase()}refresh()}
+$('ang').oninput=e=>update(+e.target.value);
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>update(+b.dataset.a));
+function choose(value){halt();s=value;$('scale').value=s;summary();refresh()}
+$('scale').oninput=e=>choose(+e.target.value);
+document.querySelectorAll('#preset button').forEach(b=>b.onclick=()=>choose(+b.value));
+$('samplePreset').onclick=()=>{choose(.84);update(28.5)};
+$('ease').onchange=()=>{halt();summary();refresh()};
+$('zoom').onclick=()=>{halt();zoom=!zoom;if(zoom&&(angle<27||angle>33))angle=30;plotBase();refresh()};
+function seek(e){const svg=$('plot'),q=svg.createSVGPoint();q.x=e.clientX;q.y=e.clientY;const x=q.matrixTransform(svg.getScreenCTM().inverse()).x;update((zoom?27:0)+Math.min(1,Math.max(0,(x-85)/492))*(zoom?6:60))}
+$('plot').onpointerdown=e=>{$('plot').setPointerCapture(e.pointerId);seek(e)};
+$('plot').onpointermove=e=>{if($('plot').hasPointerCapture(e.pointerId))seek(e)};
+function animate(t){if(!run)return;if(startTime===null)startTime=t;let p=Math.min(60,base+.015*(t-startTime));angle=$('ease').checked?ease(p):p;refresh();if(p===60)return halt();request=requestAnimationFrame(animate)}
+$('play').onclick=()=>{
+ if(run)return halt();
+ if(zoom){zoom=false;plotBase()}angle=0;
+ run=true;startTime=null;base=0;$('play').textContent='Stop';request=requestAnimationFrame(animate)
+};
+summary();refresh()
+</script></main></body></html>

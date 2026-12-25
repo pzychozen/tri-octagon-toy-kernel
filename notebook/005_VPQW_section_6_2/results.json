@@ -1,0 +1,87 @@
+{
+  "source_sha256": {
+    "VPQW_Quantum_Systems-2.pdf": "c199965bf8fc8f2e9e3b405505e43104bd5b21f2b2111213523e9cce19b3d55a",
+    "../004_Reciprocal_Asymmetry/Scale_Invariant_Reciprocal_Asymmetry.pdf": "b6cd62bc9c7cf69b20ea44ab208272592e09a0ef3c36df97b36cad4559a0b97b"
+  },
+  "as_supplied": "VPQW a Novel_Geometric_Approach to Quantum Systems-2.pdf",
+  "python": "3.11.15",
+  "sympy": "1.14.0",
+  "method": "Exact algebra. 30 significant digits for display. 55 digits for cross-check against saved 004 result. No random inputs.",
+  "section_6_2": {
+    "p3_printed": "φ/√3 = (√3/3)(1/2 + √5/2)",
+    "left_minus_right": "0",
+    "phi": {
+      "exact": "1/2 + sqrt(5)/2",
+      "decimal": "1.61803398874989484820458683437"
+    },
+    "common_factor": {
+      "exact": "sqrt(3)/3",
+      "decimal": "0.577350269189625764509148780502"
+    },
+    "terms": [
+      {
+        "exact": "sqrt(3)/6",
+        "decimal": "0.288675134594812882254574390251"
+      },
+      {
+        "exact": "sqrt(15)/6",
+        "decimal": "0.645497224367902814196544233297"
+      }
+    ],
+    "sum": {
+      "exact": "sqrt(3)/6 + sqrt(15)/6",
+      "decimal": "0.934172358962715696451118623548"
+    },
+    "q": {
+      "exact": "sqrt(3)*(1/2 + sqrt(5)/2)/3",
+      "decimal": "0.934172358962715696451118623548"
+    }
+  },
+  "geometry": {
+    "status": "Dimension check from VPQW §§1-2 and Fig. 1. Connecting W/H to (9) is a reading of the diagram.",
+    "conditions": "r>0, center separation r, horizontal axis through the centers",
+    "tips_at_x_zero": [
+      "-sqrt(3)*r/2",
+      "sqrt(3)*r/2"
+    ],
+    "edges_at_y_zero": [
+      "-r/2",
+      "r/2"
+    ],
+    "W": "r",
+    "H": "sqrt(3)*r",
+    "W_over_H": {
+      "exact": "sqrt(3)/3",
+      "decimal": "0.577350269189625764509148780502"
+    },
+    "phi_times_W_over_H": {
+      "exact": "sqrt(3)*(1/2 + sqrt(5)/2)/3",
+      "decimal": "0.934172358962715696451118623548"
+    },
+    "independent_of_radius": true
+  },
+  "comparison_004": {
+    "status": "Cross-reference to 004, equation (1). No direction of influence assumed.",
+    "q": {
+      "exact": "sqrt(3)*(1/2 + sqrt(5)/2)/3",
+      "decimal": "0.934172358962715696451118623548"
+    },
+    "reciprocal": {
+      "exact": "sqrt(3)/(1/2 + sqrt(5)/2)",
+      "decimal": "1.07046626931926979582590952914"
+    },
+    "delta": {
+      "exact": "-sqrt(3)*(1/2 + sqrt(5)/2)/3 + sqrt(3)/(1/2 + sqrt(5)/2)",
+      "decimal": "0.136293910356554099374790905590"
+    },
+    "geometric_mean": {
+      "exact": "3**(1/4)*sqrt(1/2 + sqrt(5)/2)",
+      "decimal": "1.67407200469040371840442610265"
+    },
+    "theta": {
+      "exact": "3**(3/4)*(-sqrt(3)*(1/2 + sqrt(5)/2)/3 + sqrt(3)/(1/2 + sqrt(5)/2))/(3*sqrt(1/2 + sqrt(5)/2))",
+      "decimal": "0.0814146046135929250132422652832"
+    },
+    "agrees_with_004_within_absolute_tolerance": "1e-40"
+  }
+}

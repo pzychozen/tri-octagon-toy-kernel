@@ -1,0 +1,108 @@
+Cut differences vs twin. Sign counts for positive/negative product with bit at 1e-9
+norm 2.6747e-07  3.5278e-07  4.1059e-07 (np.int64(0), np.int64(0), np.int64(96))
+shape_distance 9.1058e-10  2.6064e-09  3.876e-09 (np.int64(48), np.int64(4), np.int64(44))
+common_phase 0  5.5511e-17  2.2204e-16 (np.int64(0), np.int64(96), np.int64(0))
+relative_phase 1.5209e-18  4.0236e-17  1.361e-16 (np.int64(0), np.int64(96), np.int64(0))
+angle_distance 5.3149e-18  7.449e-17  2.5988e-16 (np.int64(0), np.int64(96), np.int64(0))
+log_ratio 2.1837e-09  6.2513e-09  9.2966e-09 (np.int64(0), np.int64(0), np.int64(96))
+ratio_vs_pre 2.1837e-09  6.2513e-09  9.2966e-09 (np.int64(0), np.int64(0), np.int64(96))
+ratio_twin_drift 0  0  0 (np.int64(0), np.int64(96), np.int64(0))
+normalized_product 7.4121e-12  2.1215e-11  3.1551e-11 (np.int64(0), np.int64(96), np.int64(0))
+shape_0 5.627e-10  1.6118e-09  2.3969e-09 (np.int64(72), np.int64(24), np.int64(0))
+shape_1 1.4871e-10  4.2398e-10  6.3058e-10 (np.int64(0), np.int64(96), np.int64(0))
+shape_2 7.0028e-10  2.0039e-09  2.9801e-09 (np.int64(0), np.int64(16), np.int64(80))
+share_0 6.4485e-10  1.8471e-09  2.7468e-09 (np.int64(80), np.int64(16), np.int64(0))
+share_1 1.7139e-10  4.8862e-10  7.2671e-10 (np.int64(0), np.int64(96), np.int64(0))
+share_2 8.1623e-10  2.3357e-09  3.4735e-09 (np.int64(0), np.int64(12), np.int64(84))
+Peak of median |M|. Fixed sign, opposite sign and unresolved
+twin 0 0 0 peak matched / unresolved / opposite 0 96 0 projection 0 perfect 
+norm 23 4.83846e-09 6.98235e-09 peak matched / unresolved / opposite 96 0 0 projection 1.000044289 perfect 3-138
+shape 21 2.05391e-13 3.92075e-13 peak matched / unresolved / opposite 0 96 0 projection -4.428773303e-05 perfect 
+1e-09 best 0 0 windows  
+1e-10 best 0 0 windows  
+1e-11 best 0 0 windows  
+1e-12 best 0 0 windows  
+1e-13 best 0 83 windows  
+1e-14 best 0 96 windows  1-207
+amplitudes 23 4.83823e-09 6.98196e-09 peak matched / unresolved / opposite 96 0 0 projection 1.000000002 perfect 3-138
+common_phase 69 2.77556e-17 5.27356e-16 peak matched / unresolved / opposite 0 96 0 projection -1.393389343e-09 perfect 
+N+C 23 4.83846e-09 6.98235e-09 peak matched / unresolved / opposite 96 0 0 projection 1.000044289 perfect 3-138
+S+C 21 2.05391e-13 3.9202e-13 peak matched / unresolved / opposite 0 96 0 projection -4.428943527e-05 perfect 
+N+S+C 23 4.83823e-09 6.98196e-09 peak matched / unresolved / opposite 96 0 0 projection 1 perfect 3-138
+relative_phases 0 0 3.05311e-16 peak matched / unresolved / opposite 0 96 0 projection 5.812162378e-11 perfect 
+N+D 23 4.83846e-09 6.98235e-09 peak matched / unresolved / opposite 96 0 0 projection 1.00004429 perfect 3-138
+relative_geometry 21 2.05391e-13 3.9202e-13 peak matched / unresolved / opposite 0 96 0 projection -4.428823118e-05 perfect 
+N+S+D 23 4.83823e-09 6.98196e-09 peak matched / unresolved / opposite 96 0 0 projection 1.000000002 perfect 3-138
+phases 86 2.77556e-17 5.27356e-16 peak matched / unresolved / opposite 0 96 0 projection -2.101418118e-09 perfect 
+N+C+D 23 4.83846e-09 6.98235e-09 peak matched / unresolved / opposite 96 0 0 projection 1.000044289 perfect 3-138
+normalized 21 2.05377e-13 3.9202e-13 peak matched / unresolved / opposite 0 96 0 projection -4.428900958e-05 perfect 
+full 23 4.83823e-09 6.98196e-09 peak matched / unresolved / opposite 96 0 0 projection 1 perfect 3-138
+unit_shape 5 2.25236e-14 4.72122e-14 peak matched / unresolved / opposite 0 96 0 projection -4.419025036e-06 perfect 
+1e-09 best 0 0 windows  
+1e-10 best 0 0 windows  
+1e-11 best 0 0 windows  
+1e-12 best 0 0 windows  
+1e-13 best 0 0 windows  
+1e-14 best 0 87 windows  
+scale_sham 0 0 2.22045e-16 peak matched / unresolved / opposite 0 96 0 projection -4.976937989e-10 perfect 
+norm lag, signed median of M, J, norm, log ratio, normalized J
+0 0 1.0745e-07 -3.5278e-07 0 7.5834e-08
+1 6.7365e-10 9.5432e-08 -3.1346e-07 7.31e-10 6.7365e-08
+2 1.2654e-09 8.4766e-08 -2.7854e-07 8.5811e-10 5.9848e-08
+3 1.7845e-09 7.5301e-08 -2.4753e-07 8.2212e-10 5.3176e-08
+8 3.5473e-09 4.172e-08 -1.3733e-07 4.7151e-10 2.9481e-08
+16 4.6551e-09 1.6269e-08 -5.3607e-08 1.8399e-10 1.1502e-08
+23 4.8385e-09 7.1466e-09 -2.3558e-08 8.084e-11 5.0535e-09
+64 3.4961e-09 5.8059e-11 -1.9144e-10 6.5683e-13 4.106e-11
+138 1.6636e-09 9.8671e-15 -3.2307e-14 0 6.9389e-15
+256 5.0815e-10 0 0 0 0
+shape lag, signed median of M, J, norm, log ratio, normalized J
+0 0 -1.9399e-11 0 -6.2513e-09 -1.3939e-11
+1 -5.6073e-14 -7.8029e-12 7.6392e-12 -1.8084e-09 -5.6078e-12
+2 -8.5751e-14 -4.2069e-12 8.9641e-12 -5.2329e-10 -3.024e-12
+3 -1.0608e-13 -2.9488e-12 8.593e-12 -1.5148e-10 -2.12e-12
+8 -1.662e-13 -1.4234e-12 4.9346e-12 -3.2563e-13 -1.024e-12
+16 -2.0133e-13 -5.5472e-13 1.9263e-12 -6.6579e-15 -3.9923e-13
+23 -2.0502e-13 -2.4368e-13 8.4643e-13 -2.838e-15 -1.7535e-13
+64 -1.4595e-13 -2.0262e-15 6.7724e-15 0 -1.36e-15
+138 -6.9389e-14 0 0 0 0
+256 -2.1087e-14 0 0 0 0
+amplitudes lag, signed median of M, J, norm, log ratio, normalized J
+0 0 1.0743e-07 -3.5278e-07 -6.2513e-09 7.5819e-08
+1 6.7359e-10 9.5423e-08 -3.1345e-07 -1.1019e-09 6.7359e-08
+2 1.2653e-09 8.4761e-08 -2.7853e-07 3.4132e-10 5.9845e-08
+3 1.7844e-09 7.5298e-08 -2.4752e-07 6.7094e-10 5.3174e-08
+8 3.5471e-09 4.1719e-08 -1.3733e-07 4.7118e-10 2.948e-08
+16 4.6549e-09 1.6268e-08 -5.3605e-08 1.8398e-10 1.1501e-08
+23 4.8382e-09 7.1464e-09 -2.3557e-08 8.0837e-11 5.0533e-09
+64 3.496e-09 5.8056e-11 -1.9143e-10 6.5672e-13 4.1058e-11
+138 1.6635e-09 9.9087e-15 -3.2307e-14 1.0755e-16 6.9111e-15
+256 5.0813e-10 0 0 0 0
+relative_geometry lag, signed median of M, J, norm, log ratio, normalized J
+0 0 -1.9399e-11 0 -6.2513e-09 -1.3939e-11
+1 -5.6073e-14 -7.8029e-12 7.6393e-12 -1.8084e-09 -5.6079e-12
+2 -8.5751e-14 -4.2068e-12 8.9641e-12 -5.2329e-10 -3.0241e-12
+3 -1.0608e-13 -2.9488e-12 8.593e-12 -1.5148e-10 -2.1201e-12
+8 -1.662e-13 -1.4234e-12 4.9346e-12 -3.2563e-13 -1.024e-12
+16 -2.0133e-13 -5.547e-13 1.9263e-12 -6.7672e-15 -3.9926e-13
+23 -2.0502e-13 -2.4368e-13 8.4643e-13 -2.9473e-15 -1.754e-13
+64 -1.4597e-13 -2.04e-15 6.7724e-15 0 -1.3878e-15
+138 -6.9403e-14 0 0 0 0
+256 -2.1129e-14 0 0 0 0
+full lag, signed median of M, J, norm, log ratio, normalized J
+0 0 1.0743e-07 -3.5278e-07 -6.2513e-09 7.5819e-08
+1 6.7359e-10 9.5423e-08 -3.1345e-07 -1.1019e-09 6.7359e-08
+2 1.2653e-09 8.4761e-08 -2.7853e-07 3.4132e-10 5.9845e-08
+3 1.7844e-09 7.5298e-08 -2.4752e-07 6.7094e-10 5.3174e-08
+8 3.5471e-09 4.1719e-08 -1.3733e-07 4.7118e-10 2.948e-08
+16 4.6549e-09 1.6268e-08 -5.3605e-08 1.8398e-10 1.1501e-08
+23 4.8382e-09 7.1464e-09 -2.3557e-08 8.0837e-11 5.0533e-09
+64 3.496e-09 5.8056e-11 -1.9143e-10 6.5672e-13 4.1059e-11
+138 1.6635e-09 9.8671e-15 -3.2307e-14 0 6.925e-15
+256 5.0813e-10 1.3878e-17 0 0 0
+Amplitude vs full, L2 relative error 2.3145766001402987e-08
+Norm vs full, L2 relative error 4.6999834596268874e-05
+Scale + shape interaction max 4.996003610813204e-16
+Shape vs relative geometry maximum discrepancy 4.440892098500626e-16
+Shape vs normalized geometry maximum discrepancy 4.440892098500626e-16
+Max sign error in shape null 2.220446049250313e-16

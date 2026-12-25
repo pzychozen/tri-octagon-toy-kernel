@@ -1,0 +1,24 @@
+Preassigned ages {62: 2, 63: 1, 64: 4, 65: 3}
+62 1 1.45e-10 5.45e-10 96 0 0
+62 2 0 5.55e-17 96 0 0
+62 3 1.45e-10 5.45e-10 96 0 0
+62 4 8.62e-11 6.83e-10 96 0 0
+63 1 0 5.55e-17 96 0 0
+63 2 1.45e-10 5.45e-10 96 0 0
+63 3 8.62e-11 6.83e-10 96 0 0
+63 4 1.45e-10 5.45e-10 96 0 0
+64 1 1.45e-10 5.45e-10 96 0 0
+64 2 8.62e-11 6.83e-10 96 0 0
+64 3 1.45e-10 5.45e-10 96 0 0
+64 4 0 5.55e-17 96 0 0
+65 1 8.62e-11 6.83e-10 96 0 0
+65 2 1.45e-10 5.45e-10 96 0 0
+65 3 0 5.55e-17 96 0 0
+65 4 1.45e-10 5.45e-10 96 0 0
+Unique minimum agrees 192 / 192
+intact full (start,end,count) (0, 256, 257) peak 96 at 256 96
+once full (start,end,count) (3, 138, 136) peak 96 at 256 0
+repeated full (start,end,count) None peak 0 at 256 0
+memory_and_omega full (start,end,count) None peak 0 at 256 0
+Convolution error 3.5028718713898464e-16
+Intact branch matches all prior checkpoints through lag 256.

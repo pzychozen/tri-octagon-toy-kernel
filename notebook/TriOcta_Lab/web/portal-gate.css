@@ -1,0 +1,16 @@
+#cubeLab.pgLab .cuTop [data-pg=export],#cubeLab.pgLab #pgRead{color:var(--teal)}
+#cubeLab.pgLab #pgPlay{background:var(--teal);color:#09221f;min-width:74px}
+#pgSeek{width:45px;flex:auto}
+#cubeLab.pgLab #pgRead{width:54px;font:12px var(--mono)}
+#cubeLab.pgLab input[type=number]{display:block;width:100%;padding:8px;margin-top:5px}
+#cubeLab.pgLab .hgPlot .bar{justify-content:space-between;padding:8px 12px}
+#cubeLab.pgLab #pgB{cursor:crosshair}
+#cubeLab.pgLab .hgTransport .hgGroup:last-child button{font:11px var(--mono);min-width:35px;padding:5px 3px}
+#cubeLab.pgLab .cuSide p{font-size:12px}
+#cubeLab.pgLab .cuSide .row{margin:7px 0}
+#cubeLab.pgLab .reading{font-variant-numeric:tabular-nums}
+#cubeLab.pgLab .cuTop .modes{flex-wrap:wrap}
+@media(max-width:710px){
+ #cubeLab.pgLab .cuTop .modes{grid-template-columns:repeat(4,1fr)}
+ #cubeLab.pgLab .hgTransport .hgGroup:last-child button{min-width:16%}
+}

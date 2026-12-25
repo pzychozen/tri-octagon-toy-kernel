@@ -1,0 +1,37 @@
+#sims .fields{margin:12px 0}
+#sims .scroller h3,#smMethods h3{margin:17px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+#smInfo{display:block;white-space:pre-line;font:12px/1.6 var(--mono);color:var(--quiet)}
+#sims .fields select,#sims .fields input{font-size:13px;padding:7px 4px}
+#sims .smExample{display:flex;align-items:center;gap:10px;width:100%;padding:8px;margin-top:7px;color:#c6d6eb;font-size:12px}
+.smExample b{color:var(--warm);font:13px var(--mono);width:32px}
+#sims .smMiddle{display:grid;gap:12px;grid-template-rows:1.18fr 1fr;min-width:0;min-height:0}
+#sims .smMain,#sims .smSecond{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto}
+#sims .smMain{background:radial-gradient(ellipse at 55% 46%,#122436,#0d1622 76%)}
+#sims .smSecond{grid-template-rows:auto minmax(0,1fr) auto}
+#sims .smTabs,#sims .smTitle{flex-wrap:wrap;gap:6px}
+#sims .smTabs{border-bottom:1px solid var(--line)}
+#sims .smTitle h2{font-size:14px}
+#sims .smKeys{display:flex;align-items:center;gap:7px;margin-left:auto;flex-wrap:wrap;color:#bbcee5;font:12px var(--mono)}
+#sims .smKeys>*{font:inherit;color:inherit;padding:1px;background:none;border:none}
+#sims .smKeys button.off{opacity:.45;text-decoration:line-through}
+#sims .smFoot,#sims .smTrack{border-top:1px solid var(--line);color:#b1c5dc;font-size:12px;min-height:43px}
+#sims .smTrack{flex-wrap:wrap;gap:5px}
+#sims .smTrack input{flex:1;min-width:68px;margin:0 6px}
+#smIndex{font:12px var(--mono);margin-right:5px;white-space:nowrap}
+#sims canvas{cursor:crosshair}
+#sims #smStats h3:first-child{margin-top:0;border:none;padding-top:0}
+#smStats small{display:block;margin:6px 0}
+#smStats .row{gap:4px;color:#b6c8de;line-height:2}
+#smStats .row b{white-space:nowrap}
+#smStats button{font:12px var(--mono);padding:2px 6px}
+#smStats .reading{font-size:23px}
+#smStats .smStack{display:flex;gap:2px;height:6px;margin:10px 0 8px;border-radius:6px;overflow:hidden;background:#21354c}
+#smStats .smStack span{min-width:2px}
+#smMethods p{font-size:13px;color:#c1d1e6;line-height:1.6;margin-top:12px}
+#smLoad{margin-top:5px}
+@media(max-width:900px){body header nav{gap:8px;flex-shrink:0}body header nav button{padding:0 7px;flex-shrink:0}}
+#sims[aria-busy=true] .smMiddle,#sims[aria-busy=true] #smStats{opacity:.6;pointer-events:none}
+@media(max-width:1260px){header nav{gap:4px}#sims .modes button{padding:6px}}
+@media(max-width:1100px){#sims .bar{padding:7px 9px}#sims #smStatus{font-size:11px}#sims .modes button{font-size:11px;padding:6px 4px}}
+@media(max-width:1010px){main#sims{grid-template-columns:224px minmax(0,1fr);grid-template-rows:720px auto;height:auto}#sims aside:last-child{grid-column:1/-1}#sims .smMiddle{grid-template-rows:1.15fr 1fr}header nav button{padding:0 4px}}
+@media(max-width:790px){main#sims{display:flex;flex-direction:column;height:auto}#sims .smMiddle{order:-1;grid-template-rows:420px 335px}#smViews{width:100%;justify-content:space-around;flex-wrap:wrap}#sims .smTrack input{order:1;min-width:100%;margin:4px 0}#sims .smKeys{font-size:11px;gap:5px}#sims #smStatus{margin-left:auto}#sims .smFoot{font-size:11px}}

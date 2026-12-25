@@ -1,0 +1,32 @@
+Largest 50-digit discrepancy 4.570062894510031e-16
+Maximum twin phase spread 7.777700805177444e-17
+1 decimal_free median signed -5.607881246661432e-14 min abs 1.6089362876082945e-14 opposite above 1e-14 96
+1 decimal_clamped median signed -4.022014019935282e-14 min abs 1.1539317915073188e-14 opposite above 1e-14 96
+1 free_norm_diff median signed 7.639490706619182e-12 min abs 2.6690549289434974e-12 opposite above 1e-14 0
+2 decimal_free median signed -8.575856508615013e-14 min abs 2.460424898392537e-14 opposite above 1e-14 96
+2 decimal_clamped median signed -5.1453635464411666e-14 min abs 1.4762067962755313e-14 opposite above 1e-14 96
+2 free_norm_diff median signed 8.964210111200952e-12 min abs 3.1318708370789604e-12 opposite above 1e-14 0
+3 decimal_free median signed -1.061020557325102e-13 min abs 3.0440359202443354e-14 opposite above 1e-14 96
+3 decimal_clamped median signed -5.430852468673454e-14 min abs 1.5581048881770865e-14 opposite above 1e-14 96
+3 free_norm_diff median signed 8.59328935936423e-12 min abs 3.0022772520143944e-12 opposite above 1e-14 0
+21 decimal_free median signed -2.053860325017314e-13 min abs 5.891625808552494e-14 opposite above 1e-14 96
+21 decimal_clamped median signed -4.6484643379554857e-14 min abs 1.3336339443363716e-14 opposite above 1e-14 96
+21 free_norm_diff median signed 1.0707775455465509e-12 min abs 3.741013450329062e-13 opposite above 1e-14 0
+23 decimal_free median signed -2.0500635932428184e-13 min abs 5.880705531834792e-14 opposite above 1e-14 96
+23 decimal_clamped median signed -4.555959897656702e-14 min abs 1.3070946288516867e-14 opposite above 1e-14 96
+23 free_norm_diff median signed 8.466351096182638e-13 min abs 2.9579188303485494e-13 opposite above 1e-14 0
+64 decimal_free median signed -1.4589805209353456e-13 min abs 4.1850706371571484e-14 opposite above 1e-14 96
+64 decimal_clamped median signed -3.0173304196629163e-14 min abs 8.656652985555721e-15 opposite above 1e-14 94
+64 free_norm_diff median signed 6.879977649804816e-15 min abs 2.4036812046663992e-15 opposite above 1e-14 0
+138 decimal_free median signed -6.941097050001636e-14 min abs 1.991046063288119e-14 opposite above 1e-14 96
+138 decimal_clamped median signed -1.434257968427669e-14 min abs 4.114853793782888e-15 opposite above 1e-14 66
+138 free_norm_diff median signed 1.1629936803249355e-18 min abs 4.0631905880884976e-19 opposite above 1e-14 0
+256 decimal_free median signed -2.120221393417829e-14 min abs 6.081831773680971e-15 opposite above 1e-14 84
+256 decimal_clamped median signed -4.381070419658253e-15 min abs 1.256919231686311e-15 opposite above 1e-14 0
+256 free_norm_diff median signed 1.1239678850815527e-24 min abs 3.926844839517208e-25 opposite above 1e-14 0
+fresh ratio_twin 1e-09 correct, blank, wrong 96 0 0 min, max 1.8673194900065138e-09 9.35564041515402e-09
+fresh ratio_pre 1e-09 correct, blank, wrong 96 0 0 min, max 1.8673194900065138e-09 9.35564041515402e-09
+fresh shape23 1e-14 correct, blank, wrong 96 0 0 min, max 5.197231534026514e-14 3.8843928074072664e-13
+fresh shape23 1e-09 correct, blank, wrong 0 96 0 min, max -3.8843928074072664e-13 -5.197231534026514e-14
+fresh norm23 1e-09 correct, blank, wrong 96 0 0 min, max 2.836531010075305e-09 6.980663463940218e-09
+fresh full23 1e-09 correct, blank, wrong 96 0 0 min, max 2.8364790516377525e-09 6.980274747103721e-09
