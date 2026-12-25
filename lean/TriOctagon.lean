@@ -241,3 +241,10 @@ public import TriOctagon.EnergyFlow
 public import TriOctagon.GlobalEnergy
 public import TriOctagon.Mild
 public import TriOctagon.SkewPort
+public import TriOctagon.Alternating
+public import TriOctagon.AlternatingLimit
+public import TriOctagon.BranchPatches
+public import TriOctagon.Strip
+public import TriOctagon.StripLimit
+public import TriOctagon.BranchChart
+public import TriOctagon.Flip

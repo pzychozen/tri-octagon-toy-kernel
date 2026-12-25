@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2574 named public theorems in 241 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2643 named public theorems in 248 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -19,6 +19,42 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ResponseDrift.rhs_lip`](TriOctagon/AlignedBranch.lean#L26)
 - [`TriOctagon.ResponseDrift.branch_root`](TriOctagon/AlignedBranch.lean#L47)
 - [`TriOctagon.ResponseDrift.aligned_exists`](TriOctagon/AlignedBranch.lean#L80)
+
+## Alternating · 18
+
+- [`TriOctagon.Alternating.pre_mirror`](TriOctagon/Alternating.lean#L39)
+- [`TriOctagon.Alternating.F_mirror`](TriOctagon/Alternating.lean#L43)
+- [`TriOctagon.Alternating.anchor_mirror`](TriOctagon/Alternating.lean#L53)
+- [`TriOctagon.Alternating.gauge_mirror`](TriOctagon/Alternating.lean#L56)
+- [`TriOctagon.Alternating.quotient_mirror`](TriOctagon/Alternating.lean#L60)
+- [`TriOctagon.Alternating.phase_unit`](TriOctagon/Alternating.lean#L65)
+- [`TriOctagon.Alternating.mul_conj`](TriOctagon/Alternating.lean#L69)
+- [`TriOctagon.Alternating.unframe`](TriOctagon/Alternating.lean#L73)
+- [`TriOctagon.Alternating.fixed`](TriOctagon/Alternating.lean#L79)
+- [`TriOctagon.Alternating.oriented`](TriOctagon/Alternating.lean#L86)
+- [`TriOctagon.Alternating.Exchanged.quotient_cycle`](TriOctagon/Alternating.lean#L103)
+- [`TriOctagon.Alternating.Exchanged.lift`](TriOctagon/Alternating.lean#L108)
+- [`TriOctagon.Alternating.Exchanged.other_regular`](TriOctagon/Alternating.lean#L112)
+- [`TriOctagon.Alternating.Exchanged.primitive`](TriOctagon/Alternating.lean#L118)
+- [`TriOctagon.Alternating.F_rotate`](TriOctagon/Alternating.lean#L140)
+- [`TriOctagon.Alternating.Exchanged.neutral`](TriOctagon/Alternating.lean#L143)
+- [`TriOctagon.Alternating.Exchanged.distinct`](TriOctagon/Alternating.lean#L151)
+- [`TriOctagon.Alternating.Exchanged.reversal`](TriOctagon/Alternating.lean#L160)
+
+## AlternatingLimit · 12
+
+- [`TriOctagon.Alternating.F_diff`](TriOctagon/AlternatingLimit.lean#L43)
+- [`TriOctagon.Alternating.phase_diff`](TriOctagon/AlternatingLimit.lean#L58)
+- [`TriOctagon.Alternating.anchor_rotate`](TriOctagon/AlternatingLimit.lean#L66)
+- [`TriOctagon.Alternating.phase_rotate`](TriOctagon/AlternatingLimit.lean#L71)
+- [`TriOctagon.Alternating.gauge_rotate`](TriOctagon/AlternatingLimit.lean#L75)
+- [`TriOctagon.Alternating.increment`](TriOctagon/AlternatingLimit.lean#L81)
+- [`TriOctagon.Alternating.constant_phase`](TriOctagon/AlternatingLimit.lean#L90)
+- [`TriOctagon.Alternating.Trap.advance`](TriOctagon/AlternatingLimit.lean#L143)
+- [`TriOctagon.Alternating.Trap.limit`](TriOctagon/AlternatingLimit.lean#L160)
+- [`TriOctagon.Alternating.Trap.at_entry`](TriOctagon/AlternatingLimit.lean#L180)
+- [`TriOctagon.Alternating.repaired`](TriOctagon/AlternatingLimit.lean#L197)
+- [`TriOctagon.Alternating.reflected`](TriOctagon/AlternatingLimit.lean#L207)
 
 ## AngularWindow · 6
 
@@ -226,6 +262,33 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Boxes.widen`](TriOctagon/Boxes.lean#L96)
 - [`TriOctagon.Boxes.In.sin`](TriOctagon/Boxes.lean#L109)
 - [`TriOctagon.Boxes.In.cos`](TriOctagon/Boxes.lean#L118)
+
+## BranchChart · 11
+
+- [`TriOctagon.BranchChart.a_sq`](TriOctagon/BranchChart.lean#L28)
+- [`TriOctagon.BranchChart.r_sq`](TriOctagon/BranchChart.lean#L29)
+- [`TriOctagon.BranchChart.reflect_coord`](TriOctagon/BranchChart.lean#L31)
+- [`TriOctagon.BranchChart.equivariant`](TriOctagon/BranchChart.lean#L34)
+- [`TriOctagon.BranchChart.shape_limit`](TriOctagon/BranchChart.lean#L43)
+- [`TriOctagon.BranchChart.orthogonal`](TriOctagon/BranchChart.lean#L52)
+- [`TriOctagon.BranchChart.read_slice`](TriOctagon/BranchChart.lean#L63)
+- [`TriOctagon.BranchChart.span`](TriOctagon/BranchChart.lean#L70)
+- [`TriOctagon.BranchChart.on_plane`](TriOctagon/BranchChart.lean#L90)
+- [`TriOctagon.BranchChart.identify`](TriOctagon/BranchChart.lean#L96)
+- [`TriOctagon.BranchChart.exchange`](TriOctagon/BranchChart.lean#L117)
+
+## BranchPatches · 10
+
+- [`TriOctagon.BranchPatches.Patch.isRoot`](TriOctagon/BranchPatches.lean#L39)
+- [`TriOctagon.BranchPatches.Patch.identify`](TriOctagon/BranchPatches.lean#L44)
+- [`TriOctagon.BranchPatches.Patch.continuous`](TriOctagon/BranchPatches.lean#L50)
+- [`TriOctagon.BranchPatches.Connector.equal`](TriOctagon/BranchPatches.lean#L75)
+- [`TriOctagon.BranchPatches.node_mono`](TriOctagon/BranchPatches.lean#L82)
+- [`TriOctagon.BranchPatches.right_node`](TriOctagon/BranchPatches.lean#L86)
+- [`TriOctagon.BranchPatches.left_node`](TriOctagon/BranchPatches.lean#L88)
+- [`TriOctagon.BranchPatches.adjacent`](TriOctagon/BranchPatches.lean#L95)
+- [`TriOctagon.BranchPatches.glue`](TriOctagon/BranchPatches.lean#L104)
+- [`TriOctagon.BranchPatches.connection`](TriOctagon/BranchPatches.lean#L139)
 
 ## Bridge · 16
 
@@ -975,6 +1038,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.FirstEntry.through`](TriOctagon/FirstEntry.lean#L98)
 - [`TriOctagon.FirstEntry.first`](TriOctagon/FirstEntry.lean#L114)
 - [`TriOctagon.FirstEntry.early_turn`](TriOctagon/FirstEntry.lean#L122)
+
+## Flip · 3
+
+- [`TriOctagon.Flip.crossing`](TriOctagon/Flip.lean#L12)
+- [`TriOctagon.Flip.onset`](TriOctagon/Flip.lean#L30)
+- [`TriOctagon.Flip.small`](TriOctagon/Flip.lean#L85)
 
 ## Floquet · 9
 
@@ -2849,6 +2918,27 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.StrictCone.width`](TriOctagon/StrictCone.lean#L79)
 - [`TriOctagon.StrictCone.admitted`](TriOctagon/StrictCone.lean#L82)
 - [`TriOctagon.StrictCone.isOpen_inside`](TriOctagon/StrictCone.lean#L89)
+
+## Strip · 7
+
+- [`TriOctagon.Strip.checked`](TriOctagon/Strip.lean#L59)
+- [`TriOctagon.Strip.In.plus`](TriOctagon/Strip.lean#L67)
+- [`TriOctagon.Strip.In.times`](TriOctagon/Strip.lean#L73)
+- [`TriOctagon.Strip.combine`](TriOctagon/Strip.lean#L97)
+- [`TriOctagon.Strip.exactQ`](TriOctagon/Strip.lean#L107)
+- [`TriOctagon.Strip.transformed`](TriOctagon/Strip.lean#L111)
+- [`TriOctagon.Strip.defect`](TriOctagon/Strip.lean#L121)
+
+## StripLimit · 8
+
+- [`TriOctagon.Strip.Held.estimate`](TriOctagon/StripLimit.lean#L12)
+- [`TriOctagon.Strip.lower`](TriOctagon/StripLimit.lean#L38)
+- [`TriOctagon.Strip.bijective`](TriOctagon/StripLimit.lean#L47)
+- [`TriOctagon.Strip.similarity`](TriOctagon/StripLimit.lean#L59)
+- [`TriOctagon.Strip.attracts`](TriOctagon/StripLimit.lean#L74)
+- [`TriOctagon.Strip.involution`](TriOctagon/StripLimit.lean#L110)
+- [`TriOctagon.Strip.twice`](TriOctagon/StripLimit.lean#L118)
+- [`TriOctagon.Strip.local_attraction`](TriOctagon/StripLimit.lean#L144)
 
 ## Switch · 21
 
