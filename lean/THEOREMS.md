@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2508 named public theorems in 230 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2555 named public theorems in 237 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -11,6 +11,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.orbit_steady`](TriOctagon/Aligned.lean#L62)
 - [`TriOctagon.NPC.fixed_shape`](TriOctagon/Aligned.lean#L70)
 - [`TriOctagon.NPC.zero_increment`](TriOctagon/Aligned.lean#L83)
+
+## AlignedBranch · 5
+
+- [`TriOctagon.ResponseDrift.coord`](TriOctagon/AlignedBranch.lean#L16)
+- [`TriOctagon.ResponseDrift.lin_bound`](TriOctagon/AlignedBranch.lean#L18)
+- [`TriOctagon.ResponseDrift.rhs_lip`](TriOctagon/AlignedBranch.lean#L26)
+- [`TriOctagon.ResponseDrift.branch_root`](TriOctagon/AlignedBranch.lean#L47)
+- [`TriOctagon.ResponseDrift.aligned_exists`](TriOctagon/AlignedBranch.lean#L80)
 
 ## AngularWindow · 6
 
@@ -791,6 +799,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.DiskSource.disk_derivatives`](TriOctagon/DiskSource.lean#L125)
 - [`TriOctagon.DiskSource.disk_curvature`](TriOctagon/DiskSource.lean#L146)
 
+## DriftFactors · 4
+
+- [`TriOctagon.ResponseDrift.aligned_origin`](TriOctagon/DriftFactors.lean#L30)
+- [`TriOctagon.ResponseDrift.response_analytic`](TriOctagon/DriftFactors.lean#L34)
+- [`TriOctagon.ResponseDrift.uniform_factors`](TriOctagon/DriftFactors.lean#L70)
+- [`TriOctagon.ResponseDrift.correspondence`](TriOctagon/DriftFactors.lean#L97)
+
+## DriftScaling · 5
+
+- [`TriOctagon.ResponseDrift.scales`](TriOctagon/DriftScaling.lean#L12)
+- [`TriOctagon.ResponseDrift.nonzero_limits`](TriOctagon/DriftScaling.lean#L27)
+- [`TriOctagon.ResponseDrift.ray_factor`](TriOctagon/DriftScaling.lean#L42)
+- [`TriOctagon.ResponseDrift.flat_even`](TriOctagon/DriftScaling.lean#L47)
+- [`TriOctagon.ResponseDrift.cubic_ray`](TriOctagon/DriftScaling.lean#L67)
+
 ## Embedding · 17
 
 - [`TriOctagon.Shell.bary_sum`](TriOctagon/Embedding.lean#L26)
@@ -1284,6 +1307,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.MassShell.mass_identity`](TriOctagon/MassShell.lean#L102)
 - [`TriOctagon.MassShell.correspondence`](TriOctagon/MassShell.lean#L125)
 - [`TriOctagon.MassShell.boost`](TriOctagon/MassShell.lean#L129)
+
+## MatchedBranches · 5
+
+- [`TriOctagon.ResponseDrift.root_ball`](TriOctagon/MatchedBranches.lean#L17)
+- [`TriOctagon.ResponseDrift.common_radius`](TriOctagon/MatchedBranches.lean#L60)
+- [`TriOctagon.ResponseDrift.aligned_tangent`](TriOctagon/MatchedBranches.lean#L92)
+- [`TriOctagon.ResponseDrift.aligned_le`](TriOctagon/MatchedBranches.lean#L104)
+- [`TriOctagon.ResponseDrift.aligned_unique`](TriOctagon/MatchedBranches.lean#L123)
 
 ## MeasureRay · 8
 
@@ -2235,6 +2266,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Response.sign_window`](TriOctagon/Response.lean#L225)
 - [`TriOctagon.Response.bracket_fixed`](TriOctagon/Response.lean#L252)
 
+## ResponseDrift · 16
+
+- [`TriOctagon.ResponseDrift.sigma_pos`](TriOctagon/ResponseDrift.lean#L42)
+- [`TriOctagon.ResponseDrift.pair_pos`](TriOctagon/ResponseDrift.lean#L45)
+- [`TriOctagon.ResponseDrift.Q_pos`](TriOctagon/ResponseDrift.lean#L52)
+- [`TriOctagon.ResponseDrift.differences`](TriOctagon/ResponseDrift.lean#L55)
+- [`TriOctagon.ResponseDrift.equality_iff`](TriOctagon/ResponseDrift.lean#L63)
+- [`TriOctagon.ResponseDrift.orientation`](TriOctagon/ResponseDrift.lean#L67)
+- [`TriOctagon.ResponseDrift.response_factor`](TriOctagon/ResponseDrift.lean#L73)
+- [`TriOctagon.ResponseDrift.specialized_K`](TriOctagon/ResponseDrift.lean#L79)
+- [`TriOctagon.ResponseDrift.raw_normalized`](TriOctagon/ResponseDrift.lean#L84)
+- [`TriOctagon.ResponseDrift.generator`](TriOctagon/ResponseDrift.lean#L90)
+- [`TriOctagon.ResponseDrift.leading_response`](TriOctagon/ResponseDrift.lean#L98)
+- [`TriOctagon.ResponseDrift.lower_response`](TriOctagon/ResponseDrift.lean#L102)
+- [`TriOctagon.ResponseDrift.lower_drift`](TriOctagon/ResponseDrift.lean#L111)
+- [`TriOctagon.ResponseDrift.leading_zero`](TriOctagon/ResponseDrift.lean#L121)
+- [`TriOctagon.ResponseDrift.border`](TriOctagon/ResponseDrift.lean#L128)
+- [`TriOctagon.ResponseDrift.zero_lines`](TriOctagon/ResponseDrift.lean#L134)
+
 ## RetainedImage · 1
 
 - [`TriOctagon.NPC.joint_span`](TriOctagon/RetainedImage.lean#L32)
@@ -2377,6 +2427,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Sectors.interior_sync`](TriOctagon/Sectors.lean#L88)
 - [`TriOctagon.Sectors.strict_block`](TriOctagon/Sectors.lean#L106)
 - [`TriOctagon.Sectors.aligned_return`](TriOctagon/Sectors.lean#L123)
+
+## SelectedAdvance · 7
+
+- [`TriOctagon.ResponseDrift.zero_step`](TriOctagon/SelectedAdvance.lean#L20)
+- [`TriOctagon.ResponseDrift.radial_fixed`](TriOctagon/SelectedAdvance.lean#L24)
+- [`TriOctagon.ResponseDrift.conjugate_step`](TriOctagon/SelectedAdvance.lean#L36)
+- [`TriOctagon.ResponseDrift.conjugate_rate`](TriOctagon/SelectedAdvance.lean#L49)
+- [`TriOctagon.ResponseDrift.small_angle`](TriOctagon/SelectedAdvance.lean#L56)
+- [`TriOctagon.ResponseDrift.distinct_states`](TriOctagon/SelectedAdvance.lean#L65)
+- [`TriOctagon.ResponseDrift.nonselection`](TriOctagon/SelectedAdvance.lean#L92)
 
 ## Shell · 27
 
@@ -3015,6 +3075,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Turning.checked`](TriOctagon/Turning.lean#L125)
 - [`TriOctagon.Turning.bounds`](TriOctagon/Turning.lean#L127)
 - [`TriOctagon.Turning.ratio`](TriOctagon/Turning.lean#L149)
+
+## TwistBalance · 5
+
+- [`TriOctagon.ResponseDrift.real_pairing`](TriOctagon/TwistBalance.lean#L13)
+- [`TriOctagon.ResponseDrift.stage_angle`](TriOctagon/TwistBalance.lean#L21)
+- [`TriOctagon.ResponseDrift.finite_balance`](TriOctagon/TwistBalance.lean#L34)
+- [`TriOctagon.ResponseDrift.generator_balance`](TriOctagon/TwistBalance.lean#L47)
+- [`TriOctagon.ResponseDrift.lowerJet_coefficient`](TriOctagon/TwistBalance.lean#L83)
 
 ## Uncross · 8
 

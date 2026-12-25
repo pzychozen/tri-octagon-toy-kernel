@@ -74,6 +74,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | A–B outer envelope | [Chambers and event](OUTER.md) | Full support lists, transition and edge counts. |
 | Frozen sources | [Static field equations](STATICFIELD.md) | Current, Fourier projection, exterior laws and the scalar inverse premise. |
 | CA04 | [Return-map bounds](CA04.md) | Two rectangles, a common fixed point and five entry enclosures. |
+| Aligned and chiral states | [Response and drift](DRIFTCHECKS.md) | Uniform aligned profile, coefficient orientation and small-step orders. |
 
 ## Reproduce the checks
 

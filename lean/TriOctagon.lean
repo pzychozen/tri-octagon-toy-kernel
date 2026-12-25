@@ -230,3 +230,10 @@ public import TriOctagon.ExteriorField
 public import TriOctagon.FrozenFields
 public import TriOctagon.ReturnBox
 public import TriOctagon.ReturnData
+public import TriOctagon.ResponseDrift
+public import TriOctagon.DriftFactors
+public import TriOctagon.SelectedAdvance
+public import TriOctagon.DriftScaling
+public import TriOctagon.TwistBalance
+public import TriOctagon.MatchedBranches
+public import TriOctagon.AlignedBranch
