@@ -97,6 +97,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Driven transport | [Boundary histories](DRIVEN.md) | Coupled sites, delayed arrival and within-interval work. |
 | Fourier entrance | [Step 301 and its tail](ENTRANCE.md) | Actual last update and convergence conditional on the preceding box. |
 | Angular limit | [Quotient estimates](ANGLE_RATIO.md) | Slow factor, uniform denominator bound and convergence of every fixed derivative order. |
+| GM01 | [Mass calibration](MASSTEST.md) | A one-step obstruction to fixed shell mass and a test of the response law. |
 
 ## Reproduce the checks
 

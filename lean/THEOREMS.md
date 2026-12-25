@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **3260 named public theorems in 327 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **3269 named public theorems in 328 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1995,6 +1995,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.MassShell.mass_identity`](TriOctagon/MassShell.lean#L102)
 - [`TriOctagon.MassShell.correspondence`](TriOctagon/MassShell.lean#L125)
 - [`TriOctagon.MassShell.boost`](TriOctagon/MassShell.lean#L129)
+
+## MassTest · 9
+
+- [`TriOctagon.MassTest.fits`](TriOctagon/MassTest.lean#L15)
+- [`TriOctagon.MassTest.rate`](TriOctagon/MassTest.lean#L22)
+- [`TriOctagon.MassTest.lift_fixed`](TriOctagon/MassTest.lean#L32)
+- [`TriOctagon.MassTest.one_step`](TriOctagon/MassTest.lean#L42)
+- [`TriOctagon.MassTest.obstruction`](TriOctagon/MassTest.lean#L47)
+- [`TriOctagon.MassTest.recalibrate`](TriOctagon/MassTest.lean#L53)
+- [`TriOctagon.MassTest.response`](TriOctagon/MassTest.lean#L68)
+- [`TriOctagon.MassTest.ambiguity`](TriOctagon/MassTest.lean#L75)
+- [`TriOctagon.MassTest.two_scales`](TriOctagon/MassTest.lean#L80)
 
 ## MatchedBranches · 5
 
