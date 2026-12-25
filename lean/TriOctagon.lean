@@ -138,3 +138,7 @@ public import TriOctagon.Decay
 public import TriOctagon.PairedSignals
 public import TriOctagon.AngularWindow
 public import TriOctagon.StagedRank
+public import TriOctagon.Regional
+public import TriOctagon.CutDistance
+public import TriOctagon.Launch
+public import TriOctagon.PostJump

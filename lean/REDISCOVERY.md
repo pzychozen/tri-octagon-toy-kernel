@@ -79,3 +79,25 @@ These modules study a single update of eight three-dimensional velocities. They 
 * [VOL-III-02 · Universe](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_BAND_AND_LOCAL_FUSION_SIM06_SIM07/publication/v0.1-R1/universe_sections.tex#L1) normalizes inverse distance before any frequency filtering and uses a prescribed time-only bound. `frontier` and `ordered_write` derive the earlier-Z and later-Y read rule from an ascending sweep. `universe_stage` isolates the exact correction to a simultaneous update. On two mutually selecting single-neighbor rows, `reciprocal` gives the correction 0.03² QᵢQⱼ(Yⱼ−Yᵢ). `return_visible` states when it is nonzero. `locality` proves that a selection-closed set reads no outside positions for fixed graph and Q. The unrestricted-horizon branch instead uses a common center.
 
 These results concern the real-valued stages with supplied selections and draws. They leave the historical random stream, distance ties, the sampled maximum calculation, floating evaluation order and saved records outside the proof.
+
+## Central-route and post-jump exchange
+
+The following proofs use `TriOctagon.Route`. These are conditional carrier and receiver equations. The only native step is the one preceding the first exchange.
+
+### [ROUTE-01 · Regional account](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/03_account.tex#L75)
+
+[Regional.lean](TriOctagon/Regional.lean) takes the two differentiable storage laws on each exchange segment, with integrable net boundary flux and external work. `sumLaw` cancels only the inside work. `exchange` integrates the result. `regional` telescopes any finite number of segments with a native jump charged to the segment ending at that jump. The left endpoint is post-jump. `covered` gives the reduced form when outside work vanishes. The trace laws are inputs. A general L² field alone does not justify the two point cuts.
+
+### [ROUTE-02 · Distance to the entire support](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/04_launch.tex#L22)
+
+[CutDistance.lean](TriOctagon/CutDistance.lean) lifts both closed supports to the real line with all integer translates by L. For 0 < ε < η and 2η < L/2, `cut_distance` proves that max(|A−η|−ε, 0) is the attained minimum at either cut of offset ±A. `criterion` includes both endpoints of the zero-gap region. `nearest` gives the central gap η−ε. For a time-dependent forcing supported in this union and an initially empty carrier, `silent_pair` proves both characteristic integrals and the signed power vanish before d/c. No positive delay follows at zero gap, and the calculation makes no claim about activity starting at the endpoint.
+
+### [ROUTE-03 · Receiving before arrival](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/CENTRAL_ROUTE_SIX_OPENING_CORRESPONDENCE/publication/v0.1/sections/04_launch.tex#L68)
+
+[Launch.lean](TriOctagon/Launch.lean) takes the inherited port limit y(t)/t → ηₙ m f(0), source continuity at launch, zero initial receiver and debit limits, the receiver equation and the native work law. The right-hand limits allow a finite first dwell. `receiver_state`, `native_debit` and `receiver_gain` derive the exact coefficients of t², t² and t⁴ respectively. `positive` requires nonzero initial drive and positive parameters. `before_arrival` intersects the resulting interval with the positive support delay at both cuts, including the nearest point at A = 0.
+
+The implication holds for any launch and forcing satisfying those premises. To use it on the coupled system they must describe the same solution. Existence of that solution, the Hilbert-space port limit and its identification with the pointwise characteristic representation are inherited assumptions. No isolated point-source locality principle is inferred.
+
+### [CADENCE-02 · First exchange after the native jump](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/NATIVE_F_STEPPING_EXCHANGE_CADENCE/publication/v0.1/manuscript/activity.tex#L77)
+
+[PostJump.lean](TriOctagon/PostJump.lean) uses the actual `Bearings.phaseStep` at ε = 1/10, g = 1/60 and λ = 1/300 on (1, exp(iφ), 1) for 0 < φ ≤ 1/100. `area_pre` derives the oriented third area (284971/300000) sin φ. `gap_retained` and sine concavity yield `area_post` with factor 97/100. `ports_identity` checks the two registered raw ports. `drive_lower` proves the positive lower bound 6G²/7 · (97/100)² · (284971/300000)² sin² φ on their squared norm. For a launch whose source starts at this exact post-step output, `first_exchange` gives strictly positive native debit and receiver gain on a nonempty initial interval truncated by the dwell. The interval may depend on phase and fixed coefficients. The proof gives neither a conclusion at the next sample nor a later recovery claim.

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **1672 named public theorems in 138 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **1694 named public theorems in 142 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -438,6 +438,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.CrystalGroup.complex_group`](TriOctagon/CrystalGroup.lean#L342)
 - [`TriOctagon.CrystalGroup.group_sizes`](TriOctagon/CrystalGroup.lean#L351)
 
+## CutDistance · 6
+
+- [`TriOctagon.Route.criterion`](TriOctagon/CutDistance.lean#L27)
+- [`TriOctagon.Route.nearest`](TriOctagon/CutDistance.lean#L38)
+- [`TriOctagon.Route.lower`](TriOctagon/CutDistance.lean#L68)
+- [`TriOctagon.Route.cut_distance`](TriOctagon/CutDistance.lean#L100)
+- [`TriOctagon.Route.silent`](TriOctagon/CutDistance.lean#L121)
+- [`TriOctagon.Route.silent_pair`](TriOctagon/CutDistance.lean#L136)
+
 ## Damping · 10
 
 - [`TriOctagon.Speed.b_mono`](TriOctagon/Damping.lean#L19)
@@ -790,6 +799,14 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Klein.normalized`](TriOctagon/Klein.lean#L66)
 - [`TriOctagon.Klein.klein_four`](TriOctagon/Klein.lean#L77)
 - [`TriOctagon.Klein.four_distinct`](TriOctagon/Klein.lean#L81)
+
+## Launch · 5
+
+- [`TriOctagon.Route.receiver_state`](TriOctagon/Launch.lean#L57)
+- [`TriOctagon.Route.native_debit`](TriOctagon/Launch.lean#L66)
+- [`TriOctagon.Route.receiver_gain`](TriOctagon/Launch.lean#L76)
+- [`TriOctagon.Route.positive`](TriOctagon/Launch.lean#L90)
+- [`TriOctagon.Route.before_arrival`](TriOctagon/Launch.lean#L107)
 
 ## Lens · 21
 
@@ -1253,6 +1270,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PositiveRay.intensity_identifies`](TriOctagon/PositiveRay.lean#L168)
 - [`TriOctagon.PositiveRay.intensity_bijection`](TriOctagon/PositiveRay.lean#L173)
 
+## PostJump · 7
+
+- [`TriOctagon.Route.entered`](TriOctagon/PostJump.lean#L24)
+- [`TriOctagon.Route.area_pre`](TriOctagon/PostJump.lean#L39)
+- [`TriOctagon.Route.gap_retained`](TriOctagon/PostJump.lean#L60)
+- [`TriOctagon.Route.area_post`](TriOctagon/PostJump.lean#L79)
+- [`TriOctagon.Route.ports_identity`](TriOctagon/PostJump.lean#L113)
+- [`TriOctagon.Route.drive_lower`](TriOctagon/PostJump.lean#L125)
+- [`TriOctagon.Route.first_exchange`](TriOctagon/PostJump.lean#L137)
+
 ## PreDescent · 1
 
 - [`TriOctagon.NPC.pre_decrease`](TriOctagon/PreDescent.lean#L86)
@@ -1417,6 +1444,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.increment_unit`](TriOctagon/Reconstruction.lean#L198)
 - [`TriOctagon.Bearings.lifted_update`](TriOctagon/Reconstruction.lean#L201)
 - [`TriOctagon.Bearings.history`](TriOctagon/Reconstruction.lean#L214)
+
+## Regional · 4
+
+- [`TriOctagon.Route.sumLaw`](TriOctagon/Regional.lean#L38)
+- [`TriOctagon.Route.exchange`](TriOctagon/Regional.lean#L44)
+- [`TriOctagon.Route.regional`](TriOctagon/Regional.lean#L55)
+- [`TriOctagon.Route.covered`](TriOctagon/Regional.lean#L67)
 
 ## Registration · 9
 

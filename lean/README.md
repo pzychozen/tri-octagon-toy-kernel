@@ -51,6 +51,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Static field energies | [Field variation](FIELDWORK.md) | The integrations use the stated decay and regularity assumptions. |
 | Staged measurements | [Rank and blind inputs](RANK.md) | Rank is over the reals and depends on the input stratum. |
 | Paired drives | [Signals and timing](SIGNALS.md) | Directional bias depends on temporal cross-phase. Height can resolve a calibrated complex amplitude pair. |
+| Source support and first receiving | [Routes and cadence](REDISCOVERY.md) | Initial debit and gain hold on an interval that can depend on the preparation. |
 
 ## Reproduce the checks
 

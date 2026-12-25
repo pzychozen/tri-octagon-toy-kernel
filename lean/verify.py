@@ -177,6 +177,10 @@ LINKS = {
     "PAIR-I-03": ("Exact", "StagedRank.scalar_recovery StagedRank.differential StagedRank.staged_rank StagedRank.kernel_directions StagedRank.exceptional StagedRank.blind_all StagedRank.origin_nondiff", "Real derivative of the sufficient complete staged observation. Generic rank four and exceptional domains including the zero-input qualification."),
     "PAIR-II-02": ("Exact", "PairedSignals.plane PairedSignals.aliasing PairedSignals.power PairedSignals.two_rows PairedSignals.registered PairedSignals.calibrated AngularWindow.moments AngularWindow.scalar_nonzero", "Two-column phasor reduction, positive clearance and the stated sector hypotheses. Recovery needs nonparallel calibrated rows or directional channels."),
     "PAIR-II-03": ("Exact", "PairedSignals.modulus PairedSignals.criterion PairedSignals.finite_pulses PairedSignals.real_histories PairedSignals.swap PairedSignals.common_time", "Exact per-mode cross-phase identity at every finite cutoff from the finite-history amplitude convention. No inference of nonzero net flux."),
+    "ROUTE-01": ("Exact", "Regional.sumLaw Regional.exchange Regional.regional Regional.covered", "Local trace and global balance laws supplied. The exterior account includes work outside the ball and the native jumps."),
+    "ROUTE-02": ("Exact", "CutDistance.lower CutDistance.cut_distance CutDistance.nearest CutDistance.criterion CutDistance.silent_pair", "Minimum over the periodic cover with the stated empty characteristic and source support. No positive gap inside support."),
+    "ROUTE-03": ("Exact", "Launch.receiver_state Launch.native_debit Launch.receiver_gain Launch.positive Launch.before_arrival", "Nonzero empty launch with the specified port equations and launch limits. Receiving precedes each strictly positive eligible arrival bound."),
+    "CADENCE-02": ("Exact", "PostJump.area_pre PostJump.gap_retained PostJump.area_post PostJump.ports_identity PostJump.drive_lower PostJump.first_exchange", "Native PHASE step and 0 < φ ≤ 1/100 with inherited launch premises. The positive interval is pointwise in phase and coefficients."),
 }
 
 
