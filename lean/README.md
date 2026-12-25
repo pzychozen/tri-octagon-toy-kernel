@@ -69,6 +69,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 | Ridge closure | [Facet completeness](RIDGE.md) | Supporting sides, dual pivots and finite incidence checks. |
 | Finite radial sources | [Energy and motion](RADIALPROFILE.md) | Exact mutual energy for separated supports and its time derivative. |
 | Native potential | [Positive fixed profiles](LOCALDESCENT.md) | Local descent under the two strict spectral tests. |
+| Periodic orbits | [Transverse growth](FLOQUET.md) | Restricted native derivatives, decay and neutral examples. |
 
 ## Reproduce the checks
 

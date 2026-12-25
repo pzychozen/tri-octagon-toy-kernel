@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2250 named public theorems in 203 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2288 named public theorems in 207 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -643,6 +643,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Decay.flux_zero`](TriOctagon/Decay.lean#L38)
 - [`TriOctagon.Decay.parts`](TriOctagon/Decay.lean#L79)
 
+## DeckVariation · 15
+
+- [`TriOctagon.DeckVariation.smooth_step`](TriOctagon/DeckVariation.lean#L20)
+- [`TriOctagon.DeckVariation.shift_apply`](TriOctagon/DeckVariation.lean#L53)
+- [`TriOctagon.DeckVariation.repeated`](TriOctagon/DeckVariation.lean#L55)
+- [`TriOctagon.DeckVariation.covariance`](TriOctagon/DeckVariation.lean#L60)
+- [`TriOctagon.DeckVariation.commutes`](TriOctagon/DeckVariation.lean#L70)
+- [`TriOctagon.DeckVariation.normal_iff`](TriOctagon/DeckVariation.lean#L83)
+- [`TriOctagon.DeckVariation.normal_preserved`](TriOctagon/DeckVariation.lean#L86)
+- [`TriOctagon.DeckVariation.atTime_eq`](TriOctagon/DeckVariation.lean#L108)
+- [`TriOctagon.DeckVariation.actual`](TriOctagon/DeckVariation.lean#L111)
+- [`TriOctagon.DeckVariation.preserved`](TriOctagon/DeckVariation.lean#L117)
+- [`TriOctagon.DeckVariation.periodic_J`](TriOctagon/DeckVariation.lean#L125)
+- [`TriOctagon.DeckVariation.total_derivative`](TriOctagon/DeckVariation.lean#L134)
+- [`TriOctagon.DeckVariation.normal_derivative`](TriOctagon/DeckVariation.lean#L142)
+- [`TriOctagon.DeckVariation.stable_orbit`](TriOctagon/DeckVariation.lean#L149)
+- [`TriOctagon.DeckVariation.unstable_orbit`](TriOctagon/DeckVariation.lean#L154)
+
 ## Delayed · 6
 
 - [`TriOctagon.Delayed.square`](TriOctagon/Delayed.lean#L18)
@@ -881,6 +899,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.FirstEntry.through`](TriOctagon/FirstEntry.lean#L98)
 - [`TriOctagon.FirstEntry.first`](TriOctagon/FirstEntry.lean#L114)
 - [`TriOctagon.FirstEntry.early_turn`](TriOctagon/FirstEntry.lean#L122)
+
+## Floquet · 9
+
+- [`TriOctagon.Floquet.one_step`](TriOctagon/Floquet.lean#L20)
+- [`TriOctagon.Floquet.powers`](TriOctagon/Floquet.lean#L22)
+- [`TriOctagon.Floquet.complex_radius`](TriOctagon/Floquet.lean#L37)
+- [`TriOctagon.Floquet.root_limit`](TriOctagon/Floquet.lean#L42)
+- [`TriOctagon.Floquet.eventually_below`](TriOctagon/Floquet.lean#L48)
+- [`TriOctagon.Floquet.eventually_above`](TriOctagon/Floquet.lean#L55)
+- [`TriOctagon.Floquet.stable`](TriOctagon/Floquet.lean#L64)
+- [`TriOctagon.Floquet.unstable`](TriOctagon/Floquet.lean#L82)
+- [`TriOctagon.Floquet.square_zero_radius`](TriOctagon/Floquet.lean#L91)
 
 ## Forces · 16
 
@@ -1348,6 +1378,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.rotor_chord`](TriOctagon/NestedLimit.lean#L71)
 - [`TriOctagon.Bearings.bearing_estimate`](TriOctagon/NestedLimit.lean#L77)
 - [`TriOctagon.Bearings.bearing_limit`](TriOctagon/NestedLimit.lean#L91)
+
+## NeutralDecay · 11
+
+- [`TriOctagon.NeutralDecay.branch_apply`](TriOctagon/NeutralDecay.lean#L17)
+- [`TriOctagon.NeutralDecay.origin`](TriOctagon/NeutralDecay.lean#L22)
+- [`TriOctagon.NeutralDecay.derivative`](TriOctagon/NeutralDecay.lean#L27)
+- [`TriOctagon.NeutralDecay.recurrence`](TriOctagon/NeutralDecay.lean#L46)
+- [`TriOctagon.NeutralDecay.trapped`](TriOctagon/NeutralDecay.lean#L53)
+- [`TriOctagon.NeutralDecay.falls`](TriOctagon/NeutralDecay.lean#L67)
+- [`TriOctagon.NeutralDecay.vanish`](TriOctagon/NeutralDecay.lean#L73)
+- [`TriOctagon.NeutralDecay.inverse_increment`](TriOctagon/NeutralDecay.lean#L91)
+- [`TriOctagon.NeutralDecay.scaled_inverse`](TriOctagon/NeutralDecay.lean#L100)
+- [`TriOctagon.NeutralDecay.algebraic_rate`](TriOctagon/NeutralDecay.lean#L119)
+- [`TriOctagon.NeutralDecay.attraction`](TriOctagon/NeutralDecay.lean#L131)
 
 ## NewtonKernel · 11
 
@@ -2692,6 +2736,12 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Fusion.separate`](TriOctagon/Tower.lean#L135)
 - [`TriOctagon.Fusion.tower_stage`](TriOctagon/Tower.lean#L157)
 - [`TriOctagon.Fusion.universe_stage`](TriOctagon/Tower.lean#L167)
+
+## TransientWitness · 3
+
+- [`TriOctagon.TransientWitness.nilpotent`](TriOctagon/TransientWitness.lean#L19)
+- [`TriOctagon.TransientWitness.grows`](TriOctagon/TransientWitness.lean#L24)
+- [`TriOctagon.TransientWitness.neutral_comparison`](TriOctagon/TransientWitness.lean#L37)
 
 ## Translation · 5
 

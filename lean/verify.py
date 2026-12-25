@@ -209,6 +209,7 @@ LINKS = {
     "OUTER-02": ("Exact", "RidgeClosure.two_incident RidgeClosure.neighbour RidgeClosure.adjacent_side RidgeClosure.connected RidgeClosure.ridge_closure FacetStars.complete", "Nonempty facet lists close under genuine supporting sides for finite generators with normalized supports. The specific A–B supports need their own verification."),
     "GM02:GM02-02": ("Exact", "RadialSource.tangent RadialKernel.divergence CrossEnergy.double_newton CrossEnergy.double_hessian CrossEnergy.density_pair CrossEnergy.finite_rate", "Exact cross energies of disjoint finite radial densities via spatial integration and two derivatives of the Newton mean."),
     "NPC-01": ("Exact", "NormalSpectrum.stable_from_spectrum NormalDescent.local_descent NormalSpectrum.spectral_descent", "Strict spectral tests at a positive fixed profile imply local potential descent for the full native step off the common-phase circle."),
+    "A-03": ("Exact", "DeckVariation.normal_derivative DeckVariation.stable_orbit DeckVariation.unstable_orbit Floquet.complex_radius NeutralDecay.attraction NeutralDecay.algebraic_rate TransientWitness.neutral_comparison", "Ordered transverse real growth test for regular lifted periodic orbits and a neutral nonlinear counterexample. Complex radius identification is separate. The sampled region remains numerical evidence."),
 }
 
 

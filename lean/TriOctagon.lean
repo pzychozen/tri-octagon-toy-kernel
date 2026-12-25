@@ -203,3 +203,7 @@ public import TriOctagon.NormalSecants
 public import TriOctagon.NormalSpin
 public import TriOctagon.NormalDescent
 public import TriOctagon.NormalSpectrum
+public import TriOctagon.Floquet
+public import TriOctagon.NeutralDecay
+public import TriOctagon.TransientWitness
+public import TriOctagon.DeckVariation

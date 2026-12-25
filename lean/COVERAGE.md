@@ -2,9 +2,9 @@
 
 The portable [Science Atlas](../notebook/045_Science_Atlas/README.md) has 94 paper records and 236 linked claims at [`83a7c0f5`](https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7). Each claim ID links to the first cited source location. The full premises, other sources and exclusions are in the Lab’s Sources view.
 
-- **Exact · 194** means Lean proves the stated mathematical result under the recorded premises.
+- **Exact · 195** means Lean proves the stated mathematical result under the recorded premises.
 - **Part · 0** identifies the narrower result shown in the row.
-- **Pending · 42** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
+- **Pending · 41** means no proof is assigned here. This includes open questions, proposed physical laws, historical accounts, numerical observations and engineering records. Some need evidence or a choice of model before they can be formalized.
 
 Matching a research claim to a formal statement requires judgment. The build checks the linked names against Lean. The [theorem index](THEOREMS.md) also includes results outside this catalog, such as the clock threshold and three-panel measurement. A source display, label or equation is not a theorem count.
 
@@ -16,7 +16,7 @@ native · publication 1.0 / science 0.5.1
 | --- | --- | --- | --- |
 | [A-01](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md#L91) | Exact | The cycle-Laplacian intertwining holds exactly for divisor covers; invariant images have the separately specified exceptional (3,2) case. | [`Cover.intertwining_iff`](TriOctagon/Cover.lean#L97), [`Cover.all_invariant`](TriOctagon/Cover.lean#L189), [`Cover.exception`](TriOctagon/Cover.lean#L121) Positive sizes with both incidences counted. |
 | [A-02](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md#L194) | Exact | For M=3q the nonlinear ring map restricts exactly to the triad map on the three-periodic sector. | [`Cover.pull_inj`](TriOctagon/Cover.lean#L23), [`Cover.iterate_cover`](TriOctagon/Cover.lean#L53), [`Cover.twelve`](TriOctagon/Cover.lean#L59) The wells repeat with the input. |
-| [A-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md#L257) | Pending | Linear transverse spectral tests and nonlinear attraction require different hypotheses; the reported stable parameter region is bounded numerical evidence. |  — |
+| [A-03](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_A/publication/paper_A_publication.md#L257) | Exact | Linear transverse spectral tests and nonlinear attraction require different hypotheses; the reported stable parameter region is bounded numerical evidence. | [`DeckVariation.normal_derivative`](TriOctagon/DeckVariation.lean#L142), [`DeckVariation.stable_orbit`](TriOctagon/DeckVariation.lean#L149), [`DeckVariation.unstable_orbit`](TriOctagon/DeckVariation.lean#L154), [`Floquet.complex_radius`](TriOctagon/Floquet.lean#L37), [`NeutralDecay.attraction`](TriOctagon/NeutralDecay.lean#L131), [`NeutralDecay.algebraic_rate`](TriOctagon/NeutralDecay.lean#L119), [`TransientWitness.neutral_comparison`](TriOctagon/TransientWitness.lean#L37) Ordered transverse real growth test for regular lifted periodic orbits and a neutral nonlinear counterexample. Complex radius identification is separate. The sampled region remains numerical evidence. |
 
 ## [B · Triadic Chirality and Orientation Geometry](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_B/publication/v0.1.2/paper_B_final.tex)
 
