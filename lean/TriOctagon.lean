@@ -32,3 +32,8 @@ public import TriOctagon.Equivariance
 public import TriOctagon.Budget
 public import TriOctagon.Meetings
 public import TriOctagon.Helicity
+public import TriOctagon.ShellGroup
+public import TriOctagon.Unfolding
+public import TriOctagon.GridInverse
+public import TriOctagon.GridRange
+public import TriOctagon.CrystalGroup

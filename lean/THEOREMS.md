@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **522 named public theorems in 32 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **624 named public theorems in 37 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -168,6 +168,30 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Crystal.registration_height`](TriOctagon/Crystal.lean#L248)
 - [`TriOctagon.Crystal.height_separation`](TriOctagon/Crystal.lean#L253)
 
+## CrystalGroup · 21
+
+- [`TriOctagon.CrystalGroup.polar`](TriOctagon/CrystalGroup.lean#L54)
+- [`TriOctagon.CrystalGroup.upper_fixed`](TriOctagon/CrystalGroup.lean#L61)
+- [`TriOctagon.CrystalGroup.edge_registration`](TriOctagon/CrystalGroup.lean#L64)
+- [`TriOctagon.CrystalGroup.signed_reflection`](TriOctagon/CrystalGroup.lean#L81)
+- [`TriOctagon.CrystalGroup.distance_formula`](TriOctagon/CrystalGroup.lean#L100)
+- [`TriOctagon.CrystalGroup.action_preserves`](TriOctagon/CrystalGroup.lean#L114)
+- [`TriOctagon.CrystalGroup.radius_bounds`](TriOctagon/CrystalGroup.lean#L123)
+- [`TriOctagon.CrystalGroup.ring_bounds`](TriOctagon/CrystalGroup.lean#L127)
+- [`TriOctagon.CrystalGroup.apex_distance`](TriOctagon/CrystalGroup.lean#L161)
+- [`TriOctagon.CrystalGroup.preserves_apex`](TriOctagon/CrystalGroup.lean#L168)
+- [`TriOctagon.CrystalGroup.apex_action`](TriOctagon/CrystalGroup.lean#L195)
+- [`TriOctagon.CrystalGroup.anchor_separation`](TriOctagon/CrystalGroup.lean#L228)
+- [`TriOctagon.CrystalGroup.full_group`](TriOctagon/CrystalGroup.lean#L263)
+- [`TriOctagon.CrystalGroup.distinct_motions`](TriOctagon/CrystalGroup.lean#L279)
+- [`TriOctagon.CrystalGroup.bijective`](TriOctagon/CrystalGroup.lean#L285)
+- [`TriOctagon.CrystalGroup.labels_exact`](TriOctagon/CrystalGroup.lean#L299)
+- [`TriOctagon.CrystalGroup.mirrored_faces`](TriOctagon/CrystalGroup.lean#L321)
+- [`TriOctagon.CrystalGroup.different_complexes`](TriOctagon/CrystalGroup.lean#L333)
+- [`TriOctagon.CrystalGroup.preserves_faces`](TriOctagon/CrystalGroup.lean#L337)
+- [`TriOctagon.CrystalGroup.complex_group`](TriOctagon/CrystalGroup.lean#L342)
+- [`TriOctagon.CrystalGroup.group_sizes`](TriOctagon/CrystalGroup.lean#L351)
+
 ## Embedding · 17
 
 - [`TriOctagon.Shell.bary_sum`](TriOctagon/Embedding.lean#L26)
@@ -234,6 +258,43 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Graph.involution`](TriOctagon/Graph.lean#L56)
 - [`TriOctagon.Graph.experimental_gain`](TriOctagon/Graph.lean#L61)
 - [`TriOctagon.Graph.nonlinear_witness`](TriOctagon/Graph.lean#L65)
+
+## GridInverse · 15
+
+- [`TriOctagon.Grid.singleton`](TriOctagon/GridInverse.lean#L36)
+- [`TriOctagon.Grid.two_sites`](TriOctagon/GridInverse.lean#L42)
+- [`TriOctagon.Grid.diagonal_bound`](TriOctagon/GridInverse.lean#L74)
+- [`TriOctagon.Grid.residual_bound`](TriOctagon/GridInverse.lean#L87)
+- [`TriOctagon.Grid.lower_bound`](TriOctagon/GridInverse.lean#L102)
+- [`TriOctagon.Grid.approx`](TriOctagon/GridInverse.lean#L108)
+- [`TriOctagon.Grid.small`](TriOctagon/GridInverse.lean#L113)
+- [`TriOctagon.Grid.bijective`](TriOctagon/GridInverse.lean#L124)
+- [`TriOctagon.Grid.right_inverse`](TriOctagon/GridInverse.lean#L128)
+- [`TriOctagon.Grid.left_inverse`](TriOctagon/GridInverse.lean#L129)
+- [`TriOctagon.Grid.smooth`](TriOctagon/GridInverse.lean#L131)
+- [`TriOctagon.Grid.derivative_bound`](TriOctagon/GridInverse.lean#L145)
+- [`TriOctagon.Grid.derivative_approx`](TriOctagon/GridInverse.lean#L153)
+- [`TriOctagon.Grid.derivative_bijective`](TriOctagon/GridInverse.lean#L161)
+- [`TriOctagon.Grid.smooth_inverse`](TriOctagon/GridInverse.lean#L170)
+
+## GridRange · 16
+
+- [`TriOctagon.Grid.compressed_mem`](TriOctagon/GridRange.lean#L27)
+- [`TriOctagon.Grid.scalar_range`](TriOctagon/GridRange.lean#L40)
+- [`TriOctagon.Grid.zero_fiber`](TriOctagon/GridRange.lean#L51)
+- [`TriOctagon.Grid.floor_fibers`](TriOctagon/GridRange.lean#L64)
+- [`TriOctagon.Grid.negative_fiber`](TriOctagon/GridRange.lean#L71)
+- [`TriOctagon.Grid.interior_fiber`](TriOctagon/GridRange.lean#L85)
+- [`TriOctagon.Grid.negative_interior_fiber`](TriOctagon/GridRange.lean#L104)
+- [`TriOctagon.Grid.ceiling_fiber`](TriOctagon/GridRange.lean#L111)
+- [`TriOctagon.Grid.negative_ceiling_fiber`](TriOctagon/GridRange.lean#L125)
+- [`TriOctagon.Grid.excluded_fiber`](TriOctagon/GridRange.lean#L129)
+- [`TriOctagon.Grid.first_image`](TriOctagon/GridRange.lean#L147)
+- [`TriOctagon.Grid.first_range`](TriOctagon/GridRange.lean#L153)
+- [`TriOctagon.Grid.noninjective`](TriOctagon/GridRange.lean#L164)
+- [`TriOctagon.Grid.capture_iff`](TriOctagon/GridRange.lean#L180)
+- [`TriOctagon.Grid.access_iff`](TriOctagon/GridRange.lean#L189)
+- [`TriOctagon.Grid.all_precursors`](TriOctagon/GridRange.lean#L200)
 
 ## Harmonics · 5
 
@@ -475,6 +536,49 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.unit_segments`](TriOctagon/Shell.lean#L259)
 - [`TriOctagon.Shell.band_iff`](TriOctagon/Shell.lean#L264)
 
+## ShellGroup · 40
+
+- [`TriOctagon.Shell.action_z`](TriOctagon/ShellGroup.lean#L27)
+- [`TriOctagon.Shell.action_bary`](TriOctagon/ShellGroup.lean#L30)
+- [`TriOctagon.Shell.action_compose`](TriOctagon/ShellGroup.lean#L41)
+- [`TriOctagon.Shell.action_id`](TriOctagon/ShellGroup.lean#L49)
+- [`TriOctagon.Shell.action_inverse`](TriOctagon/ShellGroup.lean#L56)
+- [`TriOctagon.Shell.bary_dist`](TriOctagon/ShellGroup.lean#L60)
+- [`TriOctagon.Shell.action_rigid`](TriOctagon/ShellGroup.lean#L67)
+- [`TriOctagon.Shell.action_maps`](TriOctagon/ShellGroup.lean#L75)
+- [`TriOctagon.Shell.action_symmetry`](TriOctagon/ShellGroup.lean#L84)
+- [`TriOctagon.Shell.middle_unique`](TriOctagon/ShellGroup.lean#L94)
+- [`TriOctagon.Shell.distance_zero`](TriOctagon/ShellGroup.lean#L101)
+- [`TriOctagon.Shell.rigid_middle`](TriOctagon/ShellGroup.lean#L108)
+- [`TriOctagon.Shell.panel_middle`](TriOctagon/ShellGroup.lean#L116)
+- [`TriOctagon.Shell.bary_middle`](TriOctagon/ShellGroup.lean#L120)
+- [`TriOctagon.Shell.centre_mem`](TriOctagon/ShellGroup.lean#L124)
+- [`TriOctagon.Shell.centre_only`](TriOctagon/ShellGroup.lean#L127)
+- [`TriOctagon.Shell.maps_face`](TriOctagon/ShellGroup.lean#L137)
+- [`TriOctagon.Shell.permutes_faces`](TriOctagon/ShellGroup.lean#L149)
+- [`TriOctagon.Shell.on_seam`](TriOctagon/ShellGroup.lean#L166)
+- [`TriOctagon.Shell.seam_distance`](TriOctagon/ShellGroup.lean#L172)
+- [`TriOctagon.Shell.seam_sign`](TriOctagon/ShellGroup.lean#L179)
+- [`TriOctagon.Shell.trilateration`](TriOctagon/ShellGroup.lean#L208)
+- [`TriOctagon.Shell.action_seam`](TriOctagon/ShellGroup.lean#L226)
+- [`TriOctagon.Shell.stabilizer`](TriOctagon/ShellGroup.lean#L235)
+- [`TriOctagon.Shell.action_face`](TriOctagon/ShellGroup.lean#L249)
+- [`TriOctagon.Shell.classification`](TriOctagon/ShellGroup.lean#L256)
+- [`TriOctagon.Shell.action_unique`](TriOctagon/ShellGroup.lean#L278)
+- [`TriOctagon.Shell.symmetry_order`](TriOctagon/ShellGroup.lean#L307)
+- [`TriOctagon.Shell.generator_horizontal`](TriOctagon/ShellGroup.lean#L318)
+- [`TriOctagon.Shell.generator_vertical`](TriOctagon/ShellGroup.lean#L326)
+- [`TriOctagon.Shell.generator_rotation`](TriOctagon/ShellGroup.lean#L336)
+- [`TriOctagon.Shell.six_face_permutations`](TriOctagon/ShellGroup.lean#L348)
+- [`TriOctagon.Shell.vertexSet_labels`](TriOctagon/ShellGroup.lean#L383)
+- [`TriOctagon.Shell.tip_vertex`](TriOctagon/ShellGroup.lean#L395)
+- [`TriOctagon.Shell.tip_isolated`](TriOctagon/ShellGroup.lean#L429)
+- [`TriOctagon.Shell.isolated_tip`](TriOctagon/ShellGroup.lean#L451)
+- [`TriOctagon.Shell.action_vertices`](TriOctagon/ShellGroup.lean#L487)
+- [`TriOctagon.Shell.tip_permutation`](TriOctagon/ShellGroup.lean#L520)
+- [`TriOctagon.Shell.action_permuted_seam`](TriOctagon/ShellGroup.lean#L581)
+- [`TriOctagon.Shell.vertex_symmetry_iff`](TriOctagon/ShellGroup.lean#L604)
+
 ## SignedGrid · 44
 
 - [`TriOctagon.SignedGrid.stencil`](TriOctagon/SignedGrid.lean#L43)
@@ -607,6 +711,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Shell.encode_turns`](TriOctagon/Transport.lean#L230)
 - [`TriOctagon.Shell.transport_tangent`](TriOctagon/Transport.lean#L239)
 - [`TriOctagon.Shell.projected_rotation`](TriOctagon/Transport.lean#L248)
+
+## Unfolding · 10
+
+- [`TriOctagon.Response.conjugate_factors`](TriOctagon/Unfolding.lean#L22)
+- [`TriOctagon.Response.real_root`](TriOctagon/Unfolding.lean#L41)
+- [`TriOctagon.Response.split_cubic`](TriOctagon/Unfolding.lean#L53)
+- [`TriOctagon.Response.positive_roots`](TriOctagon/Unfolding.lean#L69)
+- [`TriOctagon.Response.negative_roots`](TriOctagon/Unfolding.lean#L87)
+- [`TriOctagon.Response.actual_discriminant`](TriOctagon/Unfolding.lean#L98)
+- [`TriOctagon.Response.unfolding`](TriOctagon/Unfolding.lean#L107)
+- [`TriOctagon.Response.jordan`](TriOctagon/Unfolding.lean#L132)
+- [`TriOctagon.Response.background_pos`](TriOctagon/Unfolding.lean#L149)
+- [`TriOctagon.Response.fixed_background`](TriOctagon/Unfolding.lean#L154)
 
 ## ZeroStratum · 11
 

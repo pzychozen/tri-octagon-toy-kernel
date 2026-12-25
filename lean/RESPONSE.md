@@ -30,4 +30,6 @@ For $0\le v\le 1/400$, `slope_bound` and `decreasing` use a divided difference o
 
 At $\tau=1/1000$, `bracket_fixed` certifies $0.698365<c<0.698366$ by exact rational evaluations. The observer uses $0.001\le\tau\le0.05$. Although the scaled polynomial extends to $\tau=0$, the change of spectral variable degenerates there.
 
-The proof covers this phase block and its discriminant. The original linearization, the other cell sector, spectral classification from the discriminant, Jordan structure at the second zero and nonlinear stability remain outside this module.
+[Unfolding.lean](TriOctagon/Unfolding.lean) now supplies the root classification. It first produces a real root by an intermediate value argument. The remaining quadratic splits according to the sign of the cubic discriminant. `unfolding` applies the result to the original characteristic polynomial for 0 < |τ| ≤ 1/20 and −1 ≤ u ≤ 1/2. A negative u gives a nonreal conjugate pair, a positive u gives three distinct real roots, and at zero `jordan` provides invertible coordinates in which the block sends (x,y,z) to (y,0,0).
+
+`fixed_background` checks the prescribed background in the nonlinear recurrence. The response proof takes the two supplied linearized phase operators as its starting point. Deriving that linearization, analyzing the other cell sector, determining the Jordan structure at the second zero and testing nonlinear stability remain separate tasks.
