@@ -285,3 +285,4 @@ public import TriOctagon.ExchangePorts
 public import TriOctagon.ExchangeData
 public import TriOctagon.ExchangeFrame
 public import TriOctagon.ExchangeWork
+public import TriOctagon.PassiveContract

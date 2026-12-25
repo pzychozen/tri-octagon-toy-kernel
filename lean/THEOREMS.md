@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **2894 named public theorems in 285 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **2904 named public theorems in 286 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2194,6 +2194,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Interference.broadcast_range`](TriOctagon/Panel.lean#L159)
 - [`TriOctagon.Interference.broadcast_injective`](TriOctagon/Panel.lean#L165)
 - [`TriOctagon.Interference.scalar_reading`](TriOctagon/Panel.lean#L177)
+
+## PassiveContract · 10
+
+- [`TriOctagon.PassiveContract.exact_forecast`](TriOctagon/PassiveContract.lean#L28)
+- [`TriOctagon.PassiveContract.prediction_only`](TriOctagon/PassiveContract.lean#L32)
+- [`TriOctagon.PassiveContract.rejected_iff`](TriOctagon/PassiveContract.lean#L36)
+- [`TriOctagon.PassiveContract.supplied`](TriOctagon/PassiveContract.lean#L40)
+- [`TriOctagon.PassiveContract.comparison_zero`](TriOctagon/PassiveContract.lean#L45)
+- [`TriOctagon.PassiveContract.false_parent`](TriOctagon/PassiveContract.lean#L51)
+- [`TriOctagon.PassiveContract.erase`](TriOctagon/PassiveContract.lean#L73)
+- [`TriOctagon.PassiveContract.matched_runs`](TriOctagon/PassiveContract.lean#L81)
+- [`TriOctagon.PassiveContract.probe`](TriOctagon/PassiveContract.lean#L96)
+- [`TriOctagon.PassiveContract.identifiable`](TriOctagon/PassiveContract.lean#L105)
 
 ## Patches · 9
 
