@@ -25,3 +25,10 @@ public import TriOctagon.Attachment
 public import TriOctagon.Envelope
 public import TriOctagon.ZeroStratum
 public import TriOctagon.Harmonics
+public import TriOctagon.Embedding
+public import TriOctagon.Annulus
+public import TriOctagon.Placement
+public import TriOctagon.Equivariance
+public import TriOctagon.Budget
+public import TriOctagon.Meetings
+public import TriOctagon.Helicity

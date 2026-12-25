@@ -19,7 +19,9 @@ and the [exact geometry definitions](https://github.com/pzychozen/trioctagon-phy
 | `corners_inside`, `unit_segments`, `band_iff` | Using the width, height and diagonal inequalities for a closed octagon, the horizontal section equals the three full unit segments exactly for \|z\| ≤ (√2 − 1)/2. The proof of maximality tests whether the right hinge point remains present. |
 
 The table uses perimeter segments as sets. It makes no planar measure claim.
-The incidence results do not prove a topological classification of surfaces.
+The [embedding](TriOctagon/Embedding.lean) identifies the geometric seams, vertex links and nonplanar rims. The [annulus proof](TriOctagon/Annulus.lean) constructs an explicit homeomorphism from the circle times the closed interval [−1,1] onto the actual surface.
+
+The [placement proof](TriOctagon/Placement.lean) rotates and translates the three tangent-aligned [Paper D](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/PAPER_D/v0.1.1/PAPER_D_REFERENCE_SCAFFOLD_v0.1.1.md#L327) face charts into Paper C order 3,1,2. Each directed edge supports the entire convex hull. Every vertex off that edge lies strictly on its left, including in the unequal-length case.
 
 ## The observable attached to the faces
 

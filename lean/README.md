@@ -12,7 +12,7 @@ The move from geometry to dynamics requires a modeling choice. We attach one com
 
 | Subject | Start here | Limits |
 | --- | --- | --- |
-| Fold, incidence, face frames and Fourier modes | [Shell and transport](SHELL.md) | The finite incidence checks leave the topological surface classification separate. |
+| Fold, incidence, face frames and Fourier modes | [Shell and transport](SHELL.md) · [Annulus](TriOctagon/Annulus.lean) · [Attachment](ATTACHMENT.md) | The surface homeomorphism uses the specified filled octagons. |
 | Alternating hexagon | [Scaffold](TriOctagon/Scaffold.lean) · [Atlas 05](https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/research/mathematical_atlas/entry_05_reference_scaffold/TRIOCTAGON_ATLAS_05_REFERENCE_SCAFFOLD_SOURCE_PACKET_v0.1.md) | The six directed turns agree. Equal lengths require $p=\sqrt{3}s/2$. The width-one folded host has gap $s/\sqrt2$. Connectors are measurement segments. |
 | Cube, crystal, spherical extensions and portal panels | [Crystal and panel guide](CRYSTAL.md) | The directions are geometric. The joint power measurement is an explicit experimental choice. |
 | Discrete map, half-turn, covers, symmetry and sharp bound | [Native kernel](KERNEL.md) | Exact complex arithmetic with a specified value of the argument at zero. |
@@ -45,4 +45,4 @@ A theorem verifies its formal statement. Connecting a definition to a particular
 
 ## Continuing the formalization
 
-The highest-priority remaining steps are to prove the filled-face intersection and vertex-link results for the annulus, derive the response matrices directly from the differentiable native map on its regular chart, and connect the local polynomials to those derivatives. The [turning enclosure](../notebook/045_Science_Atlas/CAPTURE_REVIEW.md) and the [alternating branch](../notebook/045_Science_Atlas/PAPERS.md#alternating-branch) need separate certified interval and continuation arguments. A checked numerical fixture alone cannot supply either proof.
+Further steps include deriving response matrices directly from the differentiable native map on its regular chart and connecting local polynomials to those derivatives. The [turning enclosure](../notebook/045_Science_Atlas/CAPTURE_REVIEW.md) and the [alternating branch](../notebook/045_Science_Atlas/PAPERS.md#alternating-branch) need separate certified interval and continuation arguments. A checked numerical fixture alone cannot supply either proof.

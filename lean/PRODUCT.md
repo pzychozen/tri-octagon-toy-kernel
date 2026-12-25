@@ -19,4 +19,6 @@ E_\chi U^n G(x\otimes f_0)
 \qquad (F_0,F_1,F_2)=(f_0,qf_1,q^2cf_2).
 $$
 
-The source-specific angle calibration, projector gauge, construction of the Fourier shifts from $RZC$ and numerical guards remain outside these statements. The count advances the fixed SRG transfer only. Native dynamics and physical interpretations of helicity are separate.
+[Helicity](TriOctagon/Helicity.lean) multiplies the two factors in the recorded order. It proves unitarity for any real angles, derives the left identity from a normalized right eigenvector and specializes to the fixed fraction 61/250. For nonzero A, one-step reduction at every input is equivalent to the left identity. The first coordinate vector fails that test at the prescribed angles.
+
+The projector gauge, construction of the Fourier shifts from $RZC$ and numerical guards remain outside these statements. The count advances the fixed SRG transfer only. Native dynamics and physical interpretations of helicity are separate.

@@ -1,8 +1,27 @@
 # Theorem index
 
-Lean checked **426 named public theorems in 25 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **522 named public theorems in 32 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
+
+## Annulus · 16
+
+- [`TriOctagon.Shell.horizontal_place`](TriOctagon/Annulus.lean#L16)
+- [`TriOctagon.Shell.place_horizontal`](TriOctagon/Annulus.lean#L19)
+- [`TriOctagon.Shell.gauge_floor`](TriOctagon/Annulus.lean#L26)
+- [`TriOctagon.Shell.gauge_pos`](TriOctagon/Annulus.lean#L42)
+- [`TriOctagon.Shell.gauge_scale`](TriOctagon/Annulus.lean#L49)
+- [`TriOctagon.Shell.foot_gauge`](TriOctagon/Annulus.lean#L59)
+- [`TriOctagon.Shell.foot_plane`](TriOctagon/Annulus.lean#L63)
+- [`TriOctagon.Shell.height_pos`](TriOctagon/Annulus.lean#L68)
+- [`TriOctagon.Shell.foot_inj`](TriOctagon/Annulus.lean#L70)
+- [`TriOctagon.Shell.foot_surj`](TriOctagon/Annulus.lean#L81)
+- [`TriOctagon.Shell.cylinder_injective`](TriOctagon/Annulus.lean#L104)
+- [`TriOctagon.Shell.cylinder_surjective`](TriOctagon/Annulus.lean#L112)
+- [`TriOctagon.Shell.cylinder_continuous`](TriOctagon/Annulus.lean#L128)
+- [`TriOctagon.Shell.surface_compact`](TriOctagon/Annulus.lean#L148)
+- [`TriOctagon.Shell.surface_connected`](TriOctagon/Annulus.lean#L150)
+- [`TriOctagon.Shell.rim_iff`](TriOctagon/Annulus.lean#L155)
 
 ## Attachment · 18
 
@@ -55,6 +74,22 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Gate.triple_product`](TriOctagon/Boundary.lean#L249)
 - [`TriOctagon.Gate.triple_tangency`](TriOctagon/Boundary.lean#L253)
 - [`TriOctagon.Gate.triple_crossing`](TriOctagon/Boundary.lean#L260)
+
+## Budget · 13
+
+- [`TriOctagon.Budget.mismatch`](TriOctagon/Budget.lean#L27)
+- [`TriOctagon.Budget.mismatch_swap`](TriOctagon/Budget.lean#L33)
+- [`TriOctagon.Budget.exchange_antisymmetric`](TriOctagon/Budget.lean#L36)
+- [`TriOctagon.Budget.edge`](TriOctagon/Budget.lean#L39)
+- [`TriOctagon.Budget.increment`](TriOctagon/Budget.lean#L44)
+- [`TriOctagon.Budget.square_identity`](TriOctagon/Budget.lean#L50)
+- [`TriOctagon.Budget.component`](TriOctagon/Budget.lean#L57)
+- [`TriOctagon.Budget.component_exchange`](TriOctagon/Budget.lean#L74)
+- [`TriOctagon.Budget.total`](TriOctagon/Budget.lean#L81)
+- [`TriOctagon.Budget.lap_square`](TriOctagon/Budget.lean#L90)
+- [`TriOctagon.Budget.increment_square`](TriOctagon/Budget.lean#L103)
+- [`TriOctagon.Budget.circulation`](TriOctagon/Budget.lean#L119)
+- [`TriOctagon.Budget.distinct_from_area`](TriOctagon/Budget.lean#L123)
 
 ## Clock · 8
 
@@ -133,6 +168,26 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Crystal.registration_height`](TriOctagon/Crystal.lean#L248)
 - [`TriOctagon.Crystal.height_separation`](TriOctagon/Crystal.lean#L253)
 
+## Embedding · 17
+
+- [`TriOctagon.Shell.bary_sum`](TriOctagon/Embedding.lean#L26)
+- [`TriOctagon.Shell.bary_ext`](TriOctagon/Embedding.lean#L30)
+- [`TriOctagon.Shell.panel_coord`](TriOctagon/Embedding.lean#L38)
+- [`TriOctagon.Shell.bary_cycle`](TriOctagon/Embedding.lean#L45)
+- [`TriOctagon.Shell.three_cases`](TriOctagon/Embedding.lean#L49)
+- [`TriOctagon.Shell.panel_of_zero`](TriOctagon/Embedding.lean#L51)
+- [`TriOctagon.Shell.floor_spec`](TriOctagon/Embedding.lean#L61)
+- [`TriOctagon.Shell.roof_spec`](TriOctagon/Embedding.lean#L78)
+- [`TriOctagon.Shell.face_spec`](TriOctagon/Embedding.lean#L89)
+- [`TriOctagon.Shell.surface_spec`](TriOctagon/Embedding.lean#L110)
+- [`TriOctagon.Shell.roof_positive`](TriOctagon/Embedding.lean#L119)
+- [`TriOctagon.Shell.seam_other`](TriOctagon/Embedding.lean#L129)
+- [`TriOctagon.Shell.seam_coord`](TriOctagon/Embedding.lean#L133)
+- [`TriOctagon.Shell.seam_iff`](TriOctagon/Embedding.lean#L138)
+- [`TriOctagon.Shell.only_pairs`](TriOctagon/Embedding.lean#L153)
+- [`TriOctagon.Shell.nonplanar_rims`](TriOctagon/Embedding.lean#L180)
+- [`TriOctagon.Shell.link_intervals`](TriOctagon/Embedding.lean#L213)
+
 ## Envelope · 8
 
 - [`TriOctagon.Lens.default_miss`](TriOctagon/Envelope.lean#L15)
@@ -143,6 +198,30 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Lens.persistent_example`](TriOctagon/Envelope.lean#L71)
 - [`TriOctagon.Lens.pure_read`](TriOctagon/Envelope.lean#L83)
 - [`TriOctagon.Lens.no_read_advance`](TriOctagon/Envelope.lean#L88)
+
+## Equivariance · 21
+
+- [`TriOctagon.Equivariance.transported_pair`](TriOctagon/Equivariance.lean#L28)
+- [`TriOctagon.Equivariance.channel_swap`](TriOctagon/Equivariance.lean#L32)
+- [`TriOctagon.Equivariance.rotate_channels`](TriOctagon/Equivariance.lean#L36)
+- [`TriOctagon.Equivariance.mirror_channels`](TriOctagon/Equivariance.lean#L38)
+- [`TriOctagon.Equivariance.vertical_channels`](TriOctagon/Equivariance.lean#L42)
+- [`TriOctagon.Equivariance.generator_vectors`](TriOctagon/Equivariance.lean#L52)
+- [`TriOctagon.Equivariance.generator_pairs`](TriOctagon/Equivariance.lean#L60)
+- [`TriOctagon.Equivariance.passive_frame`](TriOctagon/Equivariance.lean#L67)
+- [`TriOctagon.Equivariance.cartesian_failure`](TriOctagon/Equivariance.lean#L84)
+- [`TriOctagon.Equivariance.columns`](TriOctagon/Equivariance.lean#L102)
+- [`TriOctagon.Equivariance.readouts`](TriOctagon/Equivariance.lean#L107)
+- [`TriOctagon.Equivariance.gram_matrix`](TriOctagon/Equivariance.lean#L113)
+- [`TriOctagon.Equivariance.reconstruct_all`](TriOctagon/Equivariance.lean#L118)
+- [`TriOctagon.Equivariance.kernel`](TriOctagon/Equivariance.lean#L127)
+- [`TriOctagon.Equivariance.in_range`](TriOctagon/Equivariance.lean#L136)
+- [`TriOctagon.Equivariance.rank_two`](TriOctagon/Equivariance.lean#L153)
+- [`TriOctagon.Equivariance.T_equivariant`](TriOctagon/Equivariance.lean#L164)
+- [`TriOctagon.Equivariance.total_actions`](TriOctagon/Equivariance.lean#L178)
+- [`TriOctagon.Equivariance.scalar_equivariant`](TriOctagon/Equivariance.lean#L193)
+- [`TriOctagon.Equivariance.unique_attachment`](TriOctagon/Equivariance.lean#L209)
+- [`TriOctagon.Equivariance.all_words`](TriOctagon/Equivariance.lean#L263)
 
 ## Graph · 9
 
@@ -163,6 +242,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Harmonics.historical_difference`](TriOctagon/Harmonics.lean#L36)
 - [`TriOctagon.Harmonics.amplitude_only`](TriOctagon/Harmonics.lean#L44)
 - [`TriOctagon.Harmonics.ordered_native`](TriOctagon/Harmonics.lean#L47)
+
+## Helicity · 7
+
+- [`TriOctagon.Product.mix_unitary`](TriOctagon/Helicity.lean#L26)
+- [`TriOctagon.Product.paired_unitary`](TriOctagon/Helicity.lean#L38)
+- [`TriOctagon.Product.helicity_unitary`](TriOctagon/Helicity.lean#L53)
+- [`TriOctagon.Product.normalized_eigenbra`](TriOctagon/Helicity.lean#L57)
+- [`TriOctagon.Product.fixed_reduction`](TriOctagon/Helicity.lean#L68)
+- [`TriOctagon.Product.necessary`](TriOctagon/Helicity.lean#L74)
+- [`TriOctagon.Product.generic_failure`](TriOctagon/Helicity.lean#L95)
 
 ## Lens · 21
 
@@ -187,6 +276,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Lens.committed_flip_iff`](TriOctagon/Lens.lean#L198)
 - [`TriOctagon.Lens.mirror_response`](TriOctagon/Lens.lean#L206)
 - [`TriOctagon.Lens.imaginary_witness`](TriOctagon/Lens.lean#L220)
+
+## Meetings · 15
+
+- [`TriOctagon.Meetings.event_order`](TriOctagon/Meetings.lean#L26)
+- [`TriOctagon.Meetings.physical_offsets`](TriOctagon/Meetings.lean#L30)
+- [`TriOctagon.Meetings.weld`](TriOctagon/Meetings.lean#L38)
+- [`TriOctagon.Meetings.chart_unique`](TriOctagon/Meetings.lean#L44)
+- [`TriOctagon.Meetings.common_radius`](TriOctagon/Meetings.lean#L90)
+- [`TriOctagon.Meetings.radius_injective`](TriOctagon/Meetings.lean#L105)
+- [`TriOctagon.Meetings.distinct`](TriOctagon/Meetings.lean#L188)
+- [`TriOctagon.Meetings.factorization`](TriOctagon/Meetings.lean#L242)
+- [`TriOctagon.Meetings.sites_distinct`](TriOctagon/Meetings.lean#L261)
+- [`TriOctagon.Meetings.same_site`](TriOctagon/Meetings.lean#L267)
+- [`TriOctagon.Meetings.multiplicity`](TriOctagon/Meetings.lean#L272)
+- [`TriOctagon.Meetings.position_multiplicity`](TriOctagon/Meetings.lean#L276)
+- [`TriOctagon.Meetings.sites_used`](TriOctagon/Meetings.lean#L282)
+- [`TriOctagon.Meetings.event_counts`](TriOctagon/Meetings.lean#L289)
+- [`TriOctagon.Meetings.exactly_three`](TriOctagon/Meetings.lean#L304)
 
 ## Native · 16
 
@@ -228,6 +335,16 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Interference.broadcast_range`](TriOctagon/Panel.lean#L159)
 - [`TriOctagon.Interference.broadcast_injective`](TriOctagon/Panel.lean#L165)
 - [`TriOctagon.Interference.scalar_reading`](TriOctagon/Panel.lean#L177)
+
+## Placement · 7
+
+- [`TriOctagon.Scaffold.strict_sides`](TriOctagon/Placement.lean#L17)
+- [`TriOctagon.Scaffold.support_eq`](TriOctagon/Placement.lean#L29)
+- [`TriOctagon.Scaffold.supports_hull`](TriOctagon/Placement.lean#L37)
+- [`TriOctagon.Scaffold.rigid`](TriOctagon/Placement.lean#L66)
+- [`TriOctagon.Scaffold.paperC`](TriOctagon/Placement.lean#L73)
+- [`TriOctagon.Scaffold.endpoints`](TriOctagon/Placement.lean#L88)
+- [`TriOctagon.Scaffold.host_gap`](TriOctagon/Placement.lean#L92)
 
 ## Product · 13
 
