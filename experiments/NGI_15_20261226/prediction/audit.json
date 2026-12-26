@@ -1,0 +1,46 @@
+{
+  "histories": 192,
+  "opportunities": [
+    [
+      2,
+      6,
+      7
+    ],
+    [
+      6,
+      2,
+      7
+    ],
+    [
+      6,
+      7,
+      2
+    ],
+    [
+      8,
+      3,
+      4
+    ],
+    [
+      3,
+      8,
+      4
+    ],
+    [
+      3,
+      4,
+      8
+    ],
+    [
+      5,
+      5,
+      5
+    ]
+  ],
+  "maxGapRadians": 1.199040866595169e-14,
+  "strictUndos": 384,
+  "heldDoubt": 192,
+  "maxHoldError": 1.6653345369377348e-15,
+  "identicalBlindedPairs": 768,
+  "scalarChecks": 98304
+}

@@ -1,0 +1,38 @@
+{
+  "inspectorCommon": {
+    "histories": 24,
+    "visits": 4608,
+    "labels": 81,
+    "allCountersCorrect": 4608,
+    "voteCorrect": 4608,
+    "maxOldChange": 2.4424906541753444e-15,
+    "maxWriteChange": 8.881784197001252e-16
+  },
+  "inspectorIndependent": {
+    "histories": 24,
+    "visits": 4608,
+    "labels": 81,
+    "allCountersCorrect": 4608,
+    "voteCorrect": 1492,
+    "maxOldChange": 2.4424906541753444e-15,
+    "maxWriteChange": 8.881784197001252e-16
+  },
+  "votingCommon": {
+    "histories": 8,
+    "visits": 796,
+    "labels": 81,
+    "allCountersCorrect": 796,
+    "voteCorrect": 796,
+    "maxOldChange": 1.7486012637846216e-15,
+    "maxWriteChange": 4.440892098500626e-16
+  },
+  "votingIndependent": {
+    "histories": 8,
+    "visits": 796,
+    "labels": 81,
+    "allCountersCorrect": 796,
+    "voteCorrect": 259,
+    "maxOldChange": 1.4432899320127035e-15,
+    "maxWriteChange": 8.881784197001252e-16
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "layout": "inspector",
+    "trials": 6561,
+    "turns": 4374,
+    "shift4": 4374,
+    "shift2": 4374,
+    "shift6": 4374,
+    "chartChanged": 4374,
+    "JChanged": 4374,
+    "maxJ": 2.017761665126679,
+    "minGuardDeg": 5.010837400857939,
+    "minVoteDeg": 0.41134825233998384,
+    "maxEdge": 1.7763568394002505e-14,
+    "maxBase": 4.218847493575595e-15,
+    "maxGain": 4.496403249731884e-15,
+    "maxMap": 8.781529601151608e-15,
+    "maxGap": 5.495603971894525e-15
+  },
+  {
+    "layout": "voting",
+    "trials": 6561,
+    "turns": 4374,
+    "shift4": 4374,
+    "shift2": 4374,
+    "shift6": 4374,
+    "chartChanged": 4374,
+    "JChanged": 4374,
+    "maxJ": 2.017761665126679,
+    "minGuardDeg": 5.010837400857939,
+    "minVoteDeg": 0.41134825233998384,
+    "maxEdge": 1.7763568394002505e-14,
+    "maxBase": 4.218847493575595e-15,
+    "maxGain": 4.496403249731884e-15,
+    "maxMap": 8.781529601151608e-15,
+    "maxGap": 6.994405055138486e-15
+  }
+]

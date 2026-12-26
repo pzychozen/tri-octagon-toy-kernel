@@ -1,0 +1,121 @@
+Archived [
+  [ 'different', 'label', 138452 ],
+  [ 'different', 'mixed', 138452 ],
+  [ 'different', 'counters', 138452 ],
+  [ 'different', 'checked', 138452 ],
+  [ 'different', 'phases', 138452 ],
+  [ 'different', 'one', 135241 ],
+  [ 'different', 'swapped', 131971 ],
+  [ 'different', 'uniform', 134174 ],
+  [ 'same', 'label', 69259 ],
+  [ 'same', 'mixed', 69259 ],
+  [ 'same', 'counters', 69259 ],
+  [ 'same', 'checked', 69259 ],
+  [ 'same', 'phases', 69259 ],
+  [ 'same', 'one', 69259 ],
+  [ 'same', 'swapped', 69259 ],
+  [ 'same', 'uniform', 66911 ]
+]
+81 transitions, readings and max gap change 243 8.881784197001252e-16
+Opportunities per 30-packet turn [
+  [ 2, 6, 7 ],
+  [ 6, 2, 7 ],
+  [ 6, 7, 2 ],
+  [ 8, 3, 4 ],
+  [ 3, 8, 4 ],
+  [ 3, 4, 8 ],
+  [ 5, 5, 5 ]
+]
+persistent n 230400
+one 135341 58.7418 [ 3591, 4089, 0 ]
+uniform 134094 58.2005 [ 0, 0, 7680 ]
+favorite 136975 59.4510 [ 0, 0, 7680 ]
+persist 137921 59.8615 [ 6023, 999, 658 ]
+trit 137451 59.6576 [ 4767, 973, 1940 ]
+rate 137562 59.7057 [ 4242, 708, 2730 ]
+cue 138882 60.2786 [ 7680, 0, 0 ]
+vs favorite, pp [mean,low,high] [ 0.2066, 0.1126, 0.3006 ] [ 0.2548, 0.1656, 0.344 ] vs one [ 0.9158, 0.7717, 1.0599 ] [ 0.964, 0.8233, 1.1046 ]
+word, mask errors 0 0 max drift 2.220446049250313e-15
+random n 230400
+one 135760 58.9236 [ 3860, 3820, 0 ]
+uniform 134513 58.3824 [ 0, 0, 7680 ]
+favorite 137483 59.6714 [ 0, 0, 7680 ]
+persist 136018 59.0356 [ 3282, 3312, 1086 ]
+trit 136295 59.1558 [ 2301, 2279, 3100 ]
+rate 137297 59.5907 [ 658, 627, 6395 ]
+cue 139142 60.3915 [ 7680, 0, 0 ]
+vs favorite, pp [mean,low,high] [ -0.5156, -0.6088, -0.4224 ] [ -0.0807, -0.1283, -0.0331 ] vs one [ 0.2322, 0.1078, 0.3566 ] [ 0.6671, 0.536, 0.7982 ]
+word, mask errors 0 0 max drift 3.1086244689504383e-15
+alternating n 230400
+one 135883 58.9770 [ 3840, 3840, 0 ]
+uniform 134872 58.5382 [ 0, 0, 7680 ]
+favorite 137345 59.6115 [ 0, 0, 7680 ]
+persist 133980 58.1510 [ 586, 5567, 1527 ]
+trit 138657 60.1810 [ 5715, 428, 1537 ]
+rate 138520 60.1215 [ 5365, 324, 1991 ]
+cue 139394 60.5009 [ 7680, 0, 0 ]
+vs favorite, pp [mean,low,high] [ 0.5694, 0.466, 0.6729 ] [ 0.51, 0.4035, 0.6165 ] vs one [ 1.204, 1.1109, 1.2971 ] [ 1.1445, 1.0504, 1.2386 ]
+word, mask errors 0 0 max drift 3.9968028886505635e-15
+secondary mix n 230400
+one 135676 58.8872 [ 3698, 3982, 0 ]
+uniform 134273 58.2782 [ 0, 0, 7680 ]
+favorite 137565 59.7070 [ 0, 0, 7680 ]
+persist 136999 59.4614 [ 4916, 1806, 958 ]
+trit 136973 59.4501 [ 3287, 1510, 2883 ]
+rate 137515 59.6853 [ 937, 304, 6439 ]
+cue 137998 59.8950 [ 7680, 0, 0 ]
+vs favorite, pp [mean,low,high] [ -0.2569, -0.3554, -0.1585 ] [ -0.0217, -0.0668, 0.0234 ] vs one [ 0.5629, 0.4381, 0.6878 ] [ 0.7982, 0.6739, 0.9224 ]
+word, mask errors 0 0 max drift 3.9968028886505635e-15
+unannounced change n 230400
+one 135477 58.8008 [ 3793, 3887, 0 ]
+uniform 134340 58.3073 [ 0, 0, 7680 ]
+favorite 137097 59.5039 [ 0, 0, 7680 ]
+persist 135773 58.9293 [ 3203, 3341, 1136 ]
+trit 137689 59.7609 [ 4983, 846, 1851 ]
+rate 136930 59.4314 [ 1764, 1050, 4866 ]
+cue 138940 60.3038 [ 7680, 0, 0 ]
+vs favorite, pp [mean,low,high] [ 0.2569, 0.1658, 0.3481 ] [ -0.0725, -0.136, -0.0089 ] vs one [ 0.9601, 0.8405, 1.0796 ] [ 0.6306, 0.5051, 0.7562 ]
+word, mask errors 0 0 max drift 3.9968028886505635e-15
+Phase 1 20 follow/uncertain/invert [ 2553, 965, 322 ] right/wrong/neutral [ 2223, 461, 1156 ] percent [
+  '58.665', '58.187',
+  '59.405', '59.744',
+  '59.570', '59.593',
+  '60.186'
+]
+Phase 21 21 follow/uncertain/invert [ 147, 30, 15 ] right/wrong/neutral [ 12, 139, 41 ] percent [
+  '59.688', '59.167',
+  '60.278', '58.455',
+  '58.785', '58.906',
+  '61.406'
+]
+Phase 22 22 follow/uncertain/invert [ 57, 101, 34 ] right/wrong/neutral [ 48, 13, 131 ] percent [
+  '58.715', '57.847',
+  '58.993', '57.743',
+  '59.271', '58.507',
+  '59.948'
+]
+Phase 23 23 follow/uncertain/invert [ 50, 23, 119 ] right/wrong/neutral [ 126, 37, 29 ] percent [
+  '58.733', '57.934',
+  '59.514', '57.986',
+  '59.826', '58.976',
+  '60.434'
+]
+Phase 24 24 follow/uncertain/invert [ 32, 34, 126 ] right/wrong/neutral [ 123, 15, 54 ] percent [
+  '59.844', '59.080',
+  '60.174', '58.924',
+  '60.365', '59.549',
+  '61.024'
+]
+Phase 25 40 follow/uncertain/invert [ 241, 312, 2519 ] right/wrong/neutral [ 2451, 181, 440 ] percent [
+  '58.860', '58.408',
+  '59.569', '58.074',
+  '60.049', '59.341',
+  '60.352'
+]
+Phase 21 40 follow/uncertain/invert [ 527, 500, 2813 ] right/wrong/neutral [ 2760, 385, 695 ] percent [
+  '58.937', '58.428',
+  '59.603', '58.115',
+  '59.951', '59.270',
+  '60.422'
+]
+Four-trit words held, immediate rewrites, old angle error 81 6561 4.440892098500626e-16

@@ -1,6 +1,6 @@
 # Experiments with the seven-triad clock
 
-**Start with [Two lessons, one clock](NGI_14_20261226/README.md).** Open [Nine.html](NGI_14_20261226/Nine.html) from your local checkout. GitHub shows the source of HTML files. Each interactive report opens in a browser without a server.
+**Start with [Which lesson fits?](NGI_15_20261226/README.md)** Open [Rhythm.html](NGI_15_20261226/Rhythm.html) from your local checkout. GitHub shows the source of HTML files. Each interactive report opens in a browser without a server.
 
 These are standalone mathematical simulations. They give readers, writers, sensors and memory locations explicit roles. The [native kernel](../lean/KERNEL.md) and [Lab](../notebook/TriOcta_Lab/README.md) have separate entry points. None of the experiments installs an agent, uses live data or trains a production model.
 
@@ -16,6 +16,8 @@ These are standalone mathematical simulations. They give readers, writers, senso
 | [12](NGI_12_20261226/README.md) | Allocate contact time among 37 points | [Thirty-seven](NGI_12_20261226/ThirtySeven.html) |
 | [13](NGI_13_20261226/README.md) | Teach another clock how to move | [Relay](NGI_13_20261226/Relay.html) |
 | [14](NGI_14_20261226/README.md) | Reuse counter positions to hold two lessons | [Nine states](NGI_14_20261226/Nine.html) |
+| [15](NGI_15_20261226/guard/README.md) | Choose a lesson using spring contacts | [When the rhythm changes](NGI_15_20261226/Rhythm.html) |
+| [16](NGI_15_20261226/prediction/README.md) | Pause predictions while retaining both lessons | [Policy comparison](NGI_15_20261226/Rhythm.html) |
 
 ## Reproduction
 
