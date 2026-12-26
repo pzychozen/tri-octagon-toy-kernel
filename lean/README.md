@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[Memory, prediction and torus focus](NGI_FOCUS.md) covers six additional modules. The 84 named results supplement the original 236-claim register. The register tracks selected mathematical statements from the atlas. Indexing a paper does not verify all its equations.
+
 See [further proofs](FOLLOWUP.md) for the extension from the original modules to full claim statements, including the zero-channel counterexample.
 
 The next guides cover the [annulus and symmetry group](GEOMETRY2.md), [sphere meetings and crystal symmetries](MEETINGS.md) and [global inverse and signed grid](GRID.md).

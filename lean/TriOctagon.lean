@@ -639,3 +639,9 @@ public import TriOctagon.AxialRecenter
 public import TriOctagon.AxialReverse
 public import TriOctagon.AxialUnique
 public import TriOctagon.AxialUnit
+public import TriOctagon.MemoryBranches
+public import TriOctagon.ContactSelection
+public import TriOctagon.BalancedShare
+public import TriOctagon.FocusBand
+public import TriOctagon.OpposedDrive
+public import TriOctagon.FocusScaling

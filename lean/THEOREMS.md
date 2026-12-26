@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5190 named public theorems in 639 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5274 named public theorems in 645 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1270,6 +1270,23 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Balance.triad`](TriOctagon/Balance.lean#L58)
 - [`TriOctagon.Balance.local_balance`](TriOctagon/Balance.lean#L68)
 
+## BalancedShare · 14
+
+- [`TriOctagon.BalancedShare.split`](TriOctagon/BalancedShare.lean#L24)
+- [`TriOctagon.BalancedShare.nonnegative`](TriOctagon/BalancedShare.lean#L29)
+- [`TriOctagon.BalancedShare.residual_zero`](TriOctagon/BalancedShare.lean#L33)
+- [`TriOctagon.BalancedShare.complement`](TriOctagon/BalancedShare.lean#L41)
+- [`TriOctagon.BalancedShare.range`](TriOctagon/BalancedShare.lean#L45)
+- [`TriOctagon.BalancedShare.fully_balanced`](TriOctagon/BalancedShare.lean#L49)
+- [`TriOctagon.BalancedShare.mass_pos`](TriOctagon/BalancedShare.lean#L59)
+- [`TriOctagon.BalancedShare.factorization`](TriOctagon/BalancedShare.lean#L67)
+- [`TriOctagon.BalancedShare.common_step`](TriOctagon/BalancedShare.lean#L78)
+- [`TriOctagon.BalancedShare.residual_step`](TriOctagon/BalancedShare.lean#L83)
+- [`TriOctagon.BalancedShare.residual_after`](TriOctagon/BalancedShare.lean#L88)
+- [`TriOctagon.BalancedShare.share_after`](TriOctagon/BalancedShare.lean#L94)
+- [`TriOctagon.BalancedShare.half_turn_share`](TriOctagon/BalancedShare.lean#L102)
+- [`TriOctagon.BalancedShare.increase_criterion`](TriOctagon/BalancedShare.lean#L107)
+
 ## Bearings · 14
 
 - [`TriOctagon.Bearings.odd_supports`](TriOctagon/Bearings.lean#L25)
@@ -1853,6 +1870,25 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ConeExclusion.separation`](TriOctagon/ConeExclusion.lean#L25)
 - [`TriOctagon.ConeExclusion.coords`](TriOctagon/ConeExclusion.lean#L35)
 - [`TriOctagon.ConeExclusion.outside`](TriOctagon/ConeExclusion.lean#L41)
+
+## ContactSelection · 16
+
+- [`TriOctagon.ContactSelection.same`](TriOctagon/ContactSelection.lean#L19)
+- [`TriOctagon.ContactSelection.other`](TriOctagon/ContactSelection.lean#L23)
+- [`TriOctagon.ContactSelection.skip_formula`](TriOctagon/ContactSelection.lean#L35)
+- [`TriOctagon.ContactSelection.favor_formula`](TriOctagon/ContactSelection.lean#L41)
+- [`TriOctagon.ContactSelection.skip_gain`](TriOctagon/ContactSelection.lean#L47)
+- [`TriOctagon.ContactSelection.skip_better_uniform`](TriOctagon/ContactSelection.lean#L52)
+- [`TriOctagon.ContactSelection.skip_over_favor`](TriOctagon/ContactSelection.lean#L57)
+- [`TriOctagon.ContactSelection.skip_better_favorite`](TriOctagon/ContactSelection.lean#L62)
+- [`TriOctagon.ContactSelection.formulaA`](TriOctagon/ContactSelection.lean#L73)
+- [`TriOctagon.ContactSelection.formulaB`](TriOctagon/ContactSelection.lean#L77)
+- [`TriOctagon.ContactSelection.selectA`](TriOctagon/ContactSelection.lean#L81)
+- [`TriOctagon.ContactSelection.selectB`](TriOctagon/ContactSelection.lean#L86)
+- [`TriOctagon.ContactSelection.fallback`](TriOctagon/ContactSelection.lean#L91)
+- [`TriOctagon.ContactSelection.robust`](TriOctagon/ContactSelection.lean#L98)
+- [`TriOctagon.ContactSelection.fair_cost`](TriOctagon/ContactSelection.lean#L112)
+- [`TriOctagon.ContactSelection.weaker_split`](TriOctagon/ContactSelection.lean#L118)
 
 ## ContactThreshold · 7
 
@@ -3034,6 +3070,32 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Floquet.unstable`](TriOctagon/Floquet.lean#L82)
 - [`TriOctagon.Floquet.square_zero_radius`](TriOctagon/Floquet.lean#L91)
 
+## FocusBand · 12
+
+- [`TriOctagon.FocusBand.top_pos`](TriOctagon/FocusBand.lean#L41)
+- [`TriOctagon.FocusBand.waist_pos`](TriOctagon/FocusBand.lean#L46)
+- [`TriOctagon.FocusBand.indices`](TriOctagon/FocusBand.lean#L50)
+- [`TriOctagon.FocusBand.force_imbalance`](TriOctagon/FocusBand.lean#L56)
+- [`TriOctagon.FocusBand.centered`](TriOctagon/FocusBand.lean#L61)
+- [`TriOctagon.FocusBand.band`](TriOctagon/FocusBand.lean#L64)
+- [`TriOctagon.FocusBand.equal_curvature`](TriOctagon/FocusBand.lean#L70)
+- [`TriOctagon.FocusBand.unique_best`](TriOctagon/FocusBand.lean#L76)
+- [`TriOctagon.FocusBand.numerator`](TriOctagon/FocusBand.lean#L93)
+- [`TriOctagon.FocusBand.band_nonempty`](TriOctagon/FocusBand.lean#L103)
+- [`TriOctagon.FocusBand.positive_strength`](TriOctagon/FocusBand.lean#L113)
+- [`TriOctagon.FocusBand.optimum_positive`](TriOctagon/FocusBand.lean#L129)
+
+## FocusScaling · 8
+
+- [`TriOctagon.FocusScaling.waist_scaled`](TriOctagon/FocusScaling.lean#L19)
+- [`TriOctagon.FocusScaling.radial_cost`](TriOctagon/FocusScaling.lean#L23)
+- [`TriOctagon.FocusScaling.axial_cost`](TriOctagon/FocusScaling.lean#L30)
+- [`TriOctagon.FocusScaling.preserved`](TriOctagon/FocusScaling.lean#L36)
+- [`TriOctagon.FocusScaling.thresholds`](TriOctagon/FocusScaling.lean#L42)
+- [`TriOctagon.FocusScaling.halve`](TriOctagon/FocusScaling.lean#L53)
+- [`TriOctagon.FocusScaling.example_limits`](TriOctagon/FocusScaling.lean#L60)
+- [`TriOctagon.FocusScaling.example_focus`](TriOctagon/FocusScaling.lean#L66)
+
 ## Forced · 1
 
 - [`TriOctagon.Slab.clipped`](TriOctagon/Forced.lean#L24)
@@ -3891,6 +3953,30 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Meetings.event_counts`](TriOctagon/Meetings.lean#L289)
 - [`TriOctagon.Meetings.exactly_three`](TriOctagon/Meetings.lean#L304)
 
+## MemoryBranches · 21
+
+- [`TriOctagon.MemoryBranches.read_write`](TriOctagon/MemoryBranches.lean#L28)
+- [`TriOctagon.MemoryBranches.mod_four`](TriOctagon/MemoryBranches.lean#L34)
+- [`TriOctagon.MemoryBranches.matched_ticks`](TriOctagon/MemoryBranches.lean#L39)
+- [`TriOctagon.MemoryBranches.unmatched_ticks`](TriOctagon/MemoryBranches.lean#L45)
+- [`TriOctagon.MemoryBranches.unique_dial`](TriOctagon/MemoryBranches.lean#L51)
+- [`TriOctagon.MemoryBranches.last_write`](TriOctagon/MemoryBranches.lean#L57)
+- [`TriOctagon.MemoryBranches.drive_remainder`](TriOctagon/MemoryBranches.lean#L65)
+- [`TriOctagon.MemoryBranches.drive_unchanged`](TriOctagon/MemoryBranches.lean#L74)
+- [`TriOctagon.MemoryBranches.spin_weight`](TriOctagon/MemoryBranches.lean#L91)
+- [`TriOctagon.MemoryBranches.winners_unique`](TriOctagon/MemoryBranches.lean#L98)
+- [`TriOctagon.MemoryBranches.rotate_power`](TriOctagon/MemoryBranches.lean#L103)
+- [`TriOctagon.MemoryBranches.redirect`](TriOctagon/MemoryBranches.lean#L111)
+- [`TriOctagon.MemoryBranches.panel_inj`](TriOctagon/MemoryBranches.lean#L138)
+- [`TriOctagon.MemoryBranches.holds_unique`](TriOctagon/MemoryBranches.lean#L152)
+- [`TriOctagon.MemoryBranches.store_and_read`](TriOctagon/MemoryBranches.lean#L159)
+- [`TriOctagon.MemoryBranches.replace_word`](TriOctagon/MemoryBranches.lean#L168)
+- [`TriOctagon.MemoryBranches.seed`](TriOctagon/MemoryBranches.lean#L175)
+- [`TriOctagon.MemoryBranches.every_word`](TriOctagon/MemoryBranches.lean#L182)
+- [`TriOctagon.MemoryBranches.tie_case`](TriOctagon/MemoryBranches.lean#L186)
+- [`TriOctagon.MemoryBranches.redirect_gap`](TriOctagon/MemoryBranches.lean#L191)
+- [`TriOctagon.MemoryBranches.word_counts`](TriOctagon/MemoryBranches.lean#L200)
+
 ## Metrics · 5
 
 - [`TriOctagon.Metrics.from_coordinates`](TriOctagon/Metrics.lean#L20)
@@ -4280,6 +4366,22 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.OperatorHistory.swap_iff`](TriOctagon/OperatorHistory.lean#L91)
 - [`TriOctagon.OperatorHistory.mean_bound`](TriOctagon/OperatorHistory.lean#L105)
 - [`TriOctagon.OperatorHistory.same_motion`](TriOctagon/OperatorHistory.lean#L112)
+
+## OpposedDrive · 13
+
+- [`TriOctagon.OpposedDrive.fixed_sum`](TriOctagon/OpposedDrive.lean#L22)
+- [`TriOctagon.OpposedDrive.exchange`](TriOctagon/OpposedDrive.lean#L24)
+- [`TriOctagon.OpposedDrive.nonnegative`](TriOctagon/OpposedDrive.lean#L27)
+- [`TriOctagon.OpposedDrive.product`](TriOctagon/OpposedDrive.lean#L31)
+- [`TriOctagon.OpposedDrive.difference`](TriOctagon/OpposedDrive.lean#L33)
+- [`TriOctagon.OpposedDrive.squared_difference`](TriOctagon/OpposedDrive.lean#L35)
+- [`TriOctagon.OpposedDrive.reversal`](TriOctagon/OpposedDrive.lean#L37)
+- [`TriOctagon.OpposedDrive.ambiguity`](TriOctagon/OpposedDrive.lean#L41)
+- [`TriOctagon.OpposedDrive.residual`](TriOctagon/OpposedDrive.lean#L48)
+- [`TriOctagon.OpposedDrive.squared_error`](TriOctagon/OpposedDrive.lean#L52)
+- [`TriOctagon.OpposedDrive.error_from_overlap`](TriOctagon/OpposedDrive.lean#L56)
+- [`TriOctagon.OpposedDrive.exact_balance`](TriOctagon/OpposedDrive.lean#L60)
+- [`TriOctagon.OpposedDrive.reversal_cancel`](TriOctagon/OpposedDrive.lean#L64)
 
 ## OrbitSlope · 7
 
