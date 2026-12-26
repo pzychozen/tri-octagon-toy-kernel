@@ -1,0 +1,15 @@
+world,loss,mode,heard,ordinary,mark,held,wrong
+sync,0,bank,30909,25653,26715,26715,0
+sync,0,slew,30909,23544,25513,25513,0
+sync,10,bank,27852,17893,20402,20402,0
+sync,10,slew,27852,11112,17416,17416,0
+jitter,0,slew,34238,19377,20135,21144,0
+jitter,10,slew,30850,10485,13331,14510,0
+coDrift,0,bank,16248,11111,11607,11612,0
+coDrift,0,slew,16248,9888,10317,10603,0
+coDrift,10,bank,14625,7857,9017,9053,0
+coDrift,10,slew,14625,4583,6598,7127,0
+gate1,0,bank,0,0,0,0,0
+gate1,0,slew,0,0,0,0,0
+gate1,10,bank,0,0,0,0,0
+gate1,10,slew,0,0,0,0,0

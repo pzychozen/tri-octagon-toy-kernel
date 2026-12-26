@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After the silence · TriOcta Lab</title>
+<style>
+:root{color-scheme:dark;--mint:#63e6d1;--warm:#ffc179;--sky:#92baff;--muted:#a6bad2;--border:#263951;--bg:#091019;--card:#101c2a;--paper:#ecf4ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 'Segoe UI',sans-serif;color:var(--paper)}
+main{max-width:1136px;margin:0 auto;padding:25px 26px 45px}header,.row,.bar,nav,.right{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.row{justify-content:space-between}header{padding-bottom:15px;border-bottom:1px solid var(--border)}b{color:var(--mint)}header span,.tag,small{font:600 12px/1.4 'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted)}header strong{font-size:17px}
+h1{font-size:clamp(26px,3vw,39px);letter-spacing:-1.2px;margin:20px 0 0;line-height:1.2}h2{font-size:21px;margin:0 0 6px}p{margin:6px 0 18px;color:var(--muted);max-width:83ch}button,select{background:#182639;border:1px solid #35465a;border-radius:7px;padding:9px 13px;font:inherit;color:inherit;cursor:pointer}button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true]{color:var(--mint);background:#123034;border-color:#347873}
+.bar{margin:15px 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--warm)}.card,aside{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;min-width:0}section{display:grid;grid-template-columns:1.85fr 1fr;gap:15px}aside{display:flex;flex-direction:column;gap:14px}
+.kpi{font-size:26px;font-weight:650;letter-spacing:-.4px;color:var(--mint)}.label{font:14px Consolas,monospace;color:var(--muted)}.tag{display:block;margin-bottom:2px}.rule{border-top:1px solid var(--border);padding-top:14px}svg{display:block;width:100%;max-height:265px}svg text{font:15px 'Segoe UI',sans-serif;text-anchor:middle;fill:var(--paper)}svg .num{font:15px Consolas,monospace;fill:var(--muted)}.caption{color:var(--muted);font-size:14px}.gate{color:var(--warm)}
+#scale{display:flex;gap:3px;margin:12px 0 6px;height:23px}.tick{flex:1;border-radius:3px;background:#243246}.tick.active{background:var(--mint)}.tick.old{background:var(--warm)}.tick.lost{background:#ff7d9f}
+input{accent-color:var(--mint);vertical-align:middle}aside p{margin:3px 0}#truth{color:#ffacbc}#clock{width:100%}footer{margin:14px 2px;font-size:13px;color:var(--muted)}[hidden]{display:none!important}table{border-collapse:collapse;text-align:right;width:100%;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--border);padding:11px 6px}th{font-size:13px;color:var(--muted)}td:first-child,th:first-child{text-align:left}#other .card{margin-top:15px;overflow:auto}#other p{margin:6px 0}#other th{min-width:90px}
+@media(max-width:790px){section{grid-template-columns:1fr}main{padding:16px 12px}header{gap:12px}aside,.card{padding:14px}.row{gap:5px}header span{font-size:10px}button,select{padding:8px;font-size:14px}svg text,svg .num{font-size:20px}.bar{gap:6px}.tag{font-size:11px}}
+</style>
+<main>
+<header><div><strong>TriOcta <b>Lab</b></strong>　<span>NGI 23　/　Lower observer</span></div><nav><button id="gaps" aria-pressed="true">Missed turn</button><button id="tests" aria-pressed="false">Independent clocks</button></nav></header>
+<div id="primary">
+<h1>What survives a silent turn?</h1>
+<p>One full revolution is missing. Compare the last visible lower launch with the next one. Can the pins tell whether the pole reversed an odd or even number of times in between?</p>
+<div class="row">
+<div class="bar"><select id="group" aria-label="Preparation group"><option value="original">Original runs</option><option value="fresh">Fresh runs</option><option value="split">Separate seeds</option></select>
+<button id="prev" aria-label="Previous case">←</button><select id="seed" aria-label="Lower seed"></select><button id="next" aria-label="Next case">→</button></div>
+<div class="label" id="counter"></div></div>
+<section>
+<div class="card">
+<div class="row"><small>Local winding</small><span class="gate" id="age"></span></div>
+<svg role="img" viewBox="0 0 620 255" id="clocks" aria-label="Two local winding observations"></svg>
+<div class="row rule"><small id="capacity"></small><span class="label" id="stamp"></span></div>
+<div id="scale"></div><div class="row caption"><span id="left"></span><span>Latest reading</span></div>
+<div class="bar"><label><input type="checkbox" id="show"> Reveal hidden events for grading</label></div>
+<div class="caption" id="truth"></div>
+</div>
+<aside aria-live="polite">
+<div><small>Readout</small><select id="clock"><option value="paired">Two marks per pin</option><option value="path">Path · both reads delayed</option><option value="late">Path · only new read delayed</option><option value="hold">Keep last contact</option><option value="single">Exit pin alone</option></select></div>
+<div><span class="tag" id="when"></span><div id="parity" class="kpi"></div><p id="why"></p></div>
+<div class="rule"><span class="tag">Later route evidence</span><strong id="pilot"></strong><p class="caption" id="deadline"></p></div>
+<div class="rule"><span class="tag">Eligible gaps resolved</span><div class="kpi" id="rate"></div><div class="caption" id="coverage"></div></div>
+</aside></section>
+<footer id="limit"></footer>
+</div>
+<div id="other" hidden>
+<h1>When the clocks drift apart</h1>
+<p>128 separately seeded pairs. The lower side sees returning packets and its own motion. The upper side supplies no observation record. Every number below counts correctly identified departure pins.</p>
+<div class="bar"><select id="mode" aria-label="Timing assumption"><option value="bank">36 candidate schedules</option><option value="slew">Allow changing drift</option></select><label><input id="loss" type="checkbox" checked> Hide 10% of readings</label></div>
+<div class="card"><h2>What can be recovered?</h2><table><thead><tr><th>Timing</th><th>Heard</th><th>Route only</th><th>15 ticks</th><th>Last contact</th></tr></thead><tbody id="table"></tbody></table>
+<p id="detail"></p><p>All remaining addresses were left open. A one-tick gate shift puts the two ends on the same tick parity. After 15 ticks every flight arrives at a closed gate.</p></div>
+<div class="card"><div class="row"><h2>Can the listener get back in touch?</h2><label><input type="checkbox" id="offset" checked> One-tick offset</label></div><p>Separate trial without erasures. The lower gate can move every 12 ticks until first contact. Two legs require an upper contact exactly 15 ticks before a lower return. Confirmed routes also require a matched upper pin that the lower observer can identify.</p><table><thead><tr><th>Controller</th><th>Lower hears</th><th>Both hear</th><th>Lower arrivals</th><th>Two legs</th><th>Confirmed routes</th></tr></thead><tbody id="rescue"></tbody></table><p>Hearing traffic in both directions can coexist with zero completed round trips. This test reassigns the pin storage to 30 ticks and assumes shared oscillator timing.</p></div>
+<div class="card"><h2>What deserves a closer look?</h2><p>A separate test used shared timing and different seeds. The receiver decided which packets to inspect before reading them. It had two extra ticks to propose a reply address.</p>
+<table><thead><tr><th>Budget</th><th>Heard</th><th>Fixed slot</th><th>Phase only</th><th>Phase + pins</th><th>All packets</th></tr></thead><tbody id="policy"></tbody></table><p>One detailed read per three contacts for the first three policies. The final column pays for every packet. No replies were physically sent.</p></div>
+<footer>All results are simulated. The native trajectory stays unchanged. The two clocks share the tick grid, flight time and pin labels.</footer>
+</div>
+</main>
+<script>
+const rescue=__RESCUE__,cases=__CASES__,tests=__TESTS__,policy=__POLICY__
+const $=s=>document.getElementById(s),fmt=n=>n.toLocaleString('en-US'),mod=v=>(v+3)%3,letter=x=>'ABC'[x]
+let pool
+function choose(first=false){
+ pool=cases.filter(c=>c.group===$('group').value)
+ $('seed').innerHTML=pool.map(c=>'<option value="'+c.seed+'">Seed '+c.seed+'</option>').join('')
+ if(first)$('seed').value='15133'
+ render()
+}
+const name=v=>v===1?'Odd reversals':v===0?'Even reversals':'Unresolved'
+function dial(cx,t,j,k,on,single,color){
+ const point=(i,r=74)=>[cx-r*Math.sin(i*2*Math.PI/3),118-r*Math.cos(i*2*Math.PI/3)]
+ let str='<circle cx="'+cx+'" cy="118" r="74" fill="#091421" stroke="#35475f" stroke-width="2"/>'
+ for(let i=0;i<12;i++)str+='<path d="M'+point(i/4,66)+'L'+point(i/4,71)+'" stroke="#516984"/>'
+ if(on){
+  str+='<path d="M'+cx+',118L'+point(j)+'" stroke="'+color+'" stroke-width="3"/>'
+  if(!single)str+='<path d="M'+cx+',118L'+point(k)+'" stroke="'+color+'" stroke-dasharray="5 4" stroke-width="2"/><path d="M'+point(j,43)+'A43 43 0 0 '+(mod(k-j)===1?0:1)+' '+point(k,43)+'" stroke="'+color+'" fill="none" stroke-width="3"/>'
+ }
+ for(let i=0;i<3;i++){
+  const [x,y]=point(i),active=on&&(i===j||(!single&&i===k))
+  str+='<circle cx="'+x+'" cy="'+y+'" r="15" fill="'+(active?color:'#24374e')+'"/><text x="'+x+'" y="'+(y+6)+'" style="fill:'+(active?'#091421':'#cad8e8')+'">'+letter(i)+'</text>'
+ }
+ str+='<text x="'+cx+'" y="213" style="fill:'+color+'">'+(!on?'Expired':single?'Exit '+letter(j):letter(j)+' → '+letter(k)+'  ·  '+(mod(k-j)===1?'+120°':'−120°'))+'</text><text x="'+cx+'" y="240" class="num">Tick '+t+'</text>'
+ return str
+}
+function render(){
+ const i=$('seed').selectedIndex,c=pool[i],m=$('clock').value,hold=m==='hold',single=m==='single',late=m==='late',path=late||m==='path',age=c.age+(late?2:0),on=hold||age<=15
+ const val=x=>single?-1:hold?x.held:late?x.strict:x.answer
+ const v=val(c),n=pool.filter(x=>val(x)>=0).length,union=pool.filter(x=>x.pilot>=0||val(x)>=0).length
+ $('counter').textContent='Case '+(i+1)+' of '+pool.length+(c.group==='split'?'  ·  Upper '+(c.seed+10000):'')
+ $('age').textContent=c.age+' ticks between contacts'
+ $('clocks').innerHTML=dial(152,c.r,c.old,c.dest,on,single,'#ffc179')+dial(468,c.e,c.j,c.k,true,single,'#63e6d1')+'<text x="310" y="112" class="num">Gap</text><text x="310" y="139" class="num">+'+c.age+'</text>'
+ $('stamp').textContent=hold?'Age 1 contact':'Age '+age+' ticks'
+ $('capacity').textContent=hold?'Contact history':'15 ticks before the read'
+ $('scale').innerHTML=Array.from({length:15},(_,i)=>'<div class="tick '+((hold?1:age)===15-i?'old':on&&i>=(15-(hold?1:age))?'active':'')+'"></div>').join('')
+ $('left').textContent=hold?'Older contacts':on?'Amber marks the stored reading':'Earlier mark expired'
+ $('when').textContent='Gap estimate at tick '+(c.e+(path||hold?2:0))
+ $('parity').textContent=name(v)
+ $('why').textContent=single?'The same exit can wind either way. The exit alone gives no comparison.':!on?'The old mark has left the clock. Silences can extend beyond the erased turn.':('The two turns '+(mod(c.dest-c.old)===mod(c.k-c.j)?'match. ':'differ. ')+(c.flip?'Remove the visible reversal at the second contact.':'The second contact held its pole.')+(v===0?' Zero remains possible.':' At least one reversal occurred.'))
+ $('pilot').textContent=name(c.pilot)+' by tick '+Math.min(4998,c.e+44)
+ $('deadline').textContent='Uses surviving contacts through a round trip and up to 14 extra ticks.'
+ $('rate').textContent=n+' / '+pool.length
+ $('coverage').textContent=union+' with later evidence. No incorrect parity calls in this group.'
+ $('truth').textContent=$('show').checked?c.erased+' hidden contacts. '+(c.ticks.length?'Reversals at '+c.ticks.join(', ')+'.':'No reversal.'):'The observer sees no marks from inside the gap. Hidden ticks appear only when you reveal them.'
+ $('limit').textContent=(hold?'This added rule advances the pin memory only on visible contacts.':single?'One exit mark omits the winding.':path?'Path motion first reveals a 5° turn two ticks after launch. The diagram shows its equivalent directed pin pair.':'The second mark is the scheduled destination. It does not confirm delivery.')+' Each example has two visible boundaries. A parity answer alone cannot locate the individual events.'
+}
+function compare(){
+ const loss=+$('loss').checked*10,mode=$('mode').value
+ const tr=row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>'
+ $('table').innerHTML=tests.filter(x=>x.loss===loss&&x.mode===mode).map(x=>tr([{sync:'Registered motion',coDrift:'Drifting gates',jitter:'Jitter, shared gates',gate1:'One-tick offset'}[x.world],fmt(x.heard),...[x.ordinary,x.mark,x.held].map(n=>x.heard?fmt(n):'—')])).join('')
+ $('detail').textContent=mode==='bank'?'The reader knows the possible drift rates. Unexpected jitter broke this assumption and produced errors in a separate control.':'The upper offset may move by one sample in either direction every two ticks. Fewer departures become certain.'
+ $('rescue').innerHTML=rescue.filter(x=>x.start===+$('offset').checked).map(x=>tr([x.label,x.reached+' / 128',x.both+' / 128',fmt(x.lower),fmt(x.twoLegs),fmt(x.certified)])).join('')
+ $('policy').innerHTML=tr(['1 in 3',...policy[loss].map(fmt)])
+}
+$('prev').onclick=()=>{$('seed').selectedIndex=($('seed').selectedIndex+pool.length-1)%pool.length;render()}
+$('next').onclick=()=>{$('seed').selectedIndex=($('seed').selectedIndex+1)%pool.length;render()}
+$('group').oninput=()=>choose()
+for(const id of ['seed','clock','show'])$(id).oninput=render
+$('offset').oninput=$('loss').oninput=$('mode').oninput=compare
+for(const id of ['gaps','tests'])$(id).onclick=()=>{
+ for(const k of ['gaps','tests'])$(k).setAttribute('aria-pressed',String(k===id))
+ $('primary').hidden=id!=='gaps';$('other').hidden=id==='gaps'
+}
+choose(true);compare()
+</script></html>

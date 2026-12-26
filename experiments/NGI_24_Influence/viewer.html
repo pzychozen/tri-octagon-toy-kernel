@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did I cause that return? · TriOcta Lab</title>
+<style>
+:root{color-scheme:dark;--mint:#63e6d1;--warm:#ffc179;--sky:#92baff;--muted:#a6bad2;--border:#263951;--bg:#091019;--card:#101c2a;--paper:#ecf4ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 'Segoe UI',sans-serif;color:var(--paper)}
+main{max-width:1136px;margin:0 auto;padding:25px 26px 45px}header,.row,.bar,nav,.right{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.row{justify-content:space-between}header{padding-bottom:15px;border-bottom:1px solid var(--border)}b{color:var(--mint)}header span,.tag,small{font:600 12px/1.4 'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted)}header strong{font-size:17px}
+h1{font-size:clamp(26px,3vw,39px);letter-spacing:-1.2px;margin:20px 0 0;line-height:1.2}h2{font-size:21px;margin:0 0 6px}p{margin:6px 0 18px;color:var(--muted);max-width:83ch}button,select{background:#182639;border:1px solid #35465a;border-radius:7px;padding:9px 13px;font:inherit;color:inherit;cursor:pointer}button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true]{color:var(--mint);background:#123034;border-color:#347873}
+.bar{margin:15px 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--warm)}.card,aside{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;min-width:0}section{display:grid;grid-template-columns:1.85fr 1fr;gap:15px}aside{display:flex;flex-direction:column;gap:14px}
+.kpi{font-size:26px;font-weight:650;letter-spacing:-.4px;color:var(--mint)}.label{font:14px Consolas,monospace;color:var(--muted)}.tag{display:block;margin-bottom:2px}.rule{border-top:1px solid var(--border);padding-top:14px}svg{display:block;width:100%;max-height:265px}svg text{font:15px 'Segoe UI',sans-serif;text-anchor:middle;fill:var(--paper)}svg .num{font:15px Consolas,monospace;fill:var(--muted)}.caption{color:var(--muted);font-size:14px}.gate{color:var(--warm)}
+#scale{display:flex;gap:3px;margin:12px 0 6px;height:23px}.tick{flex:1;border-radius:3px;background:#243246}.tick.active{background:var(--mint)}.tick.old{background:var(--warm)}.tick.lost{background:#ff7d9f}
+input{accent-color:var(--mint);vertical-align:middle}aside p{margin:3px 0}#truth{color:#ffacbc}#clock{width:100%}footer{margin:14px 2px;font-size:13px;color:var(--muted)}[hidden]{display:none!important}table{border-collapse:collapse;text-align:right;width:100%;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--border);padding:11px 6px}th{font-size:13px;color:var(--muted)}td:first-child,th:first-child{text-align:left}#other .card{margin-top:15px;overflow:auto}#other p{margin:6px 0}#other th{min-width:90px}
+@media(max-width:790px){section{grid-template-columns:1fr}main{padding:16px 12px}header{gap:12px}aside,.card{padding:14px}.row{gap:5px}header span{font-size:10px}button,select{padding:8px;font-size:14px}svg text,svg .num{font-size:20px}.bar{gap:6px}.tag{font-size:11px}}
+
+input[type=range]{width:100%;cursor:pointer}.card{margin-bottom:15px}section>.card{margin:0}
+.flow{display:flex;align-items:center;gap:10px;margin:15px 0 12px}.flow>div{flex:1;min-width:0}
+.line{height:8px;border-radius:8px;margin:6px 0 7px;background:#25384d;overflow:hidden}.line div{height:100%}
+#chart{max-height:none}.key{display:inline-block;width:11px;height:11px;border-radius:10px;margin-right:5px}.mono{font-family:Consolas,monospace}
+#tabs{gap:5px}td,th{padding:10px 4px}.card{overflow-x:auto}h3{margin:4px 0}section{grid-template-columns:1.7fr 1fr}
+#hint{min-height:50px}table{font-size:14px}svg .axis{font-size:13px;fill:var(--muted)}.summary{margin-top:18px}
+@media(max-width:850px){section{grid-template-columns:1fr}#tabs button{font-size:13px;padding:8px 7px}.flow{gap:3px}.flow .kpi{font-size:20px}svg .axis{font-size:17px}}
+</style>
+<main>
+<header><strong>TriOcta <b>Lab</b>　<span>NGI 24</span></strong><nav id="tabs"><button data-page="probe">Skipped opening</button><button data-page="cause">Influence</button><button data-page="pins">Pin clocks</button><button data-page="learn">Learning</button></nav></header>
+<article id="probe">
+<h1>Did the outer clock skip?</h1>
+<p>Using only what it knows at launch, the inner clock predicts what it will hear if it sends or holds. The outer gate may silently skip a turn. Look at the reading, make a guess, then reveal what the other side did.</p>
+<div class="bar"><select aria-label="Trial" id="trial"></select><span class="label" id="pair"></span></div>
+<section>
+<div class="card">
+<div class="row"><small>Round trip · 15 ticks each way</small><span class="label" id="times"></span></div>
+<svg id="trip" viewBox="0 0 600 222" role="img" aria-label="Launch, hidden outer gate and observed return"></svg>
+<div class="rule"><div class="row"><small>Prediction if the outer gate runs normally</small><b id="chance"></b></div><div id="bars"></div></div>
+</div>
+<aside>
+<div><small>Observed at the inner clock</small><div id="outcome" class="kpi"></div><p id="hint"></p></div>
+<div class="rule"><button id="reveal" aria-pressed="false">Reveal outer gate</button></div>
+<div id="answer" aria-live="polite"></div>
+</aside>
+</section>
+<div class="summary card"><h2>When an expected return goes missing</h2><p>At a predicted return probability of at least 75%, there were 680 silences. The grader replayed the outer opening while holding the earlier history fixed.</p>
+<div class="flow"><div><div class="kpi">577</div>Opening would restore it</div><div><div class="kpi gate">29</div>Skipped, still silent if open</div><div><div class="kpi">74</div>No gate skipped</div></div></div>
+</article>
+<article id="cause" hidden>
+<h1>Same arrivals. Different influence.</h1>
+<p>One clock responds to the inner launch. A disconnected replay sends exactly the same traffic while the inner clock makes fresh random choices. Only the live connection can respond to those choices.</p>
+<div class="bar"><select id="trace" aria-label="Evidence example"></select><span class="label" id="id"></span></div>
+<section><div class="card"><div class="row"><small>Evidence for influence · log₂</small><div><b>Live</b>　<span class="gate">Replay</span></div></div>
+<svg id="chart" role="img" aria-label="Sequential evidence for each run" viewBox="0 0 640 280"></svg>
+<div class="row"><span class="label" id="tn"></span><small>Move through the probes</small></div>
+<input id="slider" type="range" min="0" aria-label="Probe number"><div id="act" class="caption"></div></div>
+<aside><div><small>Live connection</small><div id="live" class="kpi"></div></div>
+<div><small>Disconnected replay</small><div id="yoke" class="kpi gate"></div></div>
+<div class="rule">Crossing 20× raises an alert. It stays active even if the evidence later falls.<p>At 15 ticks with hidden skips, 54 of 256 live runs crossed. So did one replay. No alert leaves influence undecided.</p></div></aside></section>
+<div class="summary card"><div class="row"><h2>Should the clock keep sending?</h2><select aria-label="Decision time" id="cut"><option value="2500">Decide at 2,500</option><option value="1000">Decide at 1,000</option></select></div>
+<p>Unseen flight times of 18–20 ticks. The same number of live and replay runs share the first measurement policy. This table counts later launches and genuine returns involving a remote reversal.</p>
+<table><thead><tr><th>Decision rule</th><th>Launches</th><th>Effects</th><th>Net</th></tr></thead><tbody id="investment"></tbody></table>
+<label><span id="priceText"></span><input type="range" id="price" min="0" max="0.10" value="0.01" step="0.001"></label><div class="caption">Net is one point per effect less the price of each launch. Earlier probing costs are excluded here. The report also prices the entire run.</div></div>
+</article>
+<article id="pins" hidden>
+<h1>Two returns through A</h1>
+<p>Lower seed 35103 · Upper seed 45103. The lower observer can use three local launch records and two incoming pin letters to find a reversal without reading the message.</p>
+<div class="bar"><button id="first">Tick 363</button><button id="second">Tick 365</button><label><input type="checkbox" id="truth"> Grade the decision</label></div>
+<section><div class="card"><div class="row"><small>Recorded targets and arrivals</small><b id="at"></b></div><svg id="dials" viewBox="0 0 600 215" role="img" aria-label="Two directed pin comparisons"></svg><div id="marks" class="caption"></div></div><aside><div><small>Reader decision</small><div class="kpi" id="deduced"></div><p id="logic"></p></div><div class="rule" id="grading"></div></aside></section>
+<div class="card summary"><h2>How often did it work?</h2><div class="flow"><div><small>Packet</small><div class="kpi">9,109</div></div><div><small>Pins</small><div class="kpi">11,269</div></div><div><small>Combined</small><div class="kpi">11,961</div></div></div><p>Out of 12,254 returning paths with an upper reversal. No false confirmations here. A wrong flight delay can break the inference.</p></div>
+</article>
+<article id="learn" hidden>
+<h1>When does a change of rhythm help?</h1><p>The lower side has the same launch opportunities and eight scored contacts in both histories. Its learned rule can shift the gate for 12 ticks and restore it. Compare the actual continuations.</p>
+<div class="card"><div class="row"><small>Lower 55205 · flight 20</small><label><input type="checkbox" id="mask"> Hide the confirmation</label></div>
+<table><thead><tr><th>History</th><th>Confirmed</th><th>Choice</th><th>Hold</th><th>Pulse</th><th>Net</th></tr></thead><tbody id="match"></tbody></table>
+<p id="matchScore"></p><div class="caption">The upper seed is shown for grading. This is one of two cases with different choices among 586 strict follow-up matches. Holding every time scored better over that whole group.</div></div>
+<div class="card"><div class="row"><h2>After 4,096 idle controller ticks</h2><label><input type="checkbox" id="reverse" checked> Reverse the rhythm</label></div><div id="memory"></div>
+<p>512 held-out test runs per row, lower seeds starting at 55100. Explicit controller bits store four gate choices. During the break the external clock advances while the oscillator traces are disconnected.</p></div>
+</article>
+<footer>047 Exchange　·　Local numerical study　·　No kernel changes　·　A reversal confirms a route under the model assumptions. Message understanding is untested.</footer>
+</main>
+<script>
+const data=__DATA__, $=s=>document.getElementById(s),letter=k=>'ABC'[k],out=y=>y?'Pin '+letter(y-1):'Silence'
+const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:2}),pct=x=>(100*x).toFixed(1)+'%',mint='#63e6d1',warm='#ffc179',dim='#9aafc6'
+const text=(x,y,t,c=dim)=>'<text x="'+x+'" y="'+y+'" style="fill:'+c+'">'+t+'</text>'
+const row=arr=>'<tr>'+arr.map(x=>'<td>'+x+'</td>').join('')+'</tr>'
+const bar=(title,width,v,c)=>'<div style="margin-top:9px"><div class="row"><span>'+title+'</span><strong>'+v+'</strong></div><div class="line"><div style="width:'+width+'%;background:'+c+'"></div></div></div>'
+function page(k){
+ for(const b of document.querySelectorAll('#tabs button')){const v=b.dataset.page;b.setAttribute('aria-pressed',String(v===k));$(v).hidden=v!==k}
+}
+for(const b of document.querySelectorAll('#tabs button'))b.onclick=()=>page(b.dataset.page)
+function probe(){
+ const x=data.trials.find(x=>x.kind===$('trial').value),g=x.grader,open=$('reveal').getAttribute('aria-pressed')==='true'
+ $('pair').textContent='Inner '+x.seed+'  ·  Outer '+(x.seed+10000)
+ $('times').textContent=x.t+' → '+(x.t+30)
+ $('trip').innerHTML='<path d="M92 137 Q300 -64 508 137" stroke="#3c5672" stroke-width="2" fill="none" stroke-dasharray="5 5"/>'+[x.a?letter(x.k):'Hold',open?(g.skip?'Skip':'Open'):'?',x.y?letter(x.y-1):'—'].map((w,i)=>{
+  const cx=92+i*208,cy=i===1?38:137,col=i===1?warm:mint
+  return '<circle cx="'+cx+'" cy="'+cy+'" r="34" fill="#10202e" stroke="'+col+'" stroke-width="2"/>'+text(cx,cy+6,w,col)+text(cx,cy+57,['Inner','Outer','Return'][i]+' · '+(x.t+i*x.D))
+ }).join('')+text(300,157,x.a?'Target '+letter(x.k):'Withheld '+letter(x.k),warm)
+ $('chance').textContent=pct(1-x.forecast[0])+' return'
+ $('bars').innerHTML=x.forecast.map((p,i)=>bar(out(i),p*100,pct(p),i?mint:warm)).join('')
+ $('outcome').textContent=out(x.y)
+ $('hint').textContent=x.y?'An arrival tells us the outer opening was available. Did sending change the returning pin?':'The clock expected a return. Several explanations still fit.'
+ $('reveal').textContent=open?'Hide grading':'Reveal outer gate'
+ $('answer').innerHTML=open?'<small>Counterfactual replay</small><h3>'+(g.skip?'Outer gate skipped':'No skip')+'</h3><p>If open and the inner sent, '+out(g.send)+'. If open and it held, '+out(g.omit)+'.</p><p>'+(g.skip?(g.open?'Opening the gate restores the missing return.':'This return would have been silent anyway.'):g.changed?'The inner choice changed the returning pin.':'The inner choice made no difference here.')+'</p>':'Only local outcomes are available to the observer.'
+}
+$('trial').innerHTML=['removed','redundant','natural','response','ordinary'].map((k,i)=>'<option value="'+k+'">Trial '+(i+1)+' · '+out(data.trials.find(x=>x.kind===k).y)+'</option>').join('')
+$('trial').oninput=()=>{$('reveal').setAttribute('aria-pressed','false');probe()}
+$('reveal').onclick=()=>{$('reveal').setAttribute('aria-pressed',$('reveal').getAttribute('aria-pressed')!=='true');probe()}
+function chart(reset){
+ const r=data.paths[$('trace').selectedIndex],v=r.trace,s=$('slider')
+ if(reset){s.max=v.length-1;s.value=s.max}
+ const i=+s.value,t=v[i],limit=Math.log2(20),values=v.flatMap(z=>z.slice(4))
+ const min=Math.min(-2,...values),max=Math.max(6,...values),X=j=>55+550*j/(v.length-1),Y=y=>235-195*(y-min)/(max-min)
+ const line=(j,c)=>'<polyline fill="none" stroke="'+c+'" stroke-width="2.7" points="'+v.slice(0,i+1).map((z,k)=>X(k)+','+Y(z[j])).join(' ')+'"/><circle cx="'+X(i)+'" cy="'+Y(t[j])+'" r="5" fill="'+c+'"/>'
+ $('chart').innerHTML=[min,0,limit,max].map(a=>'<path d="M55 '+Y(a)+'H605" stroke="'+(a===limit?dim:'#293d54')+'" stroke-dasharray="4 3"/>'+text(24,Y(a)+5,a===limit?'20×':a.toFixed(1))).join('')+line(4,mint)+line(5,warm)+text(320,268,'Probe number  ·  '+(i+1)+' / '+v.length)
+ $('tn').textContent='Issued at '+t[0]+'  ·  '+out(t[1])+' at '+(t[0]+30)
+ $('id').textContent='Seed '+r.seed+' · gate parity '+r.b
+ $('act').textContent='Live '+(t[2]?'sent':'held')+' · Replay '+(t[3]?'sent':'held')+' · Same return in both.'
+ for(const [n,j] of [['live',4],['yoke',5]])$(n).textContent=v.slice(0,i+1).some(z=>z[j]>=limit)?'Alert':'Undecided'
+}
+$('trace').innerHTML=data.paths.map(x=>'<option>'+x.seed+' · '+x.kind+'</option>').join('')
+$('trace').oninput=()=>chart(true);$('slider').oninput=()=>chart(false)
+function price(){
+ const fee=+$('price').value
+ $('priceText').textContent='Price per launch · '+fee.toFixed(3)
+ $('investment').innerHTML=['always','certificate','probe'].map((p,i)=>{
+   const v=data.invest.filter(x=>x.cut===+$('cut').value&&x.policy===p)
+   const sum=k=>v.reduce((s,x)=>s+x[k],0),n=sum('launches'),r=sum('reward')
+   return row([['Always send','Prior certificate','Influence alert'][i],fmt(n),fmt(r),fmt(r-n*fee)])
+ }).join('')
+}
+$('price').oninput=$('cut').oninput=price
+let tick=363
+function pins(n){
+ tick=n;$('at').textContent='Tick '+n
+ const at=t=>data.witness.frames[t-333],late=n===365
+ $('dials').innerHTML=[363,365].map((t,i)=>{
+   const f=at(t).local,on=t<=n,cx=i?450:150,cy=94
+   const pos=(j,r)=>[cx-Math.sin(2*Math.PI*j/3)*r,cy-Math.cos(2*Math.PI*j/3)*r]
+   return '<circle cx="'+cx+'" cy="'+cy+'" r="65" fill="#0a1421" stroke="#455773"/>'+(on?'<path d="M'+pos(f.oldTarget,65)+'L'+cx+' '+cy+'L'+pos(f.arrival,65)+'" stroke="'+mint+'" stroke-width="3" fill="none"/>':'')+[0,1,2].map(j=>{const [x,y]=pos(j,65);return '<circle cx="'+x+'" cy="'+y+'" r="15" fill="#23364b"/>'+text(x,y+6,letter(j),on&&j===0?mint:warm)}).join('')+text(cx,190,on?letter(f.oldTarget)+' → A  ·  sign '+(f.preSign<0?'−':'+'):'Awaiting return',on?mint:dim)
+ }).join('')
+ $('marks').textContent='Scheduled destinations at 333–335 were B, blank and C. '+(late?'The two sampled arrivals both came through A.':'The first return came through A.')
+ $('deduced').textContent=late?'Flip at 348':'Undecided'
+ $('logic').textContent=late?'The pre-event signs differ. No local launch at 334 could flip the other pole at 349. That leaves 348.':'We know the sign before the encounter. A single comparison cannot establish what changed.'
+ $('grading').textContent=$('truth').checked&&late?'Remote record at 348 · '+(at(348).truth.flip?'− to +, correct.':'No flip.'):'Remote record hidden until the decision.'
+}
+$('first').onclick=()=>pins(363);$('second').onclick=()=>pins(365);$('truth').oninput=()=>pins(tick)
+function learn(){
+ const mask=$('mask').checked
+ let total=0
+ $('match').innerHTML=data.match.map(x=>{
+   const pulse=mask||!x.sign,n=pulse?x.pulse-.5:x.hold
+   total+=n;return row([x.seed,mask?'Hidden':x.sign,pulse?'Pulse':'Hold',x.hold,x.pulse,n])
+ }).join('')
+ $('matchScore').textContent='Combined score '+total+' including 0.5 per pulse. Holding in both histories would earn 12.'
+ const rows=data.memory.filter(x=>x.change===+$('reverse').checked)
+ $('memory').innerHTML=rows.map(x=>bar(x.name,x.effects/240,fmt(x.effects),x.name.includes('Contact')?warm:mint)).join('')
+}
+$('mask').oninput=$('reverse').oninput=learn
+page('probe');probe();chart(true);price();pins(tick);learn()
+</script></html>

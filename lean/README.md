@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[When to ask again](INQUIRY.md) connects 40 new results to NGI 25–28. It covers the memory of excluded delays, forecasts, the price of a report and the letter missing from a synchronized playback.
+
 [Missed contacts and mirrored packets](RECOVERY.md) adds 22 results for NGI 22. See how a repeated lower pin constrains two signs and when a missing reversal can be reconstructed.
 
 [Pin clocks, pole parity and spring timing](LISTENING.md) adds 37 results for NGI 18–21. Find out when a return reveals its departure gap, how phase comparisons can lose a sign, and when a spring pulse can distinguish a clock offset from a delay.

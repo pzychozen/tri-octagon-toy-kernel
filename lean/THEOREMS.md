@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5473 named public theorems in 660 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5513 named public theorems in 665 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -3393,6 +3393,20 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.HistoryRows.refresh_iff`](TriOctagon/HistoryRows.lean#L93)
 - [`TriOctagon.HistoryRows.nonzero_cache`](TriOctagon/HistoryRows.lean#L110)
 
+## HoldSignal · 11
+
+- [`TriOctagon.HoldSignal.equal_records`](TriOctagon/HoldSignal.lean#L15)
+- [`TriOctagon.HoldSignal.replay_residual`](TriOctagon/HoldSignal.lean#L19)
+- [`TriOctagon.HoldSignal.slot_margin`](TriOctagon/HoldSignal.lean#L26)
+- [`TriOctagon.HoldSignal.slot_true`](TriOctagon/HoldSignal.lean#L30)
+- [`TriOctagon.HoldSignal.opposite_values`](TriOctagon/HoldSignal.lean#L41)
+- [`TriOctagon.HoldSignal.worst_regret`](TriOctagon/HoldSignal.lean#L45)
+- [`TriOctagon.HoldSignal.equal_regret`](TriOctagon/HoldSignal.lean#L51)
+- [`TriOctagon.HoldSignal.threshold`](TriOctagon/HoldSignal.lean#L56)
+- [`TriOctagon.HoldSignal.two_holds`](TriOctagon/HoldSignal.lean#L62)
+- [`TriOctagon.HoldSignal.fee_ceiling`](TriOctagon/HoldSignal.lean#L65)
+- [`TriOctagon.HoldSignal.fair_coin`](TriOctagon/HoldSignal.lean#L69)
+
 ## Increments · 5
 
 - [`TriOctagon.NPC.potential_lower`](TriOctagon/Increments.lean#L20)
@@ -3400,6 +3414,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.NPC.summable_prestageSq`](TriOctagon/Increments.lean#L39)
 - [`TriOctagon.NPC.summable_increment_sq`](TriOctagon/Increments.lean#L46)
 - [`TriOctagon.NPC.increments`](TriOctagon/Increments.lean#L54)
+
+## InnerSurvey · 10
+
+- [`TriOctagon.InnerSurvey.missing_letter`](TriOctagon/InnerSurvey.lean#L14)
+- [`TriOctagon.InnerSurvey.hold_identifies_pin`](TriOctagon/InnerSurvey.lean#L17)
+- [`TriOctagon.InnerSurvey.exactly_two`](TriOctagon/InnerSurvey.lean#L20)
+- [`TriOctagon.InnerSurvey.unknown_sign`](TriOctagon/InnerSurvey.lean#L23)
+- [`TriOctagon.InnerSurvey.ambiguous_stays`](TriOctagon/InnerSurvey.lean#L25)
+- [`TriOctagon.InnerSurvey.sign_error`](TriOctagon/InnerSurvey.lean#L28)
+- [`TriOctagon.InnerSurvey.contrast`](TriOctagon/InnerSurvey.lean#L32)
+- [`TriOctagon.InnerSurvey.predicted_tie`](TriOctagon/InnerSurvey.lean#L35)
+- [`TriOctagon.InnerSurvey.policy_regret`](TriOctagon/InnerSurvey.lean#L40)
+- [`TriOctagon.InnerSurvey.abstain`](TriOctagon/InnerSurvey.lean#L48)
 
 ## InverseRoot · 2
 
@@ -5300,6 +5327,18 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.PhaseResponse.phase_limit`](TriOctagon/PhaseVariation.lean#L94)
 - [`TriOctagon.PhaseResponse.exchange`](TriOctagon/PhaseVariation.lean#L100)
 
+## PinLogic · 9
+
+- [`TriOctagon.NGI25.memory`](TriOctagon/PinLogic.lean#L18)
+- [`TriOctagon.NGI25.reply_pin_survives`](TriOctagon/PinLogic.lean#L24)
+- [`TriOctagon.NGI25.pin_is_sticky`](TriOctagon/PinLogic.lean#L33)
+- [`TriOctagon.NGI25.two_contacts`](TriOctagon/PinLogic.lean#L37)
+- [`TriOctagon.NGI25.changing_delay_counterexample`](TriOctagon/PinLogic.lean#L47)
+- [`TriOctagon.NGI25.counter_ticks`](TriOctagon/PinLogic.lean#L59)
+- [`TriOctagon.NGI25.write_difference`](TriOctagon/PinLogic.lean#L64)
+- [`TriOctagon.NGI25.no_zero_vector`](TriOctagon/PinLogic.lean#L74)
+- [`TriOctagon.NGI25.eight_directions`](TriOctagon/PinLogic.lean#L78)
+
 ## Placement · 7
 
 - [`TriOctagon.Scaffold.strict_sides`](TriOctagon/Placement.lean#L17)
@@ -6325,6 +6364,15 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SignedGrid.perturbations`](TriOctagon/SignedGrid.lean#L336)
 - [`TriOctagon.SignedGrid.gain_order`](TriOctagon/SignedGrid.lean#L346)
 
+## SignedPins · 6
+
+- [`TriOctagon.NGI26.read_after_write`](TriOctagon/SignedPins.lean#L27)
+- [`TriOctagon.NGI26.unique_sign_word`](TriOctagon/SignedPins.lean#L30)
+- [`TriOctagon.NGI26.flip_one_counter`](TriOctagon/SignedPins.lean#L45)
+- [`TriOctagon.NGI26.common_observation`](TriOctagon/SignedPins.lean#L48)
+- [`TriOctagon.NGI26.identical_recording`](TriOctagon/SignedPins.lean#L51)
+- [`TriOctagon.NGI26.counter_write`](TriOctagon/SignedPins.lean#L61)
+
 ## SkewPort · 5
 
 - [`TriOctagon.Mild.port_estimate`](TriOctagon/SkewPort.lean#L17)
@@ -7257,6 +7305,13 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ResponseDrift.finite_balance`](TriOctagon/TwistBalance.lean#L34)
 - [`TriOctagon.ResponseDrift.generator_balance`](TriOctagon/TwistBalance.lean#L47)
 - [`TriOctagon.ResponseDrift.lowerJet_coefficient`](TriOctagon/TwistBalance.lean#L83)
+
+## TwoClocks · 4
+
+- [`TriOctagon.NGI26.forecast_distance`](TriOctagon/TwoClocks.lean#L12)
+- [`TriOctagon.NGI26.read_pins`](TriOctagon/TwoClocks.lean#L21)
+- [`TriOctagon.NGI26.split_revision`](TriOctagon/TwoClocks.lean#L33)
+- [`TriOctagon.NGI26.distinct_winners`](TriOctagon/TwoClocks.lean#L38)
 
 ## Uncross · 8
 

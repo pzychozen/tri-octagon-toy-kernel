@@ -26,6 +26,12 @@ These are standalone mathematical simulations. They give readers, writers, senso
 | [20](NGI_20_Mirrors/README.md) | Compare the pin clocks, rhombic faces and mirrored phase readings | [Rhombi and lenses](NGI_20_Mirrors/Rhombi.html) |
 | [21](NGI_21_Spring/README.md) | Recover a departure gap and estimate the relative clock offset through the spring | [Arrival pins and spring link](NGI_21_Spring/Listening.html) |
 | [22](NGI_22_Recovery/README.md) | Reconstruct missing events with the upper observer completely blind | [Missing events](NGI_22_Recovery/Recovery.html) |
+| [23](NGI_23_Clocks/README.md) | Track uncertain pole changes with separately prepared clocks | [After silence](NGI_23_Clocks/After_silence.html) |
+| [24](NGI_24_Influence/README.md) | Test whether a withheld launch changes the return | [Influence](NGI_24_Influence/Influence.html) |
+| [25](NGI_25_Doubt/README.md) | Decide when another attempt is worth paying for | [One more opening](NGI_25_Doubt/Doubt.html) |
+| [26](NGI_26/README.md) | Compare the original forecast with a later revision | [Changing futures](NGI_26/Echo.html) |
+| [27](NGI_27/README.md) | Measure the cost of learning from a hold | [Three schedules](NGI_27/probe.csv) · [Pilot audit](NGI_27/REPLAY.md) |
+| [28](NGI_28/README.md) | Keep the outer clock steady and choose the inner reading | [Offbeat](NGI_28/Offbeat.html) · [Omission test](NGI_28/transfer/README.md) |
 
 ## Reproduction
 

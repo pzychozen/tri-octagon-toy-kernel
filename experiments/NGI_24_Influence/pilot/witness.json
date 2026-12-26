@@ -1,0 +1,636 @@
+{
+  "seed": 35103,
+  "upperSeed": 45103,
+  "delay": 15,
+  "start": 1,
+  "policy": "search",
+  "frames": [
+    {
+      "t": 333,
+      "local": {
+        "pin": 2,
+        "target": 1,
+        "arrival": null,
+        "oldTarget": 1,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 334,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 335,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": null,
+        "oldTarget": 2,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 336,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 2,
+        "target": 0,
+        "arrival": 1,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 337,
+      "local": {
+        "pin": 0,
+        "target": 1,
+        "arrival": 0,
+        "oldTarget": 1,
+        "preSign": -1,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 338,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 339,
+      "local": {
+        "pin": 2,
+        "target": 0,
+        "arrival": null,
+        "oldTarget": 0,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 340,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 341,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": 0,
+        "oldTarget": 2,
+        "preSign": 1,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 342,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 2,
+        "target": 0,
+        "arrival": 1,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 343,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": 2,
+        "oldTarget": 1,
+        "preSign": 1,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 344,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 345,
+      "local": {
+        "pin": 2,
+        "target": 1,
+        "arrival": null,
+        "oldTarget": 0,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 346,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 347,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": null,
+        "oldTarget": 2,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 348,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 0,
+        "arrival": 1,
+        "flip": true,
+        "before": -1,
+        "after": 1
+      }
+    },
+    {
+      "t": 349,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": 2,
+        "oldTarget": 2,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    },
+    {
+      "t": 350,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 0,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    },
+    {
+      "t": 351,
+      "local": {
+        "pin": 2,
+        "target": 1,
+        "arrival": 0,
+        "oldTarget": 1,
+        "preSign": -1,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    },
+    {
+      "t": 352,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": 1,
+        "flip": true,
+        "before": 1,
+        "after": -1
+      }
+    },
+    {
+      "t": 353,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": null,
+        "oldTarget": 2,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 354,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 355,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": 2,
+        "oldTarget": 2,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 356,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 357,
+      "local": {
+        "pin": 2,
+        "target": 1,
+        "arrival": 0,
+        "oldTarget": 1,
+        "preSign": -1,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 358,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 2,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 359,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": null,
+        "oldTarget": 2,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": -1,
+        "after": -1
+      }
+    },
+    {
+      "t": 360,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 0,
+        "arrival": 1,
+        "flip": true,
+        "before": -1,
+        "after": 1
+      }
+    },
+    {
+      "t": 361,
+      "local": {
+        "pin": 0,
+        "target": 2,
+        "arrival": 2,
+        "oldTarget": 2,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    },
+    {
+      "t": 362,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 0,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    },
+    {
+      "t": 363,
+      "local": {
+        "pin": 2,
+        "target": 1,
+        "arrival": 0,
+        "oldTarget": 1,
+        "preSign": -1,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    },
+    {
+      "t": 364,
+      "local": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "oldTarget": null,
+        "preSign": null,
+        "confirmedRemoteTick": null
+      },
+      "truth": {
+        "pin": 1,
+        "target": 0,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    },
+    {
+      "t": 365,
+      "local": {
+        "pin": 0,
+        "target": 1,
+        "arrival": 0,
+        "oldTarget": 2,
+        "preSign": 1,
+        "confirmedRemoteTick": 348
+      },
+      "truth": {
+        "pin": null,
+        "target": null,
+        "arrival": null,
+        "flip": false,
+        "before": 1,
+        "after": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A late echo · TriOcta Lab</title>
+<style>
+:root{color-scheme:dark;--mint:#63e6d1;--warm:#ffc179;--sky:#92baff;--muted:#a6bad2;--border:#263951;--bg:#091019;--card:#101c2a;--paper:#ecf4ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 'Segoe UI',sans-serif;color:var(--paper)}
+main{max-width:1136px;margin:0 auto;padding:25px 26px 45px}header,.row,.bar,nav,.right{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.row{justify-content:space-between}header{padding-bottom:15px;border-bottom:1px solid var(--border)}b{color:var(--mint)}header span,.tag,small{font:600 12px/1.4 'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted)}header strong{font-size:17px}
+h1{font-size:clamp(26px,3vw,39px);letter-spacing:-1.2px;margin:20px 0 0;line-height:1.2}h2{font-size:21px;margin:0 0 6px}p{margin:6px 0 18px;color:var(--muted);max-width:83ch}button,select{background:#182639;border:1px solid #35465a;border-radius:7px;padding:9px 13px;font:inherit;color:inherit;cursor:pointer}button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true]{color:var(--mint);background:#123034;border-color:#347873}
+.bar{margin:15px 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--warm)}.card,aside{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;min-width:0}section{display:grid;grid-template-columns:1.85fr 1fr;gap:15px}aside{display:flex;flex-direction:column;gap:14px}
+.kpi{font-size:26px;font-weight:650;letter-spacing:-.4px;color:var(--mint)}.label{font:14px Consolas,monospace;color:var(--muted)}.tag{display:block;margin-bottom:2px}.rule{border-top:1px solid var(--border);padding-top:14px}svg{display:block;width:100%;max-height:265px}svg text{font:15px 'Segoe UI',sans-serif;text-anchor:middle;fill:var(--paper)}svg .num{font:15px Consolas,monospace;fill:var(--muted)}.caption{color:var(--muted);font-size:14px}.gate{color:var(--warm)}
+input{accent-color:var(--mint);vertical-align:middle}aside p{margin:3px 0}footer{margin:14px 2px;font-size:13px;color:var(--muted)}[hidden]{display:none!important}table{border-collapse:collapse;text-align:right;width:100%;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--border);padding:11px 6px}th{font-size:13px;color:var(--muted)}td:first-child,th:first-child{text-align:left}#other .card{margin-top:15px;overflow:auto}#other p{margin:6px 0}#other th{min-width:90px}
+@media(max-width:790px){section{grid-template-columns:1fr}main{padding:16px 12px}header{gap:12px}aside,.card{padding:14px}.row{gap:5px}header span{font-size:10px}button,select{padding:8px;font-size:14px}svg text,svg .num{font-size:20px}.bar{gap:6px}.tag{font-size:11px}}
+
+input[type=range]{width:100%;cursor:pointer}.card{margin-bottom:15px}section>.card{margin:0}
+.flow{display:flex;align-items:center;gap:10px;margin:15px 0 12px}.flow>div{flex:1;min-width:0}
+.line{height:8px;border-radius:8px;margin:6px 0 7px;background:#25384d;overflow:hidden}.line div{height:100%}
+#chart{max-height:none}.key{display:inline-block;width:11px;height:11px;border-radius:10px;margin-right:5px}.mono{font-family:Consolas,monospace}
+#tabs{gap:5px}td,th{padding:10px 4px}.card{overflow-x:auto;overflow-y:hidden}h3{margin:4px 0}section{grid-template-columns:1.7fr 1fr}
+#hint{min-height:50px}table{font-size:14px}svg .axis{font-size:13px;fill:var(--muted)}.summary{margin-top:18px}
+@media(max-width:850px){section{grid-template-columns:1fr}#tabs button{font-size:13px;padding:8px 7px}.flow{gap:3px}.flow .kpi{font-size:20px}svg .axis{font-size:17px}}
+
+
+.aqua{color:var(--mint)}.amber{color:var(--warm)}.pink{color:#ff87a6}.nice{color:var(--sky)}
+.box{background:#0b1521;border-radius:12px;margin:13px 0;padding:8px}.box svg{max-height:300px}
+.control,.pair,.nums{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.pair{justify-content:space-between;align-items:stretch}.pair>div,.nums>div{flex:1;min-width:0}.nums{text-align:center}.nums .tag{font-size:11px}
+#trail{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}#trail button{font-size:13px;padding:6px 8px;flex:1}
+select{max-width:100%}.bar select{flex:auto;min-width:0}input[type=range]{margin:0}.clip{padding-left:12px;border-left:2px solid var(--warm);color:var(--muted);font-size:14px}
+.line{height:10px}.line div{border-radius:7px}.small{font-size:13px;color:var(--muted)}
+h3{font-size:16px}.kpi{font-variant-numeric:tabular-nums}
+#facts div:nth-child(1){padding-right:7px;border-right:1px solid var(--border)}
+#facts .label{font-size:13px}
+#forecast .pair>div{padding:9px 12px 12px;background:#0c1621;border-radius:11px}
+#panes{margin:14px 0}.answer{font-size:17px;font-weight:650;margin:7px 0}
+#pins svg text{font:600 14px 'Segoe UI',sans-serif}#pins svg .mid{font-size:26px}
+#results{margin:15px 0}td{font-family:Consolas,monospace}td:first-child{font:14px 'Segoe UI',sans-serif}
+.bubble{display:inline-block;min-width:32px;border:1px solid #344963;border-radius:7px;background:#132537;padding:2px 7px;text-align:center;font:bold 16px Consolas,monospace}
+#tests td:nth-child(2){font-weight:bold;color:var(--mint)}
+@media(max-width:680px){.pair>div{font-size:13px}.tag{font-size:10px}#pins svg text{font-size:17px}#pins svg .mid{font-size:29px}#forecast .pair>div{padding:7px}#tests td,#tests th{font-size:12px;padding:8px 2px}.box{padding:3px}th{font-size:12px}#tabs{margin-top:2px}.kpi{font-size:23px}}
+</style>
+<main><header><strong><b>TriOcta</b> Lab</strong><span>NGI 26 &nbsp; / &nbsp; Observational experiment</span>
+<nav id="tabs"><button data-page="replay">One letter</button><button data-page="forecast">Two clocks</button><button data-page="futures">Paired futures</button><button data-page="tests">Forecast scores</button></nav></header>
+<div id="replay">
+<h1>Can one late letter reverse a decision’s value?</h1>
+<p>Seed 115100 · The clock decides at tick 783. Change a recording that arrives 510 ticks later and follow the two routes. Each run lasts 5,000 ticks.</p>
+<section><article class="card">
+<div class="row"><span class="tag">Recording at tick 1,293</span><div class="control" id="choice"><button data-mode="old">Original A</button><button data-mode="changed">Change to C</button><button data-mode="repair">C + restore pole</button></div></div>
+<div id="pins" class="box"></div>
+<div class="nums" id="facts"></div><div id="trail"></div>
+<div class="row"><button id="prev">← Back</button><strong id="tick"></strong><button id="next">Next →</button></div>
+<p id="story" aria-live="polite"></p>
+<span class="small">Each dial shows the lower sign and target at the selected tick. Grader data shows the upper outgoing letter 20 ticks later. A target alone does not guarantee a launch.</span>
+</article>
+<aside>
+<div><span class="tag">Productive returns · complete episode</span><div class="kpi" id="difference"></div><div id="credits"></div></div>
+<div class="rule"><span class="tag">Local evidence · both decisions</span><div id="code"></div><p id="letters"></p></div>
+<div class="rule"><span class="tag">A sign survives playback</span><div class="answer">700 ticks · 118 identical contacts</div><p>Both branches hear the same symbols from 1,023 through 1,722. Each matching arrival reverses both signs together. Opposite signs stay opposite.</p></div>
+<div class="clip">Restoring the sign uses the original branch as a reference. The extra bit belongs to the routing observer. The native trajectories are unchanged.</div>
+</aside></section></div>
+<div id="forecast" hidden>
+<h1>Keep the first forecast. Update the second.</h1><p>Seed 115100 · The inner clock keeps its estimate from tick 783. The outer clock uses recent contacts to predict the next ordinary launch destination. Step across the recorded edit.</p>
+<section><article class="card">
+<div class="bar"><select id="action" aria-label="Decision"><option value="0">Skip the retry</option><option value="1">Take the retry</option></select><select id="recording" aria-label="Recording"><option value="0">Original A</option><option value="1">Change A to C</option></select><button id="jump">Jump to 1,293</button></div>
+<div class="row"><label for="time" class="tag">Current tick</label><strong id="now"></strong></div>
+<input type="range" min="1263" max="1305" step="2" value="1293" id="time">
+<div class="row label"><span>1,263</span><span>1,305</span></div>
+<div class="pair" id="panes"></div>
+<div class="clip">The inner estimate always targets ticks 1,264–1,383. The outer forecast looks 120 ticks ahead from the selected tick. Their target windows coincide only at 1,263.</div></article>
+<aside>
+<div><span class="tag">Current observation</span><div id="seen" class="kpi"></div><p id="seenInfo"></p></div>
+<div class="rule"><span class="tag">Effect of the changed letter</span><div id="route" class="answer"></div><p id="consequence"></p></div>
+<div class="rule"><span class="tag">How the clocks store a forecast</span><p>The three directions at 120° encode the mass and direction of the predicted routes. A fourth number tracks local reversal probability. A four-number scalar control recovers the same probabilities.</p></div>
+<div class="clip">The display shows a computational encoding. The selected destination and a productive return from the remote clock are different prediction targets.</div>
+</aside></section></div>
+<div id="futures" hidden>
+<h1>How much does the future schedule matter?</h1><p>Each pair keeps the same past. One branch retries, the other skips. Both face the same simulated continuation. The evaluator draws 2,048 continuations per example.</p>
+<section><article class="card">
+<div class="bar"><select id="sample" aria-label="Seed"><option>115100</option><option>175132</option></select><select id="wait" aria-label="Preserve history through"><option value="0">Hold through decision</option><option value="480">Hold through 480 ticks later</option></select></div>
+<div class="row"><span class="tag">Retry minus skip · sorted returns</span><span class="label" id="hold"></span></div>
+<div id="dist" class="box"></div><div id="parts" class="nums"></div>
+<p class="caption">Every position along the horizontal axis represents one paired future ranked by its change in productive returns. The vertical scale is shared across both seeds.</p>
+<div class="clip">The grader can compare both branches. A learner sees only the choice it made. The distribution depends on how upper schedules and playback periods are resampled.</div></article>
+<aside>
+<div><span class="tag">Original retry effect</span><div class="kpi" id="actual"></div><div class="caption" id="early"></div></div>
+<div class="rule"><span class="tag">Mean across continuations</span><div class="kpi" id="mean"></div><p id="spread"></p></div>
+<div class="rule"><span class="tag">Opposite sign to the original</span><div class="kpi" id="reverse"></div><p>Ties do not count as reversals.</p></div>
+<div class="rule"><span class="tag">Separate held-out cases</span><p id="ensemble"></p></div>
+</aside></section></div>
+<div id="tests" hidden>
+<h1>What did the outer clock learn to predict?</h1><p>Held-out clocks · Compare the same target window from 481 to 600 ticks after a retry opportunity. The outer clock can revise its estimate at four checkpoints without being told when playback starts or ends.</p>
+<section><article class="card">
+<div class="bar"><select id="regime" aria-label="Offer type"><option value="standard">First quiet offer from tick 192</option><option value="post">After all delays are excluded</option></select><select id="age" aria-label="Update through"><option>120</option><option>240</option><option>360</option><option selected>480</option></select><span>ticks</span></div>
+<span id="n" class="tag"></span><div id="results"></div>
+<table><thead><tr><th>Observation</th><th>Route<br>loss</th><th>Local flip<br>loss</th><th>Remote<br>loss</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="caption">Lower loss is better within each column. Route loss is the four-outcome Brier score, including no launch. The two other columns test the same local reversal probability against a local flip and against a productive remote return.</p>
+</article><aside>
+<div><span class="tag">Route accuracy · flip vs inner</span><div class="kpi" id="lift"></div><p id="leader"></p></div>
+<div class="rule"><span class="tag">Remote prediction</span><div class="answer" id="remote"></div><p>Only the grader sees productive returns. Predicting a local reversal can help route the next launch while making a poor proxy for its remote effect.</p></div>
+<div class="rule"><span class="tag">Equal writes</span><p id="matched"></p></div>
+<div class="clip">A better destination forecast does not establish that taking another retry was economically worthwhile.</div>
+</aside></section>
+<article class="card" style="margin-top:15px">
+<div class="row"><h2>When the clocks disagree</h2><select id="rule" aria-label="When to raise an alert"><option value="final">At +480</option><option value="first">First change</option><option value="repeat">Two checks agree with a new write</option><option value="margin">Probability lead ≥ 0.25</option><option value="distance">Geometric distance ≥ 0.50</option></select></div>
+<p id="alarm"></p><div id="alarms"></div><p class="caption">Uses the latest-contact model across the four checkpoints, independent of the age selector. An alert means a different predicted route, including a possible change to silence. It cannot identify the cause. The conservative rules can leave more mistakes undetected.</p></article></div>
+<footer>NGI 26 · Independent simulation on recorded trajectories · No changes to TORMENT. A productive return requires a live upper reversal and a heard reply.</footer></main>
+<script>
+const {comparison,single,trace,two,swaps,accuracy,rolling,overview,paths}=/*DATA*/null
+const $=id=>document.getElementById(id),q=s=>Array.from(document.querySelectorAll(s)),num=(v,k=0)=>v.toLocaleString('en-US',{minimumFractionDigits:k,maximumFractionDigits:k}),signed=(v,k=0)=>(v>0?'+':'')+num(v,k),pct=(p,k=1)=>num(p*100,k)+'%'
+const set=(k,v)=>$(k).textContent=v,draw=(k,v)=>$(k).innerHTML=v,colors=['#92baff','#63e6d1','#ffc179','#ff87a6']
+const pin=i=>i<0?'–':'ABC'[i],names=['None','A','B','C']
+function tone(k,n){$(k).style.color=n<0?colors[3]:colors[1]}
+function bar(name,val,ratio,color){
+ return '<div class="row"><span>'+name+'</span><b style="color:'+color+'">'+val+'</b></div><div class="line"><div style="width:'+ratio*100+'%;background:'+color+'"></div></div>'
+}
+function page(id){q('[data-page]').forEach(b=>{const on=b.dataset.page===id;b.setAttribute('aria-pressed',on);$(b.dataset.page).hidden=!on})}
+q('[data-page]').forEach(b=>b.onclick=()=>page(b.dataset.page))
+const ticks=[463,757,783,823,1023,1063,1291,1293,1295,1683,1723]
+let mode='old',index=7
+function selected(extra){return trace.find(r=>r.t===ticks[index]&&r.extra===extra&&r.edit===+(mode!=='old')&&r.repair===+(mode==='repair'))}
+function dial(r,x){
+ const p=(i,d)=>[x-Math.sin(i*Math.PI*2/3)*d,131-Math.cos(i*Math.PI*2/3)*d]
+ const c=r.extra?colors[1]:colors[0]
+ let a='<g><text x="'+x+'" y="20" style="fill:'+c+'">'+(r.extra?'Retry':'Skip')+' at 783</text><circle cx="'+x+'" cy="131" r="75" fill="#142435" stroke="#354e63"/><polygon fill="none" stroke="#54738a" points="'+[0,1,2].map(i=>p(i,75).join(',')).join(' ')+'"/>'
+ for(let i=0;i<3;i++){
+   const [px,py]=p(i,75)
+   if(i===r.aim)a+='<line x1="'+x+'" y1="131" x2="'+px+'" y2="'+py+'" stroke="'+c+'" stroke-width="4" '+(r.send?'':'stroke-dasharray="5,5"')+'/>'
+   if(i===r.heard)a+='<circle cx="'+px+'" cy="'+py+'" r="20" stroke="'+colors[2]+'" fill="none" stroke-width="2"/>'
+   a+='<circle cx="'+px+'" cy="'+py+'" r="14" stroke="'+(i===r.pin?'white':'#456')+'" stroke-width="2" fill="'+(i===r.aim?c:'#193047')+'"/><text x="'+px+'" y="'+(py+5)+'" style="fill:'+(i===r.aim?'#091523':'#eee')+'">'+pin(i)+'</text>'
+ }
+ return a+'<circle cx="'+x+'" cy="131" r="21" fill="#0c1723" stroke="'+c+'"/><text class="mid" x="'+x+'" y="140" style="fill:'+c+'">'+(r.pole>0?'+':'−')+'</text><text x="'+x+'" y="218">'+(r.send?'Launch to ':'Hold · aim ')+pin(r.aim)+'</text></g>'
+}
+function repaint(){
+ const a=selected(0),b=selected(1),t=ticks[index],delta=single[1][mode]-single[0][mode]
+ q('[data-mode]').forEach(z=>z.setAttribute('aria-pressed',mode===z.dataset.mode))
+ draw('pins','<svg viewBox="0 0 448 235" role="img" aria-label="Lower clocks with pole and outgoing destination">'+dial(a,112)+dial(b,336)+'</svg><div class="small" style="text-align:center"><span class="amber">Gold ring · heard</span> &nbsp; White rim · active pin &nbsp; Center · pole</div>')
+ draw('facts',[a,b].map(r=>'<div><span class="label">Last heard '+num(r.last)+' · now '+pin(r.heard)+'</span><br><span class="label">Upper '+num(r.upperTick)+' · '+(r.upperLive?'live ':'tape ')+pin(r.outgoing)+'</span></div>').join(''))
+ draw('trail',ticks.map((v,j)=>'<button data-at="'+j+'" aria-pressed="'+(index===j)+'">'+num(v)+'</button>').join(''))
+ q('[data-at]').forEach(z=>z.onclick=()=>{index=+z.dataset.at;repaint()})
+ $('prev').disabled=!index;$('next').disabled=index===ticks.length-1
+ set('tick','Tick '+num(t))
+ set('story',[
+ 'The first clue leaves 18 and 20 ticks possible. Both histories are still identical.',
+ 'Only 19 ticks would fit the second clue. It was already excluded, so all three delay marks now point inward.',
+ 'One branch skips the quiet opening. The other launches to B. The counterfactual letter has not yet arrived.',
+ 'Both hear a response. Only the retry hears A at A, reversing its lower sign.',
+ 'Playback begins. The lower clocks already have opposite signs.',
+ 'Exchanging the lower signs here exchanges the entire subsequent routing sequence. Earlier points stay put.',
+ 'Both clocks hear C at A. Neither changes sign.',
+ mode==='old'?'A reaches active pin A. Both signs reverse together.':mode==='changed'?'C reaches A instead. Neither flips. Both clocks now choose a different target from the original replay.':'C reaches A. We then impose the lower sign from the original branch. This needs an outside reference.',
+ 'No contact here. The different destination can persist without another reminder.',
+ 'The outgoing flight reaches a live upper clock at 1,703. Look at the two upper replies.',
+ 'At this tick the unrepaired edit first changes a later letter and productive grade, 430 ticks after the substitution.'][index])
+ set('difference',signed(delta)+' from retry');tone('difference',delta)
+ draw('credits',single.map((r,i)=>bar(i?'Retry':'Skip',r[mode],r[mode]/110,colors[i])).join(''))
+ draw('code','<div class="answer">'+[18,19,20].map((d,j)=>'<span class="bubble '+(a.mask>>j&1?'aqua':'pink')+'">'+d+(a.mask>>j&1?' ✓':' ×')+'</span>').join(' ')+'</div>')
+ set('letters','Stored counter digits, skip / retry · '+[a,b].map(r=>''+r.a+r.b+r.c).join(' / ')+'. A 2 encodes the negative sign. The mask and pole occupy 16 of 27 words. Only 24 of 96 tested slips were detected.')
+}
+q('[data-mode]').forEach(z=>z.onclick=()=>{mode=z.dataset.mode;index=7;repaint()})
+$('prev').onclick=()=>{index--;repaint()};$('next').onclick=()=>{index++;repaint()}
+function clock(){
+ const t=+$('time').value,action=+$('action').value,edit=+$('recording').value
+ const get=i=>rolling.find(r=>r.action===action&&r.edit===i&&r.t===t),r=get(edit)
+ set('now',num(t))
+ draw('panes',[0,1].map(i=>{
+   const p=i?[r.none,r.a,r.b,r.c]:[r.innerNone,r.innerA,r.innerB,r.innerC]
+   return '<div><span class="tag">'+(i?'Outer · revised':'Inner · frozen')+'</span><h3>'+num(i?t+1:1264)+'–'+num(i?t+120:1383)+'</h3>'+p.map((v,j)=>bar(names[j],pct(v),v,colors[j])).join('')+'<div class="caption">Observed route &nbsp; <b>'+names[i?r.first:r.original]+'</b></div></div>'
+ }).join(''))
+ set('seen',r.letter<0?'No contact':'Heard '+pin(r.letter))
+ set('seenInfo','Pole '+(r.pole===1?'positive':'negative')+' · current aim '+pin(r.aim)+'. Predicted chance of a local reversal in the next 120 ticks is '+pct(r.pFlip)+'.')
+ set('route','Next route · original '+names[get(0).first]+' / edited '+names[get(1).first])
+ set('consequence',t<1293?'The observer cannot yet distinguish the recordings. Only a grader can inspect the future.':'The original inner forecast has not been overwritten. The revision uses recent local evidence alone.')
+}
+for(const k of ['time','action','recording'])$(k).oninput=clock
+$('jump').onclick=()=>{$('time').value=1293;clock()}
+function futures(){
+ const seed=+$('sample').value,w=+$('wait').value,r=paths.find(p=>p.seed===seed&&p.wait===w)
+ const v=overview.find(p=>p.wait===w)
+ set('hold','Fixed through tick '+num(r.start+w))
+ let s='<svg viewBox="0 0 500 265" role="img" aria-label="Sorted productive return differences">'
+ for(const a of [-150,-100,-50,0,50,100]){
+   const y=105-a*.85
+   s+='<path d="M62 '+y+' H484" stroke="#284058"/><text class="axis" x="28" y="'+(y+4)+'">'+signed(a)+'</text>'
+ }
+ s+=r.gains.map((g,j)=>{
+   const x=62+420*j/(r.n-1),y=105-g*.85
+   return '<path d="M'+x+' 105 V'+y+'" stroke="'+(g<0?colors[3]:colors[1])+'" stroke-width=".6"/>'
+ }).join('')
+ const pts=r.gains.map((g,j)=>(62+420*j/(r.n-1)).toFixed(2)+','+(105-.85*g).toFixed(2)).join(' ')
+ s+='<polyline points="'+pts+'" stroke="#a7bfd8" stroke-width="1.5" fill="none"/><text x="115" y="255">Worst</text><text x="422" y="255">Best</text></svg>'
+ draw('dist',s)
+ draw('parts',['neg','zero','pos'].map((k,i)=>'<div><span class="tag">'+['Fewer','Equal','More'][i]+'</span><strong class="kpi '+['pink','nice','aqua'][i]+'">'+num(r['effects_'+k])+'</strong></div>').join(''))
+ set('actual',signed(r.origGain)+' returns');tone('actual',r.origGain)
+ set('early','Effect at 480 ticks · '+signed(two.find(a=>a.seed===seed&&a.h===480).change))
+ set('mean',signed(r.effects_mean,2)+' returns');tone('mean',r.effects_mean)
+ set('spread','Observed range '+r.effects_low+' to '+signed(r.effects_high)+'. Median '+signed(r.effects_median)+'. Standard deviation '+num(r.effects_sd,2)+'.')
+ set('reverse',pct(r.effects_strictReverse,2))
+ set('ensemble',v.bothSigns+' of '+v.prefixes+' held-out histories produced both gains and losses across 64 continuations each. '+num(v.same)+' of '+num(v.n)+' draws had equal productive returns.')
+}
+for(const k of ['sample','wait'])$(k).oninput=futures
+function alerts(){
+ const r=comparison.find(x=>x.regime===$('regime').value&&x.arm==='latest'&&x.rule===$('rule').value)
+ set('alarm', num(r.alerts)+' alerts in '+num(r.n)+' histories. Of '+num(r.missedInitially)+' initial mistakes, '+num(r.missedAlarm)+' drew no alert. Switching at the selected checkpoint would give '+num(r.net)+' more correct routes overall.')
+ draw('alarms',[['Corrected',r.corrected],['Wrong before and after',r.stillWrong],['Overturned a correct forecast',r.falseAlarm]].map(([s,x],i)=>bar(s,num(x),x/r.alerts,colors[i])).join(''))
+}
+$('rule').oninput=alerts
+function score(){
+ alerts()
+ const rows=accuracy.filter(v=>v.age===+$('age').value&&v.regime===$('regime').value)
+ const names={inner:'Inner · fixed',flip:'Pole flip',nonflip:'Nonflip',random:'Random',latest:'Latest'}
+ const r=rows.find(v=>v.model==='inner'),f=rows.find(v=>v.model==='flip')
+ set('n',num(r.n)+' held-out histories · route accuracy')
+ draw('results',rows.map(v=>bar(names[v.model],pct(v.correct,2),v.correct,v===r?colors[0]:v===f?colors[1]:colors[2])).join(''))
+ draw('metrics',rows.map(v=>'<tr><td>'+names[v.model]+'</td>'+[v.brier,v.flipLoss,v.remoteLoss].map(a=>'<td>'+num(a,4)+'</td>').join('')+'</tr>').join(''))
+ const d=100*(f.correct-r.correct)
+ set('lift',signed(d,2)+' pp');tone('lift',d)
+ const best=rows.reduce((a,b)=>a.correct>b.correct?a:b)
+ set('leader',names[best.model]+' has the highest observed accuracy here. Outcomes include silence. The clocks train only on local events.')
+ set('remote','Remote loss · '+num(r.remoteLoss,4)+' → '+num(f.remoteLoss,4))
+ set('matched',num(f.writes)+' writes per outer method at this checkpoint. A 120-tick block permits a write only if it contains both a reversing and a nonreversing contact. Otherwise the prior forecast remains.')
+}
+for(const k of ['age','regime'])$(k).oninput=score
+page('replay');repaint();clock();futures();score()
+</script></html>

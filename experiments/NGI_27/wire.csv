@@ -1,0 +1,15 @@
+kind,bit,correct,wrong,unread
+clean,0,512,0,0
+clean,1,512,0,0
+noise,0,502,0,10
+noise,1,502,0,10
+loud,0,222,15,275
+loud,1,203,12,297
+blocked,0,0,0,512
+blocked,1,0,0,512
+offset,0,0,0,512
+offset,1,0,0,512
+passive,0,512,0,0
+passive,1,0,512,0
+forged,0,0,512,0
+forged,1,0,512,0

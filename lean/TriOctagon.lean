@@ -660,3 +660,8 @@ public import TriOctagon.ObserverCue
 public import TriOctagon.SpringClock
 public import TriOctagon.Recovery
 public import TriOctagon.RecoveryCone
+public import TriOctagon.PinLogic
+public import TriOctagon.SignedPins
+public import TriOctagon.TwoClocks
+public import TriOctagon.HoldSignal
+public import TriOctagon.InnerSurvey

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One more opening? · TriOcta Lab</title>
+<style>
+:root{color-scheme:dark;--mint:#63e6d1;--warm:#ffc179;--sky:#92baff;--muted:#a6bad2;--border:#263951;--bg:#091019;--card:#101c2a;--paper:#ecf4ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 'Segoe UI',sans-serif;color:var(--paper)}
+main{max-width:1136px;margin:0 auto;padding:25px 26px 45px}header,.row,.bar,nav,.right{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.row{justify-content:space-between}header{padding-bottom:15px;border-bottom:1px solid var(--border)}b{color:var(--mint)}header span,.tag,small{font:600 12px/1.4 'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted)}header strong{font-size:17px}
+h1{font-size:clamp(26px,3vw,39px);letter-spacing:-1.2px;margin:20px 0 0;line-height:1.2}h2{font-size:21px;margin:0 0 6px}p{margin:6px 0 18px;color:var(--muted);max-width:83ch}button,select{background:#182639;border:1px solid #35465a;border-radius:7px;padding:9px 13px;font:inherit;color:inherit;cursor:pointer}button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true]{color:var(--mint);background:#123034;border-color:#347873}
+.bar{margin:15px 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--warm)}.card,aside{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;min-width:0}section{display:grid;grid-template-columns:1.85fr 1fr;gap:15px}aside{display:flex;flex-direction:column;gap:14px}
+.kpi{font-size:26px;font-weight:650;letter-spacing:-.4px;color:var(--mint)}.label{font:14px Consolas,monospace;color:var(--muted)}.tag{display:block;margin-bottom:2px}.rule{border-top:1px solid var(--border);padding-top:14px}svg{display:block;width:100%;max-height:265px}svg text{font:15px 'Segoe UI',sans-serif;text-anchor:middle;fill:var(--paper)}svg .num{font:15px Consolas,monospace;fill:var(--muted)}.caption{color:var(--muted);font-size:14px}.gate{color:var(--warm)}
+input{accent-color:var(--mint);vertical-align:middle}aside p{margin:3px 0}footer{margin:14px 2px;font-size:13px;color:var(--muted)}[hidden]{display:none!important}table{border-collapse:collapse;text-align:right;width:100%;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--border);padding:11px 6px}th{font-size:13px;color:var(--muted)}td:first-child,th:first-child{text-align:left}#other .card{margin-top:15px;overflow:auto}#other p{margin:6px 0}#other th{min-width:90px}
+@media(max-width:790px){section{grid-template-columns:1fr}main{padding:16px 12px}header{gap:12px}aside,.card{padding:14px}.row{gap:5px}header span{font-size:10px}button,select{padding:8px;font-size:14px}svg text,svg .num{font-size:20px}.bar{gap:6px}.tag{font-size:11px}}
+
+input[type=range]{width:100%;cursor:pointer}.card{margin-bottom:15px}section>.card{margin:0}
+.flow{display:flex;align-items:center;gap:10px;margin:15px 0 12px}.flow>div{flex:1;min-width:0}
+.line{height:8px;border-radius:8px;margin:6px 0 7px;background:#25384d;overflow:hidden}.line div{height:100%}
+#chart{max-height:none}.key{display:inline-block;width:11px;height:11px;border-radius:10px;margin-right:5px}.mono{font-family:Consolas,monospace}
+#tabs{gap:5px}td,th{padding:10px 4px}.card{overflow-x:auto;overflow-y:hidden}h3{margin:4px 0}section{grid-template-columns:1.7fr 1fr}
+#hint{min-height:50px}table{font-size:14px}svg .axis{font-size:13px;fill:var(--muted)}.summary{margin-top:18px}
+@media(max-width:850px){section{grid-template-columns:1fr}#tabs button{font-size:13px;padding:8px 7px}.flow{gap:3px}.flow .kpi{font-size:20px}svg .axis{font-size:17px}}
+
+.pinfield{background:radial-gradient(ellipse at center,#132d3b 0%,#0c1621 76%);border-radius:12px;margin:18px 0 12px}
+.pinfield svg{max-height:305px}.pinfield text{font:600 14px 'Segoe UI',sans-serif}
+.big{font-size:19px;font-weight:600}.gain{color:var(--mint)}.loss{color:#ff91ac}
+#trail button{flex:1;line-height:1.4;padding:8px 3px;font-size:14px}#trail{flex-wrap:nowrap;gap:5px}
+#story{min-height:55px}.flow{text-align:center}.flow b{display:block}.lesson{border-left:3px solid var(--warm);padding:0 12px;color:var(--muted)}
+tbody tr.active td{color:var(--mint);background:#153039}
+#world,.wide{width:100%}select{max-width:100%}footer a{color:inherit}
+@media(max-width:560px){.pinfield svg{max-height:none}#trail button{font-size:12px} .pinfield text{font-size:17px}.label{font-size:12px}td,th{padding:8px 3px}table{font-size:13px}}
+</style>
+<main><header><strong><b>TriOcta</b> Lab</strong><span>NGI 25 &nbsp; / &nbsp; independent experiment</span>
+<nav id="tabs"><button data-page="evidence">Flight times</button><button data-page="memory">Pin memory</button><button data-page="value">Doubt &amp; cost</button><button data-page="limits">Broken assumptions</button></nav></header>
+<div id="evidence">
+<h1>One more opening?</h1><p>Two contacts can rule out every fixed reply time. Replay the decision, then see what changes when the clock takes one more chance.</p>
+<section><article class="card">
+<div class="row"><label for="case" class="tag">Lower seed · flight time</label><select id="case"><option value="0">115100 · 20 ticks</option><option value="3">175132 · 19 ticks</option><option value="1">135157 · 18 ticks</option><option value="2">135157 · 20 ticks</option></select></div>
+<div id="clock" class="pinfield"></div><div id="trail" class="bar"></div>
+<div class="big" id="stepTitle"></div><div id="story" class="caption" aria-live="polite"></div>
+<div class="row"><button id="back">← Back</button><span class="label" id="mark"></span><button id="next">Next event →</button></div>
+</article><aside>
+<div><span class="tag">Possible one-way delays</span><div class="kpi" id="remaining"></div><p id="meaning"></p></div>
+<div class="rule"><span class="tag">Two futures · 5,000 ticks</span><div id="fork"></div>
+<button id="switch" class="wide"></button></div>
+<div class="rule"><span class="tag">Fresh test · 6,144 histories</span><div class="flow"><div><b class="kpi">10</b>Gains</div><div><b class="kpi loss">8</b>Losses</div><div><b class="kpi">6,126</b>Ties</div></div>
+<p>One spare retry cut the total by 101 productive returns. These counts include histories with no spare attempt.</p></div>
+</aside></section>
+</div>
+<div id="memory" hidden>
+<h1>Three pins, eight possible memories</h1><p>Toggle the flight times to explore all eight configurations. Each visible arrow reads a difference between existing auxiliary counters. The letters identify storage locations here.</p>
+<section><article class="card"><div id="hands" class="pinfield"></div>
+<div class="bar" id="edits"><button data-bit="1">A · 18 ticks</button><button data-bit="2">B · 19 ticks</button><button data-bit="4">C · 20 ticks</button><button id="all">Reset</button></div>
+<div class="row"><h2 id="word"></h2><span class="label" id="writes"></span></div>
+<div class="caption" id="register"></div>
+</article>
+<aside><div><span class="tag">After 4,096 portal updates</span><div class="kpi">384 / 384</div><p>Protected memories and undo passed. A repeated exclusion leaves the same pin inward. Reinstatement is a separate operation.</p></div>
+<div class="rule"><span class="tag">Separate native trial · 1 ∶ 2 ∶ 3 radii</span><div class="kpi" id="bearing"></div><p>Eight shared bearings survived in 128 of 128 clean trials. The thin gold hand shows the encoded direction. Its reference must be known.</p></div>
+<div class="lesson">At tick 4,096 flipping a single channel gave the intended edit in 0 of 384 clean tests. Turning all three together worked in 64 of 64 transitions, changing absolute orientation for every actual edit.</div></aside></section></div>
+<div id="value" hidden>
+<h1>What is a retry worth?</h1><p>Each live reversal that returns earns one point. A launch costs 0.01. Reprice the extra cost of a quiet attempt on the recorded test actions. The learner stays frozen.</p>
+<section><article class="card"><div class="bar"><select class="wide" aria-label="Flight time and calendar" id="set"><option value="all">Hidden flight time · both calendars</option><option value="free">Hidden · independent timing</option><option value="paired">Hidden · paired timing</option><option value="known">Known flight time · original test</option></select></div><div class="row"><label for="fee">Extra cost per retry</label><span class="kpi" id="price"></span></div>
+<input id="fee" type="range" min="0" max="70" value="20"><div class="row"><span class="label">0</span><button id="original">Original fee</button><span class="label">0.070</span></div>
+<table><thead><tr><th>Policy</th><th>Retries</th><th>Returns</th><th>Net points</th></tr></thead><tbody id="policies"></tbody></table>
+<p class="caption"><span id="scope"></span> Training is excluded here. Suspension begins when a contact could not have been a scheduled reply.</p></article>
+<aside><div><span class="tag">Doubt vs every 48 ticks</span><div class="kpi" id="profit"></div><p id="reason"></p></div><div class="rule" id="integrated"><span class="tag">Effect of reading the pins</span><div class="kpi" id="added"></div><p id="advantage"></p></div><div id="originalAudit" class="rule"><span class="tag">Direct reversals on randomized sends</span><div id="audit"></div>
+<p>The learner saw only local contacts. The grader checked actual reversals independently.</p></div>
+<div class="lesson" id="note"></div></aside></section></div>
+<div id="limits" hidden>
+<h1>When can the pins mislead us?</h1><p>Every partner in this test only replies. An empty set of delays is a false alarm about independent communication. The more cautious test allows each contact a different round trip.</p>
+<section><article class="card"><label for="world" class="tag">Timing or recording</label><select id="world"><option value="shared">Fixed · same openings</option><option value="drift">Variable flight times</option><option value="hold">Two extra ticks in transit</option><option value="foreign">Unrelated donor · same parity</option><option value="parity">Unrelated donor · opposite parity</option></select>
+<div class="flow"><div><span class="tag">Histories</span><div class="kpi" id="n"></div></div><div><span class="tag">False alarms</span><div class="kpi loss" id="bad"></div></div><div><span class="tag">Guarded</span><div class="kpi" id="safe"></div></div></div>
+<table><thead><tr><th>Decision rule</th><th>Contacts</th><th>Retries</th><th>Net points</th></tr></thead><tbody id="failures"></tbody></table>
+</article><aside><div><span class="tag">Why this matters</span><p id="why"></p></div>
+<div class="rule"><span class="tag">Scope of the guard</span><p>Round trips of 36, 38, 40 or 42 ticks can explain a contact. With a declared unrelated donor the guard always abstains. It cannot discover the donor by itself.</p></div><div class="lesson">The trained rule uses impossible contacts as temporary evidence. It never makes a permanent declaration. Points include the original retry price.</div></aside></section></div>
+<footer>Local replay · Lower and upper clocks share a tick grid. Upper poles and effect counts are available only for evaluation. The native kernel is unchanged.</footer>
+</main>
+<script>
+const {cases,scores,stress,hidden}=/*DATA*/null
+const $=id=>document.getElementById(id),q=s=>Array.from(document.querySelectorAll(s)),fmt=(n,k=0)=>n.toLocaleString('en-US',{minimumFractionDigits:k,maximumFractionDigits:k}),rgb=['#63e6d1','#ff91ac','#92baff','#ffc179']
+const label='ABC',set=(id,v)=>$(id).textContent=v
+const inner=(id,v)=>$(id).innerHTML=v
+function page(id){q('[data-page]').forEach(b=>{const on=b.dataset.page===id;b.setAttribute('aria-pressed',on);$(b.dataset.page).hidden=!on})}
+q('[data-page]').forEach(b=>b.onclick=()=>page(b.dataset.page))
+function bar(name,val,n,color){
+ return '<div class="row"><span>'+name+'</span><b style="color:'+color+'">'+val+'</b></div><div class="line"><div style="width:'+n+'%;background:'+color+'"></div></div>'
+}
+function wheel(id,mask,when){
+ const m=id==='hands',ps=[0,1,2],a=i=>i*2*Math.PI/3,p=(i,r)=>[250-r*Math.sin(a(i)),162-r*Math.cos(a(i))],point=(i,r)=>p(i,r).join(' ')
+ let s='<svg viewBox="0 0 500 310" role="img" aria-label="Possible delays '+ps.filter(i=>mask>>i&1).map(i=>i+18).join(', ')+'">'
+ for(const r of [48,97,119])s+='<circle cx="250" cy="162" r="'+r+'" fill="none" stroke="#284158"/>'
+ s+='<polygon points="'+ps.map(i=>point(i,97)).join(' ')+'" fill="#122636" stroke="#3e6174"/>'
+ let x=0,y=0
+ for(let i=0;i<3;i++){
+   const live=mask>>i&1,c=rgb[1-live],r=live?97:37,d=live?-13:13,w=(i+1)*(live?1:-1)
+   x-=w*Math.sin(a(i));y+=w*Math.cos(a(i))
+   const [tx,ty]=p(i,97),[bx,by]=p(i,r+d),[lx,ly]=p(i,154),v=i?11:0
+   s+='<line x1="'+p(i,37)[0]+'" y1="'+p(i,37)[1]+'" x2="'+tx+'" y2="'+ty+'" stroke="'+c+'" stroke-width="3.5"/><path d="M '+point(i,r)+' L '+[bx+6*Math.cos(a(i)),by-6*Math.sin(a(i))].join(' ')+' L '+[bx-6*Math.cos(a(i)),by+6*Math.sin(a(i))].join(' ')+'Z" fill="'+c+'"/>'
+   const desc=when?'t '+(when.t-36-2*i)+(when.fits.includes(18+i)?' open':' closed'):live?'possible':'excluded'
+   s+='<text x="'+lx+'" y="'+(ly+v+14)+'" style="fill:'+c+'">'+label[i]+' · '+(i+18)+'</text><text x="'+lx+'" y="'+(ly+v+33)+'" style="fill:#acc2d8">'+desc+'</text>'
+ }
+ const deg=Math.atan2(y,x),X=250+116*Math.cos(deg),Y=162-116*Math.sin(deg)
+ if(m)s+='<path d="M250 162 L'+X+' '+Y+'" stroke="#ffc179" stroke-width="2"/><circle cx="'+X+'" cy="'+Y+'" r="5" fill="#ffc179"/>'
+ s+='<circle cx="250" cy="162" r="26" fill="#0b1724" stroke="#536c83"/><text x="250" y="167">'+(m?ps.map(i=>mask>>i&1).join(''):ps.filter(i=>mask>>i&1).length+' left')+'</text></svg>'
+ inner(id,s)
+ return ((deg*180/Math.PI+360)%360).toFixed(2)
+}
+let step=1
+function replay(){
+ const c=cases[+$('case').value],o=c.observations[Math.min(1,step)],times=[c.observations[0].t,c.witness,c.retry,c.upper,c.returnTick],head=['First clue','Decisive clue','Retry','Upper B','Return']
+ const a=c.stop,b=c.once,d=b.effects-a.effects
+ inner('trail',times.map((t,i)=>'<button aria-pressed="'+(i===step)+'" data-event="'+i+'">'+head[i]+'<br>'+t+'</button>').join(''))
+ q('[data-event]').forEach(b=>b.onclick=()=>{step=+b.dataset.event;replay()})
+ wheel('clock',step?0:5,step<2?o:null)
+ set('remaining',step?'None':'18 or 20 ticks')
+ set('meaning',step?'No single fixed delay explains both arrivals as replies. The pin register stays empty even if the clock tries again.':'There was no opening for a 19-tick reply. The other two explanations survive this contact.')
+ set('mark','Event '+(step+1)+' / 5')
+ set('stepTitle','Tick '+times[step]+' · '+[ 'Heard '+label[o.pin],'Heard '+label[o.pin]+' again','A chance to try again','Upper pole changes','Both branches hear a return'][step])
+ const sign=s=>s===1?'+':'−'
+ set('story',[
+ 'Subtract twice each flight time to find the three possible lower openings. Only B points inward after this observation.',
+ 'Only 19 fits this contact on its own. B was already excluded. The new contact rules out A and C, so all three arrows now point inward.',
+ 'One branch skips the next quiet opportunity. The other launches once. Both continue ordinary sends in response to recent traffic.',
+ 'The spare launch reaches B. Its pole changes from '+sign(a.pole)+' to '+sign(b.pole)+'. This comparison is visible to the grader alone.',
+ 'Stopping produces '+label[a.heard]+'. Trying again produces '+label[b.heard]+'. The changed pin affects subsequent launches, so the final difference can exceed one return.'][step])
+ inner('fork',bar('Suspend retries',a.effects,a.effects/1.1,rgb[2])+bar('One extra try',b.effects,b.effects/1.1,rgb[3])+'<span class="big '+(d>0?'gain':'loss')+'">'+(d>0?'+':'')+d+' productive returns</span><p class="caption">Totals include all later interactions. The clock cannot see either future when deciding.</p>')
+ set('switch',c.seed===175132?'Compare with 115100':'Compare with 175132')
+ set('next',step===4?'Start over ↺':'Next event →');$('back').disabled=step===0
+}
+$('case').oninput=()=>{step=1;replay()}
+$('next').onclick=()=>{step=(step+1)%5;replay()};$('back').onclick=()=>{step=Math.max(0,step-1);replay()}
+$('switch').onclick=()=>{$('case').value=$('case').value==='3'?'0':'3';replay()}
+let word=7
+function showWord(){
+ const angle=wheel('hands',word)
+ q('[data-bit]').forEach(b=>b.setAttribute('aria-pressed',!!(+b.dataset.bit&word)))
+ set('word','A B C  ·  '+[0,1,2].map(j=>word>>j&1).join(' '))
+ const diff=[0,1,2].map(j=>1-(word>>j&1))
+ set('register','Counter differences mod 3   ·   '+diff.join(' / ')+'   ·   Excluding A advances counter 0 by four. B advances counter 5. C moves counters 2, 3 and 6 together to protect the older lessons.')
+ set('writes',(diff[0]+diff[1]+3*diff[2])+' counter writes from reset');set('bearing',angle+'°')
+}
+$('all').onclick=()=>{word=7;showWord()}
+q('[data-bit]').forEach(b=>b.onclick=()=>{word^=+b.dataset.bit;showWord()})
+const names={timing:'Timing only',belief:'Read pins',noPins:'Doubt, no pins',recent:'Recent only',repeat:'Every 48 ticks',expiry:'Pause for 480',stop:'Suspend retries',plain:'Timing & evidence',strength:'With confidence',doubt:'With doubt',fixed:'Three pins',guard:'Cautious test',trained:'Trained doubt',assume19:'Assume 19 ticks',retry:'Every 48 ticks'}
+function price(){
+ const fee=+$('fee').value/1000
+ set('price',fee.toFixed(3))
+ const group=$('set').value,known=group==='known'
+ $('integrated').hidden=known;$('originalAudit').hidden=!known
+ set('scope',known?'6,144 histories per policy. The learner knows the delay.':(group==='all'?'6,144':'3,072')+' histories per policy on a separate cohort. The learner listens at 36, 38 and 40 ticks.')
+ const rows=known?scores:hidden.filter(r=>r.group===group).map(r=>({...r,knocks:r.retries}))
+ const selected=rows.filter(r=>names[r.method]).map(r=>({...r,v:r.effects-r.launch/100-r.knocks*fee}))
+ const best=Math.max(...selected.map(r=>r.v)),v=m=>selected.find(r=>r.method===m).v
+ const profit=v('doubt')-v('repeat')
+ inner('policies',selected.map(r=>'<tr class="'+(r.v===best?'active':'')+'"><td>'+(!known&&r.method==='doubt'?'Pins + doubt':names[r.method])+'</td><td>'+fmt(r.knocks)+'</td><td>'+fmt(r.effects)+'</td><td>'+fmt(r.v,2)+'</td></tr>').join(''))
+ set('profit',(profit>0?'+':'')+fmt(profit,2)+' points')
+ $('profit').className='kpi '+(profit<0?'loss':'gain')
+ const bestName=selected.find(r=>r.v===best).method, saved=selected.find(r=>r.method==='repeat').knocks-selected.find(r=>r.method==='doubt').knocks
+ set('reason',names[bestName]+' leads at this price. Doubt saved '+fmt(saved)+' retries against the 48-tick rule.'+(known?' Their scores cross near 0.02497.':''))
+ if(!known){
+   const d=v('doubt')-v('noPins')
+   set('added',(d>0?'+':'')+fmt(d,2)+' points')
+   $('added').className='kpi '+(d<0?'loss':'gain')
+   set('advantage','Compared with the learner denied the pin readings. Paired timing favors compatible openings. Independent timing still shares a tick grid. The combined benefit is uncertain.')
+ }
+ set('note',known?'The randomized audit used separate action choices. It measures immediate reversals.':'Across both calendars the clock tried again in 655 of 951 histories after every pin pointed inward. It made 2,853 such attempts without clearing its evidence.')
+}
+$('set').oninput=price;$('fee').oninput=price;$('original').onclick=()=>{$('fee').value=20;price()}
+inner('audit',bar('Retry advised','4.03%',80.6,rgb[0])+bar('Skip advised','1.03%',20.6,rgb[3]))
+function limits(){
+ const w=$('world').value,rs=stress.filter(r=>r.world===w&&r.pattern==='reply'),row=m=>rs.find(r=>r.policy===m)
+ set('bad',row('fixed').invalid);set('safe',row('guard').invalid);set('n',fmt(row('fixed').n))
+ inner('failures',['fixed','guard','retry','trained','assume19'].map(m=>{const r=row(m);return '<tr><td>'+names[m]+'</td><td>'+fmt(r.heard)+'</td><td>'+fmt(r.retries)+'</td><td>'+fmt(r.points100/100,2)+'</td></tr>'}).join(''))
+ set('why',{shared:'Every genuine reply has an eligible opening at the true delay. Its pin must survive every intersection.',drift:'The two flights can have different delays. Different contacts can need different pins. A permanent exclusion can become false. The learner uses 19 as its nominal delay.',hold:'All returns spend two extra ticks in transit. No false exclusions appeared here, even though a 42-tick return is outside the three-pin model.',foreign:'The recording used another lower clock with the same parity. Its openings can differ from those of the listener.',parity:'A reply-only donor launches on the opposite parity. With an even round trip its answers miss this listener. A lack of false alarms here is weak evidence.'}[w])
+}
+$('world').oninput=limits
+page('evidence');replay();showWord();price();limits()
+</script></html>

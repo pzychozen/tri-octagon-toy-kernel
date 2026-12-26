@@ -66,7 +66,9 @@ The average describes a whole turn. The minimum tells you whether the clock can 
 | Find where a lens crosses a panel | Open **Cube geometry → Rhombi & lenses** and compare [the views at 28.5°, 30° and 31.5°](experiments/NGI_20_Mirrors/README.md). |
 | Bring three directions toward one center | Open **Torus focus** and compare [three rings, the size scan and opposed drives](notebook/046_Toroidal_Focus/README.md). |
 | Test what survives disconnection | [Portal gate](notebook/TriOcta_Lab/PORTAL_GATE.md) gives the inner and outer systems independent states in a separate experiment. |
-| Learn how one clock teaches another | Explore [NGI 05–22](experiments/README.md) or [watch the receiver decide when to pause](experiments/NGI_15_20261226/README.md). |
+| Learn how one clock teaches another | Explore [NGI 05–28](experiments/README.md) or [watch the receiver decide when to pause](experiments/NGI_15_20261226/README.md). |
+| Learn from a withheld launch | Examine [the spring report](experiments/NGI_27/README.md) and [what a single reply can reveal](experiments/NGI_28/transfer/README.md). |
+| Move one measurement | Open [Offbeat](experiments/NGI_28/Offbeat.html) in a local copy. The [related flow studies](https://github.com/pzychozen/navier-stokes-three-pins) use return paths and two tilting frames. |
 | Trace an equation to its source | Search **Math atlas → Sources**, browse the [14 instruments](notebook/TriOcta_Lab/ATLAS.md), or follow the [research map](notebook/045_Science_Atlas/README.md). |
 | Check a mathematical result | Start with the [folded shell](lean/README.md) or [local attraction along the alternating branch](lean/CORRIDOR.md). The [claim register](lean/COVERAGE.md) distinguishes complete, partial and pending proofs. |
 

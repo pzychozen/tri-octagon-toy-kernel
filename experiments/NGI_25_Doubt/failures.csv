@@ -1,0 +1,7 @@
+world,policy,pattern,seed,D,b,mode,t,now,history
+foreign,fixed,reply,175118,19,0,1,1344,2,0
+foreign,pinDoubt,reply,175118,19,0,1,1344,2,0
+foreign,pinStrength,reply,175118,19,0,1,1344,2,0
+drift,fixed,reply,175180,18,0,0,288,2,0
+drift,pinDoubt,reply,175180,18,0,0,288,2,0
+drift,pinStrength,reply,175180,18,0,0,288,2,0

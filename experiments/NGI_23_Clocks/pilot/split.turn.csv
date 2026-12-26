@@ -1,0 +1,11 @@
+group,seed,erased,row,deadline,now,two,fourteen,grade
+split,35101,1508,1538,1552,3,2,2,rejected
+split,35111,2006,2036,2050,3,3,2,rejected
+split,35116,2032,2062,2076,3,3,2,rejected
+split,35128,1156,1186,1200,3,3,2,rejected
+split,35133,2356,2386,2400,3,3,2,rejected
+split,35135,1564,1594,1608,3,3,2,rejected
+split,35139,1124,1154,1168,3,3,2,received
+split,35143,1822,1852,1866,3,3,2,received
+split,35156,1120,1150,1164,3,2,2,rejected
+split,35168,1286,1316,1330,3,3,2,received

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offbeat · NGI 28</title>
+<style>
+:root{color-scheme:dark;--fg:#e7f1fb;--dim:#a1b5ca;--mint:#59dec4;--gold:#ffbb7d;--line:#293c53}
+*{box-sizing:border-box}body{margin:0;background:#09111c;color:var(--fg);font:15px/1.55 system-ui,sans-serif}
+main{max-width:1110px;margin:auto;padding:32px 22px}header,.row,.line{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:16px}b,i{color:var(--mint);font-style:normal}h1{font-size:clamp(26px,4vw,43px);letter-spacing:-.04em;margin:24px 0 0}p{color:var(--dim);margin:.4em 0 1.2em}small,.tag{font:12px/1.5 Consolas,monospace;color:var(--dim)}
+.tag{letter-spacing:.12em;text-transform:uppercase}h2{font-size:18px;margin:0 0 8px}.controls{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:20px 0}label{display:grid;gap:5px;font-size:13px;color:var(--dim);flex:1;min-width:132px}select,button{background:#122136;color:var(--fg);border:1px solid #354860;border-radius:7px;font:inherit;padding:9px 10px}button{cursor:pointer}button:hover{background:#203552}input{accent-color:var(--mint);width:100%;margin:0;height:38px}.panes{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}section,article{border:1px solid var(--line);border-radius:15px;background:#0e1928;padding:21px}svg{width:100%;display:block}article{margin-top:18px}a{color:var(--mint)}
+.line{margin:8px 0;gap:14px;border-radius:6px;padding:6px 4px}.line.chosen{background:#174039}.line span{width:80px;font-size:14px}.line em{flex:1;height:7px;background:#263850;border-radius:6px;overflow:hidden}.line i{display:block;background:var(--gold);height:100%}.line.chosen i{background:var(--mint)}strong{font:600 24px/1.3 system-ui;color:var(--gold)}output{color:var(--fg)}.stat{flex:1;display:grid;min-width:135px;gap:5px}.stat b{font-size:24px}footer{margin:14px 0;font-size:13px;color:var(--dim)}@media(max-width:780px){.panes{grid-template-columns:1fr}main{padding:18px 12px}}
+</style>
+<main><header><div><b>TriOcta</b> &nbsp; / &nbsp; Observation lab</div><span class="tag">NGI 28 &nbsp; · &nbsp; inner clock</span></header>
+<h1>When should the clock break rhythm?</h1>
+<p>Keep the outer clock on time. Move one inner reading only if its predicted information is worth the cost.</p>
+<div class="controls">
+<label>Two candidate windings<select id="pair"><option value="1">8 and 264</option><option value="2">8 and 520</option><option value="3">8 and 776</option><option value="4">8 and 1,032</option><option value="12" selected>8 and 3,080</option><option value="60">8 and 15,368</option></select></label>
+<label><span>Index &nbsp; <output id="jout"></output></span><input id="j" type="range" min="32" max="255" value="128"></label>
+<label><span>Sensor noise &nbsp; <output id="nout"></output></span><input id="noise" type="range" min=".12" max="1.5" value=".25" step=".01"></label>
+<label><span>Cost in bits &nbsp; <output id="cout"></output></span><input type="range" id="fee" min="0" max="1" step=".01" value=".1"></label></div>
+<div class="panes"><section><div class="row"><h2>One reading, two paths</h2><button id="extend" aria-pressed="false">Allow ⅕ tick</button></div>
+<svg id="dial" viewBox="0 0 420 332" role="img" aria-label="Top view of the two candidate positions and the outer time grid"></svg>
+<div class="row"><span style="color:var(--mint)">● 8 turns</span><span id="other" style="color:var(--gold)"></span><small>Top view · common latitude</small></div></section>
+<section><span class="tag">Inner clock recommendation</span><div><strong id="choice"></strong></div><p id="caption"></p><div class="row"><small>Measurement</small><small>Expected gain before cost</small></div><div id="bars"></div><small>The table was learned from 131,072 simulated inquiries. The baseline is free. Exact ties favor the earlier listed action.</small></section></div>
+<article><div class="row"><div class="stat">Difference in y velocity<b id="diff"></b></div><div class="stat">Full vector difference<b id="norm"></b></div><div class="stat">Predicted net bits<b id="net"></b></div></div></article>
+<footer>One positive-helicity ABC flow, winding ambiguity only. The observer measures the y component. The full vector is shown for comparison. The display uses the rounded fitted table. The separate shear and omission tests are in the <a href="README.md">report</a>.</footer></main>
+<script>
+const $=id=>document.getElementById(id)
+const bins=[0,.25,.5,.75,1,1.25,1.5,2,2.5,3,4,5,6,8]
+const value=[0.0001965,0.0265234,0.0672702,0.1210302,0.198425,0.2815178,0.4158021,0.5611558,0.7076134,0.8456229,0.9490478,0.9855839,0.9976627,0.9999997]
+const {PI,cos,sin,exp,hypot}=Math
+function fit(d){let k=0;while(k+1<bins.length&&d>=bins[k+1])k++;return value[k]}
+let extra=false
+function show(){
+ const j=+$('j').value,m=+$('pair').value,fee=+$('fee').value,noise=+$('noise').value
+ $('jout').textContent=j;$('cout').textContent=fee.toFixed(2);$('nout').textContent=noise.toFixed(2)
+ const labels=['Steady','½ tick','⅓ tick','¼ tick','Turn pin','Resize','⅕ tick']
+ const data=[0,.5,1/3,.25,0,0,.2].slice(0,extra?7:6).map((f,i)=>{
+    const q=(j+f)/256,r=(1/Math.sqrt(2)+.5)/3,scale=i===5?.84:1
+    const rho=scale*(2/Math.sqrt(6)+r*sin(PI*q)),z=scale*r*cos(PI*q),e=exp(-.1*(.125+q))
+    const dirs=[0,m].map(k=>PI/2+2*PI*(q*8+(k*f)%1))
+    const u=dirs.map(a=>{const x=rho*cos(a),y=rho*sin(a);return [e*(sin(z)+1.2*cos(y)),e*(.8*sin(x)+cos(z)),e*(1.2*sin(y)+.8*cos(x))]})
+    const v=u[0].map((x,k)=>x-u[1][k]),d=Math.abs(v[1]),g=i&&d>1e-12?fit(d/noise):0
+    return {g,d,f,dirs,norm:hypot(...v),net:i?g-fee:0}
+ })
+ const best=data.reduce((p,d,i)=>d.net>data[p].net?i:p,0),pick=data[best]
+ $('choice').textContent=best?'Shift by '+labels[best]:'Keep the beat'
+ $('caption').textContent=best?'The timing change separates the predicted readings. The outer observations stay fixed.':data.every(x=>x.norm<1e-8)?'Every available offset lands on the same point in both paths.':'The predicted information does not justify moving this reading.'
+ $('diff').textContent=pick.d.toFixed(4);$('norm').textContent=pick.norm.toFixed(4);$('net').textContent=pick.net.toFixed(4)
+ $('other').textContent='● '+(8+256*m).toLocaleString('en-US')+' turns'
+ $('bars').innerHTML=data.map((d,i)=>'<div class="line '+(i===best?'chosen':'')+'"><span>'+labels[i]+'</span><em><i style="width:'+100*d.g+'%"></i></em><small>'+d.g.toFixed(3)+'</small></div>').join('')
+ const line=(x,y,X,Y,c,w)=>'<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-width="'+w+'"/>'
+ const text=(x,y,s)=>'<text text-anchor="middle" x="'+x+'" y="'+y+'" fill="#c1d4e8" font-size="13">'+s+'</text>'
+ let svg=''
+ for(const radius of [72,111])svg+='<circle cx="210" cy="126" r="'+radius+'" fill="none" stroke="#2f4c63"/>'
+ for(let k=0;k<32;k++){const a=k*PI/16;svg+=line(210+104*cos(a),126-104*sin(a),210+111*cos(a),126-111*sin(a),'#6a8299',1.5)}
+ pick.dirs.forEach((a,i)=>{const x=210+111*cos(a),y=126-111*sin(a),c=['#59dec4','#ffbb7d'][i];svg+=line(210,126,x,y,c,i?2:5)+'<circle cx="'+x+'" cy="'+y+'" r="'+(i?5:9)+'" fill="'+c+'"/>'})
+ for(let i=0;i<2;i++){const y=273+i*32;svg+=text(41,y+5,i?'Inner':'Outer')+line(88,y,394,y,'#57718c',1)
+ for(let k=0;k<4;k++){const x=88+102*(k+(i&&k===1?pick.f:0));svg+=line(x,y-7,x,y+7,k===1?i?'#ffbb7d':'#59dec4':'#57718c',k===1?5:2)}}
+ $('dial').innerHTML=svg
+}
+$('extend').onclick=()=>{extra=!extra;$('extend').setAttribute('aria-pressed',String(extra));$('extend').textContent=extra?'Remove ⅕ tick':'Allow ⅕ tick';show()}
+for(const id of ['j','pair','noise','fee'])$(id).oninput=show
+show()
+</script>
+</html>
