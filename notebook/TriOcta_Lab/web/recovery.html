@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NGI 22 · The missing encounter</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--base:#080f18;--pane:#0e1926;--line:#24384c;--text:#edf5fc;--muted:#a5bacd;--jade:#65e7cd;--amber:#ffc381;--pink:#ff88aa;--blue:#7bafff}
+body{margin:0;background:var(--base);color:var(--text);font:14px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header>div{width:min(1490px,96%);margin:auto}header{background:#0b141f;border-bottom:1px solid var(--line)}
+.row,nav,.group,.rowwrap,header>div{display:flex;align-items:center;gap:9px}.row,header>div{justify-content:space-between}.rowwrap,.group{flex-wrap:wrap}
+header>div{min-height:62px;gap:16px}.brand{font-size:19px;font-weight:700;letter-spacing:-.7px;display:flex;align-items:center;gap:10px}.brand span{color:var(--jade);font-weight:400;margin-left:-6px}
+small,p,.hint{color:var(--muted)}p{margin:6px 0 0}small,.hint{font-size:12px}
+button,select,input[type=number],a.button{font:inherit;font-size:13px;color:var(--text);border:1px solid #304961;background:#122234;border-radius:7px;min-height:34px;padding:6px 11px;cursor:pointer;transition:background .14s}
+button:hover,select:hover,a.button:hover{background:#20374a;border-color:#477182}button[aria-pressed=true],button.active{background:#183e42;color:#94fae7;border-color:#31746c}button.primary{font-weight:650;background:var(--jade);color:#062923;border:0}
+nav{gap:22px}nav button{border:0;background:transparent;border-radius:0;color:var(--muted);font-size:14px;padding:18px 0;border-bottom:2px solid transparent}
+nav button[aria-pressed=true]{background:none;color:var(--jade);border-bottom-color:var(--jade)}
+h1,h2,h3{margin:0;line-height:1.22}h1{font-size:clamp(24px,2.3vw,33px);letter-spacing:-.8px}h2{font-size:18px}h3,.tag{text-transform:uppercase;letter-spacing:1.4px;font-size:11px;color:var(--muted);font-weight:650}.tag{color:var(--jade)}
+.intro{margin:20px 0 16px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 334px;gap:14px;align-items:start}
+article,aside{border:1px solid var(--line);border-radius:14px;background:var(--pane);overflow:hidden}
+.left{display:grid;gap:12px;min-width:0}.stage{background:radial-gradient(ellipse at 46% 47%,#152b3d,#0a1422 76%);position:relative}
+.toolbar,.legend{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;flex-wrap:wrap}
+.legend{background:#0b1624;border-top:1px solid var(--line);justify-content:center;gap:18px;font-size:13px}
+.legend label{display:flex;align-items:center;gap:6px;cursor:pointer}input[type=checkbox]{margin:0;accent-color:currentColor}
+#space,#flow{width:100%;height:clamp(402px,52vh,680px);display:block;touch-action:none;cursor:grab}#space:active{cursor:grabbing}
+canvas{display:block;width:100%}#timeline{height:70px;cursor:crosshair;touch-action:none}#section{height:190px}
+.side,.pad{padding:16px}.side+.side{border-top:1px solid var(--line)}
+.side .row,.side h3{margin-bottom:10px}.side .row:last-child{margin-bottom:0}
+#width{width:100px;text-align:right}.unit{color:var(--muted);margin-left:4px}
+#theta{font:500 26px Consolas,monospace;color:var(--jade)}output,b{font-weight:600}
+input[type=range]{margin:6px 0 10px;width:100%;accent-color:var(--jade);cursor:pointer}
+.swatches{display:flex;flex-wrap:wrap;gap:6px}.swatches button{flex:1;padding:4px 7px}small strong{color:var(--text)}.gold{color:var(--amber)}.green{color:var(--jade)}.blue{color:var(--blue)}.rose{color:var(--pink)}
+#readout{font:14px Consolas,monospace;color:var(--amber)}
+#summary{min-height:43px;color:var(--muted);font-size:13px}.legend input{width:14px;height:14px}
+#play{min-width:93px}#band{font-size:13px}
+.foot{margin:16px 0 24px;color:var(--muted);font-size:13px;max-width:990px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cards article{padding:22px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 5px}td:first-child,th:first-child{text-align:left}th{color:var(--muted);font-weight:500;font-size:12px}
+#angles{height:200px}.highlight{color:var(--jade);font-size:18px;margin:13px 0}#axis{flex:1;min-width:80px}#returns{margin-top:16px}.scroll{overflow-x:auto}#returns table{min-width:570px}#pairTitle{font-size:21px}
+[hidden]{display:none!important}a{color:var(--jade)}
+@media(max-width:960px){.workspace,.cards{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}aside .side:last-child{grid-column:1/-1}header .tag{display:none}.intro{margin:14px 0}#space,#flow{height:440px}}
+@media(max-width:630px){header>div{flex-wrap:wrap;justify-content:center;gap:0;padding-top:8px}.brand{width:100%;justify-content:center;font-size:17px}nav button{padding:10px 0}aside{display:block}#space,#flow{height:345px}.toolbar .group{gap:5px}.legend{gap:10px;font-size:12px}.intro{flex-wrap:wrap}.pad,.cards article{padding:12px}.rowwrap{gap:6px}.toolbar button{padding:5px 9px}#readout{font-size:12px}#turns{margin-top:6px}.wrap{flex-wrap:wrap} .tag{font-size:10px}#band{font-size:12px}}
+
+#paths{height:320px}#timeline22{height:165px}#branches{height:184px}
+#marks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:#0a1521;padding:18px}
+#marks b,.big{display:block;font-size:22px;color:var(--jade);padding-top:4px}
+#marks small{display:block}.ratio{height:7px;background:#24394d;border-radius:5px;overflow:hidden;margin-bottom:16px}.ratio i{display:block;background:var(--jade);height:100%}
+aside .side h3{padding-bottom:3px}#methods tr.on{background:#162e3b;color:var(--jade)}
+#methods button{background:transparent;border:0;padding:0;text-align:left;color:inherit}td{padding:6px 5px}#methods{min-width:540px}#methods tr:hover{background:#152b39}
+select{max-width:100%} .side select{width:100%}
+.pill{color:var(--amber);letter-spacing:1px;font-size:12px} .read{font:19px Consolas,monospace;color:var(--jade)}
+#event{font-size:25px;margin:8px 0 14px}#exampleNote{min-height:45px}
+.score{font:22px Consolas,monospace;color:var(--text)} .legend{gap:12px}
+.pad + .pad{border-top:1px solid var(--line)}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:650px){#paths{height:255px}#marks{padding:12px;gap:7px}#marks b{font-size:17px}#branches{height:164px}.legend{font-size:11px;gap:8px}nav{gap:10px}.wrap{flex-wrap:wrap}.group{flex-wrap:wrap}.toolbar{padding:10px}#cases{width:100%}}
+</style></head>
+<body><header><div><div class="brand"><svg width="31" height="32" viewBox="0 0 32 32" fill="none" stroke="#63e7ca" stroke-width="1.4"><circle cx="16" cy="16" r="14"/><path d="M16 2 28 23 4 23Z M16 30 28 9 4 9Z"/><circle cx="16" cy="16" r="3"/></svg>TriOcta <span>Lab</span></div>
+<nav><button id="outage" aria-pressed="true">Upper blackout</button><button id="lost">Missing tick 896</button></nav><span class="tag">NGI 22 &nbsp; / &nbsp; 047 Exchange</span></div></header>
+<main><section id="blackout">
+<div class="intro"><h1>Can the lower clock see what happened above?</h1><p>Seed 15,100 · The upper end is completely hidden. Only lower contacts enter the reader. The example and the cohort results use separate controls.</p></div>
+<div class="workspace"><div class="left">
+<article><div class="toolbar"><div class="group"><button id="prev" aria-label="Previous contact">‹</button><span id="now" class="read"></span><button id="next" aria-label="Next contact">›</button></div>
+<div class="group"><button data-contact="914">914 · Combined</button><button data-contact="992">992 · Uncertain</button><button data-contact="1004">1,004 · Reversal</button></div></div>
+<div class="stage"><canvas id="paths" aria-label="Three possible upper pin locations and the observed lower return"></canvas></div>
+<div class="legend"><span class="blue">● Upper pin</span><span class="green">● Observed below</span><span class="gold">● Recovered exit</span><span>Dashed lines show alternatives</span></div>
+<div id="marks"><div><small>Incoming pin</small><b id="pin"></b></div><div><small>Inferred exit</small><b id="exit"></b></div><div><small>Upper pole</small><b id="change"></b></div></div>
+<div class="pad"><div class="row wrap"><b id="target"></b><label><input type="checkbox" id="grade"> Check sealed record</label></div><p id="exampleNote"></p><p id="truth" hidden class="gold"></p></div>
+</article>
+<article class="pad"><div class="row wrap"><h2>How often did it work?</h2><select id="cohort" aria-label="Cohort"><option value="original">Original · 256 runs</option><option value="fresh">Fresh · 128 runs</option></select></div>
+<div class="scroll"><table id="methods"><thead><tr><th>Evidence</th><th>Correct exits</th><th>Unresolved</th><th>Flips found</th><th>Wrong</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="hint">Select a method to change the example above. Wrong counts combine incorrect exits and incorrect pole decisions. Unresolved counts apply to exits only.</p></article>
+</div><aside>
+<div class="side"><h3>What can the reader use?</h3>
+<select id="input" aria-label="Reader"><option value="calibrated">Pins + mirrored packets</option><option value="pins">Pins alone</option><option value="accepted">Pins + accepted packets</option></select>
+<p id="what"></p>
+<h3 style="margin-top:18px">Extra ticks after arrival</h3><div class="swatches"><button data-delay="0">Now</button><button data-delay="2">+2</button><button data-delay="14">+14</button></div>
+<p id="timeHint"></p></div>
+<div class="side"><h3 id="cohortLabel"></h3><div class="row"><small>Exits identified</small><b id="percentage" class="score"></b></div><div class="ratio"><i id="bar"></i></div>
+<div class="row"><small>Lower contacts</small><b id="heard"></b></div><div class="row"><small>Upper reversals found</small><b id="flips"></b></div>
+<div class="row"><small>Upper holds found</small><b id="holds"></b></div><p class="hint">The denominator for reversals includes all upper reversals, even when no packet reached the lower end.</p></div>
+<div class="side"><h3>Without opening any packet</h3>
+<p>Another observer uses the local normalized triad, precise bearing and known motion equations to estimate the earlier geometry.</p>
+<div class="big" id="own"></div><p id="ownNote"></p><p class="hint">This control relies on both ends sharing one deterministic trajectory. A rounded bearing produced an error on fresh data.</p></div>
+</aside></div><p class="foot">The curves connect possible pins schematically. They are not recorded flight paths. Pin histories connect two 15-tick flights. The mirrored reading uses the signed channel areas of a normalized triad. Its ordinary orientation gives the same information.</p>
+</section>
+<section id="missing" hidden>
+<div class="intro"><h1>When does a missed reversal become knowable?</h1><p>Seed 15,100 · This separate replay erases 25% of sensor opportunities at random. Both ends can report surviving contacts.</p></div>
+<div class="workspace"><div class="left">
+<article><div class="toolbar"><div class="group"><button id="back">‹</button><span class="read" id="tick"></span><button id="forward">›</button></div><div class="group"><button data-time="896">896</button><button data-time="909">909</button><button data-time="912">912</button><button data-time="913">913</button><button data-time="926">926</button></div></div>
+<div class="stage"><canvas id="timeline22" aria-label="Lower and upper contact timeline through the selected tick"></canvas></div>
+<div class="pad"><input id="cursor" type="range" min="896" max="926" value="912" aria-label="Evidence through tick">
+<div class="row wrap"><b id="sample"></b><button class="primary" id="play">▶ Replay</button></div></div>
+<div class="pad"><h2>Competing histories at 896</h2><canvas id="branches" aria-label="Possible sign transitions at tick 896"></canvas>
+<p id="why"></p></div></article>
+<article class="pad"><h2>What 15 more ticks bought us</h2>
+<table><thead><tr><th>Wait</th><th>Correct exits</th><th>Unresolved</th><th>Wrong</th></tr></thead><tbody id="coverage"></tbody></table>
+<p>Each deadline starts at the arrival being traced. The reversal search has its own 30-tick limit after the lost observation.</p></article>
+</div><aside><div class="side"><h3>What happened at 896?</h3><div id="event"></div><div class="row"><small>Before</small><b id="before"></b></div><div class="row"><small>After</small><b id="after"></b></div><div class="row"><small>Possible launches</small><b id="possible"></b></div>
+<label><input type="checkbox" id="reveal"> Reveal hidden contact</label><p id="hidden" class="gold" hidden></p>
+</div><div class="side"><h3>Evidence available now</h3><p id="first"></p><p id="second"></p></div><div class="side"><h3>Pilot · 256 preparations</h3><div class="big">12,279 / 37,603</div><p>Erased reversals recovered at the exact tick. A reversal alone cannot identify the message or its verdict.</p></div>
+<div class="side"><h3>What about a one-tick slip?</h3><p>At this registration the ends alternate. A flight arriving one tick early or late misses the opposite gate. A missing reading can conceal a blocked flight.</p></div></aside></div></section>
+</main><script src="recovery.js"></script></body></html>

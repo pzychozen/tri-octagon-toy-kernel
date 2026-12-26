@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[Missed contacts and mirrored packets](RECOVERY.md) adds 22 results for NGI 22. See how a repeated lower pin constrains two signs and when a missing reversal can be reconstructed.
+
 [Pin clocks, pole parity and spring timing](LISTENING.md) adds 37 results for NGI 18–21. Find out when a return reveals its departure gap, how phase comparisons can lose a sign, and when a spring pulse can distinguish a clock offset from a delay.
 
 [Torus return and mirrored reception](TORUS_RETURN.md) adds 107 results across eight modules. Follow the exact path from a welded gap to its destination, or see why the timing of a pole reversal can leave every eligible route unchanged.

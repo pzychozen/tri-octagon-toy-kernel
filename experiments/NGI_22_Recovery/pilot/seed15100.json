@@ -1,0 +1,1046 @@
+{
+  "seed": 15100,
+  "target": 896,
+  "rows": [
+    {
+      "t": 877,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 878,
+      "end": "L",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 879,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 880,
+      "end": "L",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 881,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 882,
+      "end": "L",
+      "observation": {
+        "angle": 19.381769887062774,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": null
+    },
+    {
+      "t": 883,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 884,
+      "end": "L",
+      "observation": {
+        "angle": 269.22398635917784,
+        "nearest": "B",
+        "pins": [
+          "B",
+          "C"
+        ],
+        "flip": 0,
+        "arrival": "C"
+      },
+      "belief": null
+    },
+    {
+      "t": 885,
+      "end": "U",
+      "observation": {
+        "angle": 250.624532491121,
+        "nearest": "B",
+        "pins": [
+          "B",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "B"
+      },
+      "belief": null
+    },
+    {
+      "t": 886,
+      "end": "L",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 887,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 888,
+      "end": "L",
+      "observation": {
+        "angle": 19.805739196863442,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 0,
+        "arrival": "A"
+      },
+      "belief": null
+    },
+    {
+      "t": 889,
+      "end": "U",
+      "observation": {
+        "angle": 340.79932621080513,
+        "nearest": "C",
+        "pins": [
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": null
+    },
+    {
+      "t": 890,
+      "end": "L",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 891,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 892,
+      "end": "L",
+      "observation": {
+        "angle": 89.23323350263996,
+        "nearest": "A",
+        "pins": [
+          "A"
+        ],
+        "flip": 1,
+        "arrival": "A"
+      },
+      "belief": null
+    },
+    {
+      "t": 893,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 894,
+      "end": "L",
+      "observation": {
+        "angle": 20.233951812441774,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": null
+    },
+    {
+      "t": 895,
+      "end": "U",
+      "observation": null,
+      "belief": null
+    },
+    {
+      "t": 896,
+      "end": "L",
+      "observation": null,
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 897,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 898,
+      "end": "L",
+      "observation": {
+        "angle": 88.50829211314556,
+        "nearest": "A",
+        "pins": [
+          "A"
+        ],
+        "flip": 1,
+        "arrival": "A"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 899,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 900,
+      "end": "L",
+      "observation": {
+        "angle": 20.665664547795927,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 0,
+        "arrival": "A"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 901,
+      "end": "U",
+      "observation": {
+        "angle": 329.88679400200374,
+        "nearest": "C",
+        "pins": [
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 902,
+      "end": "L",
+      "observation": null,
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 903,
+      "end": "U",
+      "observation": {
+        "angle": 249.44182173782485,
+        "nearest": "B",
+        "pins": [
+          "B",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "B"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 904,
+      "end": "L",
+      "observation": {
+        "angle": 87.77649027220644,
+        "nearest": "A",
+        "pins": [
+          "A"
+        ],
+        "flip": 1,
+        "arrival": "A"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 905,
+      "end": "U",
+      "observation": {
+        "angle": 186.19323757372646,
+        "nearest": "B",
+        "pins": [
+          "B"
+        ],
+        "flip": 1,
+        "arrival": "B"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 906,
+      "end": "L",
+      "observation": {
+        "angle": 21.100091093329922,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 907,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 908,
+      "end": "L",
+      "observation": {
+        "angle": 285.31367222671145,
+        "nearest": "C",
+        "pins": [
+          "B",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          -1,
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 909,
+      "end": "U",
+      "observation": {
+        "angle": 249.04380431518695,
+        "nearest": "B",
+        "pins": [
+          "B",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "B"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 910,
+      "end": "L",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 911,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 912,
+      "end": "L",
+      "observation": {
+        "angle": 21.53641095368056,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1,
+          1
+        ],
+        "flip": [
+          0,
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C",
+          "none"
+        ]
+      }
+    },
+    {
+      "t": 913,
+      "end": "U",
+      "observation": {
+        "angle": 316.9881230198081,
+        "nearest": "C",
+        "pins": [
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 914,
+      "end": "L",
+      "observation": {
+        "angle": 291.1574754812795,
+        "nearest": "C",
+        "pins": [
+          "B",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 915,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 916,
+      "end": "L",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 917,
+      "end": "U",
+      "observation": {
+        "angle": 187.79674896100713,
+        "nearest": "B",
+        "pins": [
+          "B"
+        ],
+        "flip": 1,
+        "arrival": "B"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 918,
+      "end": "L",
+      "observation": {
+        "angle": 21.973779055402815,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 919,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 920,
+      "end": "L",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 921,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 922,
+      "end": "L",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 923,
+      "end": "U",
+      "observation": null,
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 924,
+      "end": "L",
+      "observation": {
+        "angle": 22.41133590046809,
+        "nearest": "C",
+        "pins": [
+          "A",
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 925,
+      "end": "U",
+      "observation": {
+        "angle": 303.1762724325572,
+        "nearest": "C",
+        "pins": [
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "t": 926,
+      "end": "L",
+      "observation": {
+        "angle": 305.449943691537,
+        "nearest": "C",
+        "pins": [
+          "C"
+        ],
+        "flip": 1,
+        "arrival": "C"
+      },
+      "belief": {
+        "before": [
+          1
+        ],
+        "after": [
+          -1
+        ],
+        "flip": [
+          1
+        ],
+        "launch": [
+          "B",
+          "C"
+        ]
+      }
+    }
+  ],
+  "grader": {
+    "t": 896,
+    "flip": 1,
+    "verdict": "rejected",
+    "launch": "C"
+  }
+}

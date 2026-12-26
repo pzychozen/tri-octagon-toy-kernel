@@ -34,6 +34,8 @@ def export(file,s):
         assert read(file)==s,file
 export(here/'Listening.html',offline)
 if '--lab' in sys.argv:
+    if (web/'recovery.html').exists():
+        html=html.replace('</nav>','<a href="recovery.html" target="_blank" rel="noopener">Missing events ↗</a></nav>')
     export(web/'listening.html',html)
     export(web/'listening.js',js)
 print('Checked',len(letters),'contacts and both spring exchanges. Offline HTML bytes',len(offline.encode()))

@@ -658,3 +658,5 @@ public import TriOctagon.ReturnPorts
 public import TriOctagon.EncounterPins
 public import TriOctagon.ObserverCue
 public import TriOctagon.SpringClock
+public import TriOctagon.Recovery
+public import TriOctagon.RecoveryCone

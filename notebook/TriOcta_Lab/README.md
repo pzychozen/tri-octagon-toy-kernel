@@ -8,7 +8,7 @@ A local Windows application for the author's TriOcta v4.0 experiments. **One TOR
 
 ## Open the lab
 
-Two local observers open from **Cube geometry**. [Rhombi & lenses](../../experiments/NGI_20_Mirrors/README.md) compares the cube, its twelve rhombi and their lens boundaries. **Pin clocks** tracks a launch and its expected arrival. Select [Arrival pins](../../experiments/NGI_21_Spring/README.md) there to switch to the receiving side, then **Spring link** to inspect a recorded clock exchange. These views use recorded examples. They leave the active run unchanged.
+Two local observers open from **Cube geometry**. [Rhombi & lenses](../../experiments/NGI_20_Mirrors/README.md) compares the cube, its twelve rhombi and their lens boundaries. **Pin clocks** tracks a launch and its expected arrival. Select [Arrival pins](../../experiments/NGI_21_Spring/README.md) there to switch to the receiving side, then **Spring link** to inspect a recorded clock exchange. Choose [Missing events](../../experiments/NGI_22_Recovery/README.md) to see which hidden events the lower observer can recover. These views use recorded examples. They leave the active run unchanged.
 
 Double-click [Start Lab.cmd](Start%20Lab.cmd). It activates the existing `torment` Conda environment and opens a local address in the default browser. Keep the console open while working. Use **Quit** after the current job finishes to stop the local server. Closing the browser tab alone leaves the server running. Its address is printed in the console.
 

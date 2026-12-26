@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5451 named public theorems in 658 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5473 named public theorems in 660 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -5739,6 +5739,34 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Bearings.increment_unit`](TriOctagon/Reconstruction.lean#L198)
 - [`TriOctagon.Bearings.lifted_update`](TriOctagon/Reconstruction.lean#L201)
 - [`TriOctagon.Bearings.history`](TriOctagon/Reconstruction.lean#L214)
+
+## Recovery · 11
+
+- [`TriOctagon.Recovery.skips_source`](TriOctagon/Recovery.lean#L25)
+- [`TriOctagon.Recovery.read_sign`](TriOctagon/Recovery.lean#L27)
+- [`TriOctagon.Recovery.same_pin`](TriOctagon/Recovery.lean#L29)
+- [`TriOctagon.Recovery.same_pin_ambiguous`](TriOctagon/Recovery.lean#L34)
+- [`TriOctagon.Recovery.ambiguous_iff_target`](TriOctagon/Recovery.lean#L40)
+- [`TriOctagon.Recovery.hit_cannot_echo_target`](TriOctagon/Recovery.lean#L44)
+- [`TriOctagon.Recovery.one_opportunity`](TriOctagon/Recovery.lean#L48)
+- [`TriOctagon.Recovery.one_missing`](TriOctagon/Recovery.lean#L55)
+- [`TriOctagon.Recovery.two_missing`](TriOctagon/Recovery.lean#L61)
+- [`TriOctagon.Recovery.latest_lower`](TriOctagon/Recovery.lean#L66)
+- [`TriOctagon.Recovery.wrong_end`](TriOctagon/Recovery.lean#L68)
+
+## RecoveryCone · 11
+
+- [`TriOctagon.RecoveryCone.common_rotation`](TriOctagon/RecoveryCone.lean#L19)
+- [`TriOctagon.RecoveryCone.mirror_sign`](TriOctagon/RecoveryCone.lean#L23)
+- [`TriOctagon.RecoveryCone.interior`](TriOctagon/RecoveryCone.lean#L30)
+- [`TriOctagon.RecoveryCone.normalized`](TriOctagon/RecoveryCone.lean#L34)
+- [`TriOctagon.RecoveryCone.halfspace`](TriOctagon/RecoveryCone.lean#L41)
+- [`TriOctagon.RecoveryCone.inverse`](TriOctagon/RecoveryCone.lean#L45)
+- [`TriOctagon.RecoveryCone.negative_endpoints`](TriOctagon/RecoveryCone.lean#L53)
+- [`TriOctagon.RecoveryCone.retained`](TriOctagon/RecoveryCone.lean#L68)
+- [`TriOctagon.RecoveryCone.singleton_sound`](TriOctagon/RecoveryCone.lean#L75)
+- [`TriOctagon.RecoveryCone.refine_offsets`](TriOctagon/RecoveryCone.lean#L84)
+- [`TriOctagon.RecoveryCone.endpoint_only`](TriOctagon/RecoveryCone.lean#L91)
 
 ## Regional · 4
 

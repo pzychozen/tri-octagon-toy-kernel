@@ -62,10 +62,11 @@ The average describes a whole turn. The minimum tells you whether the clock can 
 | See how the geometry controls contact | Follow the [cube construction](notebook/TriOcta_Lab/CUBE.md) and the [inner gate experiment](notebook/TriOcta_Lab/HARMONICS.md). |
 | Follow a return and watch the pole reverse | Open **Torus return** for [four replay modes](notebook/047_Torus_Return/README.md), [the mirror tests](experiments/NGI_17_Mirror/README.md) and [their Lean results](lean/TORUS_RETURN.md). |
 | Trace a return back to its exit | Open **Cube geometry → Pin clocks → Arrival pins**. Compare [two rejected returns in seed 24](experiments/NGI_21_Spring/README.md), then hide the outer records. |
+| Find a missed encounter | Choose **Missing events** in Arrival pins. See [how later observations reveal an unseen reversal](experiments/NGI_22_Recovery/README.md). |
 | Find where a lens crosses a panel | Open **Cube geometry → Rhombi & lenses** and compare [the views at 28.5°, 30° and 31.5°](experiments/NGI_20_Mirrors/README.md). |
 | Bring three directions toward one center | Open **Torus focus** and compare [three rings, the size scan and opposed drives](notebook/046_Toroidal_Focus/README.md). |
 | Test what survives disconnection | [Portal gate](notebook/TriOcta_Lab/PORTAL_GATE.md) gives the inner and outer systems independent states in a separate experiment. |
-| Learn how one clock teaches another | Explore [NGI 05–21](experiments/README.md) or [watch the receiver decide when to pause](experiments/NGI_15_20261226/README.md). |
+| Learn how one clock teaches another | Explore [NGI 05–22](experiments/README.md) or [watch the receiver decide when to pause](experiments/NGI_15_20261226/README.md). |
 | Trace an equation to its source | Search **Math atlas → Sources**, browse the [14 instruments](notebook/TriOcta_Lab/ATLAS.md), or follow the [research map](notebook/045_Science_Atlas/README.md). |
 | Check a mathematical result | Start with the [folded shell](lean/README.md) or [local attraction along the alternating branch](lean/CORRIDOR.md). The [claim register](lean/COVERAGE.md) distinguishes complete, partial and pending proofs. |
 

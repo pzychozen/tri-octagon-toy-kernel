@@ -25,6 +25,7 @@ These are standalone mathematical simulations. They give readers, writers, senso
 | [19](NGI_19_Attention/README.md) | When is it worth checking a quiet route again? | [Listening again](NGI_19_Attention/Listen.html) |
 | [20](NGI_20_Mirrors/README.md) | Compare the pin clocks, rhombic faces and mirrored phase readings | [Rhombi and lenses](NGI_20_Mirrors/Rhombi.html) |
 | [21](NGI_21_Spring/README.md) | Recover a departure gap and estimate the relative clock offset through the spring | [Arrival pins and spring link](NGI_21_Spring/Listening.html) |
+| [22](NGI_22_Recovery/README.md) | Reconstruct missing events with the upper observer completely blind | [Missing events](NGI_22_Recovery/Recovery.html) |
 
 ## Reproduction
 
