@@ -2,7 +2,11 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
-**Current stage · 045 Science atlas**
+**046 · Torus focus**
+
+[Explore three rings and a shared center](046_Toroidal_Focus/README.md) · [Field model](TriOcta_Lab/FOCUS_FIELD.md) · [Read the saved run](TriOcta_Lab/FOCUS_RUN.md). Swap two end drives to test why an unchanged coupling product can hide a displaced focus.
+
+**045 · Science atlas**
 
 [Research map and findings](045_Science_Atlas/README.md) · [Lab guide](TriOcta_Lab/ATLAS.md) · [Cube turn](045_Science_Atlas/CubeTie.png). The four desktop collections and four repository roots are indexed by edition. Fourteen isolated instruments explore folded geometry, triad dynamics, clocks and recursive maps. The native kernel and the accepted reference remain unchanged.
 

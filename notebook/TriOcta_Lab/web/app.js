@@ -77,9 +77,18 @@ async function api(url,data,retry=true){
   }
 }
 window.addEventListener("unhandledrejection",event=>notice(event.reason.message))
+let focusModule
+function showFocus(){
+  import('./focus.js').then(m=>{
+    if($('focus').hidden)return
+    focusModule=m
+    m.open({mesh:init.mesh,run,index,shown})
+  }).catch(err=>notice('Torus focus • '+err.message))
+}
 let atlasModule
 function tab(name,flowView,link){
   if(!$('labClosed').hidden)return
+  if(name!=='focus')focusModule?.pause()
   if(name!=='atlas')atlasModule?.pause()
   if(name!=='observe')pause()
   if(name!=='observations')obs.pause()
@@ -96,6 +105,7 @@ function tab(name,flowView,link){
   }
   if(name==='archive')library()
   if(name==='observe')render()
+  if(name==='focus')showFocus()
   if(name==='observations')obs.open(shown,run,flowView,link)
   if(name==='srg')srg.open()
   if(name==='water')water.open()
@@ -424,6 +434,7 @@ async function loadRun(id){
   index=Math.min(Math.max(1,Math.round(2/run.params.dt)),+$('time').max)
   if(!run.rsb&&state.view==='spec')view('shell')
   render()
+  if(!$('focus').hidden)showFocus()
   if(!$('observations').hidden)obs.open(shown,run)
   if(scan==='persistence'&&!$('scanFields').elements.source?.value)selectScan(scan)
 }
@@ -503,6 +514,7 @@ async function main(){
   configure();refresh(init.runs)
   const live=runs.find(r=>r.key==='live'&&r.status==='complete')
   if(live)await loadRun(live.id)
+  if(location.hash==='#focus')tab('focus')
   if(location.hash==='#water')tab('water')
   if(location.hash==='#sims'&&tools.sims_ensemble)tab('sims')
   if(location.hash==='#flow')tab('flow')
@@ -518,6 +530,7 @@ async function main(){
   const isAtlas=()=>/^#atlas(?:-|$)/.test(location.hash)
   window.addEventListener('hashchange',()=>{
     const view=location.hash.slice(1)
+    if(view==='focus')tab('focus')
     if(isAtlas())tab('atlas',view.slice(6))
     if(instruments.includes(view))tab('observations',view)
   })
@@ -525,6 +538,6 @@ async function main(){
   if(isAtlas())tab('atlas',location.hash.slice(7))
   const current=runs.find(r=>['running','stopping'].includes(r.status))
   if(current)await follow(current.id,current.key)
-  else if(!live&&!instrument&&!isAtlas()&&!['#ordering','#probe','#retention'].includes(location.hash))await start('live')
+  else if(!live&&!instrument&&!isAtlas()&&!['#ordering','#probe','#retention','#focus'].includes(location.hash))await start('live')
 }
 main().catch(e=>{notice(e.message);$('empty').textContent=e.message})

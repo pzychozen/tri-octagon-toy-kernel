@@ -2,6 +2,8 @@
 
 A local Windows application for the author's TriOcta v4.0 experiments. **One TORMENT state is shown at two sizes.** The simulation and all output stay on this machine.
 
+**[Torus focus](../046_Toroidal_Focus/README.md)** is an independent workspace. Run [Start Focus.cmd](Start%20Focus.cmd) to open the three-ring experiment directly. Compare [geometry](FOCUS_FIT.md), [the proposed pressure field](FOCUS_FIELD.md) and [recorded channel balance](FOCUS_RUN.md).
+
 ## Open the lab
 
 Double-click [Start Lab.cmd](Start%20Lab.cmd). It activates the existing `torment` Conda environment and opens a local address in the default browser. Keep the console open while working. Use **Quit** after the current job finishes to stop the local server. Closing the browser tab alone leaves the server running. Its address is printed in the console.

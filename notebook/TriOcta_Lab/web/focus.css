@@ -1,0 +1,59 @@
+main#focus{display:block;height:auto;min-height:0;max-width:1750px;padding:16px 22px 24px;--dim:#a3b4c8}
+#focus .tfHeader,#focus .tfTop,#focus .tfPair,#focus .tfTools,#focus .tfChecks,#focus .tfPlay,#focus .tfLegend,#tfViews,#focus .tfJumps{display:flex;align-items:center;gap:8px}
+#focus .tfHeader,#focus .tfTop,#focus .tfPair{justify-content:space-between}
+#focus .tfHeader{margin:0 0 14px}
+#focus h1{font-size:25px;font-weight:620}
+#focus h2{font-size:15px;font-weight:600}
+#focus h3{color:#abbfd4;font:600 11px/1.4 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:1.35px}
+#focus p,#tfHint,#focus .tfTop>span{font-size:12px;color:var(--dim);line-height:1.47}
+#focus .tfTag{border:1px solid #2e5955;color:var(--teal);font:12px var(--mono);padding:6px 9px;border-radius:7px}
+#focus button,#focus select{font-size:12px;border-radius:7px;padding:7px 10px}
+#focus button.active,#tfPlay{background:#244846;color:#87fee6;border-color:#376c64}
+#focus .tfLayout{display:grid;grid-template-columns:244px minmax(0,1fr) 288px;gap:14px;align-items:start}
+#focus .tfInputs,#focus .tfOutput{padding:16px 17px}
+#focus .tfInputs h3{margin:17px 0 9px;padding-top:13px;border-top:1px solid var(--line)}
+#focus .tfRange,#focus .tfSelect{display:grid;grid-template-columns:1fr auto;row-gap:4px;align-items:center;margin-top:11px;font-size:12px;color:#c4d2e3}
+#focus output{font:13px var(--mono);color:var(--ink)}
+#focus select,#focus input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--teal)}
+#focus .tfInputs input{height:15px}
+#tfTune{margin-top:12px;width:100%;color:var(--teal)}
+#focus .tfMid,#focus .tfDetails{display:grid;gap:13px;min-width:0}
+#focus .tfScene{background:radial-gradient(ellipse at 50% 44%,#162c42,#0b1421 75%);padding:12px}
+#focus .tfFigure{position:relative;height:clamp(340px,calc(100dvh - 527px),580px)}
+#tfDrawing,#tfMap{width:100%;height:100%;display:block;touch-action:none}
+#tfDrawing{cursor:grab}
+#tfDrawing:active{cursor:grabbing}
+#tfHint,.tfTick{position:absolute;pointer-events:none;bottom:5px;right:3px}
+#focus .tfTick{top:10px;left:3px;right:auto;bottom:auto;color:var(--teal);font:12px var(--mono)}
+#focus .tfChecks{font-size:12px;gap:18px;flex-wrap:wrap;padding:9px 2px 5px}
+#focus .tfChecks label,#focus .tfCheck{display:inline-flex;align-items:center;gap:6px;color:#c6d5e5;font-size:12px}
+#focus .tfPlay{gap:14px;margin-top:6px}
+#tfTime{min-width:40px}
+#tfPlay{min-width:79px}
+#focus .tfMap{padding:12px 16px}
+#tfMap{position:static;inset:auto;height:153px;margin-top:6px;cursor:crosshair;touch-action:auto}
+#focus .tfLegend{font-size:12px;color:#cad9ea;flex-wrap:wrap;gap:6px 14px}
+#focus .tfLegend span:before{content:"";background:var(--c);width:9px;height:9px;display:inline-block;margin-right:6px;border-radius:2px}
+#tfMapNote{margin-top:6px;font-family:var(--mono);min-height:18px}
+#focus .tfPair{font-size:12px;color:#bdcde1;margin-top:7px}
+#focus .tfPair b{font:13px var(--mono);color:#eef5ff}
+#tfState{font-size:23px;font-weight:600;letter-spacing:-.4px;line-height:1.25;margin:7px 0}
+#focus .tfOutput p{margin-top:8px}
+#focus .tfOutput p+div.tfPair{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+#focus .tfJumps{gap:6px;margin:2px 0 11px}
+#focus .tfJumps button{flex:1;padding:5px 6px}
+#focus input#tfFrame{margin:9px 0}
+#focus .tfCheck{margin-top:10px}
+#focus .tfHelp{margin-top:14px;padding:16px 18px}
+#focus .tfHelp summary{cursor:pointer;color:#c0d5e6;font-size:12px;text-transform:none;letter-spacing:.3px}
+#focus .tfHelp div{max-width:930px;margin-top:14px}
+#focus .tfHelp p{font-size:14px;margin:12px 0;line-height:1.65}
+@media(min-width:1500px){#focus .tfLayout{grid-template-columns:264px minmax(0,1fr) 318px}#focus .tfFigure{height:clamp(430px,calc(100dvh - 545px),630px)}}
+@media(max-width:1120px){main#focus{padding:12px}#focus .tfLayout{grid-template-columns:212px minmax(0,1fr) 250px;gap:10px}#focus .tfInputs,#focus .tfOutput{padding:12px}#focus button{padding:6px 7px}}
+@media(max-width:940px){#focus .tfLayout{grid-template-columns:210px minmax(0,1fr)}#focus .tfDetails{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr))}#focus .tfFigure{height:390px}#focus .tfHeader{flex-wrap:wrap}}
+@media(max-width:709px){#focus .tfLayout,#focus .tfDetails{display:flex;flex-direction:column}#focus .tfLayout>*{width:100%}#focus .tfMid{order:-1}#focus .tfFigure{height:335px}#focus .tfTag{display:none}#focus .tfChecks{gap:8px}#focus button{font-size:11.5px}#focus .tfMap{padding:11px}#focus .tfScene{padding:9px}#focus .tfInputs{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}#focus .tfInputs h2,#focus .tfInputs h3,#focus .tfSelect,#tfTune{grid-column:1/-1}#focus .tfRange{display:block}#focus .tfRange output{display:block;margin:4px 0;font-size:13px}}
+#focus .tfMag{margin-top:14px;padding:16px}
+#focus .tfMagGrid{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:26px;margin:12px 0}
+#focus .tfMagGrid p{font-size:13px;color:#c0d5e6;margin:0 0 12px;line-height:1.6}
+#focus #tfMagNote{font-size:12px;color:#9ab3ca;line-height:1.5;margin:0}
+@media(max-width:960px){#focus .tfMagGrid{grid-template-columns:1fr;gap:12px}#focus .tfMag .tfTop{flex-wrap:wrap}}
