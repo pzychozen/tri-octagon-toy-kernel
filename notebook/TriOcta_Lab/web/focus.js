@@ -1,4 +1,4 @@
-import {defaults,stability,bundle,atGrid,range,opposed,spatialError} from './focus-field.js'
+import {defaults,stability,bundle,atGrid,range,opposed,spatialError,correct,trace} from './focus-field.js'
 import {fit,panelDistance} from './focus-fit.js'
 import {reading,scan} from './focus-run.js'
 import {diagram,drawMap,mapBox,tones} from './focus-draw.js'
@@ -77,11 +77,20 @@ function markup(){
    <div class="tfTop"><h2>Opposed drives · magnetic comparison</h2><span class="tfTag">Frozen phase</span></div>
    <div class="tfMagGrid">
    <div><p>Freeze the two end strengths at 1 + x and 1 − x. Swap them. Which measurement sees the direction change?</p>
-   <div class="tfTools"><button id="tfOppose">+10%</button><button id="tfFlip">Swap ends</button><button id="tfZero">Equal</button></div></div>
+   <div class="tfTools"><button id="tfOppose">+10%</button><button id="tfFlip">Swap ends</button><button id="tfZero">Reset to 1</button></div></div>
    <div>${item('Drive','Upper / lower')}${item('Product','Relative coupling')}${item('ForceZ','Center force z')}${item('Linear','Linear shift z')}</div>
    <div>${item('Matched','Equal pair, same product')}${item('Norm','Field RMS error')}${item('Norm2','After equalizing')}${item('Return','Equalized center')}</div>
    </div>
    <p id="tfMagNote"></p>
+   <div class="tfTop tfFeedback"><h2>Recenter at fixed coupling</h2><select id="tfPolicy" aria-label="Center correction">
+    <option value="sign">Use center direction</option><option value="badFirst">First reading reversed</option><option value="deadband">Ignore |force| below 0.5</option><option value="wideStep">Fixed step</option><option value="wrongSign">Inverted direction</option><option value="unchanged">No correction</option><option value="equal">Direct equalization</option>
+   </select></div>
+   <div class="tfMagGrid">
+    <div><label class="tfRange">Correction steps <output id="tfStepsOut">12</output><input type="range" min="0" max="12" value="12" id="tfSteps"></label></div>
+    <div>${item('PostDrive','New upper / lower')}${item('PostForce','Residual force z')}</div>
+    <div>${item('PostHits','Inside core at τ = 0.8')}${item('PostDist','Farthest probe')}</div>
+   </div>
+   <p>Separate replay with six equal launches. At each step the stronger end can be reduced while its partner increases. The step halves each time. Select +10% above, then try reversing only the first reading. The main scene stays at the original setting.</p>
  </div>
  <details class="panel tfHelp"><summary>How the experiment works · assumptions and controls</summary>
  <div><h2>Three different questions</h2>
@@ -92,7 +101,20 @@ function markup(){
  <p>The run panel uses Ω directly. Balanced mode = |Ω₀ + Ω₁ + Ω₂|² / (3 Σ|Ωⱼ|²). Directional imbalance uses the three magnitudes at fixed 120° bearings. Δ is macro alignment minus chiral alignment. An unresolved vector yields no directional comparison. Launch weighting is optional and scales the six starting distances by magnitude divided by mean magnitude. It never changes the recorded run or curvature map.</p>
  <p>Press <b>Contrast</b> to find the largest directional imbalance among samples with at least 99% phase alignment. The local scrubber is independent of the Observatory. Times here are dimensionless probe times. No frequency, energy supply or return into the native kernel is implied.</p></div></details>`
 }
+function feedback(){
+ const steps=+by('Steps').value,policy=by('Policy').value
+ const a=correct(p,policy,steps),valid=ui.force&&fit(p).valid
+ set('StepsOut',policy==='equal'||policy==='unchanged'?'—':steps)
+ by('Steps').disabled=!valid||policy==='equal'||policy==='unchanged'
+ const d=p.launch/Math.SQRT2
+ const paths=valid?[1,-1].map(j=>trace(a.normalized,d,j*d,{T:.8*a.gain,dt:.001,save:false})):[]
+ set('PostDrive',valid?fmt(a.upper,5)+' / '+fmt(a.lower,5):'—')
+ set('PostForce',valid?fmt(a.zForce,6):'—')
+ set('PostHits',valid?3*paths.filter(t=>t.inside).length+' / 6':'—')
+ set('PostDist',valid?fmt(Math.max(...paths.map(t=>t.distance)),6):'—')
+}
 function report(){
+ feedback()
  const f=fit(p),s=stability(p),enabled=ui.force,valid=f.valid&&enabled
  const yes=x=>valid?x:'—'
  const v=opposed(p),err=spatialError(p)
@@ -197,8 +219,9 @@ function bind(){
   if(k==='r'||k==='b')ui.force=true
   edit({[k]:v})
  }
+ by('Policy').onchange=by('Steps').oninput=feedback
  by('Preset').onchange=e=>apply(+e.target.value)
- by('Reset').onclick=()=>{ui.az=.68;ui.el=.29;ui.sphere=ui.shell=true;apply(0)}
+ by('Reset').onclick=()=>{ui.az=.68;ui.el=.29;ui.sphere=ui.shell=true;by('Steps').value=12;by('Policy').value='sign';apply(0)}
  for(const [name,x] of [['Oppose',.1],['Flip',null],['Zero',0]])by(name).onclick=()=>{
   pause();time=.8;ui.force=true;edit({tilt:x??-p.tilt})
  }

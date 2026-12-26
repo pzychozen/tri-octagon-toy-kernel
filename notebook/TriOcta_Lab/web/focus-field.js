@@ -97,3 +97,25 @@ export function spatialError(p,x=p.tilt,n=4){
  }
  return {count,radius,before:Math.sqrt(odd/count),after:Math.sqrt(even/count)}
 }
+// Fixed-product feedback. A controller sees direction at the origin only.
+// u is a parametrization of the simulated actuators, not a measurement.
+export function driven(p,u){
+ const m=Math.sqrt(1-p.tilt*p.tilt),upper=m*Math.exp(u),lower=m*Math.exp(-u)
+ const gain=(upper+lower)/2,tilt=(upper-lower)/(upper+lower)
+ const normalized={...p,tilt,strength:p.strength/gain}
+ const zForce=gain*field(normalized,0,0).fz
+ return {upper,lower,gain,normalized,zForce}
+}
+export function correct(p,mode='sign',steps=12){
+ const limit=Math.atanh(.25)
+ let u=mode==='equal'?0:Math.atanh(p.tilt)
+ for(let i=1;i<=steps;i++){
+  if(mode==='unchanged'||mode==='equal')break
+  const {zForce}=driven(p,u)
+  const detector=mode==='deadband'&&Math.abs(zForce)<.5?0:Math.sign(zForce)
+  const step=mode==='wideStep'?limit/2:limit/2**i
+  u+=step*detector*(mode==='wrongSign'||(mode==='badFirst'&&i===1)?-1:1)
+  u=Math.min(limit,Math.max(-limit,u))
+ }
+ return {u,...driven(p,u)}
+}

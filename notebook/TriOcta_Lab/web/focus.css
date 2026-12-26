@@ -57,3 +57,6 @@ main#focus{display:block;height:auto;min-height:0;max-width:1750px;padding:16px 
 #focus .tfMagGrid p{font-size:13px;color:#c0d5e6;margin:0 0 12px;line-height:1.6}
 #focus #tfMagNote{font-size:12px;color:#9ab3ca;line-height:1.5;margin:0}
 @media(max-width:960px){#focus .tfMagGrid{grid-template-columns:1fr;gap:12px}#focus .tfMag .tfTop{flex-wrap:wrap}}
+#focus .tfFeedback{padding-top:16px;margin-top:16px;border-top:1px solid #233448;gap:12px;flex-wrap:wrap}
+#focus .tfFeedback select{width:auto;max-width:100%}
+#focus .tfMag>p{font-size:12px;line-height:1.55;color:#a6bed2;margin:0}
