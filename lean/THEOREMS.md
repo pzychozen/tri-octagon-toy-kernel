@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5307 named public theorems in 647 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5414 named public theorems in 655 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -1870,6 +1870,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ConeExclusion.separation`](TriOctagon/ConeExclusion.lean#L25)
 - [`TriOctagon.ConeExclusion.coords`](TriOctagon/ConeExclusion.lean#L35)
 - [`TriOctagon.ConeExclusion.outside`](TriOctagon/ConeExclusion.lean#L41)
+
+## ContactBudget · 12
+
+- [`TriOctagon.ContactBudget.excess`](TriOctagon/ContactBudget.lean#L17)
+- [`TriOctagon.ContactBudget.disconnected`](TriOctagon/ContactBudget.lean#L21)
+- [`TriOctagon.ContactBudget.ceiling`](TriOctagon/ContactBudget.lean#L23)
+- [`TriOctagon.ContactBudget.overlap_needed`](TriOctagon/ContactBudget.lean#L28)
+- [`TriOctagon.ContactBudget.better`](TriOctagon/ContactBudget.lean#L32)
+- [`TriOctagon.ContactBudget.pilot_bound`](TriOctagon/ContactBudget.lean#L37)
+- [`TriOctagon.ContactBudget.pilot_errors`](TriOctagon/ContactBudget.lean#L42)
+- [`TriOctagon.ContactBudget.capped_contrast`](TriOctagon/ContactBudget.lean#L47)
+- [`TriOctagon.ContactBudget.reverse`](TriOctagon/ContactBudget.lean#L55)
+- [`TriOctagon.ContactBudget.identical_product`](TriOctagon/ContactBudget.lean#L60)
+- [`TriOctagon.ContactBudget.select_upper`](TriOctagon/ContactBudget.lean#L70)
+- [`TriOctagon.ContactBudget.equal_ends`](TriOctagon/ContactBudget.lean#L78)
 
 ## ContactSelection · 16
 
@@ -4021,6 +4036,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Mild.existence`](TriOctagon/Mild.lean#L73)
 - [`TriOctagon.Mild.conserved`](TriOctagon/Mild.lean#L101)
 
+## MirrorControl · 15
+
+- [`TriOctagon.MirrorControl.sphere`](TriOctagon/MirrorControl.lean#L26)
+- [`TriOctagon.MirrorControl.orthogonal`](TriOctagon/MirrorControl.lean#L33)
+- [`TriOctagon.MirrorControl.rigid_access`](TriOctagon/MirrorControl.lean#L43)
+- [`TriOctagon.MirrorControl.relabel`](TriOctagon/MirrorControl.lean#L48)
+- [`TriOctagon.MirrorControl.scaled`](TriOctagon/MirrorControl.lean#L55)
+- [`TriOctagon.MirrorControl.rescaled_cutoff`](TriOctagon/MirrorControl.lean#L59)
+- [`TriOctagon.MirrorControl.waist_rigid`](TriOctagon/MirrorControl.lean#L69)
+- [`TriOctagon.MirrorControl.roll_rigid`](TriOctagon/MirrorControl.lean#L73)
+- [`TriOctagon.MirrorControl.spin_rigid`](TriOctagon/MirrorControl.lean#L77)
+- [`TriOctagon.MirrorControl.commute`](TriOctagon/MirrorControl.lean#L82)
+- [`TriOctagon.MirrorControl.conjugate`](TriOctagon/MirrorControl.lean#L84)
+- [`TriOctagon.MirrorControl.waist_pose`](TriOctagon/MirrorControl.lean#L101)
+- [`TriOctagon.MirrorControl.roll_pose`](TriOctagon/MirrorControl.lean#L111)
+- [`TriOctagon.MirrorControl.duplicate`](TriOctagon/MirrorControl.lean#L120)
+- [`TriOctagon.MirrorControl.reversed`](TriOctagon/MirrorControl.lean#L125)
+
 ## MomentLaw · 10
 
 - [`TriOctagon.MomentLaw.moment_sq`](TriOctagon/MomentLaw.lean#L24)
@@ -5849,6 +5882,69 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ReturnData.entry`](TriOctagon/ReturnData.lean#L70)
 - [`TriOctagon.ReturnData.common_limit`](TriOctagon/ReturnData.lean#L82)
 
+## ReturnGates · 18
+
+- [`TriOctagon.ReturnGates.exchange`](TriOctagon/ReturnGates.lean#L27)
+- [`TriOctagon.ReturnGates.midpoint`](TriOctagon/ReturnGates.lean#L30)
+- [`TriOctagon.ReturnGates.straddle`](TriOctagon/ReturnGates.lean#L36)
+- [`TriOctagon.ReturnGates.calibration`](TriOctagon/ReturnGates.lean#L50)
+- [`TriOctagon.ReturnGates.near_support`](TriOctagon/ReturnGates.lean#L54)
+- [`TriOctagon.ReturnGates.far_support`](TriOctagon/ReturnGates.lean#L63)
+- [`TriOctagon.ReturnGates.past_join`](TriOctagon/ReturnGates.lean#L81)
+- [`TriOctagon.ReturnGates.before_join`](TriOctagon/ReturnGates.lean#L88)
+- [`TriOctagon.ReturnGates.simultaneous`](TriOctagon/ReturnGates.lean#L98)
+- [`TriOctagon.ReturnGates.no_blind_angles`](TriOctagon/ReturnGates.lean#L110)
+- [`TriOctagon.ReturnGates.common_cap`](TriOctagon/ReturnGates.lean#L126)
+- [`TriOctagon.ReturnGates.common_radius`](TriOctagon/ReturnGates.lean#L130)
+- [`TriOctagon.ReturnGates.example_on`](TriOctagon/ReturnGates.lean#L141)
+- [`TriOctagon.ReturnGates.example_scale`](TriOctagon/ReturnGates.lean#L148)
+- [`TriOctagon.ReturnGates.example_off`](TriOctagon/ReturnGates.lean#L152)
+- [`TriOctagon.ReturnGates.alternate`](TriOctagon/ReturnGates.lean#L158)
+- [`TriOctagon.ReturnGates.six_and_six`](TriOctagon/ReturnGates.lean#L169)
+- [`TriOctagon.ReturnGates.grid_miss`](TriOctagon/ReturnGates.lean#L176)
+
+## ReturnIdentity · 10
+
+- [`TriOctagon.ReturnIdentity.range_unit`](TriOctagon/ReturnIdentity.lean#L23)
+- [`TriOctagon.ReturnIdentity.rotate`](TriOctagon/ReturnIdentity.lean#L29)
+- [`TriOctagon.ReturnIdentity.same_decision`](TriOctagon/ReturnIdentity.lean#L34)
+- [`TriOctagon.ReturnIdentity.unit_match`](TriOctagon/ReturnIdentity.lean#L38)
+- [`TriOctagon.ReturnIdentity.opposite_match`](TriOctagon/ReturnIdentity.lean#L42)
+- [`TriOctagon.ReturnIdentity.orthogonal`](TriOctagon/ReturnIdentity.lean#L46)
+- [`TriOctagon.ReturnIdentity.projection_error`](TriOctagon/ReturnIdentity.lean#L50)
+- [`TriOctagon.ReturnIdentity.accept_iff`](TriOctagon/ReturnIdentity.lean#L58)
+- [`TriOctagon.ReturnIdentity.even_transit`](TriOctagon/ReturnIdentity.lean#L65)
+- [`TriOctagon.ReturnIdentity.odd_transit`](TriOctagon/ReturnIdentity.lean#L74)
+
+## ReturnPath · 14
+
+- [`TriOctagon.ReturnPath.radius_formula`](TriOctagon/ReturnPath.lean#L37)
+- [`TriOctagon.ReturnPath.on_torus`](TriOctagon/ReturnPath.lean#L43)
+- [`TriOctagon.ReturnPath.sweep_end`](TriOctagon/ReturnPath.lean#L53)
+- [`TriOctagon.ReturnPath.mod_three`](TriOctagon/ReturnPath.lean#L58)
+- [`TriOctagon.ReturnPath.start_crown`](TriOctagon/ReturnPath.lean#L68)
+- [`TriOctagon.ReturnPath.end_crown`](TriOctagon/ReturnPath.lean#L72)
+- [`TriOctagon.ReturnPath.outward`](TriOctagon/ReturnPath.lean#L77)
+- [`TriOctagon.ReturnPath.middle`](TriOctagon/ReturnPath.lean#L87)
+- [`TriOctagon.ReturnPath.inward`](TriOctagon/ReturnPath.lean#L100)
+- [`TriOctagon.ReturnPath.launch`](TriOctagon/ReturnPath.lean#L111)
+- [`TriOctagon.ReturnPath.arrival`](TriOctagon/ReturnPath.lean#L116)
+- [`TriOctagon.ReturnPath.transit_on_torus`](TriOctagon/ReturnPath.lean#L121)
+- [`TriOctagon.ReturnPath.outer_equator`](TriOctagon/ReturnPath.lean#L127)
+- [`TriOctagon.ReturnPath.leg_radius`](TriOctagon/ReturnPath.lean#L136)
+
+## ReturnPorts · 9
+
+- [`TriOctagon.ReturnPorts.gap_radius`](TriOctagon/ReturnPorts.lean#L19)
+- [`TriOctagon.ReturnPorts.gap_height`](TriOctagon/ReturnPorts.lean#L26)
+- [`TriOctagon.ReturnPorts.opposite`](TriOctagon/ReturnPorts.lean#L46)
+- [`TriOctagon.ReturnPorts.first`](TriOctagon/ReturnPorts.lean#L49)
+- [`TriOctagon.ReturnPorts.second`](TriOctagon/ReturnPorts.lean#L52)
+- [`TriOctagon.ReturnPorts.third`](TriOctagon/ReturnPorts.lean#L61)
+- [`TriOctagon.ReturnPorts.centroids`](TriOctagon/ReturnPorts.lean#L71)
+- [`TriOctagon.ReturnPorts.departure`](TriOctagon/ReturnPorts.lean#L82)
+- [`TriOctagon.ReturnPorts.destination`](TriOctagon/ReturnPorts.lean#L87)
+
 ## ReturnSurface · 5
 
 - [`TriOctagon.ReturnSurface.envelope2`](TriOctagon/ReturnSurface.lean#L16)
@@ -5856,6 +5952,41 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ReturnSurface.unclipped`](TriOctagon/ReturnSurface.lean#L55)
 - [`TriOctagon.ReturnSurface.surface`](TriOctagon/ReturnSurface.lean#L82)
 - [`TriOctagon.ReturnSurface.all_blocks`](TriOctagon/ReturnSurface.lean#L87)
+
+## ReturnTraffic · 19
+
+- [`TriOctagon.ReturnTraffic.opposite_end`](TriOctagon/ReturnTraffic.lean#L25)
+- [`TriOctagon.ReturnTraffic.direct`](TriOctagon/ReturnTraffic.lean#L28)
+- [`TriOctagon.ReturnTraffic.winding`](TriOctagon/ReturnTraffic.lean#L33)
+- [`TriOctagon.ReturnTraffic.inverse_return`](TriOctagon/ReturnTraffic.lean#L39)
+- [`TriOctagon.ReturnTraffic.meeting`](TriOctagon/ReturnTraffic.lean#L50)
+- [`TriOctagon.ReturnTraffic.other_gap`](TriOctagon/ReturnTraffic.lean#L53)
+- [`TriOctagon.ReturnTraffic.select_excludes_meet`](TriOctagon/ReturnTraffic.lean#L59)
+- [`TriOctagon.ReturnTraffic.exchange_meets`](TriOctagon/ReturnTraffic.lean#L62)
+- [`TriOctagon.ReturnTraffic.instant`](TriOctagon/ReturnTraffic.lean#L69)
+- [`TriOctagon.ReturnTraffic.local_other`](TriOctagon/ReturnTraffic.lean#L72)
+- [`TriOctagon.ReturnTraffic.twice`](TriOctagon/ReturnTraffic.lean#L75)
+- [`TriOctagon.ReturnTraffic.handedness`](TriOctagon/ReturnTraffic.lean#L83)
+- [`TriOctagon.ReturnTraffic.conservation`](TriOctagon/ReturnTraffic.lean#L109)
+- [`TriOctagon.ReturnTraffic.exchange_load`](TriOctagon/ReturnTraffic.lean#L114)
+- [`TriOctagon.ReturnTraffic.transport_center`](TriOctagon/ReturnTraffic.lean#L120)
+- [`TriOctagon.ReturnTraffic.delay_class`](TriOctagon/ReturnTraffic.lean#L130)
+- [`TriOctagon.ReturnTraffic.same_direction`](TriOctagon/ReturnTraffic.lean#L134)
+- [`TriOctagon.ReturnTraffic.source_unchanged`](TriOctagon/ReturnTraffic.lean#L144)
+- [`TriOctagon.ReturnTraffic.local_route_unchanged`](TriOctagon/ReturnTraffic.lean#L157)
+
+## ReturnZ · 10
+
+- [`TriOctagon.ReturnZ.staged_height`](TriOctagon/ReturnZ.lean#L30)
+- [`TriOctagon.ReturnZ.scale`](TriOctagon/ReturnZ.lean#L35)
+- [`TriOctagon.ReturnZ.half_height`](TriOctagon/ReturnZ.lean#L43)
+- [`TriOctagon.ReturnZ.half`](TriOctagon/ReturnZ.lean#L47)
+- [`TriOctagon.ReturnZ.fixed_half`](TriOctagon/ReturnZ.lean#L56)
+- [`TriOctagon.ReturnZ.horizontal`](TriOctagon/ReturnZ.lean#L61)
+- [`TriOctagon.ReturnZ.ahead120`](TriOctagon/ReturnZ.lean#L70)
+- [`TriOctagon.ReturnZ.back120`](TriOctagon/ReturnZ.lean#L74)
+- [`TriOctagon.ReturnZ.ahead60`](TriOctagon/ReturnZ.lean#L79)
+- [`TriOctagon.ReturnZ.back60`](TriOctagon/ReturnZ.lean#L84)
 
 ## Returning · 15
 

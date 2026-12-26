@@ -18,6 +18,7 @@ These are standalone mathematical simulations. They give readers, writers, senso
 | [14](NGI_14_20261226/README.md) | Reuse counter positions to hold two lessons | [Nine states](NGI_14_20261226/Nine.html) |
 | [15](NGI_15_20261226/guard/README.md) | Choose a lesson using spring contacts | [When the rhythm changes](NGI_15_20261226/Rhythm.html) |
 | [16](NGI_15_20261226/prediction/README.md) | Pause predictions while retaining both lessons | [Policy comparison](NGI_15_20261226/Rhythm.html) |
+| [17](NGI_17_Mirror/README.md) | Does turning the upper half over improve reception at equal contact cost? | [Torus return](../notebook/047_Torus_Return/README.md) · [Proofs](../lean/TORUS_RETURN.md) |
 
 ## Reproduction
 

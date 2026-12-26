@@ -647,3 +647,11 @@ public import TriOctagon.OpposedDrive
 public import TriOctagon.FocusScaling
 public import TriOctagon.Midplane
 public import TriOctagon.PredictiveDoubt
+public import TriOctagon.ReturnGates
+public import TriOctagon.ReturnIdentity
+public import TriOctagon.ReturnZ
+public import TriOctagon.ReturnPath
+public import TriOctagon.MirrorControl
+public import TriOctagon.ReturnTraffic
+public import TriOctagon.ContactBudget
+public import TriOctagon.ReturnPorts

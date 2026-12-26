@@ -1,0 +1,13 @@
+delay,mode,n,own,cyclic,other
+5,relative,192,69,90,98
+5,bearing,192,180,192,0
+5,parity,192,187,63,32
+15,relative,192,69,90,99
+15,bearing,192,181,192,0
+15,parity,192,172,62,34
+30,relative,192,170,73,41
+30,bearing,192,192,185,0
+30,parity,192,167,63,36
+4096,relative,128,0,0,0
+4096,bearing,128,125,126,0
+4096,parity,128,0,0,0

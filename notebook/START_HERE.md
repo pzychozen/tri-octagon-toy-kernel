@@ -2,6 +2,10 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
+**047 · Torus return**
+
+[Follow a packet from one gap to another](047_Torus_Return/README.md) · [Twelve openings](047_Torus_Return/gates.md) · [Recognizing a return](047_Torus_Return/identity.md). Step through a reversal, then compare the effects of changing the delay and sharing one radius.
+
 **046 · Torus focus**
 
 [Explore three rings and a shared center](046_Toroidal_Focus/README.md) · [Field model](TriOcta_Lab/FOCUS_FIELD.md) · [Read the saved run](TriOcta_Lab/FOCUS_RUN.md). Swap two end drives to test why an unchanged coupling product can hide a displaced focus.
@@ -391,4 +395,4 @@ The untouched local source copy matches the supplied PDF from Downloads. Its SHA
 
 ## Local research context
 
-For Tri-Octagon work, follow the [workspace instructions](../../AGENTS.md) and [reference entry point](../../START_HERE.md). Use the reference to locate earlier checks and precise sources. Label any later knowledge separately so it cannot silently become a premise of an earlier paper. Run Python and application checks in Command Prompt after `conda activate torment`.
+Use the [science atlas](045_Science_Atlas/README.md) and [Lean claim register](../lean/COVERAGE.md) to locate earlier checks and precise sources. Label any later knowledge separately so it cannot silently become a premise of an earlier paper. Run Python and application checks in Command Prompt after `conda activate torment`.

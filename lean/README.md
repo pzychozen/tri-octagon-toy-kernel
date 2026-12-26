@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[Torus return and mirrored reception](TORUS_RETURN.md) adds 107 results across eight modules. Follow the exact path from a welded gap to its destination, or see why the timing of a pole reversal can leave every eligible route unchanged.
+
 [Memory, prediction and torus focus](NGI_FOCUS.md) covers eight additional modules, including a bound on how many vertices can lie on the same plane. The 117 named results supplement the original 236-claim register. The register tracks selected mathematical statements from the atlas. Indexing a paper does not verify all its equations.
 
 See [further proofs](FOLLOWUP.md) for the extension from the original modules to full claim statements, including the zero-channel counterexample.

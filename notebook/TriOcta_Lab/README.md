@@ -2,6 +2,8 @@
 
 A local Windows application for the author's TriOcta v4.0 experiments. **One TORMENT state is shown at two sizes.** The simulation and all output stay on this machine.
 
+**[Torus return](../047_Torus_Return/README.md)** follows packets between six triangular gaps. Run [Start Return.cmd](Start%20Return.cmd) or open **Torus return**. Choose **Use seed 24** and **Exchange** to see the first reversal at tick 19. Compare own and shifted signals, then export the ledger. This observer only reads recorded states.
+
 **[Torus focus](../046_Toroidal_Focus/README.md)** is an independent workspace. Run [Start Focus.cmd](Start%20Focus.cmd) to open the three-ring experiment directly. Compare [geometry](FOCUS_FIT.md), [the proposed pressure field](FOCUS_FIELD.md) and [recorded channel balance](FOCUS_RUN.md).
 
 ## Open the lab

@@ -13,17 +13,19 @@
 <link rel="stylesheet" href="/portal-gate.css">
 <link rel="stylesheet" href="/atlas.css">
 <link rel="stylesheet" href="/focus.css">
+<link rel="stylesheet" href="/return.css">
 <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/observers.css"><link rel="stylesheet" href="/srg.css"><script type="module" src="/app.js"></script></head>
 <body>
 <header>
 <div class="brand"><img src="/mark.svg" alt="">TriOcta <b>Lab</b></div>
-<nav><button data-tab="observe" class="on">Observatory</button><button data-tab="observations">Observations</button><button data-tab="focus">Torus focus</button><button data-tab="atlas">Math atlas</button><button data-tab="srg" disabled>SRG replay</button><button data-tab="water" disabled>Water &amp; Z</button><button data-tab="sims" disabled>SIMS</button><button data-tab="flow" disabled>Flow lab</button><button data-tab="timeLab">Recursive time</button><button data-tab="scan">Scans</button><button data-tab="archive">Run library <span id="runCount">0</span></button></nav>
+<nav><button data-tab="observe" class="on">Observatory</button><button data-tab="observations">Observations</button><button data-tab="focus">Torus focus</button><button data-tab="returnLab">Torus return</button><button data-tab="atlas">Math atlas</button><button data-tab="srg" disabled>SRG replay</button><button data-tab="water" disabled>Water &amp; Z</button><button data-tab="sims" disabled>SIMS</button><button data-tab="flow" disabled>Flow lab</button><button data-tab="timeLab">Recursive time</button><button data-tab="scan">Scans</button><button data-tab="archive">Run library <span id="runCount">0</span></button></nav>
 <div class="host"><i></i>TORMENT <span>LOCAL</span></div><button class="plain" id="about">Guide</button><button class="plain" id="exit">Quit</button>
 </header>
 <div id="activity" hidden><i></i><button id="activityText"></button><span id="activityDetail"></span><button class="danger" id="stop">Stop run</button></div>
 <main id="labClosed" hidden><section class="panel workspace" style="grid-column:1/-1">
 <h1>Lab closed</h1><p>The local server has stopped. Your runs are saved. You can close this tab.</p>
 </section></main>
+<main id="returnLab" hidden aria-label="Torus return"></main>
 <main id="focus" hidden aria-label="Torus focus"></main>
 <main id="atlas" hidden aria-label="Math atlas"></main>
 <main id="observe">

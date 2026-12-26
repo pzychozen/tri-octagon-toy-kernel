@@ -196,6 +196,7 @@ class Handler(BaseHTTPRequestHandler):
                         "water.js","water.css","sheets.js","sims.js","sims.css","sims-plots.js",
                         "flow.js","flow-math.js","flow-plots.js","flow.css",
                         "time-lab.js","time-math.js","time-worker.js","time-plots.js","time.css",
+                        "return.js","return-gates.js","return-flow.js","return-identity.js","return-draw.js","return.css","return-results.json",
                         "focus.js","focus.css","focus-field.js","focus-fit.js","focus-run.js","focus-draw.js",
                         "atlas.js","atlas.css","atlas-view.js","atlas-sources.js","atlas-data.json","atlas-mesh.js",
                         "atlas-papers.js","atlas-desktop.js","atlas-research.js","atlas-srg.js","atlas-cover.js",
@@ -310,6 +311,7 @@ class Handler(BaseHTTPRequestHandler):
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--port",type=int,default=0)
+    parser.add_argument("--return-lab",action="store_true",help="Open the isolated torus circulation observer")
     parser.add_argument("--focus",action="store_true",help="Open the isolated torus focus workspace")
     parser.add_argument("--no-browser",action="store_true")
     args=parser.parse_args()
@@ -322,7 +324,7 @@ if __name__=="__main__":
         print(url,flush=True)
         print("Keep this console open. Use Quit in the lab to stop the server.",flush=True)
         if not args.no_browser:
-            webbrowser.open(url+("#focus" if args.focus else ""))
+            webbrowser.open(url+("#return" if args.return_lab else "#focus" if args.focus else ""))
         try:
             server.serve_forever()
         except KeyboardInterrupt:
