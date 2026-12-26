@@ -1,0 +1,54 @@
+study ['initial', 'replication']
+actual/cue 110929 16352 16228 15930 66 66 16228 15930
+local 0 0 0 110884 66 33 78
+side 0 0 0 188647 85 79137 1419
+never 1483 675 31 110054 0 760 1635
+simple 0 0 0 112177 108 1844 596
+hold256 1483 675 31 110054 0 760 1635
+periodicMean 132.0 50688.0 3520.0 1660.625 1660.625 26052.375 6.362 2.843 3168.0
+{'blindUseful': 1760.0, 'episodes': 6336.0, 'paid': 50688.0, 'cueChecks': 0.0, 'available': 13285.0, 'reached': 3168.0, 'right': 1660.625, 'missed': 11624.375, 'possible': 3520.0, 'detected': 1660.625, 'falseMixed': 26052.375, 'partsForeign': 47520.0, 'falseAll': 27960.0, 'falseEpisodes': 6234.0, 'preFalse': 3043.125, 'noLook': 3168.0, 'nullDetections': 0.0, 'nonempty': 3168.0, 'wait4': 10008.625, 'lag': 2571.125, 'ticks': 10565.375, 'excess': 2408.25}
+p0 132.0 50688 3520 1728 1728 23317 6.624 2.827 3168
+only 132.0 29232 3520 1728 1728 23711 6.64 2.827 4126
+cue 132.0 50688 3520 1728 1728 26711 6.64 2.827 2974
+{'blindUseful': 1570, 'episodes': 6336, 'paid': 50688, 'cueChecks': 200400, 'available': 13285, 'reached': 3555, 'right': 1728, 'missed': 11557, 'possible': 3520, 'detected': 1728, 'falseMixed': 26711, 'partsForeign': 47133, 'falseAll': 28992, 'falseEpisodes': 6192, 'preFalse': 3144, 'noLook': 2974, 'nullDetections': 0, 'nonempty': 3362, 'wait4': 9952, 'lag': 2784, 'ticks': 11474, 'excess': 2614}
+never 132.0 0 3520 0 0 0 0.0 4.0 6336
+study ['g660']
+actual/cue 26744 24064 24163 24023 0 0 24163 24023
+local 0 0 0 26744 0 0 0
+side 0 0 0 26744 0 0 0
+never 0 0 0 26744 0 0 0
+simple 0 0 0 26744 0 0 0
+hold256 0 0 0 26744 0 0 0
+periodicMean 64.0 24576.0 2383.0 1143.5 1143.5 15719.625 6.14 2.817 1536.0
+p0 64.0 24576 2383 1176 1176 14147 6.327 2.807 1536
+only 64.0 18240 2383 1176 1176 14980 6.327 2.807 1651
+cue 64.0 24576 2383 1176 1176 15640 6.327 2.807 1436
+never 64.0 0 2383 0 0 0 0.0 4.0 3072
+fresh13 ['fresh']
+actual/cue 75229 11145 11065 10890 204 203 11067 10892
+local 6 8 7 75168 204 37 98
+side 13 17 7 128483 124 54949 1695
+never 2248 1610 38 74484 0 1675 2420
+simple 13 17 7 76624 208 1899 504
+hold256 2004 1471 38 74652 233 1631 2208
+fresh15 ['fresh']
+actual/cue 77572 12552 12470 12240 56 56 12470 12240
+local 0 0 0 77507 56 18 83
+side 71 0 1 130570 60 53897 899
+never 1127 644 26 76980 0 692 1284
+simple 0 0 0 78925 72 1544 191
+hold256 1198 644 26 76889 2 692 1375
+periodicMean 98.0 37632.0 2685.0 1268.625 1268.625 19106.375 6.423 2.841 2352.0
+{'blindUseful': 1342.5, 'episodes': 4704.0, 'paid': 37632.0, 'cueChecks': 0.0, 'available': 10149.0, 'reached': 2352.0, 'right': 1268.625, 'missed': 8880.375, 'possible': 2685.0, 'detected': 1268.625, 'falseMixed': 19106.375, 'partsForeign': 35280.0, 'falseAll': 20496.0, 'falseEpisodes': 4698.0, 'preFalse': 2200.5, 'noLook': 2352.0, 'nullDetections': 0.0, 'nonempty': 2352.0, 'wait4': 7626.75, 'lag': 1961.25, 'ticks': 8147.875, 'excess': 1841.25}
+p0 98.0 37632 2685 1314 1314 16773 6.633 2.829 2352
+only 98.0 22176 2685 1315 1315 16902 6.764 2.828 3031
+cue 98.0 37632 2685 1315 1315 19030 6.764 2.828 2226
+{'blindUseful': 1205, 'episodes': 4704, 'paid': 37632, 'cueChecks': 146352, 'available': 10149, 'reached': 2633, 'right': 1315, 'missed': 8834, 'possible': 2685, 'detected': 1315, 'falseMixed': 19030, 'partsForeign': 34999, 'falseAll': 20640, 'falseEpisodes': 4656, 'preFalse': 2227, 'noLook': 2226, 'nullDetections': 0, 'nonempty': 2478, 'wait4': 7592, 'lag': 2112, 'ticks': 8895, 'excess': 1974}
+never 98.0 0 2685 0 0 0 0.0 4.0 4704
+fresh17 ['fresh']
+actual/cue 70491 8721 8576 8424 205 203 8575 8423
+local 10 9 9 70416 205 45 120
+side 19 18 9 123211 124 54553 1833
+never 1875 1780 38 70272 0 1868 2087
+simple 19 18 9 71733 204 1790 548
+hold256 1727 1567 37 70222 233 1721 1990

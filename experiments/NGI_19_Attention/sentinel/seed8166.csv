@@ -1,0 +1,15 @@
+side,plan,slot,burstChecks,wakeAt,outerMatches
+lower,fixed,0,,,
+lower,fixed,1,,,
+lower,fixed,2,,,
+lower,fixed,3,162|198,163|199,174|186
+lower,fixed,4,,,
+lower,fixed,5,,,
+lower,cycle,6,186,187,198
+upper,fixed,0,,,
+upper,fixed,1,,,
+upper,fixed,2,,,
+upper,fixed,3,,,
+upper,fixed,4,,,
+upper,fixed,5,,,
+upper,cycle,6,,,

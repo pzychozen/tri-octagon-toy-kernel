@@ -655,3 +655,6 @@ public import TriOctagon.MirrorControl
 public import TriOctagon.ReturnTraffic
 public import TriOctagon.ContactBudget
 public import TriOctagon.ReturnPorts
+public import TriOctagon.EncounterPins
+public import TriOctagon.ObserverCue
+public import TriOctagon.SpringClock

@@ -1,0 +1,76 @@
+{
+  "seed_delays": 608,
+  "matched_window_fields": 480,
+  "matched_events": {
+    "hits": 1319339,
+    "good": 218435,
+    "meetings": 1199721,
+    "flips": 1452,
+    "routes": 1824
+  },
+  "seed8166": {
+    "gained": 71,
+    "first": 161,
+    "last": 347,
+    "flips": [
+      [
+        26
+      ],
+      [
+        334,
+        462
+      ],
+      [
+        334,
+        454
+      ]
+    ],
+    "scores": {
+      "162": 0.9908915610550625,
+      "174": 0.9939443061705571,
+      "186": 0.9958456336295551,
+      "198": 0.9970478784962866
+    }
+  },
+  "fresh_windows": {
+    "13": {
+      "eligible": 100,
+      "possible": 2886,
+      "detections": {
+        "p0": 1405,
+        "p7": 1476,
+        "periodicMean": 1363.875,
+        "cue": 1422,
+        "only": 1422
+      },
+      "extra_reads": 15744,
+      "extra_false": 2168
+    },
+    "15": {
+      "eligible": 98,
+      "possible": 2685,
+      "detections": {
+        "p0": 1314,
+        "p7": 1348,
+        "periodicMean": 1268.625,
+        "cue": 1315,
+        "only": 1315
+      },
+      "extra_reads": 15456,
+      "extra_false": 2128
+    },
+    "17": {
+      "eligible": 88,
+      "possible": 3078,
+      "detections": {
+        "p0": 1488,
+        "p7": 1516,
+        "periodicMean": 1458.125,
+        "cue": 1503,
+        "only": 1503
+      },
+      "extra_reads": 11184,
+      "extra_false": 2284
+    }
+  }
+}

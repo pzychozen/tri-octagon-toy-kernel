@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5414 named public theorems in 655 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5451 named public theorems in 658 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -2665,6 +2665,19 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Enclose.small`](TriOctagon/Enclose.lean#L104)
 - [`TriOctagon.Enclose.Covers.advance`](TriOctagon/Enclose.lean#L112)
 
+## EncounterPins · 10
+
+- [`TriOctagon.EncounterPins.next_change`](TriOctagon/EncounterPins.lean#L20)
+- [`TriOctagon.EncounterPins.pole_from_count`](TriOctagon/EncounterPins.lean#L26)
+- [`TriOctagon.EncounterPins.parity_only`](TriOctagon/EncounterPins.lean#L36)
+- [`TriOctagon.EncounterPins.overlap`](TriOctagon/EncounterPins.lean#L44)
+- [`TriOctagon.EncounterPins.selected_pin`](TriOctagon/EncounterPins.lean#L52)
+- [`TriOctagon.EncounterPins.correct_sign`](TriOctagon/EncounterPins.lean#L66)
+- [`TriOctagon.EncounterPins.sign_identifiable`](TriOctagon/EncounterPins.lean#L69)
+- [`TriOctagon.EncounterPins.recover_source`](TriOctagon/EncounterPins.lean#L75)
+- [`TriOctagon.EncounterPins.current_iff`](TriOctagon/EncounterPins.lean#L84)
+- [`TriOctagon.EncounterPins.same_letters`](TriOctagon/EncounterPins.lean#L91)
+
 ## EnergyFlow · 5
 
 - [`TriOctagon.EnergyFlow.cap_eq`](TriOctagon/EnergyFlow.lean#L19)
@@ -4401,6 +4414,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.ObserverClock.comparisons`](TriOctagon/ObserverClock.lean#L117)
 - [`TriOctagon.ObserverClock.decode`](TriOctagon/ObserverClock.lean#L126)
 - [`TriOctagon.ObserverClock.terminal`](TriOctagon/ObserverClock.lean#L136)
+
+## ObserverCue · 12
+
+- [`TriOctagon.ObserverCue.odd_inner`](TriOctagon/ObserverCue.lean#L21)
+- [`TriOctagon.ObserverCue.odd_score`](TriOctagon/ObserverCue.lean#L28)
+- [`TriOctagon.ObserverCue.even_score`](TriOctagon/ObserverCue.lean#L37)
+- [`TriOctagon.ObserverCue.indistinguishable`](TriOctagon/ObserverCue.lean#L45)
+- [`TriOctagon.ObserverCue.half_turn`](TriOctagon/ObserverCue.lean#L54)
+- [`TriOctagon.ObserverCue.forecast_disagrees`](TriOctagon/ObserverCue.lean#L59)
+- [`TriOctagon.ObserverCue.two_turns`](TriOctagon/ObserverCue.lean#L67)
+- [`TriOctagon.ObserverCue.common_turn`](TriOctagon/ObserverCue.lean#L72)
+- [`TriOctagon.ObserverCue.relative_readout`](TriOctagon/ObserverCue.lean#L77)
+- [`TriOctagon.ObserverCue.opposed_quarters`](TriOctagon/ObserverCue.lean#L81)
+- [`TriOctagon.ObserverCue.mirror_prepared`](TriOctagon/ObserverCue.lean#L85)
+- [`TriOctagon.ObserverCue.mirror_ambiguity`](TriOctagon/ObserverCue.lean#L88)
 
 ## OpeningClearance · 12
 
@@ -6479,6 +6507,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Splitting.H_zero`](TriOctagon/Splitting.lean#L291)
 - [`TriOctagon.Splitting.source_gain`](TriOctagon/Splitting.lean#L295)
 - [`TriOctagon.Splitting.source_splits`](TriOctagon/Splitting.lean#L323)
+
+## SpringClock · 15
+
+- [`TriOctagon.SpringClock.residual_exact`](TriOctagon/SpringClock.lean#L20)
+- [`TriOctagon.SpringClock.invisible_iff`](TriOctagon/SpringClock.lean#L25)
+- [`TriOctagon.SpringClock.residual_error`](TriOctagon/SpringClock.lean#L31)
+- [`TriOctagon.SpringClock.detectable`](TriOctagon/SpringClock.lean#L38)
+- [`TriOctagon.SpringClock.fits_sweep`](TriOctagon/SpringClock.lean#L52)
+- [`TriOctagon.SpringClock.count_samples`](TriOctagon/SpringClock.lean#L57)
+- [`TriOctagon.SpringClock.decode`](TriOctagon/SpringClock.lean#L61)
+- [`TriOctagon.SpringClock.one_way`](TriOctagon/SpringClock.lean#L72)
+- [`TriOctagon.SpringClock.known_delay`](TriOctagon/SpringClock.lean#L80)
+- [`TriOctagon.SpringClock.delay_ambiguity`](TriOctagon/SpringClock.lean#L86)
+- [`TriOctagon.SpringClock.equal_delays`](TriOctagon/SpringClock.lean#L95)
+- [`TriOctagon.SpringClock.split_correct_iff`](TriOctagon/SpringClock.lean#L101)
+- [`TriOctagon.SpringClock.unique_split_iff`](TriOctagon/SpringClock.lean#L108)
+- [`TriOctagon.SpringClock.marker_period`](TriOctagon/SpringClock.lean#L124)
+- [`TriOctagon.SpringClock.marker_wait`](TriOctagon/SpringClock.lean#L128)
 
 ## Stability · 10
 

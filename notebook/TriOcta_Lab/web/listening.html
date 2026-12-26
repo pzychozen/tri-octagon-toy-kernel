@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NGI 21 · Listening at the gaps</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--base:#080f18;--pane:#0e1926;--line:#24384c;--text:#edf5fc;--muted:#a5bacd;--jade:#65e7cd;--amber:#ffc381;--pink:#ff88aa;--blue:#7bafff}
+body{margin:0;background:var(--base);color:var(--text);font:14px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header>div{width:min(1490px,96%);margin:auto}header{background:#0b141f;border-bottom:1px solid var(--line)}
+.row,nav,.group,.rowwrap,header>div{display:flex;align-items:center;gap:9px}.row,header>div{justify-content:space-between}.rowwrap,.group{flex-wrap:wrap}
+header>div{min-height:62px;gap:16px}.brand{font-size:19px;font-weight:700;letter-spacing:-.7px;display:flex;align-items:center;gap:10px}.brand span{color:var(--jade);font-weight:400;margin-left:-6px}
+small,p,.hint{color:var(--muted)}p{margin:6px 0 0}small,.hint{font-size:12px}
+button,select,input[type=number],a.button{font:inherit;font-size:13px;color:var(--text);border:1px solid #304961;background:#122234;border-radius:7px;min-height:34px;padding:6px 11px;cursor:pointer;transition:background .14s}
+button:hover,select:hover,a.button:hover{background:#20374a;border-color:#477182}button[aria-pressed=true],button.active{background:#183e42;color:#94fae7;border-color:#31746c}button.primary{font-weight:650;background:var(--jade);color:#062923;border:0}
+nav{gap:22px}nav button{border:0;background:transparent;border-radius:0;color:var(--muted);font-size:14px;padding:18px 0;border-bottom:2px solid transparent}
+nav button[aria-pressed=true]{background:none;color:var(--jade);border-bottom-color:var(--jade)}
+h1,h2,h3{margin:0;line-height:1.22}h1{font-size:clamp(24px,2.3vw,33px);letter-spacing:-.8px}h2{font-size:18px}h3,.tag{text-transform:uppercase;letter-spacing:1.4px;font-size:11px;color:var(--muted);font-weight:650}.tag{color:var(--jade)}
+.intro{margin:20px 0 16px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 334px;gap:14px;align-items:start}
+article,aside{border:1px solid var(--line);border-radius:14px;background:var(--pane);overflow:hidden}
+.left{display:grid;gap:12px;min-width:0}.stage{background:radial-gradient(ellipse at 46% 47%,#152b3d,#0a1422 76%);position:relative}
+.toolbar,.legend{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;flex-wrap:wrap}
+.legend{background:#0b1624;border-top:1px solid var(--line);justify-content:center;gap:18px;font-size:13px}
+.legend label{display:flex;align-items:center;gap:6px;cursor:pointer}input[type=checkbox]{margin:0;accent-color:currentColor}
+#space,#flow{width:100%;height:clamp(402px,52vh,680px);display:block;touch-action:none;cursor:grab}#space:active{cursor:grabbing}
+canvas{display:block;width:100%}#timeline{height:70px;cursor:crosshair;touch-action:none}#section{height:190px}
+.side,.pad{padding:16px}.side+.side{border-top:1px solid var(--line)}
+.side .row,.side h3{margin-bottom:10px}.side .row:last-child{margin-bottom:0}
+#width{width:100px;text-align:right}.unit{color:var(--muted);margin-left:4px}
+#theta{font:500 26px Consolas,monospace;color:var(--jade)}output,b{font-weight:600}
+input[type=range]{margin:6px 0 10px;width:100%;accent-color:var(--jade);cursor:pointer}
+.swatches{display:flex;flex-wrap:wrap;gap:6px}.swatches button{flex:1;padding:4px 7px}small strong{color:var(--text)}.gold{color:var(--amber)}.green{color:var(--jade)}.blue{color:var(--blue)}.rose{color:var(--pink)}
+#readout{font:14px Consolas,monospace;color:var(--amber)}
+#summary{min-height:43px;color:var(--muted);font-size:13px}.legend input{width:14px;height:14px}
+#play{min-width:93px}#band{font-size:13px}
+.foot{margin:16px 0 24px;color:var(--muted);font-size:13px;max-width:990px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cards article{padding:22px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 5px}td:first-child,th:first-child{text-align:left}th{color:var(--muted);font-weight:500;font-size:12px}
+#angles{height:200px}.highlight{color:var(--jade);font-size:18px;margin:13px 0}#axis{flex:1;min-width:80px}#returns{margin-top:16px}.scroll{overflow-x:auto}#returns table{min-width:570px}#pairTitle{font-size:21px}
+[hidden]{display:none!important}a{color:var(--jade)}
+@media(max-width:960px){.workspace,.cards{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}aside .side:last-child{grid-column:1/-1}header .tag{display:none}.intro{margin:14px 0}#space,#flow{height:440px}}
+@media(max-width:630px){header>div{flex-wrap:wrap;justify-content:center;gap:0;padding-top:8px}.brand{width:100%;justify-content:center;font-size:17px}nav button{padding:10px 0}aside{display:block}#space,#flow{height:345px}.toolbar .group{gap:5px}.legend{gap:10px;font-size:12px}.intro{flex-wrap:wrap}.pad,.cards article{padding:12px}.rowwrap{gap:6px}.toolbar button{padding:5px 9px}#readout{font-size:12px}#turns{margin-top:6px}.wrap{flex-wrap:wrap} .tag{font-size:10px}#band{font-size:12px}}
+
+#pins,#sweep,#packets{width:100%;display:block}#pins{height:315px}#sweep{height:206px}#packets{height:180px}
+#dialBox{padding:18px;background:radial-gradient(ellipse at 50% 35%,#132b40,#0c1725 84%)}
+#steps{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px}
+#steps button{padding:9px 0;line-height:1.2;min-width:0;background:#102133}
+#steps b,#steps small{display:block;font-size:12px;margin-bottom:7px}
+#steps .active{outline:1px solid var(--jade);background:#1b3946}
+#steps .in{color:#86d2ff}.hi{color:var(--pink)}.num{font:21px Consolas,monospace;color:var(--jade)}
+#steps small{font-size:10px;color:var(--muted);margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.grid3>article{padding:17px}.grid3 h2{margin:9px 0}
+.bartext{padding:13px 4px;line-height:1.55;color:var(--muted)}
+#sensorRoute{font-size:20px;margin-bottom:8px}.pulse span{display:inline-block;min-width:10px}
+.statNum{font-size:23px;color:var(--jade);font-weight:500;margin-right:4px}
+#sensors td:nth-child(2),#sensors th:nth-child(2),#sensors td:nth-child(3),#sensors th:nth-child(3){text-align:center}
+#sensors tr.chosen{background:#1a333e}
+select{max-width:100%}.bartext b{color:var(--text)}.line{margin-top:12px}
+#spring .workspace{grid-template-columns:minmax(0,1fr) 355px}
+#reportRows{margin-top:10px}
+#scopeNote{padding:7px 0 0}.tiny{font-size:12px;color:var(--muted)}
+.noOuter [data-grade]{display:none}
+@media(max-width:1000px){#spring .workspace,.grid3{grid-template-columns:1fr}#pins{height:245px}}
+@media(max-width:610px){#dialBox{padding:10px}#pins{height:164px}#steps{gap:2px}#steps small{font-size:8px;writing-mode:vertical-rl;margin:auto}#steps b{font-size:10px}#sensors{font-size:12px}.line{gap:5px} #sensors td,#sensors th{padding:8px 3px}#reportRows{min-width:515px}#packets{height:172px}}
+</style></head>
+<body><header><div><div class="brand"><svg width="31" height="32" viewBox="0 0 32 32" fill="none" stroke="#63e7ca" stroke-width="1.4"><circle cx="16" cy="16" r="14"/><path d="M16 2 28 23 4 23Z M16 30 28 9 4 9Z"/><circle cx="16" cy="16" r="3"/></svg>TriOcta <span>Lab</span></div>
+<nav><button id="observe" aria-pressed="true">Arrival pins</button><button id="link" aria-pressed="false">Spring link</button></nav><span class="tag">047 Exchange &nbsp; / &nbsp; NGI 21</span></div></header>
+<main>
+<section id="listen"><div class="intro row wrap"><div><h1>Which gap heard it?</h1><p>Seed 24 · Each clock shows the last 15 ticks. A return can leave a trace even when its message fails.</p></div>
+<label class="group"><input id="blind" type="checkbox">Hide outer records</label></div>
+<div class="workspace"><div class="left">
+<article id="dialBox"><div class="row wrap"><div class="group"><button data-at="2204">2,204 · held</button><button data-at="2258">2,258 · flipped</button></div>
+<div class="rowwrap"><button id="prev" aria-label="Previous contact">‹</button><span id="tValue" class="num"></span><button id="next" aria-label="Next contact">›</button></div></div>
+<canvas id="pins" aria-label="Three dials showing launch, forecast due and observed arrivals"></canvas>
+<div class="rowwrap" style="justify-content:center;gap:16px"><span data-grade class="gold">● Outbound</span><span data-grade class="green">● Expected</span><span class="rose">● Observed</span><small>Newest at 12 o’clock</small></div>
+<input class="line" id="time" type="range" min="0" max="4999" step="1" value="2204" aria-label="Tick">
+<div class="row"><small><span data-grade>Launch, due, heard · </span>U upper / L lower</small><button id="play" class="primary">▶ Play</button></div>
+<div id="steps" class="line"></div><div id="tip" class="bartext"></div>
+</article>
+<article class="pad"><div class="row wrap"><h2>Two rejected returns</h2><small>Same final sign · different transitions</small></div>
+<table id="sensors"><thead><tr><th>Tick</th><th>Bearing</th><th>Pole</th><th>Heard</th><th>Inferred exit</th><th data-grade>Actual exit</th></tr></thead><tbody id="witness"></tbody></table>
+<p>Each tick belongs to a different flight. The original launch occurred 15 ticks earlier. Select a tick to inspect it.</p></article>
+</div>
+<aside><div class="side"><h3>Inner sensor</h3>
+<select id="sensor" aria-label="Sensor model"><option value="local">Bearing + pole change</option><option value="sure">Skip ambiguous bearings</option><option value="nearest">Nearest pin only</option><option value="stale">Transition one tick late</option><option value="reverse">Invert measured change</option></select>
+<canvas id="sweep" aria-label="Angular reach and active bearing"></canvas>
+<div class="row"><small>Bearing</small><b id="degrees"></b></div><div class="row"><small>Pins in reach</small><b id="eligible"></b></div><div class="row"><small>Actual transition</small><b id="pole"></b></div>
+<div class="row"><small>Inner reading</small><b id="heard" class="rose"></b></div><div data-grade class="row"><small>Content verdict</small><b id="verdict"></b></div>
+</div><div class="side"><h3>Trace the source</h3><select id="source" aria-label="Source method"><option value="delay">Both pole histories · 15 ticks</option><option value="current">Current pole only</option><option value="times">Arrival letters · online</option><option value="later">Arrival letters · later evidence</option></select>
+<div id="sensorRoute" class="highlight"></div><p id="logic"></p>
+<div data-grade class="row line"><small>Recorded departure</small><b id="actual" class="gold"></b></div></div>
+<div data-grade class="side"><h3>Current sensor · Seed 24</h3><div class="row"><small>Correct pins</small><b id="good" class="green"></b></div><div class="row"><small>Wrong pins</small><b id="bad" class="rose"></b></div><div class="row"><small>Declined</small><b id="decline"></b></div><small>These scores use the grader. The inner decoder never reads them.</small></div>
+</aside></div>
+<div class="grid3">
+<article><h3>Bearing alone</h3><h2>44° of overlap</h2><p>Each pin reaches 82° to either side. Two adjacent pins are 120° apart. When both can hear a pulse, a local reversal tells the inner reader whether the nearest one actually received it.</p></article>
+<article><h3>Arrivals only · 256 runs</h3><h2>24,434 now · 176,563 later</h2><p>Given only times and arrival letters with both starting signs positive, waiting 15 ticks made many more sources identifiable. Even the full record left some undecided.</p></article>
+<article><h3>Local transitions included</h3><h2>220,844 of 220,844</h2><p>All observed routes were recovered with both ends’ transitions, known initial signs and fixed flight time. If the receiver misses a reversal, its history can be wrong.</p></article>
+</div><p class="foot">The inner reader sees a contact pulse, its end, the unrounded bearing and a local change on that end. The transition is informative because 047 already compares the incoming gap with the active one. The arrival-letter controls use the validated incoming letters only. No source ID, hidden payload or launch record is needed to update the inner reading.</p></section>
+<section id="spring" hidden><div class="intro"><h1>Can the clocks synchronize?</h1><p>The inner clock reports what it heard through a spring. The outer clock returns a correction or asks it to wait.</p></div>
+<div class="workspace"><div class="left">
+<article class="pad"><div class="row wrap"><h2>Follow the exchange</h2><select id="kind" aria-label="Protocol"><option value="duration">NGI 07 · duration</option><option value="slots">047 · reserved openings</option></select></div>
+<p id="method"></p>
+<canvas id="packets" aria-label="Recorded spring pulses in both directions for seed 25100"></canvas>
+<input type="range" min="0" max="173" id="cursor" aria-label="Spring tick" value="141">
+<div class="row wrap"><div class="rowwrap"><button id="prevBit">‹</button><span class="num" id="clock"></span><button id="nextBit">›</button></div>
+<button id="first">Read report</button><button id="reply">Read reply</button></div>
+<div class="grid3"><div><small>Inner dial</small><div id="inside" class="statNum"></div></div><div><small>Outer dial</small><div id="outside" class="statNum"></div></div><div><small>Offsets remaining</small><div id="survivors" class="statNum"></div></div></div>
+<p id="packetInfo"></p><p class="hint">Seed 25,100 · Clean run. The plot shows the entire recorded exchange. Moving the cursor changes which observations are available to the reader.</p></article>
+<article class="pad"><div class="row wrap"><h2>What if we send only the dial position?</h2><span class="tag">35 ticks per sweep</span></div>
+<div class="row line"><small>Sender slot</small><b id="slotRead"></b></div><input id="slot" type="range" min="0" max="14" value="7" aria-label="Sender slot">
+<div id="symbol" style="display:flex;gap:3px;height:26px"></div>
+<p id="symbolText"></p><p>The compact version sends the clock label directly. The report above uses arrival patterns. Both require deliberate modulation.</p></article></div>
+<aside><div class="side"><h3>128 additional preparations</h3>
+<select id="stress" aria-label="Channel test"><option value="normal0">Clean arrivals</option><option value="normal25">25% observations lost</option><option value="normal50">50% observations lost</option><option value="blocked0">Block the spring</option><option value="nearest0">Nearest pin only</option><option value="sure0">Skip uncertain pins</option><option value="wrong0">1% transition errors</option><option value="noise0">Noise σ = 0.0001</option><option value="loud0">Noise σ = 0.0003</option></select>
+<div id="outcome" class="highlight"></div>
+<div id="resultsBar" style="display:flex;height:12px;border-radius:6px;overflow:hidden;margin:14px 0"></div><div id="results"></div>
+<small>Unresolved includes missing or invalid replies. Noise acts on the receiver’s motion measurements. The clock rate stays fixed.</small></div>
+<div class="side"><h3>Direct timing controls</h3><p>One coded sweep with a known delay aligned 3,375 of 3,375 trials. Two sweeps also aligned all 3,375 under unknown equal delays.</p><p>Assuming equal delays on a grid including unequal delays produced 1,470 wrong corrections. The conservative alternative declined 3,345 times and was correct on 30.</p></div>
+<div class="side"><h3>At the original scale</h3><p>At 0.84, one reserved lower opening when the sender reads zero worked 1,920 out of 1,920 times at known latency. One unaccounted tick invalidated all 1,920.</p></div>
+</aside></div>
+<p class="foot">The spring and gates are existing equations. Framing, scale or pulse control, switching directions and measurement logic are additions. The pattern experiment replays the 047 trajectory unchanged while the separate 042 spring states evolve. A timing correction is scored locally without changing the native kernel.</p></section>
+</main><script src="listening.js"></script></body></html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NGI 18 · After the encounter</title>
+<style>
+:root{color-scheme:dark;--teal:#68ead2;--amber:#ffb872;--pink:#ff88a1;--edge:#263849;--soft:#afc2d4}
+*{box-sizing:border-box}body{background:#091019;color:#edf5fc;font:15px/1.5 system-ui;margin:0}
+main{max-width:1130px;margin:auto;padding:32px 24px 55px}header,.line,.grid,.controls{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.line,header{justify-content:space-between}header{border-bottom:1px solid var(--edge);padding-bottom:18px}
+.tag,h3{font:bold 12px/1.45 ui-monospace,Consolas,monospace;letter-spacing:1.5px;color:var(--teal);text-transform:uppercase;margin:0}
+h1,h2{line-height:1.15;margin:0;letter-spacing:-.035em}h1{font-size:clamp(31px,5vw,51px);margin:23px 0 9px}
+h2{font-size:23px;margin:8px 0}p{color:var(--soft);margin:.5em 0;max-width:83ch}
+article{padding:22px;background:#101b28;border:1px solid var(--edge);border-radius:15px;margin-top:20px}
+select,button{font:inherit;font-size:14px;color:inherit;border-radius:7px;background:#17293b;border:1px solid #39536f;padding:8px 11px;max-width:100%;cursor:pointer}
+:focus-visible{outline:2px solid var(--teal)}button:hover{border-color:var(--teal)}label{font-size:13px;display:inline-grid;gap:4px;color:var(--soft)}
+svg{display:block;width:100%;max-height:302px}text{fill:var(--soft);font:14px system-ui}
+.grid{gap:25px}.grid>div{flex:1;min-width:260px}.grid .graph{flex:1.4}
+.strip{display:flex;gap:22px;flex-wrap:wrap;border-bottom:1px solid var(--edge);padding:15px 0;margin-bottom:13px}
+.strip b{display:block;color:var(--teal);font:600 21px/1.5 Consolas,monospace}small,footer{color:var(--soft)}
+strong,.teal{color:var(--teal)}.amber{color:var(--amber)}.red{color:var(--pink)}
+input{accent-color:var(--teal);width:100%}.tablebox{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+td,th{font-variant-numeric:tabular-nums;padding:9px 8px;text-align:right;border-bottom:1px solid var(--edge)}th{color:var(--soft);font-weight:500}
+tr>:first-child{text-align:left}tr.focus{background:#173431}.controls{margin:14px 0}
+.bar{background:linear-gradient(90deg,#21474a var(--w),transparent var(--w))}footer{padding:20px 0}a{color:var(--teal)}
+@media(max-width:570px){main{padding:17px 10px}article{padding:15px}.grid>div{min-width:100%}.grid{gap:6px}.controls{gap:9px}.strip{gap:11px}select{max-width:270px}.tablebox{margin-right:-12px}}
+</style>
+<main>
+<header><span class="tag">TriOcta Lab &nbsp; / &nbsp; NGI 18</span><small>Frozen trajectory · Offline evidence</small></header>
+<h1>After the encounter</h1>
+<p>A return can leave a trace even when its contents are rejected. Follow one packet, then see what the clock learns by changing its route.</p>
+<article>
+<div class="line"><div><h3>01 &nbsp; The pole as a record</h3><h2>What survived the quiet interval?</h2></div>
+<label>Seed 24 · Start 0°<select id="probe"></select></label></div>
+<div class="grid"><div class="graph"><svg viewBox="0 0 480 266" aria-label="Probe route from lower C to upper A or B" id="route"></svg></div>
+<div aria-live="polite"><div class="strip" id="receipt"></div><p id="meaning"></p>
+<p>All packets in transit and logs were removed. After 4,096 idle updates an external probe reads the direction. The recorded Z was silent at the first query.</p>
+<small>Initial lower pole known positive · Departure from lower C</small></div></div></article>
+<article>
+<h3>02 &nbsp; A single clock</h3><h2>Which rule found a match?</h2>
+<p>The same 5,000 samples with different choices. Flight time is 15 ticks. Hold fixes both poles, while the learner uses outcomes of earlier flights.</p>
+<div class="controls"><label>Start angle<select id="origin"><option value="base">30° · two directions</option><option value="zero">0° · one direction</option></select></label>
+<label>Compare with always flipping<select id="compare"></select></label><button id="end">Last tick</button></div>
+<div class="line"><strong id="cursor"></strong><small>Accumulated matches · <span class="teal">Selected rule</span> / <span class="amber">Always flip</span></small></div>
+<svg id="plot" viewBox="0 0 920 196" aria-label="Match counts over the first thousand ticks"></svg>
+<input aria-label="Inspect tick" type="range" min="0" max="4999" value="720" id="tick">
+<div class="strip" id="score"></div>
+<p id="ceiling"></p><small>The dashed line is the best final match count with full knowledge of the future. Coincident curves share the same values.</small>
+</article>
+<article><div class="line"><div><h3>03 &nbsp; Learning during flight</h3><h2>96 fresh receiver preparations</h2></div>
+<label>Test condition<select id="condition"></select></label></div>
+<p>Each rule gets the same launches. A contact can pass or fail the signature test. The mixed trials send some other-seed signatures without telling the learner.</p>
+<div class="tablebox"><table><thead><tr><th>Policy</th><th>Contacts</th><th>Own matches</th><th>False matches</th><th>Flips</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p id="compareNote"></p><small>Contact reward ignores the signature. Side-only learning receives the delayed match as reward but ignores the current verdict when choosing a direction.</small></article>
+<article><div class="line"><div><h3>04 &nbsp; The same individual packets?</h3><h2>Two rules frozen after rehearsal</h2></div>
+<label>Independent check<select id="bank"><option>Original 96</option><option>Fresh 64</option><option>64 at coupling 0.6600</option></select></label></div>
+<div class="strip" id="audit"></div><p id="savings"></p>
+<p>Both rules keep the upper departure at −120°. At a lower meeting, the side rule chooses +120°. The verdict rule chooses +120° for a match and −120° otherwise. These tied during rehearsal. The change in contact count was discovered afterward.</p>
+</article>
+<footer>Research observer · No native feedback · A match measures similarity. A copied signature can pass the same test.</footer>
+</main>
+<script>
+const data=/*DATA*/null
+const $=id=>document.getElementById(id),N=n=>n.toLocaleString('en-US')
+const card=(t,n)=>'<span><small>'+t+'</small><b>'+n+'</b></span>'
+const options=(id,map)=>$(id).innerHTML=Object.entries(map).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')
+const names={hold:'Never flip',always:'Always flip',ifYes:'Flip on match',ifNo:'Flip on rejection',learn:'Learn from verdicts',blind:'Side-only learning',fitTable:'Frozen verdict rule',fitSide:'Frozen side rule',touch:'Contact reward',touchWithBit:'Contact reward + verdict',sham:'Random context',earlyFreeze:'Freeze at tick 256',positive:'Prefer +120°',coin:'Random sign'}
+options('probe',{actual:'Original rejection',dropped:'No arrival',cyclic:'Channels shifted',compatible:'Compatible replacement',empty:'Empty payload',wrongGap:'Blocked arrival',flipOff:'Rejection with flip disabled',prefix2:'Two rejected meetings',prefix3:'Three rejected meetings',prefix71:'All 71 meetings'})
+function probe(){
+ const r=data.probe.find(x=>x.condition===$('probe').value),left=r.probe==='UA',x=left?96:384
+ $('route').innerHTML='<path d="M96 60 L384 60 L240 214 Z" stroke="#39536a" fill="none" stroke-dasharray="5 5"/>'+
+ '<ellipse cx="240" cy="60" rx="172" ry="38" fill="none" stroke="#2d6670" stroke-width="2"/><ellipse cx="240" cy="214" rx="78" ry="21" fill="none" stroke="#895a37" stroke-width="2"/>'+
+ '<path d="M240 214 Q'+x+' 183 '+x+' 60" stroke="#68ead2" stroke-width="4" fill="none"/><path d="M'+(x-7)+' 84 l7 -17 7 17" stroke="#68ead2" fill="none" stroke-width="3"/>'+
+ [[96,60,'Upper A'],[384,60,'Upper B'],[240,214,'Lower C']].map(([cx,cy,label])=>'<circle cx="'+cx+'" cy="'+cy+'" r="9" fill="'+(cx===240?'#ffb872':cx===x?'#68ead2':'#375268')+'"/><text x="'+cx+'" y="'+(cy===60?18:254)+'" text-anchor="middle">'+label+'</text>').join('')+
+ '<text x="240" y="126" text-anchor="middle" style="font-size:21px;fill:#fff">'+(left?'−':' +')+' pole</text>'
+ $('receipt').innerHTML=card('At tick '+r.cut,r.verdict)+card('Score',r.score===''?'—':r.score.toFixed(3))+card('Probe at '+r.idleThrough,r.probe)
+ $('meaning').textContent=(left?'Odd reversal count. ':'Even reversal count. ')+'The pole selects upper '+r.probe[1]+'. Two reversals cancel. The sign alone cannot tell you which payload arrived.'
+}
+const series=Object.fromEntries(Object.entries(names).filter(([k])=>k!=='always'&&data.ticks['base-'+k]))
+options('compare',series);$('compare').value='learn'
+function plot(){
+ const start=$('origin').value,k=+$('tick').value,lim=start==='base'?281:70,stop=Math.min(4999,Math.max(1000,k)),x=t=>40+850*t/stop,y=a=>163-135*a/lim
+ const get=rule=>data.ticks[start+'-'+rule],a=get($('compare').value),b=get('always')
+ const line=(rows,color)=>'<path d="M40 163 '+rows.filter(r=>r[0]<=stop).map(r=>'H'+x(r[0]).toFixed(1)+'V'+y(r[1]).toFixed(1)).join(' ')+' H890" fill="none" stroke="'+color+'" stroke-width="2.5"/>'
+ $('plot').innerHTML='<path d="M40 28 H890 M40 163 H890" stroke="#66829e" stroke-dasharray="4 4"/><text x="2" y="33">'+lim+'</text><text x="14" y="169">0</text>'+
+ line(b,'#ffb872')+line(a,'#68ead2')+'<path stroke="white" d="M'+x(k)+' 14 V165"/>'+[0,1,2,3,4].map(i=>'<text y="188" x="'+x(i*stop/4)+'" text-anchor="middle">'+Math.round(i*stop/4)+'</text>').join('')
+ const here=z=>z.findLast(r=>r[0]<=k)||[0,0,0],r=here(a),q=here(b)
+ $('score').innerHTML=card('Selected matches',r[1])+card('Always matches',q[1])+card('Selected contacts',N(r[2]))+card('Always contacts',N(q[2]))+card('Selected flips',N(a.filter(v=>v[0]<=k&&v[3]).length))
+ $('cursor').textContent='Seed 24 · Tick '+k
+ $('ceiling').textContent=start==='base'?'Legal local choices give between 147 and 281 matches in hindsight. A message can reach a gap and still fail the test.':'All local choices give 70 matches here. Only one direction can get through at this delay.'
+}
+options('condition',{base:'30° · relative · 15 ticks',zero:'0° · relative · 15 ticks',short:'30° · relative · 5 ticks',long:'30° · relative · 31 ticks',parity:'Known flight parity',bearing:'Shared phase reference',mixed:'Mixed · relative',mixedParity:'Mixed · parity',mixedBearing:'Mixed · shared reference'})
+function summary(){
+ const rows=data.runs.filter(r=>r.condition===$('condition').value&&names[r.rule]),max=Math.max(...rows.map(r=>r.ownYes))
+ $('scores').innerHTML=rows.map(r=>'<tr class="'+(r.rule==='learn'?'focus':'')+'"><td>'+names[r.rule]+'</td><td>'+N(r.heard)+'</td><td class="bar" style="--w:'+100*r.ownYes/max+'%">'+N(r.ownYes)+'</td><td>'+(r.foreign?N(r.falseYes):'—')+'</td><td>'+N(r.flips)+'</td></tr>').join('')
+ const l=rows.find(r=>r.rule==='learn'),a=rows.find(r=>r.rule==='always')
+ $('compareNote').textContent=N(l.own)+' own and '+N(l.foreign)+' foreign packets came due. Learning from verdicts gave '+N(Math.abs(l.ownYes-a.ownYes))+(l.ownYes>=a.ownYes?' more':' fewer')+' own matches than always flipping.'
+}
+function match(){
+ const [n,sc,tc,m,sm,tm,so,to,late]=data.match[$('bank').selectedIndex]
+ $('audit').innerHTML=card('Side contacts',N(sc))+card('Verdict contacts',N(tc))+card('Identical matches',N(m-tm))+card('Different matches',N(sm+tm))
+ $('savings').textContent=so?N(so)+' contacts occurred only under the side rule. '+N(late)+' of them came after the last possible match on their own trace. The verdict rule added '+N(to)+' other contacts. Net decrease of '+N(sc-tc)+'.':'The contact difference disappeared. Neither frozen rule changed direction in these runs.'
+}
+$('probe').onchange=probe;$('end').onclick=()=>{$('tick').value=4999;plot()}
+$('tick').oninput=plot;$('compare').onchange=$('origin').onchange=plot
+$('condition').onchange=summary;$('bank').onchange=match;probe();plot();summary();match()
+</script></html>

@@ -1,0 +1,14 @@
+condition,method,trials,correct,wrong,decline,pairedUpdates,openTicks,measurements,maxReply
+clean,raw,225,225,0,0,12410,3600,10610,0
+slip,raw,225,0,225,0,12410,3600,10610,0
+late,raw,225,0,0,225,19125,3600,12115,0
+blocked,raw,225,0,0,225,19125,0,19125,0
+fixed,raw,225,15,210,0,12410,450,9035,0
+passive,raw,225,0,0,225,19125,4050,19125,0
+noisy,raw,225,191,0,34,13284,3600,11763,0
+loud,raw,225,6,97,122,16104,3600,11489,0
+one-way delay 0..14,raw,3375,225,3150,0,192411,54000,182211,0
+one-way delay 0..14,calibrated,3375,3375,0,0,192411,54000,182211,0
+same delays,reciprocal,3375,3375,0,0,334161,108000,320586,97
+different delays,reciprocal,3375,225,1470,1680,334123,108136,320722,96
+different delays,conservative,3375,30,0,3345,334123,108136,320722,96

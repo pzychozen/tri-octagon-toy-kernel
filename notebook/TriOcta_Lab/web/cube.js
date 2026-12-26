@@ -92,6 +92,7 @@ function spatialControls(S){
   const contact=S.fit==='contact'
   const settings=select('Fit','Placement',fits,S.fit)+
     (S.page===0?group(button('Drawing','Your drawing')+button('Twist','Spin & resize','cuAccent')):'')+
+    group(button('Rhombi','Rhombi & lenses ↗')+button('Pins','Pin clocks ↗'))+
     range('Scale','Inner scale s',.5,.99,.01,S.s)+group(button('Small','0.78')+button('Default','0.84'))+
     select('Motion','Rotation',motions,S.motion)+(contact?select('Share','Resize',{'0':'Cubes only','0.5':'Cubes and shells','1':'Shells only'},S.share):'')
   return settings+(S.page===1?title('24 flags · by channel')+flagGrid()+group(button('Reverse','Follow partner')+button('Next','Same start')):'')+
@@ -254,6 +255,9 @@ export function cubeWorkspace(mesh,navigate){
     click('Reset',()=>{const p=S.page;S=initial();page(p)})
     click('Export',save)
     click('Gate',()=>open('cube-gate'))
+    const launchObserver=anchor=>window.open('rhombic.html?scale='+S.s+anchor,'_blank','noopener')
+    click('Rhombi',()=>launchObserver(''))
+    click('Pins',()=>launchObserver('#pins'))
     click('Bridge',()=>navigate('portal-gate'))
     click('Harmonics',()=>open('rings'))
     click('Drawing',()=>preset(true));click('Twist',()=>preset(false))

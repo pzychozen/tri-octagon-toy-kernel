@@ -1,4 +1,6 @@
-# Experiments with the seven-triad clock
+# Tri-Octagon clock experiments
+
+**Follow a single flight.** Open [the pin clocks](NGI_20_Mirrors/Rhombi.html#pins) in your local checkout. The outer clock records an exit and forecasts where the packet should arrive. In [Arrival pins](NGI_21_Spring/Listening.html) the inner reader works backward from observations. Use **Spring link** to inspect the timing exchange.
 
 **Start with [Which lesson fits?](NGI_15_20261226/README.md)** Open [Rhythm.html](NGI_15_20261226/Rhythm.html) from your local checkout. GitHub shows the source of HTML files. Each interactive report opens in a browser without a server.
 
@@ -19,6 +21,10 @@ These are standalone mathematical simulations. They give readers, writers, senso
 | [15](NGI_15_20261226/guard/README.md) | Choose a lesson using spring contacts | [When the rhythm changes](NGI_15_20261226/Rhythm.html) |
 | [16](NGI_15_20261226/prediction/README.md) | Pause predictions while retaining both lessons | [Policy comparison](NGI_15_20261226/Rhythm.html) |
 | [17](NGI_17_Mirror/README.md) | Does turning the upper half over improve reception at equal contact cost? | [Torus return](../notebook/047_Torus_Return/README.md) · [Proofs](../lean/TORUS_RETURN.md) |
+| [18](NGI_18_Encounter/README.md) | Can a rejected message change a later route? | [Pole reversal](NGI_18_Encounter/Encounter.html) |
+| [19](NGI_19_Attention/README.md) | When is it worth checking a quiet route again? | [Listening again](NGI_19_Attention/Listen.html) |
+| [20](NGI_20_Mirrors/README.md) | Compare the pin clocks, rhombic faces and mirrored phase readings | [Rhombi and lenses](NGI_20_Mirrors/Rhombi.html) |
+| [21](NGI_21_Spring/README.md) | Recover a departure gap and estimate the relative clock offset through the spring | [Arrival pins and spring link](NGI_21_Spring/Listening.html) |
 
 ## Reproduction
 
@@ -33,4 +39,4 @@ Use the local report in each folder for its own controls and commands. The numer
 
 The dated NGI documents preserve original hypotheses and pilot designs. Read the accompanying results for corrections and scope. Relative imports point into this distribution. A few original-source audits require external materials, including the private NGI 05 archive and the separate BV19 arrays used for the [count comparison](NGI_11_20261226/counts/README.md). Those inputs, the author's private reference manual and working conversations are excluded. The stored counts alone establish no causal relationship between the two studies.
 
-[Formal results and assumptions](../lean/NGI_FOCUS.md) · [Research notebook](../notebook/START_HERE.md)
+[Learning and attention proofs](../lean/NGI_FOCUS.md) · [Pin clocks and timing proofs](../lean/LISTENING.md) · [Research notebook](../notebook/START_HERE.md)

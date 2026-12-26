@@ -206,6 +206,8 @@ class Handler(BaseHTTPRequestHandler):
                         "planar.js","planar-math.js","planar-plots.js",
                         "portal.js","portal-math.js","portal-plots.js","portal-worker.js",
                         "cube.js","cube-math.js","cube-codes.js","cube-plots.js","cube.css",
+                        "rhombic.html","rhombic.js",
+                        "listening.html","listening.js",
                         "harmonics.js","harmonic-plots.js","harmonic-math.js","inner-gate.js",
                         "gate-trial.js","harmonics.css","harmonics-data.json",
                         "portal-gate.js","portal-gate-math.js","portal-gate-worker.js",

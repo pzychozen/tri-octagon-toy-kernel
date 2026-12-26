@@ -1,0 +1,35 @@
+local 15100 {
+  launch: 178587,
+  seen: 119892,
+  unique: 41420,
+  overlap: 78472,
+  nearWrong: 38630,
+  flips: 81262,
+  reject: 105430,
+  rejectFlip: 71527,
+  rejectAmbiguousFlip: 34489,
+  blind: 0
+}
+local 25100 {
+  launch: 152386,
+  seen: 100952,
+  unique: 34547,
+  overlap: 66405,
+  nearWrong: 32659,
+  flips: 68293,
+  reject: 89136,
+  rejectFlip: 60359,
+  rejectAmbiguousFlip: 29176,
+  blind: 4
+}
+example [[0,29,46,0,[],15],[1,59,74,0,[],15],[2,89,103,0,[],15],[3,119,124,0,[],15],[4,149,171,4,[[9,1]],3],[5,179,197,0,[],3],[6,209,231,16,[[6,1]],1]]
+Forced ambiguity [ 0, 3, 6, 9, 12 ]
+Seed 24 2204 46.64260442238833 1 1 3 0.31976022289019435
+Seed 24 2258 46.64260304774314 -1 1 1 0.3233865853507952
+Four reports 15100 0 128 resolved, bits 5814
+Four reports 15100 25 123 resolved, bits 7820
+Four reports 15100 50 108 resolved, bits 10948
+Four reports 25100 0 123 resolved, bits 6494
+Four reports 25100 25 119 resolved, bits 8296
+Four reports 25100 50 109 resolved, bits 10302
+{(1, 0): [128, 5814, 128], (1, 25): [123, 7820, 128], (1, 50): [108, 10948, 128], (2, 0): [123, 6494, 128], (2, 25): [119, 8296, 128], (2, 50): [109, 10302, 128]}

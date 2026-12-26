@@ -1,0 +1,12 @@
+condition,cut,verdict,score,immediate,upper,lower,idleThrough,natural,probe
+dropped,19,none,,UB,1,1,4115,,UB
+actual,19,rejected,0.47453161629344626,UA,1,-1,4115,,UA
+cyclic,19,rejected,0.28040932474129665,UA,1,-1,4115,,UA
+empty,19,unknown,,UA,1,-1,4115,,UA
+compatible,19,received,0.9941038689818651,UA,1,-1,4115,,UA
+wrongGap,19,blocked,,UB,1,1,4115,,UB
+flipOff,19,rejected,0.47453161629344626,UB,1,1,4115,,UB
+flipBoth,19,rejected,0.47453161629344626,UA,-1,-1,4115,,UA
+prefix2,31,rejected,0.20001567461019615,UB,1,1,4127,,UB
+prefix3,43,rejected,0.013935823948905711,UA,1,-1,4139,,UA
+prefix71,475,received,0.999889700014564,UA,1,-1,4571,,UA

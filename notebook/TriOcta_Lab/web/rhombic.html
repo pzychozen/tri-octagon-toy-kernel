@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriOcta Lab • Rhombi &amp; lenses</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--base:#080f18;--pane:#0e1926;--line:#24384c;--text:#edf5fc;--muted:#a5bacd;--jade:#65e7cd;--amber:#ffc381;--pink:#ff88aa;--blue:#7bafff}
+body{margin:0;background:var(--base);color:var(--text);font:14px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header>div{width:min(1490px,96%);margin:auto}header{background:#0b141f;border-bottom:1px solid var(--line)}
+.row,nav,.group,.rowwrap,header>div{display:flex;align-items:center;gap:9px}.row,header>div{justify-content:space-between}.rowwrap,.group{flex-wrap:wrap}
+header>div{min-height:62px;gap:16px}.brand{font-size:19px;font-weight:700;letter-spacing:-.7px;display:flex;align-items:center;gap:10px}.brand span{color:var(--jade);font-weight:400;margin-left:-6px}
+small,p,.hint{color:var(--muted)}p{margin:6px 0 0}small,.hint{font-size:12px}
+button,select,input[type=number],a.button{font:inherit;font-size:13px;color:var(--text);border:1px solid #304961;background:#122234;border-radius:7px;min-height:34px;padding:6px 11px;cursor:pointer;transition:background .14s}
+button:hover,select:hover,a.button:hover{background:#20374a;border-color:#477182}button[aria-pressed=true],button.active{background:#183e42;color:#94fae7;border-color:#31746c}button.primary{font-weight:650;background:var(--jade);color:#062923;border:0}
+nav{gap:22px}nav button{border:0;background:transparent;border-radius:0;color:var(--muted);font-size:14px;padding:18px 0;border-bottom:2px solid transparent}
+nav button[aria-pressed=true]{background:none;color:var(--jade);border-bottom-color:var(--jade)}
+h1,h2,h3{margin:0;line-height:1.22}h1{font-size:clamp(24px,2.3vw,33px);letter-spacing:-.8px}h2{font-size:18px}h3,.tag{text-transform:uppercase;letter-spacing:1.4px;font-size:11px;color:var(--muted);font-weight:650}.tag{color:var(--jade)}
+.intro{margin:20px 0 16px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 334px;gap:14px;align-items:start}
+article,aside{border:1px solid var(--line);border-radius:14px;background:var(--pane);overflow:hidden}
+.left{display:grid;gap:12px;min-width:0}.stage{background:radial-gradient(ellipse at 46% 47%,#152b3d,#0a1422 76%);position:relative}
+.toolbar,.legend{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;flex-wrap:wrap}
+.legend{background:#0b1624;border-top:1px solid var(--line);justify-content:center;gap:18px;font-size:13px}
+.legend label{display:flex;align-items:center;gap:6px;cursor:pointer}input[type=checkbox]{margin:0;accent-color:currentColor}
+#space,#flow{width:100%;height:clamp(402px,52vh,680px);display:block;touch-action:none;cursor:grab}#space:active{cursor:grabbing}
+canvas{display:block;width:100%}#timeline{height:70px;cursor:crosshair;touch-action:none}#section{height:190px}
+.side,.pad{padding:16px}.side+.side{border-top:1px solid var(--line)}
+.side .row,.side h3{margin-bottom:10px}.side .row:last-child{margin-bottom:0}
+#width{width:100px;text-align:right}.unit{color:var(--muted);margin-left:4px}
+#theta{font:500 26px Consolas,monospace;color:var(--jade)}output,b{font-weight:600}
+input[type=range]{margin:6px 0 10px;width:100%;accent-color:var(--jade);cursor:pointer}
+.swatches{display:flex;flex-wrap:wrap;gap:6px}.swatches button{flex:1;padding:4px 7px}small strong{color:var(--text)}.gold{color:var(--amber)}.green{color:var(--jade)}.blue{color:var(--blue)}.rose{color:var(--pink)}
+#readout{font:14px Consolas,monospace;color:var(--amber)}
+#summary{min-height:43px;color:var(--muted);font-size:13px}.legend input{width:14px;height:14px}
+#play{min-width:93px}#band{font-size:13px}
+.foot{margin:16px 0 24px;color:var(--muted);font-size:13px;max-width:990px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cards article{padding:22px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 5px}td:first-child,th:first-child{text-align:left}th{color:var(--muted);font-weight:500;font-size:12px}
+#angles{height:200px}.highlight{color:var(--jade);font-size:18px;margin:13px 0}#axis{flex:1;min-width:80px}#returns{margin-top:16px}.scroll{overflow-x:auto}#returns table{min-width:570px}#pairTitle{font-size:21px}
+[hidden]{display:none!important}a{color:var(--jade)}
+@media(max-width:960px){.workspace,.cards{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}aside .side:last-child{grid-column:1/-1}header .tag{display:none}.intro{margin:14px 0}#space,#flow{height:440px}}
+@media(max-width:630px){header>div{flex-wrap:wrap;justify-content:center;gap:0;padding-top:8px}.brand{width:100%;justify-content:center;font-size:17px}nav button{padding:10px 0}aside{display:block}#space,#flow{height:345px}.toolbar .group{gap:5px}.legend{gap:10px;font-size:12px}.intro{flex-wrap:wrap}.pad,.cards article{padding:12px}.rowwrap{gap:6px}.toolbar button{padding:5px 9px}#readout{font-size:12px}#turns{margin-top:6px}.wrap{flex-wrap:wrap} .tag{font-size:10px}#band{font-size:12px}}
+</style></head>
+<body><header><div><div class="brand"><svg width="31" height="32" viewBox="0 0 32 32" fill="none" stroke="#63e7ca" stroke-width="1.5"><path d="M16 1 30 9 30 23 16 31 2 23 2 9Z M2 9 16 16 30 9 M16 16 16 31 M16 1 9 12.5 9 27 M16 1 23 12.5 23 27" /></svg>TriOcta <span>Lab</span></div>
+<nav><button id="showGeo" aria-pressed="true">Rhombi &amp; lenses</button><button id="showTrack" aria-pressed="false">Pin clocks</button><button id="showPair" aria-pressed="false">Phase reference</button></nav>
+<div class="tag">043 × 044 &nbsp; / &nbsp; NGI 20</div></div></header>
+<main><section id="geo">
+<div class="intro row"><div><h1>Twelve lenses, twelve faces</h1><p>Each cube edge is a short diagonal. Turn the cube to follow the lens through its panel.</p></div><button id="reset">Reset view</button></div>
+<div class="workspace"><div class="left"><article class="stage">
+<div class="toolbar"><div class="group" id="cameras"><button data-view="orbit" aria-pressed="true">3D</button><button data-view="top">Top</button><button data-view="face">One panel</button><select id="panel" aria-label="Panel"><option value="0">Panel A</option><option value="1">Panel B</option><option value="2">Panel C</option></select></div>
+<div class="group"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="save">Save PNG</button></div></div>
+<canvas id="space" aria-label="Orthographic 3D view of the folded Tri-Octagon and rhombic dodecahedron"></canvas>
+<div class="legend">
+<label class="blue"><input id="shell" type="checkbox" checked>Panels</label>
+<label class="green"><input id="rhomb" type="checkbox" checked>Rhombi</label>
+<label><input id="cube" type="checkbox" checked>Cube</label>
+<label class="gold"><input id="lens" type="checkbox" checked>Lenses</label>
+<label class="rose"><input id="inside" type="checkbox" checked>Inner rims</label>
+<label><input id="tetra" type="checkbox">Tetrahedra</label>
+</div></article>
+<article class="pad"><div class="row wrap"><div class="group"><button id="play" class="primary">▶ Play</button><output id="theta">30.00°</output></div>
+<div id="turns" class="swatches"><button data-angle="0">0°</button><button data-angle="28.5">28.5°</button><button data-angle="30">30°</button><button data-angle="31.5">31.5°</button><button data-angle="60">60°</button><button data-angle="120">120°</button></div></div>
+<input id="dial" type="range" min="0" max="360" step=".01" value="30" aria-label="Relative rotation">
+<div class="row"><h3>One turn</h3><small id="band"></small></div>
+<canvas id="timeline" aria-label="Gate intervals over 360 degrees"></canvas>
+<div class="row wrap"><small id="window"></small><div class="group"><select id="speed" aria-label="Degrees per second"><option value="1.5">1.5° / s</option><option value="6" selected>6° / s</option><option value="20">20° / s</option><option value="-6">−6° / s</option></select><button id="csv">Export scan</button></div></div></article></div>
+<aside><div class="side"><div class="row"><h2>Measurements</h2><button id="defaults">Reset</button></div>
+<div class="row"><label for="fit">Fit</label><select id="fit"><option value="contact">Breathing contact</option><option value="nested">Nested spheres</option><option value="fixed">Fixed at 0° size</option></select></div>
+<div class="row"><label for="width">Panel width</label><div><input id="width" type="number" min=".001" max="100000" step="any" value="100"><span class="unit">mm</span></div></div>
+<div class="row"><label for="scale">Inner scale</label><output id="scaleText" class="green">0.8400</output></div>
+<input id="scale" type="range" min=".5" max=".99" step=".0001" value=".84">
+<div id="sizes" class="swatches"><button data-size=".78">0.78</button><button data-size=".82">0.82</button><button data-size=".84">0.84</button><button data-size=".99">0.99</button></div></div>
+<div class="side"><div class="row"><h3 id="panelTitle">Panel A</h3><output id="readout"></output></div>
+<canvas id="section" aria-label="Magnified inner lens intersection in the outer panel plane"></canvas>
+<div id="summary"></div><div class="row"><small>Rim reach</small><b id="rimGap" class="rose"></b></div><div class="row"><small>Filled lens reach</small><b id="patchGap" class="gold"></b></div>
+<div class="row"><small>Inner flat face clearance</small><b id="flatGap"></b></div>
+<small>Positive reach extends past the panel. The 043 gate uses the rim. The filled lens is an extra measurement.</small></div>
+<div class="side"><div class="row"><h3>Outer geometry</h3><b id="contact" class="green"></b></div>
+<div class="row"><small>Cube edge</small><b id="edge"></b></div>
+<div class="row"><small>Tip to opposite tip</small><b id="tips"></b></div>
+<div class="row"><small>Rhombus area</small><b id="area"></b></div>
+<div class="row"><small>Outer clearance</small><b id="clear"></b></div>
+<small id="measureNote">Lengths scale with the chosen panel width. Area scales with its square.</small></div>
+</aside></div>
+<p class="foot">Drag to orbit and scroll to zoom. The top view looks along vertices 0 and 7. Select one panel to isolate the leading face. The scan samples 3,600 angles at 0.1° intervals. Gate percentages use a uniform rotation. All overlays are passive.</p>
+</section>
+<section id="track" hidden><div class="intro"><h1>Three clocks at the gaps</h1><p>The outer clock tracks departures. The inner clock checks arrivals. Every marker represents one flight.</p></div>
+<div class="workspace"><div class="left"><article class="stage">
+<div class="toolbar"><div class="group"><button id="fly3" aria-pressed="true">3D</button><button id="flyTop">Top</button><button id="focus">Follow #142</button><a href="listening.html" style="color:var(--jade)" target="_blank" rel="noopener">Arrival pins ↗</a></div><label class="group"><input type="checkbox" id="showHull" checked>Rhombi</label></div>
+<canvas id="flow" aria-label="Three linked clocks and the flight over the return torus"></canvas>
+<div class="legend"><span class="gold">● Outer · launched</span><span class="green">● Inner · expected</span><span class="blue">● In flight</span><span class="rose">● Blocked</span></div>
+</article><article class="pad"><div class="row"><button id="go" class="primary">▶ Play</button><div class="group"><button id="back">−1</button><b id="tick"></b><button id="next">+1</button></div><select id="rate" aria-label="Playback speed"><option value="1">1 tick / s</option><option value="3" selected>3 ticks / s</option><option value="10">10 ticks / s</option></select></div>
+<input id="time" aria-label="Flight tick" type="range" min="0" max="239" step=".01" value="157">
+<div id="times" class="swatches"><button data-time="16">Blocked · 16</button><button data-time="25">Flip · 25</button><button data-time="142">Exit · 142</button><button data-time="157">Return · 157</button></div></article></div>
+<aside><div class="side"><div class="tag">047 replay · Seed 24</div><h2 style="margin:8px 0">One tick, two roles</h2><div class="row"><span>Outer exit</span><b class="gold" id="depart"></b></div><div class="row"><span>Inner arrival due</span><b id="due" class="green"></b></div><div class="row"><span>Return test</span><b id="verdict"></b></div><div class="row"><span>Pole change</span><b id="flip"></b></div><div class="row"><span>In transit</span><b id="flying"></b></div></div>
+<div class="side"><h3>Flights by pin</h3><canvas id="pins" style="height:140px"></canvas><small>Each hand ages one flight over 15 ticks. Gold uses its source letter. Green uses the destination. Numbers count pending flights.</small></div>
+<div class="side"><h3>Registration at this deadline</h3><div class="row"><label for="slip">Inner offset</label><output id="slipN"></output></div><input id="slip" type="range" min="0" max="14" step="1" value="0"><div class="row"><label for="history">Check</label><select id="history"><option value="1">One snapshot</option><option value="3">Last 3 ticks</option><option value="15" selected>Last 15 ticks</option><option value="60">Last 60 ticks</option></select></div><div class="row"><small>Possible offsets</small><b id="possible"></b></div><p id="diagnosis"></p><small>Shift the green hands. The test uses readings just before each tick. Occupied slots must agree and paired hands must use different letters. The replay stays fixed.</small></div>
+<div class="side"><h3>Follow one return</h3><p id="story"></p><p>Each pin sits on a shared vertical seam. Its upper and lower triangular gaps share one clock. The thin spokes link each seam to a panel contact in the lower fit. The dials display flight age.</p></div></aside></div>
+<p class="foot">This replay uses the original 047 geometry at scale 0.84, with separate timing for the two ends. The rhombi show the lower fit. The clock hands and pins are new observers. The observer stores a slot for each pending flight. Matching a slot cannot prove which payload travelled in it. The inner spoke shows a readout connection after arrival.</p></section>
+<section id="phase" hidden><div class="intro"><h1>Two faces, one reference</h1><p>A common turn drops out of the angle between two hands. Try turning one hand by itself.</p></div>
+<div class="cards"><article><div class="row"><h2>Relative phase</h2><select id="mode" aria-label="Rotation type"><option value="both">Both together</option><option value="one">First only</option><option value="opposed">Opposite turns</option></select></div>
+<canvas id="angles"></canvas><div class="row"><label for="axis">Phase turn</label><output id="phaseAngle"></output></div><input id="axis" type="range" min="-180" max="180" value="90"><div class="swatches" id="phaseSteps"><button data-q="0">0°</button><button data-q="45">45°</button><button data-q="90">90°</button><button data-q="180">180°</button></div>
+<div class="highlight" id="phaseOut"></div><small>Illustrative separation 50°. This dial shows the identity D′ = D + α − β. The measured experiment below uses much smaller separations.</small></article>
+<article><div class="tag">042 &nbsp; / &nbsp; Disconnected pair</div><h2 id="pairTitle">4,096 updates later</h2><p>Two independently evolving mirrored receivers. Each row represents 512 signed trials. The reader receives two collective sums and a local comparison.</p>
+<table><thead><tr><th>Packet</th><th>Angle matches</th></tr></thead><tbody id="pairRows"></tbody></table><p>Matched counters can make another clock’s lesson indistinguishable. The pair preserves a message while its origin remains uncertain.</p></article></div>
+<article id="returns" class="pad"><div class="row wrap"><div><div class="tag">047 &nbsp; / &nbsp; Paired replay</div><h2>Would it recognize its own return?</h2></div><div class="group"><select id="cohort" aria-label="Cohort"><option value="15">New runs</option><option value="14">NGI 19 runs</option></select><select id="scope" aria-label="Contacts"><option value="all">All contacts</option><option value="redirect">Redirects</option></select></div></div>
+<div class="scroll"><table><thead><tr><th>Substitution</th><th>Contacts</th><th>NGI 19</th><th>D alone</th><th>Shape + parity + D</th><th>Paired half-turn</th></tr></thead><tbody id="returnsTable"></tbody></table></div>
+<p>This separate observer adds a conjugate companion to each recorded triad before transmission. Both members travel together. Columns count accepted packets. A pass for a different sender is a false match. “Aligned once” sets the other clock’s initial differential angle equal to ours before testing. The paired half-turn combines shape and parity with the phase difference between two graph-corrected overlaps.</p></article>
+<p class="foot">The two experiments use different states and tolerances. Neither reads a source label or changes the native trajectory. The 3D spin and complex phase sliders are independent.</p></section></main>
+<script src="rhombic.js"></script></body></html>

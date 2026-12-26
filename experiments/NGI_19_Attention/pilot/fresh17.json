@@ -1,0 +1,698 @@
+{
+ "sensor": {
+  "fresh": {
+   "total": 70491,
+   "potential": 8721,
+   "marked": 8576,
+   "true": 8424,
+   "recalculated": 8720,
+   "missed": 10,
+   "added": 9,
+   "localContacts": 70416,
+   "altReaders": 8575,
+   "altHits": 8423,
+   "falseMarks": 6305,
+   "offeredForeign": 24497,
+   "altFlips": 205,
+   "originalFlips": 203,
+   "local_miss": 10,
+   "local_new": 9,
+   "local_changed": 9,
+   "local_contacts": 70416,
+   "local_flips": 205,
+   "local_extra": 45,
+   "local_gone": 120,
+   "side_miss": 19,
+   "side_new": 18,
+   "side_changed": 9,
+   "side_contacts": 123211,
+   "side_flips": 124,
+   "side_extra": 54553,
+   "side_gone": 1833,
+   "never_miss": 1875,
+   "never_new": 1780,
+   "never_changed": 38,
+   "never_contacts": 70272,
+   "never_flips": 0,
+   "never_extra": 1868,
+   "never_gone": 2087,
+   "simple_miss": 19,
+   "simple_new": 18,
+   "simple_changed": 9,
+   "simple_contacts": 71733,
+   "simple_flips": 204,
+   "simple_extra": 1790,
+   "simple_gone": 548,
+   "hold256_miss": 1727,
+   "hold256_new": 1567,
+   "hold256_changed": 37,
+   "hold256_contacts": 70222,
+   "hold256_flips": 233,
+   "hold256_extra": 1721,
+   "hold256_gone": 1990
+  }
+ },
+ "windows": {
+  "fresh": {
+   "never": {
+    "blindUseful": 3078,
+    "episodes": 4224,
+    "paid": 0,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 0,
+    "right": 0,
+    "missed": 11665,
+    "possible": 3078,
+    "detected": 0,
+    "falseMixed": 0,
+    "partsForeign": 0,
+    "falseAll": 0,
+    "falseEpisodes": 0,
+    "preFalse": 0,
+    "noLook": 4224,
+    "nullDetections": 0,
+    "nonempty": 0,
+    "wait4": 12312
+   },
+   "p0": {
+    "blindUseful": 1518,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1488,
+    "missed": 10177,
+    "possible": 3078,
+    "detected": 1488,
+    "falseMixed": 18596,
+    "partsForeign": 31680,
+    "falseAll": 20208,
+    "falseEpisodes": 4224,
+    "preFalse": 3000,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "wait4": 8676,
+    "lag": 2316,
+    "ticks": 15841,
+    "excess": 2226
+   },
+   "p1": {
+    "blindUseful": 1546,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1448,
+    "missed": 10217,
+    "possible": 3078,
+    "detected": 1448,
+    "falseMixed": 18926,
+    "partsForeign": 31680,
+    "falseAll": 20496,
+    "falseEpisodes": 4224,
+    "preFalse": 3024,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "wait4": 8800,
+    "lag": 2280,
+    "ticks": 15368,
+    "excess": 2202
+   },
+   "p2": {
+    "blindUseful": 1568,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1437,
+    "missed": 10228,
+    "possible": 3078,
+    "detected": 1437,
+    "falseMixed": 19281,
+    "partsForeign": 31680,
+    "falseAll": 20832,
+    "falseEpisodes": 4224,
+    "preFalse": 3000,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "wait4": 8793,
+    "lag": 2229,
+    "ticks": 15018,
+    "excess": 2119
+   },
+   "p3": {
+    "blindUseful": 1589,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1388,
+    "missed": 10277,
+    "possible": 3078,
+    "detected": 1388,
+    "falseMixed": 19584,
+    "partsForeign": 31680,
+    "falseAll": 21120,
+    "falseEpisodes": 4224,
+    "preFalse": 2992,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "wait4": 8842,
+    "lag": 2082,
+    "ticks": 14091,
+    "excess": 1993
+   },
+   "p4": {
+    "blindUseful": 1560,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1420,
+    "missed": 10245,
+    "possible": 3078,
+    "detected": 1420,
+    "falseMixed": 20020,
+    "partsForeign": 31680,
+    "falseAll": 21600,
+    "falseEpisodes": 4224,
+    "preFalse": 3024,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "wait4": 8762,
+    "lag": 2130,
+    "ticks": 14633,
+    "excess": 2031
+   },
+   "p5": {
+    "blindUseful": 1532,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1460,
+    "missed": 10205,
+    "possible": 3078,
+    "detected": 1460,
+    "falseMixed": 20196,
+    "partsForeign": 31680,
+    "falseAll": 21792,
+    "falseEpisodes": 4224,
+    "preFalse": 3008,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "wait4": 8662,
+    "lag": 2190,
+    "ticks": 14918,
+    "excess": 2073
+   },
+   "p6": {
+    "blindUseful": 1510,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1508,
+    "missed": 10157,
+    "possible": 3078,
+    "detected": 1508,
+    "falseMixed": 20720,
+    "partsForeign": 31680,
+    "falseAll": 22368,
+    "falseEpisodes": 4224,
+    "preFalse": 3039,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "wait4": 8542,
+    "lag": 2262,
+    "ticks": 15445,
+    "excess": 2122
+   },
+   "p7": {
+    "blindUseful": 1489,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 0,
+    "available": 11665,
+    "reached": 2112,
+    "right": 1516,
+    "missed": 10149,
+    "possible": 3078,
+    "detected": 1516,
+    "falseMixed": 20852,
+    "partsForeign": 31680,
+    "falseAll": 22512,
+    "falseEpisodes": 4224,
+    "preFalse": 3032,
+    "noLook": 2112,
+    "nullDetections": 0,
+    "nonempty": 2112,
+    "lag": 2274,
+    "ticks": 15390,
+    "excess": 2186,
+    "wait4": 8522
+   },
+   "only": {
+    "blindUseful": 1433,
+    "episodes": 4224,
+    "paid": 22608,
+    "cueChecks": 125712,
+    "available": 11665,
+    "reached": 1788,
+    "right": 1511,
+    "missed": 10154,
+    "possible": 3078,
+    "detected": 1503,
+    "falseMixed": 17874,
+    "partsForeign": 20820,
+    "falseAll": 19440,
+    "falseEpisodes": 4176,
+    "preFalse": 2996,
+    "noLook": 2483,
+    "nullDetections": 0,
+    "nonempty": 1741,
+    "wait4": 8627,
+    "lag": 2327,
+    "ticks": 16179,
+    "excess": 2180
+   },
+   "cue": {
+    "blindUseful": 1433,
+    "episodes": 4224,
+    "paid": 33792,
+    "cueChecks": 114048,
+    "available": 11665,
+    "reached": 2264,
+    "right": 1511,
+    "missed": 10154,
+    "possible": 3078,
+    "detected": 1503,
+    "falseMixed": 20158,
+    "partsForeign": 31528,
+    "falseAll": 21888,
+    "falseEpisodes": 4224,
+    "preFalse": 3095,
+    "noLook": 2063,
+    "nullDetections": 0,
+    "nonempty": 2161,
+    "wait4": 8627,
+    "lag": 2327,
+    "ticks": 16179,
+    "excess": 2180
+   },
+   "periodicMean": {
+    "blindUseful": 1539.0,
+    "episodes": 4224.0,
+    "paid": 33792.0,
+    "cueChecks": 0.0,
+    "available": 11665.0,
+    "reached": 2112.0,
+    "right": 1458.125,
+    "missed": 10206.875,
+    "possible": 3078.0,
+    "detected": 1458.125,
+    "falseMixed": 19771.875,
+    "partsForeign": 31680.0,
+    "falseAll": 21366.0,
+    "falseEpisodes": 4224.0,
+    "preFalse": 3014.875,
+    "noLook": 2112.0,
+    "nullDetections": 0.0,
+    "nonempty": 2112.0,
+    "wait4": 8699.875,
+    "lag": 2220.375,
+    "ticks": 15088.0,
+    "excess": 2119.0
+   }
+  }
+ },
+ "paired": {
+  "8110": [
+   "fresh",
+   1.75
+  ],
+  "8111": [
+   "fresh",
+   2.25
+  ],
+  "8112": [
+   "fresh",
+   0.5
+  ],
+  "8113": [
+   "fresh",
+   -3.0
+  ],
+  "8114": [
+   "fresh",
+   1.25
+  ],
+  "8115": [
+   "fresh",
+   1.25
+  ],
+  "8116": [
+   "fresh",
+   0.0
+  ],
+  "8119": [
+   "fresh",
+   2.5
+  ],
+  "8120": [
+   "fresh",
+   1.25
+  ],
+  "8122": [
+   "fresh",
+   -1.25
+  ],
+  "8125": [
+   "fresh",
+   -0.5
+  ],
+  "8126": [
+   "fresh",
+   4.75
+  ],
+  "8127": [
+   "fresh",
+   -0.25
+  ],
+  "8128": [
+   "fresh",
+   5.0
+  ],
+  "8129": [
+   "fresh",
+   2.5
+  ],
+  "8130": [
+   "fresh",
+   3.75
+  ],
+  "8132": [
+   "fresh",
+   -0.625
+  ],
+  "8133": [
+   "fresh",
+   1.75
+  ],
+  "8136": [
+   "fresh",
+   -0.75
+  ],
+  "8137": [
+   "fresh",
+   -0.5
+  ],
+  "8139": [
+   "fresh",
+   0.0
+  ],
+  "8141": [
+   "fresh",
+   -1.0
+  ],
+  "8142": [
+   "fresh",
+   4.75
+  ],
+  "8143": [
+   "fresh",
+   0.25
+  ],
+  "8144": [
+   "fresh",
+   2.25
+  ],
+  "8145": [
+   "fresh",
+   1.25
+  ],
+  "8146": [
+   "fresh",
+   -0.75
+  ],
+  "8147": [
+   "fresh",
+   -2.0
+  ],
+  "8148": [
+   "fresh",
+   -0.25
+  ],
+  "8149": [
+   "fresh",
+   0.75
+  ],
+  "8150": [
+   "fresh",
+   -3.375
+  ],
+  "8153": [
+   "fresh",
+   -0.75
+  ],
+  "8155": [
+   "fresh",
+   -1.25
+  ],
+  "8158": [
+   "fresh",
+   0.0
+  ],
+  "8160": [
+   "fresh",
+   -2.75
+  ],
+  "8162": [
+   "fresh",
+   1.25
+  ],
+  "8164": [
+   "fresh",
+   1.25
+  ],
+  "8165": [
+   "fresh",
+   0.25
+  ],
+  "8166": [
+   "fresh",
+   -0.75
+  ],
+  "8168": [
+   "fresh",
+   1.0
+  ],
+  "8169": [
+   "fresh",
+   -0.75
+  ],
+  "8170": [
+   "fresh",
+   4.0
+  ],
+  "8171": [
+   "fresh",
+   -1.75
+  ],
+  "8173": [
+   "fresh",
+   -1.0
+  ],
+  "8174": [
+   "fresh",
+   -1.25
+  ],
+  "8175": [
+   "fresh",
+   -1.5
+  ],
+  "8176": [
+   "fresh",
+   1.75
+  ],
+  "8177": [
+   "fresh",
+   0.0
+  ],
+  "8180": [
+   "fresh",
+   -1.25
+  ],
+  "8181": [
+   "fresh",
+   0.75
+  ],
+  "8183": [
+   "fresh",
+   1.0
+  ],
+  "8188": [
+   "fresh",
+   -0.75
+  ],
+  "8189": [
+   "fresh",
+   1.125
+  ],
+  "8191": [
+   "fresh",
+   0.75
+  ],
+  "8193": [
+   "fresh",
+   -1.25
+  ],
+  "8195": [
+   "fresh",
+   1.25
+  ],
+  "8196": [
+   "fresh",
+   5.75
+  ],
+  "8197": [
+   "fresh",
+   0.0
+  ],
+  "8199": [
+   "fresh",
+   0.0
+  ],
+  "8201": [
+   "fresh",
+   1.5
+  ],
+  "8202": [
+   "fresh",
+   4.25
+  ],
+  "8203": [
+   "fresh",
+   -0.875
+  ],
+  "8204": [
+   "fresh",
+   4.25
+  ],
+  "8205": [
+   "fresh",
+   -0.375
+  ],
+  "8206": [
+   "fresh",
+   0.75
+  ],
+  "8208": [
+   "fresh",
+   -0.75
+  ],
+  "8209": [
+   "fresh",
+   0.25
+  ],
+  "8210": [
+   "fresh",
+   -0.75
+  ],
+  "8212": [
+   "fresh",
+   1.25
+  ],
+  "8213": [
+   "fresh",
+   4.75
+  ],
+  "8214": [
+   "fresh",
+   3.75
+  ],
+  "8215": [
+   "fresh",
+   0.75
+  ],
+  "8217": [
+   "fresh",
+   2.25
+  ],
+  "8219": [
+   "fresh",
+   0.75
+  ],
+  "8220": [
+   "fresh",
+   2.0
+  ],
+  "8221": [
+   "fresh",
+   0.75
+  ],
+  "8222": [
+   "fresh",
+   1.25
+  ],
+  "8223": [
+   "fresh",
+   0.75
+  ],
+  "8225": [
+   "fresh",
+   2.25
+  ],
+  "8226": [
+   "fresh",
+   -1.25
+  ],
+  "8227": [
+   "fresh",
+   -0.5
+  ],
+  "8228": [
+   "fresh",
+   0.0
+  ],
+  "8230": [
+   "fresh",
+   0.75
+  ],
+  "8231": [
+   "fresh",
+   2.25
+  ],
+  "8232": [
+   "fresh",
+   1.25
+  ],
+  "8233": [
+   "fresh",
+   0.0
+  ],
+  "8235": [
+   "fresh",
+   -3.5
+  ],
+  "8237": [
+   "fresh",
+   -3.5
+  ]
+ }
+}

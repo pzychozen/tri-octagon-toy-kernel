@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NGI 19 · Listening again</title>
+<style>
+:root{color-scheme:dark;--teal:#68ead2;--amber:#ffb872;--pink:#ff88a1;--edge:#263849;--soft:#afc2d4}
+*{box-sizing:border-box}body{background:#091019;color:#edf5fc;font:15px/1.5 system-ui;margin:0}
+main{max-width:1130px;margin:auto;padding:32px 24px 55px}header,.line,.grid,.controls{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.line,header{justify-content:space-between}header{border-bottom:1px solid var(--edge);padding-bottom:18px}
+.tag,h3{font:bold 12px/1.45 ui-monospace,Consolas,monospace;letter-spacing:1.5px;color:var(--teal);text-transform:uppercase;margin:0}
+h1,h2{line-height:1.15;margin:0;letter-spacing:-.035em}h1{font-size:clamp(31px,5vw,51px);margin:23px 0 9px}
+h2{font-size:23px;margin:8px 0}p{color:var(--soft);margin:.5em 0;max-width:83ch}
+article{padding:22px;background:#101b28;border:1px solid var(--edge);border-radius:15px;margin-top:20px}
+select,button{font:inherit;font-size:14px;color:inherit;border-radius:7px;background:#17293b;border:1px solid #39536f;padding:8px 11px;max-width:100%;cursor:pointer}
+:focus-visible{outline:2px solid var(--teal)}button:hover{border-color:var(--teal)}label{font-size:13px;display:inline-grid;gap:4px;color:var(--soft)}
+svg{display:block;width:100%;max-height:302px}text{fill:var(--soft);font:14px system-ui}
+.grid{gap:25px}.grid>div{flex:1;min-width:260px}.grid .graph{flex:1.4}
+.strip{display:flex;gap:22px;flex-wrap:wrap;border-bottom:1px solid var(--edge);padding:15px 0;margin-bottom:13px}
+.strip b{display:block;color:var(--teal);font:600 21px/1.5 Consolas,monospace}small,footer{color:var(--soft)}
+strong,.teal{color:var(--teal)}.amber{color:var(--amber)}.red{color:var(--pink)}
+input{accent-color:var(--teal);width:100%}.tablebox{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+td,th{font-variant-numeric:tabular-nums;padding:9px 8px;text-align:right;border-bottom:1px solid var(--edge)}th{color:var(--soft);font-weight:500}
+tr>:first-child{text-align:left}tr.focus{background:#173431}.controls{margin:14px 0}
+.bar{background:linear-gradient(90deg,#21474a var(--w),transparent var(--w))}footer{padding:20px 0}a{color:var(--teal)}
+@media(max-width:570px){main{padding:17px 10px}article{padding:15px}.grid>div{min-width:100%}.grid{gap:6px}.controls{gap:9px}.strip{gap:11px}select{max-width:270px}.tablebox{margin-right:-12px}}
+
+main{max-width:1080px} #wheel{max-width:340px;margin:auto;max-height:292px}#wheel [role=button]{cursor:pointer}#wheel [role=button]:hover circle{stroke:white;stroke-width:2}
+.chip{display:inline-block;border-radius:5px;background:#1a3145;padding:4px 9px;margin:3px 6px 3px 0;font:14px Consolas,monospace}
+.active{background:#194539;color:#83ffde}.alert{background:#523d24;color:#ffd093}
+select{color:white}.events{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:20px 0 15px}
+.events div{border-top:2px solid var(--edge);padding:6px 0}.events b{font:22px Consolas,monospace;display:block}
+.events .heard{color:var(--teal);border-color:var(--teal)}.events .heard2{color:var(--amber);border-color:var(--amber)}
+small{font-size:13px}.events small{color:inherit}button:focus{outline:1px solid var(--teal)}.grid>div.big{flex:1.55}a{color:var(--teal)}
+@media(max-width:520px){#wheel{max-height:234px}.events small{font-size:11px}}
+</style><main>
+<header><span class="tag">TriOcta Lab &nbsp; / &nbsp; NGI 19</span><small>Offline data · No changes to TORMENT</small></header>
+<h1>Listening again</h1>
+<p>One clock checks a single opening each turn. Can it wake the other clock while there is still something to hear?</p>
+<article>
+<h3>01 &nbsp; Seed 8166 · Four returning packets</h3>
+<div class="grid"><div><svg id="wheel" viewBox="0 0 320 284" aria-label="Select an opening from zero to five"></svg></div>
+<div class="big"><h2>Choose an opening</h2>
+<div class="controls"><label>End<select id="side"><option value="lower">Lower</option><option value="upper">Upper</option></select></label><label>One check per turn<select id="slot"></select></label></div>
+<div id="events" class="events"></div>
+<p id="desc" aria-live="polite"></p><small>Orange marks the inner check. Green marks the outer clock's matches during its 24-tick listening period. Grey packets pass unheard.</small>
+</div></div></article>
+<article><div class="line"><div><h3>02 &nbsp; The alarm</h3><h2>Can the spring carry a wake signal?</h2></div><label>Upper end · Cycling slot<select id="noise"><option value="keyed1e-9">Noise 10⁻⁹</option><option value="keyed1e-8">Noise 10⁻⁸</option><option value="keyed0.0001">Noise 10⁻⁴</option><option value="keyed0.001">Noise 10⁻³</option><option value="blocked1e-9">Spring blocked</option><option value="late1e-9">One tick late</option></select></label></div>
+<div class="strip" id="alarm"></div><p>98 calendars · 4,704 overlapping bursts on a quiet background. Only 2,685 bursts have a passing packet. High noise can increase the score by waking the outer reader accidentally.</p>
+<p id="cost"></p><small>The inner check can enable a spring pulse. The outer reader measures its local motion at the scheduled slot. In the separate foreign-only test, all 98 calendars triggered false alarms at baseline noise.</small></article>
+<article><h3>03 &nbsp; Reopening a route</h3><h2>Is the original route still useful?</h2>
+<p>A probe changes the destination of one departure. Try requiring eight misses from the source before probing an old gap. Compare like-for-like runs with the same launch times.</p>
+<div class="controls"><label>Cohort<select id="cohort"><option value="both">Both groups · 256</option><option value="10">Development · 128</option><option value="12">Replication · 128</option></select></label>
+<label>Start angle and flight time<select id="timing"><option value="30-15">30° · 15 ticks</option><option value="30-13">30° · 13 ticks</option><option value="30-17">30° · 17 ticks</option><option value="0-15">0° · 15 ticks</option></select></label></div>
+<div class="tablebox"><table><thead><tr><th>Probe rule</th><th>Extra Q checks</th><th>Reroutes</th><th>Reached</th><th>Own matches</th><th>Net own</th><th>Net foreign</th></tr></thead><tbody id="policies"></tbody></table></div>
+<p id="result" aria-live="polite"></p><small>Own matches include the whole replay. Net values compare each stream with the no-probe replay. A foreign match is an unwanted acceptance. Q is the current balanced-mode cue. It cannot establish origin.</small></article>
+<article><div class="line"><div><h3>04 &nbsp; Bearing control · 128 preparations</h3><h2>Does the letter matter?</h2></div><label>Rotate horizontal Z<select id="angle"></select></label></div>
+<div id="bearing" class="strip"></div><div id="letters"></div><p>Only the recorded horizontal bearing changes relative to the observer. A 120° shift cycles the letters while preserving the totals. Other shifts change which routes are available.</p></article>
+<article><h3>05 &nbsp; Recognition · 128 fresh runs</h3><h2>Whose return did we hear?</h2>
+<div class="controls"><label>Which contacts<select id="scope"><option value="probe">Only redirected contacts</option><option value="all">All contacts</option></select></label>
+<label>Test to apply<select id="test"><option value="all">Require all three</option><option value="relative">Relative shape</option><option value="bearing">Bearing</option><option value="parity">Graph half-turn</option><option value="r_b">Shape + bearing</option><option value="r_p">Shape + half-turn</option></select></label></div>
+<div id="readout" class="strip" aria-live="polite"></div>
+<p>Each column replays the same contacts with a different payload. Rotate the genuine payload by 90° and the shape score survives. Requiring a shared bearing loses the genuine matches too.</p>
+<small>Neighbour and offset 47 refer to other seeds in the cohort. These are alternative test runs. Only the grader knows their origin.</small></article>
+<footer>Paired observer replays · Relative overlap threshold 0.99 · Each comparison uses its own stated calendar and cost.</footer>
+</main>
+<script>
+const d=/*EVIDENCE*/null,$=i=>document.getElementById(i),n=x=>(+x).toLocaleString('en-US'),sig=x=>(x>0?'+':'')+n(x)
+const card=(title,value)=>'<span><small>'+title+'</small><b>'+value+'</b></span>'
+$('slot').innerHTML=[0,1,2,3,4,5,6].map(i=>'<option value="'+i+'">'+(i===6?'Cycle all six':'Fixed slot '+i)+'</option>').join('')
+$('slot').value='3'
+function sample(){
+ const s=+$('slot').value,end=$('side').value,r=d.slots.find(v=>v.side===end&&v.slot==s)
+ let svg='<circle cx="160" cy="142" r="106" fill="#0b1724" stroke="#315367"/><path d="M160 36 L252 195 L68 195 Z M160 248 L68 89 L252 89 Z" fill="none" stroke="#344c61"/>'
+ for(let i=0;i<6;i++){
+   const a=i*Math.PI/3,x=160+106*Math.sin(a),y=142-106*Math.cos(a),active=s===6||s===i
+   svg+='<g role="button" tabindex="0" data-i="'+i+'" aria-label="Slot '+i+'"><circle cx="'+x+'" cy="'+y+'" r="20" fill="'+(active?'#6cead3':'#21354a')+'"/><text text-anchor="middle" x="'+x+'" y="'+(y+5)+'" style="fill:'+(active?'#10212b':'#edfaff')+';font-weight:bold">'+i+'</text></g>'
+ }
+ $('wheel').innerHTML=svg+'<text x="160" y="136" text-anchor="middle" style="font-size:15px;fill:#f4f9fc">'+end.toUpperCase()+'</text><text x="160" y="157" text-anchor="middle">'+(s===6?'cycling':'slot '+s)+'</text>'
+ document.querySelectorAll('[data-i]').forEach(g=>{g.onclick=()=>{$('slot').value=g.dataset.i;sample()};g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();g.onclick()}}})
+ const list=k=>String(r[k]).split('|').filter(Boolean).map(Number)
+ const tests=list('burstChecks'),wake=list('wakeAt'),hits=list('outerMatches')
+ $('events').innerHTML=[162,174,186,198].map(t=>'<div class="'+(tests.includes(t)?'heard2':hits.includes(t)?'heard':'')+'"><b>'+t+'</b><small>'+(tests.includes(t)?'Inner':hits.includes(t)?'Outer':'Missed')+'</small></div>').join('')
+ $('desc').textContent=wake.length?'Wake at tick '+wake.join(' and ')+'. Outer matches at '+hits.join(' and ')+'.':'No wake. All four packets use lower slot 3.'
+}
+function alarm(){
+ const a=d.alarms[$('noise').value]
+ $('alarm').innerHTML=card('Commands',n(a.requests))+card('Missed',n(a.missedBits))+card('Spurious',n(a.spurious))+card('Bursts heard outside',n(a.found)) +card('Genuine packets',n(a.genuineHits))
+ $('cost').textContent=n(a.innerChecks)+' inner checks · '+n(a.outerChecks)+' outer checks · '+n(a.monitor)+' spring measurements.'
+}
+function compare(){
+ const key=$('cohort').value+'-'+$('timing').value+'-',r=d.routes[key+'quietJoint']
+ const rules={none:'No probe',joint:'Pole + Q',quiet:'Require quiet',quietFixed:'Quiet + sparse periodic',quietPole:'Quiet + pole',quietQ:'Quiet + Q',quietJoint:'Quiet + pole + Q',quietSham:'Quiet + unrelated Q'}
+ $('policies').innerHTML=Object.entries(rules).map(([k,title])=>{
+  const a=d.routes[key+k]
+  return '<tr class="'+(k==='quietJoint'?'focus':'')+'"><td>'+title+'</td>'+[a.checks,a.launches,a.hits,a.own].map(x=>'<td>'+n(x)+'</td>').join('')+'<td>'+sig(a.netOwn)+'</td><td>'+sig(a.netForeign)+'</td></tr>'
+ }).join('')
+ $('result').textContent='With the highlighted rule, '+n(r.found)+' of '+n(r.launches)+' redirected packets passed the test. The whole replay changed by '+sig(r.netOwn)+' matches across '+n(r.due)+' due flights.'
+}
+$('angle').innerHTML=Object.keys(d.angle).sort((a,b)=>a-b).map(x=>'<option value="'+x+'">'+sig(+x)+'°</option>').join('')
+$('angle').value='0'
+function bearing(){
+ const r=d.angle[$('angle').value]
+ $('bearing').innerHTML=card('Attempts',r.tries)+card('Net own',sig(r.netOwn))+card('Net foreign',sig(r.netForeign))
+ $('letters').innerHTML=['lowerA','lowerB','lowerC','upperA','upperB','upperC'].map(k=>'<span class="chip '+(r[k]?'active':'')+'">'+k.slice(0,-1)+' '+k.slice(-1)+' · '+r[k]+'</span>').join('')
+}
+$('side').onchange=$('slot').onchange=sample;$('noise').onchange=alarm;$('cohort').onchange=$('timing').onchange=compare;$('angle').onchange=bearing
+function identify(){
+ const r=k=>d.reads[$('scope').value+'-'+k],test=$('test').value
+ $('readout').innerHTML=card('Contacts',n(r('own').n))+card('Own accepted',n(r('own')[test]))+card('Neighbour',n(r('neighbor')[test]))+card('Offset 47',n(r('offset47')[test]))+card('Own +90°',n(r('own90')[test]))
+}
+$('test').onchange=$('scope').onchange=identify
+sample();alarm();compare();bearing();identify()
+</script></html>
