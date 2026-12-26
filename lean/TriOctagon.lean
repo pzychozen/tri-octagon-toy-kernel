@@ -645,3 +645,5 @@ public import TriOctagon.BalancedShare
 public import TriOctagon.FocusBand
 public import TriOctagon.OpposedDrive
 public import TriOctagon.FocusScaling
+public import TriOctagon.Midplane
+public import TriOctagon.PredictiveDoubt

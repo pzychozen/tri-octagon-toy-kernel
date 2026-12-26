@@ -1,6 +1,6 @@
 # Lean proofs for TriOcta Lab
 
-[Memory, prediction and torus focus](NGI_FOCUS.md) covers six additional modules. The 84 named results supplement the original 236-claim register. The register tracks selected mathematical statements from the atlas. Indexing a paper does not verify all its equations.
+[Memory, prediction and torus focus](NGI_FOCUS.md) covers eight additional modules, including a bound on how many vertices can lie on the same plane. The 117 named results supplement the original 236-claim register. The register tracks selected mathematical statements from the atlas. Indexing a paper does not verify all its equations.
 
 See [further proofs](FOLLOWUP.md) for the extension from the original modules to full claim statements, including the zero-channel counterexample.
 

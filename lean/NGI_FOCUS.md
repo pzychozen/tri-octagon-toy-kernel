@@ -34,3 +34,19 @@ R^2+a^2<3H^2,\qquad (H^2-a^2)r^2>(2H^2-R^2)b^2.
 $$
 
 Equalizing the curvatures uniquely maximizes the smaller one over real strengths. The equalizing strength is positive exactly for $R^2<2H^2$. [FocusScaling](TriOctagon/FocusScaling.lean) proves that scaling both waist radii by $k>0$ and the strength by $k^4$ preserves both central curvatures. Halving the waist dimensions divides the required strength by sixteen. Exact rational bounds enclose the default strength thresholds and the equalizing strength. The test is local. It does not determine basin size, geometric fit, or a physical pressure law.
+
+## Can 35 sites project to one midpoint?
+
+[Midplane](TriOctagon/Midplane.lean) uses the [welded shell coordinates](TriOctagon/Shell.lean). For two distinct endpoints, the axis midpoint condition is equivalent to equal squared distances from the endpoints. Neither endpoint qualifies.
+
+A line cuts a panel's circumcircle at most twice. The proof fixes the coordinate normal to that line, so the square of the remaining coordinate is fixed. This leaves at most two signs. Consequently a transverse plane meets at most six vertices per shell. If the plane coincides with a panel, the two hits on each neighboring panel are already shared welds. Only the eight labels of the coincident panel remain.
+
+The theorem `all_rotations` expresses the cutting normal separately in the local frame of each concentric shell. Both normals can be arbitrary unit vectors. For an inner scale $0<k<1$ the two panel distances differ, so at most one shell can contribute eight. A central cut has at most $6+6+1=13$ marked sites. Any cut has at most 14. This excludes the proposed 35-site equality and leaves attainability of 14, near coincidences and smaller subsets open.
+
+## Can the surprise counter wrap too early?
+
+[PredictiveDoubt](TriOctagon/PredictiveDoubt.lean) formalizes the exact-real version of the [NGI 16 confidence rule](../experiments/NGI_15_20261226/prediction/selector.mjs). Count informative comparisons only. A neutral observation holds both registers. If $y=\pm1$ contradicts $x$ strongly enough that $xy<-1/5$, then $x'=(7x+y)/8$ and $1+|x'|=(1+|x|)7/8$.
+
+After four consecutive surprises starting in $[-1,1]$, confidence has magnitude at most $353/2048$, approximately 0.17236. This bound is reached by starting at 1 and taking four negative observations. The counter returns to zero at four, but confidence alone then keeps the selector paused at the 0.32 cutoff. A fifth consecutive surprise is impossible. This concerns successive informative updates under the stated rule, with no phase errors. It gives no guarantee about how often the rule helps.
+
+The final theorem isolates the [censored-request control](../experiments/NGI_15_20261226/prediction/README.md). With the same initial state, observation tape and random draws, a deterministic selector has one next action. If two worlds require different actions it cannot be correct in both. The simulation supplies the matching histories. The theorem is conditional on their equality.

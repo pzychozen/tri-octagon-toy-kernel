@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5274 named public theorems in 645 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5307 named public theorems in 647 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -3985,6 +3985,34 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Metrics.spectral_coordinates`](TriOctagon/Metrics.lean#L50)
 - [`TriOctagon.Metrics.criterion`](TriOctagon/Metrics.lean#L62)
 
+## Midplane · 25
+
+- [`TriOctagon.Midplane.cover`](TriOctagon/Midplane.lean#L22)
+- [`TriOctagon.Midplane.eight`](TriOctagon/Midplane.lean#L23)
+- [`TriOctagon.Midplane.overlap`](TriOctagon/Midplane.lean#L24)
+- [`TriOctagon.Midplane.lookup`](TriOctagon/Midplane.lean#L25)
+- [`TriOctagon.Midplane.labels`](TriOctagon/Midplane.lean#L27)
+- [`TriOctagon.Midplane.circle`](TriOctagon/Midplane.lean#L33)
+- [`TriOctagon.Midplane.circle_cut`](TriOctagon/Midplane.lean#L41)
+- [`TriOctagon.Midplane.at_most_two`](TriOctagon/Midplane.lean#L79)
+- [`TriOctagon.Midplane.transverse`](TriOctagon/Midplane.lean#L84)
+- [`TriOctagon.Midplane.no_extra_vertices`](TriOctagon/Midplane.lean#L95)
+- [`TriOctagon.Midplane.six_or_eight`](TriOctagon/Midplane.lean#L119)
+- [`TriOctagon.Midplane.central`](TriOctagon/Midplane.lean#L131)
+- [`TriOctagon.Midplane.distinct_offsets`](TriOctagon/Midplane.lean#L139)
+- [`TriOctagon.Midplane.bound`](TriOctagon/Midplane.lean#L143)
+- [`TriOctagon.Midplane.excludes_35`](TriOctagon/Midplane.lean#L154)
+- [`TriOctagon.Midplane.bisector`](TriOctagon/Midplane.lean#L164)
+- [`TriOctagon.Midplane.endpoints`](TriOctagon/Midplane.lean#L173)
+- [`TriOctagon.Midplane.contained`](TriOctagon/Midplane.lean#L205)
+- [`TriOctagon.Midplane.chart_line`](TriOctagon/Midplane.lean#L217)
+- [`TriOctagon.Midplane.as_cut`](TriOctagon/Midplane.lean#L235)
+- [`TriOctagon.Midplane.coordinates`](TriOctagon/Midplane.lean#L265)
+- [`TriOctagon.Midplane.local_unit`](TriOctagon/Midplane.lean#L274)
+- [`TriOctagon.Midplane.different_panels`](TriOctagon/Midplane.lean#L280)
+- [`TriOctagon.Midplane.concrete`](TriOctagon/Midplane.lean#L296)
+- [`TriOctagon.Midplane.all_rotations`](TriOctagon/Midplane.lean#L310)
+
 ## Mild · 5
 
 - [`TriOctagon.Mild.law`](TriOctagon/Mild.lean#L29)
@@ -5310,6 +5338,17 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 ## PreDescent · 1
 
 - [`TriOctagon.NPC.pre_decrease`](TriOctagon/PreDescent.lean#L86)
+
+## PredictiveDoubt · 8
+
+- [`TriOctagon.PredictiveDoubt.preserved`](TriOctagon/PredictiveDoubt.lean#L19)
+- [`TriOctagon.PredictiveDoubt.exact_drop`](TriOctagon/PredictiveDoubt.lean#L24)
+- [`TriOctagon.PredictiveDoubt.consecutive`](TriOctagon/PredictiveDoubt.lean#L34)
+- [`TriOctagon.PredictiveDoubt.fourth`](TriOctagon/PredictiveDoubt.lean#L44)
+- [`TriOctagon.PredictiveDoubt.pause_at_wrap`](TriOctagon/PredictiveDoubt.lean#L52)
+- [`TriOctagon.PredictiveDoubt.no_fifth`](TriOctagon/PredictiveDoubt.lean#L57)
+- [`TriOctagon.PredictiveDoubt.sharp`](TriOctagon/PredictiveDoubt.lean#L64)
+- [`TriOctagon.PredictiveDoubt.identical_history`](TriOctagon/PredictiveDoubt.lean#L73)
 
 ## Prehistory · 5
 
