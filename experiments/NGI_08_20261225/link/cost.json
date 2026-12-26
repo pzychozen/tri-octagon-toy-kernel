@@ -1,0 +1,160 @@
+{
+  "range": [
+    {
+      "s": 0.86,
+      "entry": 25.063349241441635,
+      "duty": 0.16455502528527888,
+      "nominal": 4.113875632131972
+    },
+    {
+      "s": 0.89,
+      "entry": 19.509365628985293,
+      "duty": 0.34968781236715685,
+      "nominal": 8.742195309178921
+    },
+    {
+      "s": 0.91,
+      "entry": 15.160093512459678,
+      "duty": 0.4946635495846774,
+      "nominal": 12.366588739616935
+    },
+    {
+      "s": 0.93,
+      "entry": 10.09084581108005,
+      "duty": 0.6636384729639984,
+      "nominal": 16.59096182409996
+    },
+    {
+      "s": 0.95,
+      "entry": 3.9948061669895107,
+      "duty": 0.866839794433683,
+      "nominal": 21.670994860842075
+    },
+    {
+      "s": 0.82,
+      "entry": 30,
+      "duty": 0,
+      "nominal": 0
+    }
+  ],
+  "nearest": [
+    {
+      "s": 0.86,
+      "gap": 2.783162899130899,
+      "bound": 2.054851675095093,
+      "spare": 0.7283112240358061
+    },
+    {
+      "s": 0.89,
+      "gap": 2.1794685828367255,
+      "bound": 2.1165626041223855,
+      "spare": 0.06290597871434
+    },
+    {
+      "s": 0.91,
+      "gap": 2.1794685828367255,
+      "bound": 2.164887849861559,
+      "spare": 0.014580732975166377
+    },
+    {
+      "s": 0.93,
+      "gap": 2.5402563481357916,
+      "bound": 2.221212824321333,
+      "spare": 0.31904352381445866
+    },
+    {
+      "s": 0.95,
+      "gap": 3.054793199427592,
+      "bound": 2.288946598144561,
+      "spare": 0.7658466012830307
+    }
+  ],
+  "budget": [
+    {
+      "code": "old",
+      "n": 772,
+      "degrees": 60,
+      "speed": 0.07772020725388601,
+      "relativeSpeed": 1,
+      "clean": 256,
+      "corrupted": 512,
+      "worstErr": 0,
+      "errorModel": "one count slip"
+    },
+    {
+      "code": "six",
+      "n": 772,
+      "degrees": 360,
+      "speed": 0.46632124352331605,
+      "relativeSpeed": 6,
+      "clean": 256,
+      "corrupted": 512,
+      "worstErr": 0,
+      "errorModel": "alternating one tick plus one lost count"
+    },
+    {
+      "code": "six",
+      "n": 4632,
+      "degrees": 360,
+      "speed": 0.07772020725388601,
+      "relativeSpeed": 1,
+      "clean": 256,
+      "corrupted": 512,
+      "worstErr": 0,
+      "errorModel": "alternating one tick plus one lost count"
+    },
+    {
+      "code": "old",
+      "n": 150,
+      "degrees": 60,
+      "speed": 0.4,
+      "relativeSpeed": 5.1466666666666665,
+      "clean": 149,
+      "corrupted": 2,
+      "worstErr": 3,
+      "errorModel": "one count slip"
+    },
+    {
+      "code": "six",
+      "n": 150,
+      "degrees": 360,
+      "speed": 2.4,
+      "relativeSpeed": 30.88,
+      "clean": 256,
+      "corrupted": 512,
+      "worstErr": 0,
+      "errorModel": "alternating one tick plus one lost count"
+    },
+    {
+      "code": "old",
+      "n": 25,
+      "degrees": 60,
+      "speed": 2.4,
+      "relativeSpeed": 30.88,
+      "clean": 26,
+      "corrupted": 2,
+      "worstErr": 16,
+      "errorModel": "one count slip"
+    }
+  ],
+  "slew": [
+    {
+      "period": 23.75,
+      "maxRate": 0.03,
+      "peak": -0.00018353013863377723,
+      "points": 32508
+    },
+    {
+      "period": 30.4,
+      "maxRate": 0.03,
+      "peak": -0.0009090474748842548,
+      "points": 32508
+    },
+    {
+      "period": 32,
+      "maxRate": 0.03,
+      "peak": -0.0010360422807147967,
+      "points": 32508
+    }
+  ]
+}

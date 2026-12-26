@@ -1,0 +1,333 @@
+{
+  "seed": 810519,
+  "check": {
+    "scale": 0.910683602522959,
+    "checks": 18192,
+    "minEdge": 0.3574101351861052,
+    "unaltered": [
+      {
+        "ticks": 150,
+        "hits": 75
+      },
+      {
+        "ticks": 510,
+        "hits": 255
+      },
+      {
+        "ticks": 772,
+        "hits": 386
+      },
+      {
+        "ticks": 4632,
+        "hits": 2316
+      }
+    ],
+    "active": 29412
+  },
+  "channel": {
+    "aligned": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0,
+      "peakBoundDeg": 0.1764705882352941,
+      "maxLatency": 510,
+      "first": null
+    },
+    "blocked": {
+      "n": 508,
+      "correct": 0,
+      "erased": 508,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0,
+      "peakBoundDeg": 0,
+      "maxLatency": 510,
+      "first": {
+        "w": -0.012319971190548208,
+        "ticks": 510,
+        "count": 0,
+        "error": 0.003079992797637052,
+        "k": null,
+        "sign": 0
+      }
+    },
+    "dualGrid": {
+      "n": 508,
+      "correct": 502,
+      "erased": 6,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 1.8260869565217384,
+      "peakBoundDeg": 2.0930232558139537,
+      "maxLatency": 145,
+      "first": {
+        "w": -0.012319971190548208,
+        "M": 44,
+        "count": 0,
+        "samples": 127,
+        "k": null,
+        "sign": 0,
+        "error": 0.03569991651806583,
+        "ticks": 150
+      }
+    },
+    "dualGridLong": {
+      "n": 508,
+      "correct": 506,
+      "erased": 2,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0.514528703047488,
+      "peakBoundDeg": 0.5921052631578947,
+      "maxLatency": 500,
+      "first": {
+        "w": -0.012319971190548208,
+        "M": 153,
+        "count": 0,
+        "samples": 438,
+        "k": null,
+        "sign": 0,
+        "error": 0.010266642658790173,
+        "ticks": 510
+      }
+    },
+    "dualGridBlocked": {
+      "n": 508,
+      "correct": 0,
+      "erased": 508,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0,
+      "peakBoundDeg": 0,
+      "maxLatency": 150,
+      "first": {
+        "w": -0.012319971190548208,
+        "M": 0,
+        "count": 0,
+        "samples": 150,
+        "k": null,
+        "sign": 0,
+        "error": 1.5707963267948966,
+        "ticks": 150
+      }
+    },
+    "continuous150": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0.5963813545648047,
+      "peakBoundDeg": 0.6,
+      "maxLatency": 150,
+      "first": null
+    },
+    "continuous510": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0.175755367258233,
+      "peakBoundDeg": 0.1764705882352941,
+      "maxLatency": 510,
+      "first": null
+    },
+    "dual0.95": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 1.7319223208103838,
+      "peakBoundDeg": 2.0930232558139537,
+      "maxLatency": 132,
+      "first": null
+    },
+    "dual1": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 1.9158167511973767,
+      "peakBoundDeg": 1.9565217391304346,
+      "maxLatency": 139,
+      "first": null
+    },
+    "dual1.05": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 1.6674637875985354,
+      "peakBoundDeg": 1.8749999999999998,
+      "maxLatency": 146,
+      "first": null
+    },
+    "dualrandom": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 1.9145458302756921,
+      "peakBoundDeg": 2.0930232558139537,
+      "maxLatency": 145,
+      "first": null
+    },
+    "dualLong": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0.5398850786169204,
+      "peakBoundDeg": 0.5921052631578947,
+      "maxLatency": 500,
+      "first": null
+    },
+    "backwards": {
+      "n": 508,
+      "correct": 0,
+      "erased": 0,
+      "wrong": 508,
+      "wrongSign": 508,
+      "badWidth": 0,
+      "maxErrDeg": 1.849262121599165,
+      "peakBoundDeg": 2.0930232558139537,
+      "maxLatency": 145,
+      "first": {
+        "w": -2.195059579084136,
+        "M": 44,
+        "count": 31,
+        "samples": 96,
+        "k": 1.1066974120600408,
+        "sign": 1,
+        "error": 0.03569991651806583,
+        "ticks": 150
+      }
+    },
+    "rawNoise": {
+      "n": 508,
+      "correct": 0,
+      "erased": 508,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 0,
+      "peakBoundDeg": 0,
+      "maxLatency": 150,
+      "first": {
+        "w": -2.195059579084136,
+        "M": 7,
+        "count": 7,
+        "samples": 150,
+        "k": null,
+        "sign": 0,
+        "error": 1.5707963267948966,
+        "ticks": 150
+      }
+    },
+    "thresholdNoise": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 1.9145458302756921,
+      "peakBoundDeg": 2.0930232558139537,
+      "maxLatency": 145,
+      "first": null
+    },
+    "thresholdBigger": {
+      "n": 508,
+      "correct": 508,
+      "erased": 0,
+      "wrong": 0,
+      "wrongSign": 0,
+      "badWidth": 0,
+      "maxErrDeg": 1.9145458302756921,
+      "peakBoundDeg": 2.0930232558139537,
+      "maxLatency": 145,
+      "first": null
+    },
+    "thresholdLarge": {
+      "n": 508,
+      "correct": 6,
+      "erased": 492,
+      "wrong": 10,
+      "wrongSign": 7,
+      "badWidth": 5,
+      "maxErrDeg": 45.088729329207645,
+      "peakBoundDeg": 45,
+      "maxLatency": 57,
+      "first": {
+        "w": -2.195059579084136,
+        "M": 1,
+        "count": 1,
+        "samples": 4,
+        "k": null,
+        "sign": 0,
+        "error": 1.5707963267948966,
+        "ticks": 150
+      }
+    }
+  },
+  "aligned": {
+    "sourceMatches": 512,
+    "forceOnlyMatches": 512,
+    "worstGainDrift": 0
+  },
+  "examples": [
+    {
+      "w": 0,
+      "ticks": 510,
+      "count": 0,
+      "error": 0.003079992797637052,
+      "k": null,
+      "sign": 0
+    },
+    {
+      "w": 0,
+      "ticks": 510,
+      "count": 0,
+      "error": 0.003079992797637052,
+      "k": null,
+      "sign": 0
+    },
+    {
+      "w": -3.141592653589793,
+      "ticks": 510,
+      "count": 255,
+      "error": 0.003079992797637052,
+      "k": 1.5707963267948966,
+      "sign": 0
+    },
+    {
+      "w": 3.141592653589793,
+      "ticks": 510,
+      "count": 255,
+      "error": 0.003079992797637052,
+      "k": 1.5707963267948966,
+      "sign": 0
+    }
+  ]
+}

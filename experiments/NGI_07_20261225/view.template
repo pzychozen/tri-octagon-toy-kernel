@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NGI 07 · The time between two edges</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--ink:#e8f0fe;--sub:#a9bbd0;--line:#2a4055;--mint:#61e4cd;--gold:#ffb66c;--blue:#89bfff;--pink:#ff9bb3}
+body{margin:0;background:#0b1420;color:var(--ink);font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:22px 26px}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,small,footer,.note{font-size:13px;color:var(--sub)}
+header{border-bottom:1px solid var(--line);padding-bottom:12px}
+header b,.green{color:var(--mint)}header b{letter-spacing:.08em}
+h1{font-size:clamp(26px,4vw,37px);line-height:1.16;letter-spacing:-.03em;margin:20px 0 6px}
+p{margin:7px 0;color:var(--sub)}h2{margin:0;font-size:17px}
+section{display:grid;grid-template-columns:34% 66%;border-block:1px solid var(--line);margin-top:20px}
+aside,article{padding:20px 0;min-width:0}aside{padding-right:24px}article{border-left:1px solid var(--line);padding-left:24px}
+svg{display:block;width:100%;font-size:13px}#face{max-height:236px;margin:5px auto}
+input,button{cursor:pointer}input{accent-color:var(--mint)}input[type=range]{width:100%;margin:14px 0;display:block}
+button{border:1px solid #40536a;background:#101e2d;color:var(--ink);font:inherit;font-size:14px;border-radius:6px;padding:7px 10px}
+[aria-pressed=true]{background:var(--mint);border-color:var(--mint);font-weight:600;color:#0b2021}button:hover{border-color:var(--mint)}
+nav{justify-content:start;gap:6px;margin:12px 0 18px}.note{line-height:1.55}
+#answer{margin:6px 0 2px;min-height:46px;font-size:17px}#answer b{color:var(--mint)}#answer.bad b{color:var(--pink)}
+#reading{font-size:24px;letter-spacing:-.04em;line-height:1.23;color:var(--gold)}
+#plot{margin:16px 0 6px}.gap{margin:17px 0 4px}
+details{font-size:14px;color:var(--sub);margin:14px 0}summary{cursor:pointer;color:var(--ink)}.check{font-size:14px}
+@media(max-width:740px){main{padding:15px}section{display:block}article,aside{padding:15px 0;border-left:0}article{border-top:1px solid var(--line)}#face{max-height:175px}nav{margin:8px 0}button{font-size:13px}#plot{font-size:18px}}
+</style>
+<main>
+<header><b>NGI 07 &nbsp; / &nbsp; GATE DURATION</b><span>Local simulation &nbsp;·&nbsp; 042 spring &nbsp;·&nbsp; 043–044 geometry</span></header>
+<h1>The time between two edges</h1>
+<p>Change the inner opening. The outer clock counts changes in its own velocity to recover the message.</p>
+<section><aside>
+<h2>Inner clock <span class="green">· send</span></h2>
+<svg viewBox="0 0 300 235" id="face" role="img" aria-label="Two local faces with an adjustable angular separation"></svg>
+<div class="row"><label for="width">Opening</label><b class="green" id="degrees"></b></div>
+<input id="width" type="range" min="0" max="180" step=".1" value="120">
+<div class="row"><span>8-bit symbol</span><b id="symbol"></b></div>
+<div class="row"><span>Temporary scale</span><b id="scale"></b></div>
+<p class="note">A wider opening selects a larger scale for one 60° sweep. The original contact law determines how long the gate stays open.</p>
+</aside><article>
+<div class="row"><h2>Outer clock <span style="color:var(--gold)">· listen</span></h2><label class="check"><input type="checkbox" id="block"> Block spring</label></div>
+<svg id="plot" viewBox="0 0 610 182" role="img" aria-label="Gate contact and the measured spring residual over one sweep"></svg>
+<div class="row"><span id="reading"></span><span id="decoded"></span></div>
+<div id="answer" aria-live="polite"></div>
+<div class="row"><div><small>Counting error</small><nav id="error"><button>−1 tick</button><button>None</button><button>+1 tick</button></nav></div>
+<div><small>Spacing between valid counts</small><nav id="spacing"><button>1 tick</button><button>2 ticks</button><button>3 ticks</button></nav></div></div>
+<p class="note" id="budget"></p>
+</article></section>
+<details><summary>How this example works</summary>
+<p>These traces start from group 0, mask 7 after four lessons and both 4,096-update holds. The opening slider sets a test message. It does not retrain the clocks. Clamped mode keeps both oscillator drives independent of the spring, so the page uses recorded donor proximity and receiver height drive z. It integrates velocity and position again for each choice.</p>
+<p>The receiver measures E = v′ − 0.8v − 0.05z′ + 0.30(h − h*). It counts samples with |E| above 10⁻¹⁰. The green gate trace and sent symbol are shown for your comparison. The decoder receives only the count and the chosen timing convention. A missing pulse is always rejected.</p></details>
+<footer>The scale control and velocity detector are experimental additions. A correctly delivered width can still come from an incorrect lesson.</footer>
+<p class="note">The separate 12-bit study accepted all 512 feasible edits in the original bank. The most distorted map had a singular-value ratio of 71,874. The <a href="README.md">research notes</a> explain why we recommend a cap of 9.</p>
+</main>
+<script>
+const data=EXPERIMENT
+const $=id=>document.getElementById(id),{cos,sin,abs,round,PI}=Math
+const mint='#61e4cd',gold='#ffb66c',sub='#a9bbd0'
+const label=(x,y,t,c=sub,a='start')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="'+a+'">'+t+'</text>'
+const path=(d,c,w=2)=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+w+'"/>'
+function dial(w){
+ const a=PI*w/360,xy=t=>[150+90*sin(t),117-90*cos(t)]
+ let s='<circle cx="150" cy="117" r="90" fill="#0f1e2d" stroke="#35506a"/>'
+ for(let j=0;j<24;j++){
+   let t=j*PI/12;s+=path('M '+xy(t)+' l '+(-7*sin(t))+' '+(7*cos(t)),'#435568',1)
+ }
+ s+=path('M '+xy(-a)+' A90 90 0 0 1 '+xy(a),mint,5)
+ for(const t of [-a,a])s+=path('M150 117 L'+xy(t),mint,2)
+ $('face').innerHTML=s+'<circle cx="150" cy="117" r="5" fill="'+mint+'"/>'+label(150,155,w.toFixed(1)+'°',mint,'middle')+label(150,175,'Local opening',sub,'middle')
+}
+let spacing=1,error=0
+function measure(j,l,blocked){
+ const {thresholds,scales}=data.grid[l-1],size=scales[j],n=thresholds.length
+ let {h,v}=data,count=0,opened=[],res=[]
+ for(let i=0;i<n;i++){
+   const open=size*thresholds[i]-2>4*Math.sqrt(3)*1e-12
+   if(open)opened.push(i)
+   const [p,z]=data.drives[i],delta=h-data.target
+   const v2=.8*v+.05*z+(-.30*delta+(open&&!blocked?-.10*delta*p:0))
+   const e=abs(v2-.8*v-.05*z+.30*delta)
+   res.push(e);count+=+(e>1e-10)
+   v=v2;h+=v
+ }
+ return {n,size,count,opened,res}
+}
+function render(){
+ const w=+$('width').value,j=round(w*255/180),blocked=$('block').checked
+ const {n,size,count,opened,res}=measure(j,spacing,blocked)
+ $('degrees').innerText=w.toFixed(1)+'°';dial(w)
+ $('symbol').innerText=j+' / 255'
+ $('scale').innerText=size.toFixed(6)
+ const heard=Math.max(0,count+error),raw=heard/spacing-1,k=spacing===3?round(raw):raw
+ const valid=Number.isInteger(k)&&k>=0&&k<256
+ const answer=$('answer')
+ $('reading').innerText=heard+' ticks heard'
+ $('decoded').innerText=valid?'Opening '+(180*k/255).toFixed(3)+'°':'No reading'
+ answer.className=valid&&k===j?'':'bad'
+ answer.innerHTML=!valid?'<b>Reading rejected.</b> The count is outside the code.':k!==j?'<b>Wrong symbol.</b> '+k+' arrived in place of '+j+'.':error?'<b>Count corrected.</b> Symbol '+k+' recovered.':'<b>Symbol '+k+' received.</b> Rounding error '+abs(180*k/255-w).toFixed(3)+'°.'
+ $('budget').innerText=n+' updates per sweep. '+['','Every adjacent count is valid inside the range.','Only even counts are valid. A one-tick error is detected.','Rounding to the nearest multiple of three corrects a one-tick error.'][spacing]
+ const x=i=>10+590*i/n,base=145
+ let s=label(10,16,'Geometric gate',mint)+label(600,16,opened.length+' open ticks',mint,'end')
+ s+=path('M10 34H600','#273f54',12)+path('M'+x(opened[0])+' 34H'+x(opened.at(-1)+1),mint,12)
+ s+=label(10,67,'Measured velocity residual |E|',gold)+label(600,67,'peak '+Math.max(...res).toExponential(2),gold,'end')
+ for(let k=0;k<5;k++)s+=path('M'+x(k*n/4)+' 79V145','#233747',1)+label(x(k*n/4),169,(15*k)+'°',sub,k?k===4?'end':'middle':'start')
+ const peak=Math.max(1e-8,...res)
+ s+=path('M10 145H600','#304558',2)
+ s+=path(res.map((y,i)=>(i?'L':'M')+x(i+.5).toFixed(2)+' '+(base-61*y/peak).toFixed(2)).join(' '),gold,1.4)
+ $('plot').innerHTML=s
+ for(let [id,choice] of [['error',error+1],['spacing',spacing-1]])Array.from($(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',i===choice))
+}
+$('width').oninput=render;$('block').onchange=render
+Array.from($('spacing').children).forEach((b,i)=>b.onclick=()=>{spacing=i+1;render()})
+Array.from($('error').children).forEach((b,i)=>b.onclick=()=>{error=i-1;render()})
+render()
+</script></html>

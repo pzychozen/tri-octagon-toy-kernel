@@ -1,0 +1,26 @@
+{
+  "plain": {
+    "requests": 1024,
+    "cap3": 342,
+    "cap9": 484,
+    "unrestricted": 512
+  },
+  "later5": {
+    "requests": 1024,
+    "cap3": 310,
+    "cap9": 444,
+    "unrestricted": 480
+  },
+  "kept5": {
+    "requests": 1024,
+    "cap3": 310,
+    "cap9": 444,
+    "unrestricted": 480
+  },
+  "all5": {
+    "requests": 1024,
+    "cap3": 302,
+    "cap9": 438,
+    "unrestricted": 456
+  }
+}

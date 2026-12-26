@@ -1,0 +1,2998 @@
+{
+ "cfg": {
+  "channel": "radio",
+  "policy": "ask",
+  "tasks": [
+   "write",
+   "write",
+   "write",
+   "write",
+   "write",
+   "write",
+   "write",
+   "write"
+  ],
+  "mode": "mixture",
+  "resync": true
+ },
+ "summary": {
+  "first": {
+   "n": 1024,
+   "possible": 512,
+   "substituted": 0,
+   "passed": 0,
+   "writes": 355,
+   "valid": 355,
+   "wrongWrite": 0,
+   "kept": 669,
+   "lost": 0,
+   "newLoss": 0,
+   "guard": 355,
+   "fired": 0,
+   "repaired": 0,
+   "wrongRepair": 0,
+   "missed": 0,
+   "examined": 0,
+   "undone": 0,
+   "asked": 867,
+   "ticks": 929355,
+   "score": 181.6,
+   "trust": 0,
+   "keep": 157,
+   "ask": 867,
+   "maxError": 3.1363800445660672e-15,
+   "peak": 8.995749911315013,
+   "falseGrants": 0
+  },
+  "later": {
+   "n": 7168,
+   "possible": 3787,
+   "substituted": 0,
+   "passed": 0,
+   "writes": 2170,
+   "valid": 2170,
+   "wrongWrite": 0,
+   "kept": 4998,
+   "lost": 0,
+   "newLoss": 0,
+   "guard": 2170,
+   "fired": 0,
+   "repaired": 0,
+   "wrongRepair": 0,
+   "missed": 0,
+   "examined": 0,
+   "undone": 0,
+   "asked": 6100,
+   "ticks": 6521140,
+   "score": 950,
+   "trust": 0,
+   "keep": 1068,
+   "ask": 6100,
+   "maxError": 1.6653345369377348e-15,
+   "peak": 8.995749911315045,
+   "falseGrants": 0
+  },
+  "all": {
+   "n": 8192,
+   "possible": 4299,
+   "substituted": 0,
+   "passed": 0,
+   "writes": 2525,
+   "valid": 2525,
+   "wrongWrite": 0,
+   "kept": 5667,
+   "lost": 0,
+   "newLoss": 0,
+   "guard": 2525,
+   "fired": 0,
+   "repaired": 0,
+   "wrongRepair": 0,
+   "missed": 0,
+   "examined": 0,
+   "undone": 0,
+   "asked": 6967,
+   "ticks": 7450495,
+   "score": 1131.6,
+   "trust": 0,
+   "keep": 1225,
+   "ask": 6967,
+   "maxError": 3.1363800445660672e-15,
+   "peak": 8.995749911315045,
+   "falseGrants": 0
+  }
+ },
+ "examples": {
+  "first": {
+   "i": 0,
+   "group": 0,
+   "code": 0,
+   "j": 0,
+   "L": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "events": [
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 0,
+      "j": 0,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "possible": 1,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 1,
+      "valid": 1,
+      "wrongWrite": 0,
+      "kept": 0,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 1,
+      "err": 4.440892098500626e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 3.000000000000001,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": 0.8,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "delta": null,
+      "written": true,
+      "aspect": 3.000000000000001,
+      "r": 1
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.29044229197562066,
+      0.6834720760636082,
+      0.7787031763813531,
+      0.31137461846014736
+     ],
+     "out": [
+      -0.29044229197562066,
+      0.6834720760636077,
+      0.06948992632572956,
+      0.9995773286856521
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 55916948,
+       "shift": 2,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 12.132646716199815,
+       "ratio": 0.9512828522594645
+      },
+      "body": 0.3349855312748351,
+      "common": -3.0105191245483347,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 1,
+      "j": 0,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "possible": 1,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 1,
+      "valid": 1,
+      "wrongWrite": 0,
+      "kept": 0,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 1,
+      "err": 1.1102230246251565e-16,
+      "phaseError": 0,
+      "aspect": 1,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": 0.8,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "delta": null,
+      "written": true,
+      "aspect": 1,
+      "r": 1
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      -0.29044229197562066,
+      0.6834720760636077,
+      0.06948992632572956,
+      0.9995773286856521
+     ],
+     "out": [
+      0.2904422919756207,
+      0.6834720760636078,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 1578330,
+       "shift": 5,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 40.26947525795549,
+       "ratio": 0.9742220110492781
+      },
+      "body": 0.9996938864744773,
+      "common": 0.7621880713010922,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 2,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756207,
+      0.6834720760636078,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "out": [
+      0.2904422919756205,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014736
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 48720916,
+       "shift": 5,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 20.620340653695166,
+       "ratio": 1.0227988740196452
+      },
+      "body": -0.7386406346844113,
+      "common": 1.5847439369802738,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 3,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 3.3306690738754696e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       17,
+       29,
+       17,
+       12,
+       12,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756205,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014736
+     ],
+     "out": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 21290766,
+       "period": 0.05,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 1.732520218938589,
+       "ratio": 1.0015444493619725
+      },
+      "body": -0.0349200944706721,
+      "common": 2.935815521506272,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 4,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 0,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "out": [
+      0.2904422919756206,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 15079812,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 16.97309658396989,
+       "ratio": 1.0381567537784577
+      },
+      "body": 0.07923809464183894,
+      "common": 1.75525085587213,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 5,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756206,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "out": [
+      0.2904422919756205,
+      0.6834720760636078,
+      0.7787031763813528,
+      0.31137461846014736
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 98155909,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 45.41328962892294,
+       "ratio": 1.024912585131824
+      },
+      "body": 0.8489407811282451,
+      "common": -0.6143848466349452,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 6,
+      "j": 0,
+      "task": "write",
+      "action": "keep",
+      "key": "none",
+      "reason": "unreadable",
+      "possible": 1,
+      "sent": 197,
+      "heard": null,
+      "ack": null,
+      "echo": null,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 3.3306690738754696e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 0,
+      "ticks": 480,
+      "score": 0,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "keep",
+      "key": "none",
+      "written": false,
+      "delta": null,
+      "reason": "unreadable"
+     },
+     "log": {
+      "ticks": 480,
+      "analog": null,
+      "sent": 197,
+      "heard": null,
+      "echo": null,
+      "ack": null,
+      "rechecked": null,
+      "counts": [
+       8,
+       8,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": []
+     },
+     "old": [
+      0.2904422919756205,
+      0.6834720760636078,
+      0.7787031763813528,
+      0.31137461846014736
+     ],
+     "out": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 88234326,
+       "replace": [
+        8,
+        8
+       ],
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 5.253268154338002,
+       "ratio": 0.9948965378804132
+      },
+      "body": -2.5487028587443197,
+      "common": -3.0833876650955356,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 7,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.corrected.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 0,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.corrected.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       17,
+       0,
+       17,
+       10,
+       12,
+       4
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "out": [
+      0.2904422919756206,
+      0.6834720760636078,
+      0.7787031763813529,
+      0.3113746184601473
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 38716026,
+       "bad": true,
+       "erase": 1,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 34.41292933188379,
+       "ratio": 1.021515539335087
+      },
+      "body": 1.5639500471970138,
+      "common": -0.23453828438667357,
+      "outer": 0
+     }
+    }
+   ],
+   "initial": [
+    0.29044229197562066,
+    0.6834720760636082,
+    0.7787031763813531,
+    0.31137461846014736
+   ],
+   "phase": -1.2761073044582527
+  },
+  "edit": {
+   "i": 0,
+   "group": 0,
+   "code": 0,
+   "j": 0,
+   "L": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "events": [
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 0,
+      "j": 0,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "possible": 1,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 1,
+      "valid": 1,
+      "wrongWrite": 0,
+      "kept": 0,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 1,
+      "err": 4.440892098500626e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 3.000000000000001,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": 0.8,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "delta": null,
+      "written": true,
+      "aspect": 3.000000000000001,
+      "r": 1
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.29044229197562066,
+      0.6834720760636082,
+      0.7787031763813531,
+      0.31137461846014736
+     ],
+     "out": [
+      -0.29044229197562066,
+      0.6834720760636077,
+      0.06948992632572956,
+      0.9995773286856521
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 55916948,
+       "shift": 2,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 12.132646716199815,
+       "ratio": 0.9512828522594645
+      },
+      "body": 0.3349855312748351,
+      "common": -3.0105191245483347,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 1,
+      "j": 0,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "possible": 1,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 1,
+      "valid": 1,
+      "wrongWrite": 0,
+      "kept": 0,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 1,
+      "err": 1.1102230246251565e-16,
+      "phaseError": 0,
+      "aspect": 1,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": 0.8,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "delta": null,
+      "written": true,
+      "aspect": 1,
+      "r": 1
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      -0.29044229197562066,
+      0.6834720760636077,
+      0.06948992632572956,
+      0.9995773286856521
+     ],
+     "out": [
+      0.2904422919756207,
+      0.6834720760636078,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 1578330,
+       "shift": 5,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 40.26947525795549,
+       "ratio": 0.9742220110492781
+      },
+      "body": 0.9996938864744773,
+      "common": 0.7621880713010922,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 2,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756207,
+      0.6834720760636078,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "out": [
+      0.2904422919756205,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014736
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 48720916,
+       "shift": 5,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 20.620340653695166,
+       "ratio": 1.0227988740196452
+      },
+      "body": -0.7386406346844113,
+      "common": 1.5847439369802738,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 3,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 3.3306690738754696e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       17,
+       29,
+       17,
+       12,
+       12,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756205,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014736
+     ],
+     "out": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 21290766,
+       "period": 0.05,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 1.732520218938589,
+       "ratio": 1.0015444493619725
+      },
+      "body": -0.0349200944706721,
+      "common": 2.935815521506272,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 4,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 0,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "out": [
+      0.2904422919756206,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 15079812,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 16.97309658396989,
+       "ratio": 1.0381567537784577
+      },
+      "body": 0.07923809464183894,
+      "common": 1.75525085587213,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 5,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756206,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "out": [
+      0.2904422919756205,
+      0.6834720760636078,
+      0.7787031763813528,
+      0.31137461846014736
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 98155909,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 45.41328962892294,
+       "ratio": 1.024912585131824
+      },
+      "body": 0.8489407811282451,
+      "common": -0.6143848466349452,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 6,
+      "j": 0,
+      "task": "write",
+      "action": "keep",
+      "key": "none",
+      "reason": "unreadable",
+      "possible": 1,
+      "sent": 197,
+      "heard": null,
+      "ack": null,
+      "echo": null,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 3.3306690738754696e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 0,
+      "ticks": 480,
+      "score": 0,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "keep",
+      "key": "none",
+      "written": false,
+      "delta": null,
+      "reason": "unreadable"
+     },
+     "log": {
+      "ticks": 480,
+      "analog": null,
+      "sent": 197,
+      "heard": null,
+      "echo": null,
+      "ack": null,
+      "rechecked": null,
+      "counts": [
+       8,
+       8,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": []
+     },
+     "old": [
+      0.2904422919756205,
+      0.6834720760636078,
+      0.7787031763813528,
+      0.31137461846014736
+     ],
+     "out": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 88234326,
+       "replace": [
+        8,
+        8
+       ],
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 5.253268154338002,
+       "ratio": 0.9948965378804132
+      },
+      "body": -2.5487028587443197,
+      "common": -3.0833876650955356,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 7,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.corrected.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 0,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.corrected.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       17,
+       0,
+       17,
+       10,
+       12,
+       4
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "out": [
+      0.2904422919756206,
+      0.6834720760636078,
+      0.7787031763813529,
+      0.3113746184601473
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 38716026,
+       "bad": true,
+       "erase": 1,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 34.41292933188379,
+       "ratio": 1.021515539335087
+      },
+      "body": 1.5639500471970138,
+      "common": -0.23453828438667357,
+      "outer": 0
+     }
+    }
+   ],
+   "initial": [
+    0.29044229197562066,
+    0.6834720760636082,
+    0.7787031763813531,
+    0.31137461846014736
+   ],
+   "phase": -1.2761073044582527
+  },
+  "confirm": {
+   "i": 0,
+   "group": 0,
+   "code": 0,
+   "j": 0,
+   "L": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "events": [
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 0,
+      "j": 0,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "possible": 1,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 1,
+      "valid": 1,
+      "wrongWrite": 0,
+      "kept": 0,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 1,
+      "err": 4.440892098500626e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 3.000000000000001,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": 0.8,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "delta": null,
+      "written": true,
+      "aspect": 3.000000000000001,
+      "r": 1
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.29044229197562066,
+      0.6834720760636082,
+      0.7787031763813531,
+      0.31137461846014736
+     ],
+     "out": [
+      -0.29044229197562066,
+      0.6834720760636077,
+      0.06948992632572956,
+      0.9995773286856521
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 55916948,
+       "shift": 2,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 12.132646716199815,
+       "ratio": 0.9512828522594645
+      },
+      "body": 0.3349855312748351,
+      "common": -3.0105191245483347,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 1,
+      "j": 0,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "possible": 1,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 1,
+      "valid": 1,
+      "wrongWrite": 0,
+      "kept": 0,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 1,
+      "err": 1.1102230246251565e-16,
+      "phaseError": 0,
+      "aspect": 1,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": 0.8,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "write",
+      "delta": null,
+      "written": true,
+      "aspect": 1,
+      "r": 1
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      -0.29044229197562066,
+      0.6834720760636077,
+      0.06948992632572956,
+      0.9995773286856521
+     ],
+     "out": [
+      0.2904422919756207,
+      0.6834720760636078,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 1578330,
+       "shift": 5,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 40.26947525795549,
+       "ratio": 0.9742220110492781
+      },
+      "body": 0.9996938864744773,
+      "common": 0.7621880713010922,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 2,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756207,
+      0.6834720760636078,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "out": [
+      0.2904422919756205,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014736
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 48720916,
+       "shift": 5,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 20.620340653695166,
+       "ratio": 1.0227988740196452
+      },
+      "body": -0.7386406346844113,
+      "common": 1.5847439369802738,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 3,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 3.3306690738754696e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       17,
+       29,
+       17,
+       12,
+       12,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756205,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014736
+     ],
+     "out": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 21290766,
+       "period": 0.05,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 1.732520218938589,
+       "ratio": 1.0015444493619725
+      },
+      "body": -0.0349200944706721,
+      "common": 2.935815521506272,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 4,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 0,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "out": [
+      0.2904422919756206,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 15079812,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 16.97309658396989,
+       "ratio": 1.0381567537784577
+      },
+      "body": 0.07923809464183894,
+      "common": 1.75525085587213,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 5,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.plain.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.plain.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       16,
+       28,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756206,
+      0.6834720760636079,
+      0.778703176381353,
+      0.31137461846014725
+     ],
+     "out": [
+      0.2904422919756205,
+      0.6834720760636078,
+      0.7787031763813528,
+      0.31137461846014736
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 98155909,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 45.41328962892294,
+       "ratio": 1.024912585131824
+      },
+      "body": 0.8489407811282451,
+      "common": -0.6143848466349452,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 6,
+      "j": 0,
+      "task": "write",
+      "action": "keep",
+      "key": "none",
+      "reason": "unreadable",
+      "possible": 1,
+      "sent": 197,
+      "heard": null,
+      "ack": null,
+      "echo": null,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 3.3306690738754696e-16,
+      "phaseError": 2.220446049250313e-16,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 0,
+      "ticks": 480,
+      "score": 0,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "keep",
+      "key": "none",
+      "written": false,
+      "delta": null,
+      "reason": "unreadable"
+     },
+     "log": {
+      "ticks": 480,
+      "analog": null,
+      "sent": 197,
+      "heard": null,
+      "echo": null,
+      "ack": null,
+      "rechecked": null,
+      "counts": [
+       8,
+       8,
+       16,
+       11,
+       11,
+       5
+      ],
+      "echoCounts": []
+     },
+     "old": [
+      0.2904422919756205,
+      0.6834720760636078,
+      0.7787031763813528,
+      0.31137461846014736
+     ],
+     "out": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 88234326,
+       "replace": [
+        8,
+        8
+       ],
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": -1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 5.253268154338002,
+       "ratio": 0.9948965378804132
+      },
+      "body": -2.5487028587443197,
+      "common": -3.0833876650955356,
+      "outer": 0
+     }
+    },
+    {
+     "row": {
+      "i": 0,
+      "group": 0,
+      "code": 0,
+      "round": 7,
+      "j": 1,
+      "task": "write",
+      "action": "ask",
+      "key": "large.corrected.match",
+      "reason": "geometry",
+      "possible": 0,
+      "sent": 197,
+      "heard": 197,
+      "ack": 1,
+      "echo": 197,
+      "substituted": 0,
+      "passed": 0,
+      "writes": 0,
+      "valid": 0,
+      "wrongWrite": 0,
+      "kept": 1,
+      "signs": 1,
+      "lost": 0,
+      "newLoss": 0,
+      "guard": 0,
+      "err": 2.220446049250313e-16,
+      "phaseError": 0,
+      "aspect": 0,
+      "fired": 0,
+      "repaired": 0,
+      "wrongRepair": 0,
+      "missed": 0,
+      "examined": 0,
+      "undone": 0,
+      "asked": 1,
+      "ticks": 985,
+      "score": -0.2,
+      "permission": "",
+      "receivedK": "",
+      "limit": "",
+      "kOutside": "",
+      "badSense": ""
+     },
+     "t": {
+      "action": "ask",
+      "key": "large.corrected.match",
+      "written": false,
+      "delta": null,
+      "reason": "geometry"
+     },
+     "log": {
+      "ticks": 985,
+      "analog": null,
+      "sent": 197,
+      "heard": 197,
+      "echo": 197,
+      "ack": 1,
+      "rechecked": 197,
+      "counts": [
+       17,
+       0,
+       17,
+       10,
+       12,
+       4
+      ],
+      "echoCounts": [
+       16,
+       28,
+       16,
+       12,
+       12,
+       6
+      ]
+     },
+     "old": [
+      0.2904422919756208,
+      0.6834720760636077,
+      0.7787031763813531,
+      0.31137461846014713
+     ],
+     "out": [
+      0.2904422919756206,
+      0.6834720760636078,
+      0.7787031763813529,
+      0.3113746184601473
+     ],
+     "plant": {
+      "forward": {
+       "offset": 0.23,
+       "direction": 1,
+       "seed": 38716026,
+       "bad": true,
+       "erase": 1,
+       "sync": true,
+       "window": 32
+      },
+      "reverse": {
+       "offset": 0.57,
+       "direction": -1,
+       "sync": true,
+       "window": 32
+      },
+      "ack": {
+       "blocked": false
+      },
+      "one": 1,
+      "natural": {
+       "ticks": 150,
+       "period": 92,
+       "origin": 34.41292933188379,
+       "ratio": 1.021515539335087
+      },
+      "body": 1.5639500471970138,
+      "common": -0.23453828438667357,
+      "outer": 0
+     }
+    }
+   ],
+   "initial": [
+    0.29044229197562066,
+    0.6834720760636082,
+    0.7787031763813531,
+    0.31137461846014736
+   ],
+   "phase": -1.2761073044582527
+  }
+ }
+}

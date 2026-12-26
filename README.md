@@ -4,13 +4,13 @@
 
 Play a recorded run, turn the geometry in 3D, or change the coupling and run your own experiment. The Lab runs locally and opens in your browser.
 
-[Get started](#run-on-windows) · [Take the tour](#a-first-tour) · [Lab manual](notebook/TriOcta_Lab/README.md) · [Research notebook](notebook/START_HERE.md) · [Lean proofs](lean/README.md)
+[Get started](#run-on-windows) · [Take the tour](#a-first-tour) · [Lab manual](notebook/TriOcta_Lab/README.md) · [Research notebook](notebook/START_HERE.md) · [Clock experiments](experiments/README.md) · [Lean proofs](lean/README.md)
 
 ![TriOcta Lab showing the three phase hands on nested teal and orange shells above the timeline for seed 24](docs/images/observatory.png)
 
 ## Run on Windows
 
-You’ll need **Git** and **Miniconda or Anaconda**. Allow about **1.5 GB** for the repository and its data, plus space for the Conda environment and your own runs.
+You’ll need **Git** and **Miniconda or Anaconda**. Allow about **2 GB** for the repository and its data, plus space for the Conda environment and your own runs.
 
 Open **Anaconda Prompt** and run these commands once to download the Lab and install its dependencies. If you already have a compatible `torment` environment, skip the last command.
 
@@ -62,6 +62,7 @@ The average describes a whole turn. The minimum tells you whether the clock can 
 | See how the geometry controls contact | Follow the [cube construction](notebook/TriOcta_Lab/CUBE.md) and the [inner gate experiment](notebook/TriOcta_Lab/HARMONICS.md). |
 | Bring three directions toward one center | Open **Torus focus** and compare [three rings, the size scan and opposed drives](notebook/046_Toroidal_Focus/README.md). |
 | Test what survives disconnection | [Portal gate](notebook/TriOcta_Lab/PORTAL_GATE.md) gives the inner and outer systems independent states in a separate experiment. |
+| Learn how one clock teaches another | Explore the [standalone NGI studies](experiments/README.md) with local interactive reports and replay scripts. |
 | Trace an equation to its source | Search **Math atlas → Sources**, browse the [14 instruments](notebook/TriOcta_Lab/ATLAS.md), or follow the [research map](notebook/045_Science_Atlas/README.md). |
 | Check a mathematical result | Start with the [folded shell](lean/README.md) or [local attraction along the alternating branch](lean/CORRIDOR.md). The [claim register](lean/COVERAGE.md) distinguishes complete, partial and pending proofs. |
 

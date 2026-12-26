@@ -1,0 +1,5 @@
+condition,trained_both,successful_edits,edits_from_correct_pair,failed_to_protect_from_correct_pair,all_64_and_initial,discrete_control,biggest_aspect
+fixed,107,6149,6164,2043,0,8192,1
+search,128,8189,8189,3,126,8192,1.740831505412996
+on_error,128,8192,8192,0,128,8192,4096
+not_gated,128,8192,8192,0,128,8192,1024.9998573930486

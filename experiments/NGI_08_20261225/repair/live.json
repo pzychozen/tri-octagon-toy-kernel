@@ -1,0 +1,28 @@
+[
+  {
+    "bank": "original",
+    "n": 438,
+    "unique": 438,
+    "identifiedWidth": 254,
+    "compatible": 29490,
+    "first": 438,
+    "repair": 438,
+    "undo": 438,
+    "peakAspect": 8.835945790568477,
+    "peakGainError": 1.887379141862766e-15,
+    "peakPhaseError": 1.7763568394002505e-15
+  },
+  {
+    "bank": "fresh",
+    "n": 414,
+    "unique": 414,
+    "identifiedWidth": 226,
+    "compatible": 28616,
+    "first": 414,
+    "repair": 414,
+    "undo": 414,
+    "peakAspect": 8.995748638282786,
+    "peakGainError": 1.7208456881689926e-15,
+    "peakPhaseError": 1.3322676295501878e-15
+  }
+]

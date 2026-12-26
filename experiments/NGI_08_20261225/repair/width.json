@@ -1,0 +1,170 @@
+{
+  "tables": [
+    {
+      "bank": "original",
+      "key": "intact",
+      "n": 438,
+      "reject": 0,
+      "accepted": 438,
+      "wrongBearing": 0,
+      "undo": 438,
+      "badUndo": 0,
+      "other": 0,
+      "badOther": 0,
+      "otherMarginLoss": 0
+    },
+    {
+      "bank": "original",
+      "key": "adjacent",
+      "n": 876,
+      "reject": 508,
+      "accepted": 368,
+      "wrongBearing": 0,
+      "undo": 368,
+      "badUndo": 0,
+      "other": 0,
+      "badOther": 0,
+      "otherMarginLoss": 0
+    },
+    {
+      "bank": "original",
+      "key": "oneDegree",
+      "n": 876,
+      "reject": 508,
+      "accepted": 368,
+      "wrongBearing": 0,
+      "undo": 368,
+      "badUndo": 0,
+      "other": 0,
+      "badOther": 0,
+      "otherMarginLoss": 0
+    },
+    {
+      "bank": "original",
+      "key": "allOthers",
+      "n": 110814,
+      "reject": 81762,
+      "accepted": 29052,
+      "wrongBearing": 0,
+      "undo": 29052,
+      "badUndo": 0,
+      "other": 7750,
+      "badOther": 7750,
+      "otherMarginLoss": 0
+    },
+    {
+      "bank": "fresh",
+      "key": "intact",
+      "n": 414,
+      "reject": 0,
+      "accepted": 414,
+      "wrongBearing": 0,
+      "undo": 414,
+      "badUndo": 0,
+      "other": 40,
+      "badOther": 0,
+      "otherMarginLoss": 0
+    },
+    {
+      "bank": "fresh",
+      "key": "adjacent",
+      "n": 828,
+      "reject": 456,
+      "accepted": 372,
+      "wrongBearing": 0,
+      "undo": 372,
+      "badUndo": 0,
+      "other": 80,
+      "badOther": 0,
+      "otherMarginLoss": 2
+    },
+    {
+      "bank": "fresh",
+      "key": "oneDegree",
+      "n": 828,
+      "reject": 458,
+      "accepted": 370,
+      "wrongBearing": 0,
+      "undo": 370,
+      "badUndo": 0,
+      "other": 78,
+      "badOther": 0,
+      "otherMarginLoss": 2
+    },
+    {
+      "bank": "fresh",
+      "key": "allOthers",
+      "n": 104742,
+      "reject": 76540,
+      "accepted": 28202,
+      "wrongBearing": 0,
+      "undo": 28202,
+      "badUndo": 0,
+      "other": 7020,
+      "badOther": 4748,
+      "otherMarginLoss": 354
+    }
+  ],
+  "examples": {
+    "allOthersOther": {
+      "n": 3,
+      "bank": "original",
+      "msg": {
+        "j": 170,
+        "tag": 1
+      },
+      "word": {
+        "j": 187,
+        "tag": 1
+      },
+      "T": [
+        [
+          0.708643357431328,
+          -0.20658100156084855
+        ],
+        [
+          -0.780896497491831,
+          1.6387910341483167
+        ]
+      ],
+      "v": [
+        [
+          -0.37453793311021427,
+          -2.8678884145331237e-16
+        ],
+        [
+          -1.3252605444467365,
+          -2.6699565293583576
+        ]
+      ],
+      "m": 2.9997649479841906,
+      "fault": 1.063767815928413,
+      "verdict": {
+        "state": "repair",
+        "delta": 1.0637678159284132,
+        "reason": "unique",
+        "compatible": 1,
+        "roots": [
+          {
+            "bearing": 2.9997649479841906,
+            "delta": 1.0637678159284132,
+            "tag": 1,
+            "expected": 0.5448511182374282
+          }
+        ]
+      },
+      "signed": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "gains": [
+        0.9899592987101148,
+        -0.37256461689158477,
+        -0.286904239934125,
+        -0.1263337351678722
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# Experiments with the seven-triad clock
+
+**Start with [Two lessons, one clock](NGI_14_20261226/README.md).** Open [Nine.html](NGI_14_20261226/Nine.html) from your local checkout. GitHub shows the source of HTML files. Each interactive report opens in a browser without a server.
+
+These are standalone mathematical simulations. They give readers, writers, sensors and memory locations explicit roles. The [native kernel](../lean/KERNEL.md) and [Lab](../notebook/TriOcta_Lab/README.md) have separate entry points. None of the experiments installs an agent, uses live data or trains a production model.
+
+| Study | Test | Interactive report |
+|---|---|---|
+| [05](NGI_05_20261225/README.md) | Can a correction preserve older answers? | [Continuous receiver](NGI_05_20261225/continuous/METHODS.md) |
+| [06](NGI_06_20261225/README.md) | Store the two limits of an allowed correction | [Inspect the edges](NGI_06_20261225/Inspect_edges.html) |
+| [07](NGI_07_20261225/README.md) | Communicate a width by timing a contact | [Gate duration](NGI_07_20261225/Gate_duration.html) |
+| [08](NGI_08_20261225/README.md) | Echo a message before committing | [Return trip](NGI_08_20261225/Return_trip.html) |
+| [09](NGI_09_20261225/README.md) | Infer orientation and detect surprises | [Six openings](NGI_09_20261225/Six_openings.html) |
+| [10](NGI_10_20261225/README.md) | Temporarily question an adviser | [Doubt, with corrected explanation](NGI_11_20261226/Doubt_corrected.html) |
+| [11](NGI_11_20261226/README.md) | Estimate the reliability of the inspector | [Inspector](NGI_11_20261226/Inspector.html) |
+| [12](NGI_12_20261226/README.md) | Allocate contact time among 37 points | [Thirty-seven](NGI_12_20261226/ThirtySeven.html) |
+| [13](NGI_13_20261226/README.md) | Teach another clock how to move | [Relay](NGI_13_20261226/Relay.html) |
+| [14](NGI_14_20261226/README.md) | Reuse counter positions to hold two lessons | [Nine states](NGI_14_20261226/Nine.html) |
+
+## Reproduction
+
+Use Node 24, tested with 24.24.0. Run commands from each study's own folder. For a first check, open Command Prompt in the project root.
+
+~~~cmd
+cd experiments\NGI_14_20261226
+node verify.mjs --pilot
+~~~
+
+Use the local report in each folder for its own controls and commands. The numerical tables are included so a reader can inspect failures and individual preparations without running the full scans. Some commands regenerate evidence. Run them on a separate checkout if comparing files.
+
+The dated NGI documents preserve original hypotheses and pilot designs. Read the accompanying results for corrections and scope. Relative imports point into this distribution. A few original-source audits require external materials, including the private NGI 05 archive and the separate BV19 arrays used for the [count comparison](NGI_11_20261226/counts/README.md). Those inputs, the author's private reference manual and working conversations are excluded. The stored counts alone establish no causal relationship between the two studies.
+
+[Formal results and assumptions](../lean/NGI_FOCUS.md) · [Research notebook](../notebook/START_HERE.md)

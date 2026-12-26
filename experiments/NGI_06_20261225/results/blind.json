@@ -1,0 +1,22 @@
+[
+  {
+    "name": "original",
+    "requests": 1024,
+    "accepted": 512,
+    "refused": 512,
+    "match": 1024,
+    "wrong": 0,
+    "worst": 3.3306690738754696e-15,
+    "first": null
+  },
+  {
+    "name": "fresh",
+    "requests": 1024,
+    "accepted": 512,
+    "refused": 512,
+    "match": 1024,
+    "wrong": 0,
+    "worst": 4.618527782440651e-14,
+    "first": null
+  }
+]

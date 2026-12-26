@@ -1,0 +1,105 @@
+{
+  "seed": 804347,
+  "groups": {
+    "clean": {
+      "n": 512,
+      "correct": 512,
+      "reject": 0,
+      "harm": 0,
+      "maxError": 1.7975919032469454,
+      "firstFault": null
+    },
+    "fine": {
+      "n": 512,
+      "correct": 512,
+      "reject": 0,
+      "harm": 0,
+      "maxError": 0.1758822997593689,
+      "firstFault": null
+    },
+    "blocked": {
+      "n": 512,
+      "correct": 0,
+      "reject": 512,
+      "harm": 0,
+      "maxError": 0,
+      "firstFault": null
+    },
+    "blockedEcho": {
+      "n": 512,
+      "correct": 0,
+      "reject": 512,
+      "harm": 0,
+      "maxError": 0,
+      "firstFault": null
+    },
+    "blockedGrant": {
+      "n": 512,
+      "correct": 0,
+      "reject": 512,
+      "harm": 0,
+      "maxError": 0,
+      "firstFault": null
+    },
+    "forward": {
+      "n": 512,
+      "correct": 0,
+      "reject": 512,
+      "harm": 0,
+      "maxError": 0,
+      "firstFault": null
+    },
+    "return": {
+      "n": 512,
+      "correct": 0,
+      "reject": 512,
+      "harm": 0,
+      "maxError": 0,
+      "firstFault": null
+    },
+    "paired": {
+      "n": 512,
+      "correct": 0,
+      "reject": 0,
+      "harm": 512,
+      "maxError": 5.395090729510413,
+      "firstFault": {
+        "w": 1.9829939027260755,
+        "p": {
+          "ticks": 150,
+          "error": 0.031415926535897934,
+          "count": 17,
+          "sign": 1,
+          "k": 1.0681415022205298,
+          "grant": true
+        }
+      }
+    },
+    "reversed": {
+      "n": 512,
+      "correct": 0,
+      "reject": 512,
+      "harm": 0,
+      "maxError": 0,
+      "firstFault": null
+    },
+    "bothReversed": {
+      "n": 512,
+      "correct": 0,
+      "reject": 0,
+      "harm": 512,
+      "maxError": 1.7975919032469454,
+      "firstFault": {
+        "w": 1.9829939027260755,
+        "p": {
+          "ticks": 150,
+          "error": 0.031415926535897934,
+          "count": 16,
+          "sign": -1,
+          "k": 1.0053096491487339,
+          "grant": true
+        }
+      }
+    }
+  }
+}

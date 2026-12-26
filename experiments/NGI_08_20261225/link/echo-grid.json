@@ -1,0 +1,176 @@
+[
+  {
+    "name": "cyclic",
+    "a": 1,
+    "b": 0,
+    "correct": 672,
+    "wrong": 3148,
+    "declined": 18680,
+    "first": {
+      "j": 1,
+      "i": 1,
+      "y": 125,
+      "q": 5,
+      "back": 1
+    }
+  },
+  {
+    "name": "cyclic",
+    "a": 106,
+    "b": 318,
+    "correct": 643,
+    "wrong": 0,
+    "declined": 21857,
+    "first": null
+  },
+  {
+    "name": "fivePlus",
+    "a": 1,
+    "b": 0,
+    "correct": 445,
+    "wrong": 588,
+    "declined": 21467,
+    "first": {
+      "j": 1,
+      "i": 5,
+      "y": 9,
+      "q": 1,
+      "back": 1
+    }
+  },
+  {
+    "name": "fivePlus",
+    "a": 106,
+    "b": 318,
+    "correct": 275,
+    "wrong": 20,
+    "declined": 22205,
+    "first": {
+      "j": 21,
+      "i": 1,
+      "y": 4,
+      "q": 2,
+      "back": 44
+    }
+  },
+  {
+    "name": "fiveMinus",
+    "a": 1,
+    "b": 0,
+    "correct": 480,
+    "wrong": 886,
+    "declined": 21134,
+    "first": {
+      "j": 2,
+      "i": 5,
+      "y": 13,
+      "q": 1,
+      "back": 2
+    }
+  },
+  {
+    "name": "fiveMinus",
+    "a": 106,
+    "b": 318,
+    "correct": 304,
+    "wrong": 23,
+    "declined": 22173,
+    "first": {
+      "j": 21,
+      "i": 1,
+      "y": 4,
+      "q": 2,
+      "back": 44
+    }
+  },
+  {
+    "name": "oneCount",
+    "a": 1,
+    "b": 0,
+    "correct": 672,
+    "wrong": 3148,
+    "declined": 18680,
+    "first": {
+      "j": 1,
+      "i": 1,
+      "y": 125,
+      "q": 5,
+      "back": 1
+    }
+  },
+  {
+    "name": "oneCount",
+    "a": 106,
+    "b": 318,
+    "correct": 643,
+    "wrong": 0,
+    "declined": 21857,
+    "first": null
+  },
+  {
+    "name": "oneLost",
+    "a": 1,
+    "b": 0,
+    "correct": 672,
+    "wrong": 316,
+    "declined": 21512,
+    "first": {
+      "j": 1,
+      "i": 5,
+      "y": 9,
+      "q": 1,
+      "back": 1
+    }
+  },
+  {
+    "name": "oneLost",
+    "a": 106,
+    "b": 318,
+    "correct": 643,
+    "wrong": 0,
+    "declined": 21857,
+    "first": null
+  },
+  {
+    "name": "noise",
+    "a": 1,
+    "b": 0,
+    "correct": 1,
+    "wrong": 0,
+    "declined": 22499,
+    "first": null
+  },
+  {
+    "name": "noise",
+    "a": 106,
+    "b": 318,
+    "correct": 0,
+    "wrong": 8,
+    "declined": 22492,
+    "first": {
+      "j": 71,
+      "i": 3,
+      "y": 423,
+      "q": 2,
+      "back": 344
+    }
+  },
+  {
+    "name": "marker",
+    "a": 1,
+    "b": 0,
+    "correct": 22500,
+    "wrong": 0,
+    "declined": 0,
+    "first": null
+  },
+  {
+    "name": "marker",
+    "a": 106,
+    "b": 318,
+    "correct": 22500,
+    "wrong": 0,
+    "declined": 0,
+    "first": null
+  }
+]

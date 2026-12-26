@@ -1,0 +1,34 @@
+{
+  "seed": 963203,
+  "bits": 8,
+  "spacing": 5,
+  "N": 1286,
+  "limit": 2833,
+  "live": 1,
+  "asynchronous": 1,
+  "n": 512,
+  "truth": 0,
+  "first": {
+    "j": 0,
+    "phi": 141.6841941140592,
+    "tau": 1332.5992528295144,
+    "dir": 1,
+    "dec": {
+      "period": 1333,
+      "count": 715,
+      "normalized": 689.7899474868717,
+      "k": 0.8439180265525523,
+      "samples": 2494
+    }
+  },
+  "preGain": 0,
+  "postGain": 3.3306690738754696e-16,
+  "postFree": 3.3306690738754696e-16,
+  "maxError": 0.9571550985433532,
+  "maxWait": 2783,
+  "maxCoordinate": 0,
+  "minimumResidual": 0.0005227003822716682,
+  "maxShut": 4.7704895589362195e-18,
+  "hShift": 0.001293089955168858,
+  "equivalent": 512
+}

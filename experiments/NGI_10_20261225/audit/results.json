@@ -1,0 +1,620 @@
+{
+  "bounds": {
+    "threshold": 0.20000000000200002,
+    "fourStart": 0.7912536443178537,
+    "afterFour": 0.17236328125,
+    "springEdge": 0.2019607843137255,
+    "springFourEdge": 0.7941805293545987,
+    "readSlack": 0.02763671875000001,
+    "writeFactor": 3.310546875,
+    "experiments": {
+      "exact": [
+        {
+          "x": 1,
+          "v": 1,
+          "hit": true
+        },
+        {
+          "x": 0.75,
+          "v": 0.75,
+          "hit": true
+        },
+        {
+          "x": 0.53125,
+          "v": 0.53125,
+          "hit": true
+        },
+        {
+          "x": 0.33984375,
+          "v": 0.33984375,
+          "hit": true
+        },
+        {
+          "x": 0.17236328125,
+          "v": 0.17236328125,
+          "hit": false
+        }
+      ],
+      "spring": [
+        {
+          "x": 1,
+          "v": 1,
+          "hit": true
+        },
+        {
+          "x": 0.75,
+          "v": 0.7490196078431373,
+          "hit": true
+        },
+        {
+          "x": 0.53125,
+          "v": 0.5294117647058822,
+          "hit": true
+        },
+        {
+          "x": 0.33984375,
+          "v": 0.3411764705882352,
+          "hit": true
+        },
+        {
+          "x": 0.17236328125,
+          "v": 0.1725490196078432,
+          "hit": false
+        }
+      ],
+      "nearFirst": [
+        {
+          "x": 0.201,
+          "v": 0.201,
+          "hit": true
+        },
+        {
+          "x": 0.050875000000000004,
+          "v": 0.050875000000000004,
+          "hit": false
+        }
+      ],
+      "firstMissed": [
+        {
+          "x": 0.201,
+          "v": 0.19999999999999996,
+          "hit": false
+        }
+      ],
+      "nearFourth": [
+        {
+          "x": 0.7922536443178537,
+          "v": 0.7922536443178537,
+          "hit": true
+        },
+        {
+          "x": 0.568221938778122,
+          "v": 0.568221938778122,
+          "hit": true
+        },
+        {
+          "x": 0.3721941964308567,
+          "v": 0.3721941964308567,
+          "hit": true
+        },
+        {
+          "x": 0.2006699218769996,
+          "v": 0.2006699218769996,
+          "hit": true
+        },
+        {
+          "x": 0.05058618164237466,
+          "v": 0.05058618164237466,
+          "hit": false
+        }
+      ],
+      "fourthMissed": [
+        {
+          "x": 0.7922536443178537,
+          "v": 0.7921568627450981,
+          "hit": true
+        },
+        {
+          "x": 0.568221938778122,
+          "v": 0.5686274509803921,
+          "hit": true
+        },
+        {
+          "x": 0.3721941964308567,
+          "v": 0.37254901960784315,
+          "hit": true
+        },
+        {
+          "x": 0.2006699218769996,
+          "v": 0.19999999999999996,
+          "hit": false
+        }
+      ],
+      "errorAtRead": [
+        {
+          "x": 1,
+          "v": 1,
+          "hit": true
+        },
+        {
+          "x": 0.75,
+          "v": 0.78,
+          "hit": true
+        },
+        {
+          "x": 0.53125,
+          "v": 0.56125,
+          "hit": true
+        },
+        {
+          "x": 0.33984375,
+          "v": 0.36984375,
+          "hit": true
+        },
+        {
+          "x": 0.17236328125,
+          "v": 0.20236328125,
+          "hit": true
+        },
+        {
+          "x": 0.02581787109375,
+          "v": 0.05581787109375,
+          "hit": false
+        }
+      ],
+      "errorAtWrite": [
+        {
+          "x": 1,
+          "v": 1,
+          "hit": true
+        },
+        {
+          "x": 0.76,
+          "v": 0.76,
+          "hit": true
+        },
+        {
+          "x": 0.55,
+          "v": 0.55,
+          "hit": true
+        },
+        {
+          "x": 0.3662500000000001,
+          "v": 0.3662500000000001,
+          "hit": true
+        },
+        {
+          "x": 0.2054687500000001,
+          "v": 0.2054687500000001,
+          "hit": true
+        },
+        {
+          "x": 0.06478515625000007,
+          "v": 0.06478515625000007,
+          "hit": false
+        }
+      ],
+      "missedUpdate": [
+        {
+          "x": 1,
+          "v": 1,
+          "hit": true
+        },
+        {
+          "x": 1,
+          "v": 1,
+          "hit": true
+        },
+        {
+          "x": 0.75,
+          "v": 0.75,
+          "hit": true
+        },
+        {
+          "x": 0.53125,
+          "v": 0.53125,
+          "hit": true
+        },
+        {
+          "x": 0.33984375,
+          "v": 0.33984375,
+          "hit": true
+        },
+        {
+          "x": 0.17236328125,
+          "v": 0.17236328125,
+          "hit": false
+        }
+      ]
+    }
+  },
+  "archived": {
+    "sha256": "4adce85397a6dc4d9ca7fbe390e9fd31f928787566aa63d4256b467b9ee15fe5",
+    "data": {
+      "phase": {
+        "visits": 32768,
+        "checks": 7072,
+        "errors": 1444,
+        "earlyErrors": 193,
+        "hits": [
+          3985,
+          664,
+          148,
+          34
+        ],
+        "wrong": [
+          193,
+          145,
+          83,
+          33
+        ],
+        "maxLogGap": 4.99999208702917e-11,
+        "minCheckMargin": 0.00001026131647297035,
+        "minAlarmMargin": 0.00006720756734857058,
+        "pilotCheckDiffs": 0,
+        "pilotAlarmDiffs": 0
+      },
+      "two": {
+        "visits": 32768,
+        "checks": 7072,
+        "errors": 1444,
+        "earlyErrors": 193,
+        "hits": [
+          3985,
+          664,
+          148,
+          34
+        ],
+        "wrong": [
+          193,
+          145,
+          83,
+          33
+        ],
+        "maxLogGap": 4.99999208702917e-11,
+        "minCheckMargin": 0.00001026131647297035,
+        "minAlarmMargin": 0.00006720756734857058,
+        "pilotCheckDiffs": 0,
+        "pilotAlarmDiffs": 0
+      },
+      "uncertain": {
+        "visits": 32768,
+        "checks": 3443,
+        "errors": 1573,
+        "earlyErrors": 336,
+        "hits": [
+          3978,
+          658,
+          157,
+          41
+        ],
+        "wrong": [
+          182,
+          137,
+          93,
+          40
+        ],
+        "maxLogGap": 4.99999208702917e-11,
+        "minCheckMargin": 0.00001026131647297035,
+        "minAlarmMargin": 0.00006720756734857058,
+        "pilotCheckDiffs": 0,
+        "pilotAlarmDiffs": 0
+      }
+    }
+  },
+  "relay": {
+    "sha256": "01b0a0c341c3924ca901b5f358c45c828721701d70d2cdd483e5ca2b5afe511f",
+    "data": {
+      "relay": {
+        "visits": 8192,
+        "checks": 1799,
+        "errors": 366,
+        "earlyErrors": 46,
+        "hits": [
+          992,
+          165,
+          33,
+          9
+        ],
+        "wrong": [
+          51,
+          36,
+          23,
+          8
+        ],
+        "maxLogGap": 4.9985626748849654e-11,
+        "minCheckMargin": 0.0015686274509803533,
+        "minAlarmMargin": 0,
+        "pilotCheckDiffs": 0,
+        "pilotAlarmDiffs": 0
+      },
+      "rounded": {
+        "visits": 8192,
+        "checks": 1799,
+        "errors": 366,
+        "earlyErrors": 46,
+        "hits": [
+          992,
+          165,
+          33,
+          9
+        ],
+        "wrong": [
+          51,
+          36,
+          23,
+          8
+        ],
+        "maxLogGap": 4.9985626748849654e-11,
+        "minCheckMargin": 0.0015686274509803533,
+        "minAlarmMargin": 0,
+        "pilotCheckDiffs": 0,
+        "pilotAlarmDiffs": 0
+      }
+    }
+  },
+  "seed": 64130987,
+  "size": 2048,
+  "prefixVisits": 16384,
+  "summaries": {
+    "lasting": {
+      "all": {
+        "visits": 524288,
+        "checks": 109178,
+        "errors": 23167,
+        "earlyErrors": 3357,
+        "hits": [
+          62696,
+          10091,
+          2350,
+          650
+        ],
+        "wrong": [
+          2909,
+          2209,
+          1480,
+          585
+        ]
+      },
+      "A": {
+        "visits": 262144,
+        "checks": 61812,
+        "errors": 12683,
+        "earlyErrors": 3357,
+        "hits": [
+          31832,
+          5913,
+          1844,
+          608
+        ],
+        "wrong": [
+          2827,
+          2208,
+          1480,
+          585
+        ]
+      },
+      "B": {
+        "visits": 262144,
+        "checks": 47366,
+        "errors": 10484,
+        "earlyErrors": 0,
+        "hits": [
+          30864,
+          4178,
+          506,
+          42
+        ],
+        "wrong": [
+          82,
+          1,
+          0,
+          0
+        ]
+      },
+      "fourthAtCutPlus3": 425,
+      "wrongNow": 425,
+      "wrongNextAtSameSign": 425
+    },
+    "four": {
+      "all": {
+        "visits": 524288,
+        "checks": 105622,
+        "errors": 22894,
+        "earlyErrors": 3130,
+        "hits": [
+          62676,
+          9811,
+          2257,
+          578
+        ],
+        "wrong": [
+          2473,
+          1900,
+          1316,
+          501
+        ]
+      },
+      "A": {
+        "visits": 262144,
+        "checks": 58256,
+        "errors": 12410,
+        "earlyErrors": 3130,
+        "hits": [
+          31812,
+          5633,
+          1751,
+          536
+        ],
+        "wrong": [
+          2391,
+          1899,
+          1316,
+          501
+        ]
+      },
+      "B": {
+        "visits": 262144,
+        "checks": 47366,
+        "errors": 10484,
+        "earlyErrors": 0,
+        "hits": [
+          30864,
+          4178,
+          506,
+          42
+        ],
+        "wrong": [
+          82,
+          1,
+          0,
+          0
+        ]
+      },
+      "fourthAtCutPlus3": 425,
+      "wrongNow": 425,
+      "wrongNextAtSameSign": 0
+    },
+    "outage": {
+      "all": {
+        "visits": 524288,
+        "checks": 116503,
+        "errors": 23100,
+        "earlyErrors": 3338,
+        "hits": [
+          63327,
+          10191,
+          2368,
+          650
+        ],
+        "wrong": [
+          4342,
+          2240,
+          1317,
+          501
+        ]
+      },
+      "A": {
+        "visits": 262144,
+        "checks": 69137,
+        "errors": 12616,
+        "earlyErrors": 3338,
+        "hits": [
+          32463,
+          6013,
+          1862,
+          608
+        ],
+        "wrong": [
+          4260,
+          2239,
+          1317,
+          501
+        ]
+      },
+      "B": {
+        "visits": 262144,
+        "checks": 47366,
+        "errors": 10484,
+        "earlyErrors": 0,
+        "hits": [
+          30864,
+          4178,
+          506,
+          42
+        ],
+        "wrong": [
+          82,
+          1,
+          0,
+          0
+        ]
+      },
+      "fourthAtCutPlus3": 425,
+      "wrongNow": 425,
+      "wrongNextAtSameSign": 0
+    },
+    "constant": {
+      "all": {
+        "visits": 524288,
+        "checks": 94588,
+        "errors": 21074,
+        "earlyErrors": 1314,
+        "hits": [
+          61857,
+          8172,
+          979,
+          68
+        ],
+        "wrong": [
+          153,
+          1,
+          0,
+          0
+        ]
+      },
+      "A": {
+        "visits": 262144,
+        "checks": 47222,
+        "errors": 10590,
+        "earlyErrors": 1314,
+        "hits": [
+          30993,
+          3994,
+          473,
+          26
+        ],
+        "wrong": [
+          71,
+          0,
+          0,
+          0
+        ]
+      },
+      "B": {
+        "visits": 262144,
+        "checks": 47366,
+        "errors": 10484,
+        "earlyErrors": 0,
+        "hits": [
+          30864,
+          4178,
+          506,
+          42
+        ],
+        "wrong": [
+          82,
+          1,
+          0,
+          0
+        ]
+      },
+      "fourthAtCutPlus3": 0,
+      "wrongNow": 0,
+      "wrongNextAtSameSign": 0
+    }
+  },
+  "reps": 2000,
+  "intervals": {
+    "lasting": {
+      "retained": 2000,
+      "low": 0.8774289985052317,
+      "high": 0.9235474006116208
+    },
+    "four": {
+      "retained": 2000,
+      "low": 0.8392857142857143,
+      "high": 0.8945518453427065
+    },
+    "outage": {
+      "retained": 2000,
+      "low": 0.7380952380952381,
+      "high": 0.8031746031746032
+    },
+    "constant": {
+      "retained": 2000,
+      "low": 0,
+      "high": 0
+    }
+  }
+}

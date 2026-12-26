@@ -1,0 +1,23 @@
+{
+  "cases": 2304,
+  "uniqueTeachers": 192,
+  "headerTicks": 960,
+  "transferTicks": 360,
+  "freeTicks": 4096,
+  "orientationCorrect": 2304,
+  "withinTolerance": 2304,
+  "unmarkedAtLeastThree": 2304,
+  "unmarkedCounts": {
+    "3": 2304
+  },
+  "meanError": 0.007062317196554109,
+  "maxError": 0.019859950283288817,
+  "maxDrift": 1.989902501546284e-15,
+  "favoriteCorrect": 1437,
+  "teacherFavorite": 1428,
+  "sameWinner": 2279,
+  "runnerRecognized": 2304,
+  "meanTeacher": 0.18050195869567032,
+  "meanRegistered": 0.18040385070579618,
+  "meanCopy": 0.18039188660598826
+}

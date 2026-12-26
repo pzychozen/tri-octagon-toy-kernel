@@ -1,0 +1,73 @@
+{
+  "N": 1200,
+  "prep": 3500,
+  "train": 8640,
+  "transfer": 360,
+  "quiet": 4096,
+  "cost": 16596,
+  "immediateUniform": {
+    "elapsed": 17900,
+    "rate": 0.038948440409683406,
+    "excess": 0.005428887337057728
+  },
+  "ident": {
+    "wire.mjs": "6c71d915c2e3b1941c7b0d7e909211e9f30f86dfb684c0c6a6781351cd7e6af7",
+    "../teachers.csv": "626e00bd2e28dbb1794fda8ba12de5999a9a4563f497cad3ebe5e8a21e5cd91a",
+    "../../../notebook/TriOcta_Lab/web/portal-math.js": "fa23f335a4b7781cf413907ec2da4b55512ec374f45c5b61f63c828001e1e51b",
+    "../../../notebook/TriOcta_Lab/web/portal-gate-math.js": "1f9fd6e775f42cd027944ef61605c354d290c38054b9212951ff4892060b98bb"
+  },
+  "specs": {
+    "copy": {},
+    "longest": {},
+    "trueTop": {},
+    "uniform": {},
+    "teacher": {},
+    "slip": {},
+    "counters": {
+      "slip": 1
+    },
+    "late1": {
+      "late": 1
+    },
+    "late6": {
+      "late": 6
+    },
+    "fixedStart": {
+      "startTick": 0
+    },
+    "loss": {
+      "loss": 0.1
+    },
+    "low": {
+      "sigma": 1e-10
+    },
+    "high": {
+      "sigma": 1e-8
+    },
+    "overlap": {
+      "spacing": 6
+    },
+    "wait": {
+      "spacing": 24
+    },
+    "avoid": {},
+    "equal_copy": {
+      "cap": 90
+    },
+    "equal_longest": {
+      "cap": 90
+    },
+    "equal_uniform": {
+      "cap": 90
+    },
+    "closed": {
+      "spring": "off"
+    },
+    "phase": {
+      "kind": "turn"
+    },
+    "open": {
+      "spring": "all"
+    }
+  }
+}

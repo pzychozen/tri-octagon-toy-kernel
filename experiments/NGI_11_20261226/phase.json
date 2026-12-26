@@ -1,0 +1,127 @@
+{
+  "tally": {
+    "purchases": 49152,
+    "misses": 7143,
+    "travel": 433.5342528240121,
+    "readings": 197664,
+    "maxDiff": 2.6645352591003757e-15,
+    "maxOther": 9.992007221626409e-16,
+    "agreements": 16,
+    "shared": 8,
+    "independent": 0
+  },
+  "rows": [
+    {
+      "name": "shared",
+      "h": 0,
+      "measured": 0.7766808920607169,
+      "reference": 0.776680892060719,
+      "pass": true
+    },
+    {
+      "name": "shared",
+      "h": 1,
+      "measured": 0.6357885838839153,
+      "reference": 0.6357885838839153,
+      "pass": true
+    },
+    {
+      "name": "shared",
+      "h": 2,
+      "measured": 0.7722234982792375,
+      "reference": 0.7722234982792361,
+      "pass": true
+    },
+    {
+      "name": "shared",
+      "h": 3,
+      "measured": 0.6055631617852414,
+      "reference": 0.6055631617852432,
+      "pass": true
+    },
+    {
+      "name": "shared",
+      "h": 4,
+      "measured": 0.5446962996547815,
+      "reference": 0.5446962996547806,
+      "pass": true
+    },
+    {
+      "name": "shared",
+      "h": 5,
+      "measured": 0.6479970376157078,
+      "reference": 0.6479970376157076,
+      "pass": true
+    },
+    {
+      "name": "shared",
+      "h": 6,
+      "measured": 0.5099008273344402,
+      "reference": 0.5099008273344405,
+      "pass": true
+    },
+    {
+      "name": "shared",
+      "h": 7,
+      "measured": 0.8051517823306941,
+      "reference": 0.8051517823306942,
+      "pass": true
+    },
+    {
+      "name": "independent",
+      "h": 0,
+      "measured": -0.1636346392566257,
+      "reference": -0.16363463925662416,
+      "pass": false
+    },
+    {
+      "name": "independent",
+      "h": 1,
+      "measured": 0.062192047607938034,
+      "reference": 0.062192047607937534,
+      "pass": false
+    },
+    {
+      "name": "independent",
+      "h": 2,
+      "measured": -0.08237493872754038,
+      "reference": -0.08237493872754295,
+      "pass": false
+    },
+    {
+      "name": "independent",
+      "h": 3,
+      "measured": 0.20427328063031802,
+      "reference": 0.20427328063031963,
+      "pass": false
+    },
+    {
+      "name": "independent",
+      "h": 4,
+      "measured": -0.040325660760159296,
+      "reference": -0.04032566076015941,
+      "pass": false
+    },
+    {
+      "name": "independent",
+      "h": 5,
+      "measured": -0.16793415800627942,
+      "reference": -0.16793415800628347,
+      "pass": false
+    },
+    {
+      "name": "independent",
+      "h": 6,
+      "measured": -0.002687827284609008,
+      "reference": -0.0026878272846076103,
+      "pass": false
+    },
+    {
+      "name": "independent",
+      "h": 7,
+      "measured": 0.22613246584824645,
+      "reference": 0.2261324658482448,
+      "pass": false
+    }
+  ]
+}

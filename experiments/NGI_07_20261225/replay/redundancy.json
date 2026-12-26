@@ -1,0 +1,146 @@
+{
+  "cap9guard": {
+    "count": {
+      "clean": {
+        "n": 434,
+        "phaseAlarm": 0,
+        "lengthAlarm": 0,
+        "either": 0,
+        "phaseErrorMax": 3.246114675024301e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 2.1538326677727803e-14
+      },
+      "common": {
+        "n": 434,
+        "phaseAlarm": 0,
+        "lengthAlarm": 0,
+        "either": 0,
+        "phaseErrorMax": 3.246114675024301e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 2.1538326677727803e-14
+      },
+      "outer": {
+        "n": 434,
+        "phaseAlarm": 434,
+        "lengthAlarm": 170,
+        "either": 434,
+        "phaseErrorMax": 1.000000000000036,
+        "phaseErrorMin": 0.9999999999999563,
+        "maxFiniteLogMismatch": 0.9406728849570314
+      },
+      "inner": {
+        "n": 434,
+        "phaseAlarm": 0,
+        "lengthAlarm": 116,
+        "either": 116,
+        "phaseErrorMax": 3.246114675024301e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 0.04911260566623821
+      },
+      "afterUndo": {
+        "n": 434,
+        "phaseAlarm": 0,
+        "lengthAlarm": 0,
+        "either": 0,
+        "phaseErrorMax": 7.63333123551244e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 2.2204460492503136e-16
+      },
+      "alias90": {
+        "n": 434,
+        "phaseAlarm": 0,
+        "lengthAlarm": 266,
+        "either": 266,
+        "phaseErrorMax": 4.738052025414883e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 1.7992843703970207
+      }
+    },
+    "maxRepairedError": 8.881784197001252e-16,
+    "firstLost": {
+      "n": 3,
+      "j": 1,
+      "r": 1.0000000000000002,
+      "x": {
+        "estimate": 2.999764947984191,
+        "odd": true,
+        "angle": 1.2246467991473532e-16,
+        "mismatch": 2.2204460492503136e-16,
+        "phaseAlarm": false,
+        "lengthAlarm": false
+      }
+    }
+  },
+  "uncapped": {
+    "count": {
+      "clean": {
+        "n": 512,
+        "phaseAlarm": 0,
+        "lengthAlarm": 0,
+        "either": 0,
+        "phaseErrorMax": 3.246114675024301e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 9.103828801926243e-15
+      },
+      "common": {
+        "n": 512,
+        "phaseAlarm": 0,
+        "lengthAlarm": 0,
+        "either": 0,
+        "phaseErrorMax": 3.246114675024301e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 2.2426505097428415e-14
+      },
+      "outer": {
+        "n": 512,
+        "phaseAlarm": 512,
+        "lengthAlarm": 172,
+        "either": 512,
+        "phaseErrorMax": 1.000000000000036,
+        "phaseErrorMin": 0.9999999999999563,
+        "maxFiniteLogMismatch": 4.55202775209458
+      },
+      "inner": {
+        "n": 512,
+        "phaseAlarm": 0,
+        "lengthAlarm": 162,
+        "either": 162,
+        "phaseErrorMax": 3.246114675024301e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 3.769212187428501
+      },
+      "afterUndo": {
+        "n": 512,
+        "phaseAlarm": 0,
+        "lengthAlarm": 0,
+        "either": 0,
+        "phaseErrorMax": 7.63333123551244e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 2.2204460492503136e-16
+      },
+      "alias90": {
+        "n": 512,
+        "phaseAlarm": 0,
+        "lengthAlarm": 256,
+        "either": 256,
+        "phaseErrorMax": 4.738052025414883e-14,
+        "phaseErrorMin": 0,
+        "maxFiniteLogMismatch": 8.314742525787718
+      }
+    },
+    "maxRepairedError": 8.881784197001252e-16,
+    "firstLost": {
+      "n": 3,
+      "j": 1,
+      "r": 1.0000000000000002,
+      "x": {
+        "estimate": 2.999764947984191,
+        "odd": true,
+        "angle": 1.2246467991473532e-16,
+        "mismatch": 2.2204460492503136e-16,
+        "phaseAlarm": false,
+        "lengthAlarm": false
+      }
+    }
+  }
+}

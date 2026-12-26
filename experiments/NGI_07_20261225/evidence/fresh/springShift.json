@@ -1,0 +1,279 @@
+{
+ "cfg": {
+  "gate": true,
+  "route": "spring",
+  "mapped": true,
+  "bound": true,
+  "guard": 5,
+  "cap": 9,
+  "mix": 0.5,
+  "space": 2,
+  "err": 1
+ },
+ "summary": {
+  "bank": "fresh",
+  "name": "springShift",
+  "trainingRejected": 0,
+  "first": {
+   "n": 1024,
+   "possible": 512,
+   "accepted": 0,
+   "strict": 0,
+   "preserved": 1024,
+   "signs": 1024,
+   "laterLost": 0,
+   "newLoss": 0,
+   "guard5": 0,
+   "undone": 0,
+   "ticks": 527360,
+   "validBefore": 1024,
+   "refused": 1024,
+   "infeasibleWrites": 0,
+   "marginLoss": 0,
+   "peakAspect": 0,
+   "maxError": 2.7478019859472624e-15,
+   "frame": 1024,
+   "ambiguous": 0,
+   "parity": 0,
+   "geometry": 0,
+   "end": 0
+  },
+  "total": {
+   "n": 1024,
+   "possible": 512,
+   "accepted": 0,
+   "strict": 0,
+   "preserved": 1024,
+   "signs": 1024,
+   "laterLost": 0,
+   "newLoss": 0,
+   "guard5": 0,
+   "undone": 0,
+   "ticks": 527360,
+   "validBefore": 1024,
+   "refused": 1024,
+   "infeasibleWrites": 0,
+   "marginLoss": 0,
+   "peakAspect": 0,
+   "maxError": 2.7478019859472624e-15,
+   "frame": 1024,
+   "ambiguous": 0,
+   "parity": 0,
+   "geometry": 0,
+   "end": 0
+  },
+  "full": 1024
+ },
+ "examples": {
+  "first": {
+   "i": 0,
+   "commands": [
+    {
+     "j": 0,
+     "shock": {
+      "common": 0.42882081269095207,
+      "outer": 0,
+      "inner": 0,
+      "body": -0.2470526108243153
+     },
+     "control": {
+      "tickError": 1
+     }
+    }
+   ],
+   "group": 0,
+   "code": 0,
+   "j": 0,
+   "L": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "events": [
+    {
+     "row": {
+      "group": 0,
+      "code": 0,
+      "round": 0,
+      "j": 0,
+      "possible": 1,
+      "accepted": 0,
+      "reason": "frame",
+      "validBefore": 1,
+      "strict": 0,
+      "preserved": 1,
+      "signs": 1,
+      "laterLost": 0,
+      "newLoss": 0,
+      "guard5": 0,
+      "err": 1.1102230246251565e-16,
+      "aspect": 0,
+      "r": 0,
+      "count": 199,
+      "ticks": 515,
+      "undone": 0
+     },
+     "old": [
+      0.29044229197562044,
+      0.6834720760636083,
+      0.7787031763813529,
+      0.31137461846014763
+     ],
+     "next": [
+      0.2904422919756205,
+      0.6834720760636082,
+      0.7787031763813529,
+      0.31137461846014763
+     ]
+    }
+   ],
+   "initial": [
+    0.29044229197562066,
+    0.6834720760636082,
+    0.7787031763813531,
+    0.31137461846014736
+   ]
+  },
+  "alarm": {
+   "i": 0,
+   "commands": [
+    {
+     "j": 0,
+     "shock": {
+      "common": 0.42882081269095207,
+      "outer": 0,
+      "inner": 0,
+      "body": -0.2470526108243153
+     },
+     "control": {
+      "tickError": 1
+     }
+    }
+   ],
+   "group": 0,
+   "code": 0,
+   "j": 0,
+   "L": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "events": [
+    {
+     "row": {
+      "group": 0,
+      "code": 0,
+      "round": 0,
+      "j": 0,
+      "possible": 1,
+      "accepted": 0,
+      "reason": "frame",
+      "validBefore": 1,
+      "strict": 0,
+      "preserved": 1,
+      "signs": 1,
+      "laterLost": 0,
+      "newLoss": 0,
+      "guard5": 0,
+      "err": 1.1102230246251565e-16,
+      "aspect": 0,
+      "r": 0,
+      "count": 199,
+      "ticks": 515,
+      "undone": 0
+     },
+     "old": [
+      0.29044229197562044,
+      0.6834720760636083,
+      0.7787031763813529,
+      0.31137461846014763
+     ],
+     "next": [
+      0.2904422919756205,
+      0.6834720760636082,
+      0.7787031763813529,
+      0.31137461846014763
+     ]
+    }
+   ],
+   "initial": [
+    0.29044229197562066,
+    0.6834720760636082,
+    0.7787031763813531,
+    0.31137461846014736
+   ]
+  },
+  "refused": {
+   "i": 0,
+   "commands": [
+    {
+     "j": 0,
+     "shock": {
+      "common": 0.42882081269095207,
+      "outer": 0,
+      "inner": 0,
+      "body": -0.2470526108243153
+     },
+     "control": {
+      "tickError": 1
+     }
+    }
+   ],
+   "group": 0,
+   "code": 0,
+   "j": 0,
+   "L": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "events": [
+    {
+     "row": {
+      "group": 0,
+      "code": 0,
+      "round": 0,
+      "j": 0,
+      "possible": 1,
+      "accepted": 0,
+      "reason": "frame",
+      "validBefore": 1,
+      "strict": 0,
+      "preserved": 1,
+      "signs": 1,
+      "laterLost": 0,
+      "newLoss": 0,
+      "guard5": 0,
+      "err": 1.1102230246251565e-16,
+      "aspect": 0,
+      "r": 0,
+      "count": 199,
+      "ticks": 515,
+      "undone": 0
+     },
+     "old": [
+      0.29044229197562044,
+      0.6834720760636083,
+      0.7787031763813529,
+      0.31137461846014763
+     ],
+     "next": [
+      0.2904422919756205,
+      0.6834720760636082,
+      0.7787031763813529,
+      0.31137461846014763
+     ]
+    }
+   ],
+   "initial": [
+    0.29044229197562066,
+    0.6834720760636082,
+    0.7787031763813531,
+    0.31137461846014736
+   ]
+  }
+ }
+}

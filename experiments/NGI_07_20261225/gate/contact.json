@@ -1,0 +1,66 @@
+{
+  "symbols": 256,
+  "N": 258,
+  "panels": 198144,
+  "minMargin": 0.32253734000237577,
+  "minClearance": 0.000041546189052860116,
+  "wrongCount": 0,
+  "stats": {
+    "gate": {
+      "n": 1024,
+      "hit": 1024,
+      "wrong": 0,
+      "erased": 0,
+      "missed": 0,
+      "falseOpen": 0,
+      "counts": 256,
+      "minOpen": 0.0006347891068323561,
+      "maxShut": 4.7704895589362195e-18,
+      "first": null
+    },
+    "spring": {
+      "n": 1024,
+      "hit": 1024,
+      "wrong": 0,
+      "erased": 0,
+      "missed": 0,
+      "falseOpen": 0,
+      "counts": 256,
+      "minOpen": 0.0006349163672765641,
+      "maxShut": 4.7704895589362195e-18,
+      "first": null
+    },
+    "gain": {
+      "n": 1024,
+      "hit": 0,
+      "wrong": 0,
+      "erased": 1024,
+      "missed": 131584,
+      "falseOpen": 0,
+      "counts": 1,
+      "minOpen": 0,
+      "maxShut": 3.0357660829594124e-18,
+      "first": {
+        "index": 0,
+        "j": 0,
+        "received": 0
+      }
+    },
+    "blocked": {
+      "n": 1024,
+      "hit": 0,
+      "wrong": 0,
+      "erased": 1024,
+      "missed": 0,
+      "falseOpen": 0,
+      "counts": 1,
+      "minOpen": null,
+      "maxShut": 3.0357660829594124e-18,
+      "first": {
+        "index": 0,
+        "j": 0,
+        "received": 0
+      }
+    }
+  }
+}

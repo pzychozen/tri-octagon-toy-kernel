@@ -1,0 +1,26 @@
+[
+  {
+    "gainTolerance": 1e-9,
+    "axisTolerance": 1e-14,
+    "preservedControls": 512,
+    "reversedControls": 512,
+    "requests": 1024,
+    "excluded": 1024,
+    "signFeasibleExcluded": 512,
+    "orientation": 15104,
+    "invariant": 1280,
+    "unresolved": 0
+  },
+  {
+    "gainTolerance": 0.00001,
+    "axisTolerance": 1e-14,
+    "preservedControls": 512,
+    "reversedControls": 512,
+    "requests": 1024,
+    "excluded": 1024,
+    "signFeasibleExcluded": 512,
+    "orientation": 15104,
+    "invariant": 1280,
+    "unresolved": 0
+  }
+]

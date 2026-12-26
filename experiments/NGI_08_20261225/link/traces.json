@@ -1,0 +1,856 @@
+{
+  "one": {
+    "correct": 97500,
+    "wrong": 0,
+    "rejected": 0
+  },
+  "examples": {
+    "blockedRefusal": {
+      "word": 0,
+      "n": 0,
+      "o": {
+        "blocked": true,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 71
+      },
+      "r": {
+        "word": null,
+        "ticks": 150,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [],
+          "period": null,
+          "centerDrift": null,
+          "deviation": null
+        }
+      }
+    },
+    "raw-0.05Wrong": {
+      "word": 247,
+      "n": 0,
+      "o": {
+        "period": -0.05,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 10378
+      },
+      "r": {
+        "word": 347,
+        "ticks": 150,
+        "counts": [
+          12,
+          21,
+          20,
+          12,
+          21,
+          16
+        ],
+        "corrected": true,
+        "quality": "corrected",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            12,
+            36,
+            59.5,
+            83.5,
+            107,
+            131
+          ],
+          "period": 23.8,
+          "centerDrift": 6.5,
+          "deviation": 0.20000000000000284
+        }
+      }
+    },
+    "raw-0.05Refusal": {
+      "word": 363,
+      "n": 0,
+      "o": {
+        "period": -0.05,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 41299
+      },
+      "r": {
+        "word": null,
+        "ticks": 150,
+        "counts": [
+          16,
+          13,
+          20,
+          14,
+          19,
+          14
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [
+            12,
+            36,
+            59.5,
+            83.5,
+            107,
+            131
+          ],
+          "period": 23.8,
+          "centerDrift": 6.5,
+          "deviation": 0.20000000000000284
+        }
+      }
+    },
+    "raw0.05Wrong": {
+      "word": 247,
+      "n": 0,
+      "o": {
+        "period": 0.05,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 10378
+      },
+      "r": {
+        "word": 372,
+        "ticks": 150,
+        "counts": [
+          13,
+          22,
+          21,
+          11,
+          18,
+          22
+        ],
+        "corrected": true,
+        "quality": "corrected",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13.5,
+            39.5,
+            66,
+            92.5,
+            118.5,
+            141.5
+          ],
+          "period": 25.6,
+          "centerDrift": 6,
+          "deviation": 2.5999999999999943
+        }
+      }
+    },
+    "raw0.05Refusal": {
+      "word": 479,
+      "n": 0,
+      "o": {
+        "period": 0.05,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 72220
+      },
+      "r": {
+        "word": null,
+        "ticks": 150,
+        "counts": [
+          23,
+          5,
+          20,
+          19,
+          19,
+          17
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [
+            13.5,
+            39.5,
+            66,
+            92,
+            118.5,
+            144
+          ],
+          "period": 26.1,
+          "centerDrift": 6.5,
+          "deviation": 0.5999999999999943
+        }
+      }
+    },
+    "phaseWrong": {
+      "word": 247,
+      "n": 0,
+      "o": {
+        "shift": 1,
+        "offset": 0.23,
+        "direction": -1,
+        "phase": 0,
+        "seed": 10378
+      },
+      "r": {
+        "word": 299,
+        "ticks": 150,
+        "counts": [
+          22,
+          22,
+          9,
+          22,
+          22,
+          12
+        ],
+        "corrected": true,
+        "quality": "corrected",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13,
+            38,
+            62.5,
+            88,
+            113,
+            138
+          ],
+          "period": 25,
+          "centerDrift": 0.5,
+          "deviation": 0.5
+        }
+      }
+    },
+    "noiseLargeWrong": {
+      "word": 0,
+      "n": 0,
+      "o": {
+        "noise": 2e-10,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 71
+      },
+      "r": {
+        "word": 466,
+        "ticks": 150,
+        "counts": [
+          7,
+          17,
+          15,
+          15,
+          16,
+          11
+        ],
+        "corrected": true,
+        "quality": "corrected",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            6.5,
+            12.5,
+            22.5,
+            30,
+            38,
+            45,
+            47.5,
+            51,
+            53.5,
+            56,
+            65,
+            76.5,
+            81,
+            83.5,
+            89,
+            94,
+            97.5,
+            100.5,
+            102.5,
+            106,
+            108.5,
+            114.5,
+            120,
+            122.5,
+            124.5,
+            129,
+            136.5,
+            141.5,
+            147.5
+          ],
+          "period": 5.035714285714286,
+          "centerDrift": null,
+          "deviation": 14.607142857142861
+        }
+      }
+    },
+    "noiseLargeRefusal": {
+      "word": 247,
+      "n": 0,
+      "o": {
+        "noise": 2e-10,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 10378
+      },
+      "r": {
+        "word": null,
+        "ticks": 150,
+        "counts": [
+          15,
+          24,
+          24,
+          17,
+          23,
+          23
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [
+            4,
+            13,
+            22.5,
+            38.5,
+            64,
+            78.5,
+            80.5,
+            87,
+            93.5,
+            97,
+            99.5,
+            112.5,
+            137.5
+          ],
+          "period": 11.125,
+          "centerDrift": null,
+          "deviation": 18.875
+        }
+      }
+    },
+    "alignBad-0.05Refusal": {
+      "word": 363,
+      "n": 0,
+      "o": {
+        "align": true,
+        "period": -0.05,
+        "bad": true,
+        "erase": 4,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 41299
+      },
+      "r": {
+        "word": null,
+        "ticks": 159,
+        "counts": [
+          17,
+          11,
+          22,
+          10,
+          0,
+          15
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [
+            12,
+            36,
+            59.5,
+            83.5,
+            107,
+            131
+          ],
+          "period": 23.8,
+          "centerDrift": 6.5,
+          "deviation": 0.20000000000000284
+        }
+      }
+    },
+    "alignBad-0.05Wrong": {
+      "word": 513,
+      "n": 1,
+      "o": {
+        "align": true,
+        "period": -0.05,
+        "bad": true,
+        "erase": 2,
+        "offset": 0.57,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 1247219
+      },
+      "r": {
+        "word": 533,
+        "ticks": 159,
+        "counts": [
+          17,
+          10,
+          0,
+          19,
+          9,
+          10
+        ],
+        "corrected": true,
+        "quality": "corrected",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            12,
+            35.5,
+            59,
+            83,
+            107,
+            130.5
+          ],
+          "period": 23.7,
+          "centerDrift": 7,
+          "deviation": 0.3999999999999986
+        }
+      }
+    },
+    "syncBad-0.05Refusal": {
+      "word": 610,
+      "n": 0,
+      "o": {
+        "sync": true,
+        "period": -0.05,
+        "shift": 5,
+        "bad": true,
+        "erase": 5,
+        "offset": 0.23,
+        "direction": -1,
+        "phase": 0,
+        "seed": 51606
+      },
+      "r": {
+        "word": null,
+        "ticks": 375,
+        "counts": [
+          5,
+          10,
+          21,
+          19,
+          5,
+          0
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [
+            60,
+            83.5,
+            107,
+            131,
+            155,
+            178.5
+          ],
+          "period": 23.7,
+          "centerDrift": 47.5,
+          "deviation": 0.3999999999999986
+        }
+      }
+    },
+    "alignLostRefusal": {
+      "word": 0,
+      "n": 0,
+      "o": {
+        "drop": 1,
+        "align": true,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 71
+      },
+      "r": {
+        "word": null,
+        "ticks": 159,
+        "counts": [],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "boundary",
+        "telemetry": {
+          "centers": [
+            13,
+            63,
+            88,
+            113,
+            138
+          ],
+          "period": 31.25,
+          "centerDrift": null,
+          "deviation": 18.75
+        }
+      }
+    },
+    "syncLostRefusal": {
+      "word": 0,
+      "n": 0,
+      "o": {
+        "drop": 1,
+        "sync": true,
+        "offset": 0.23,
+        "direction": -1,
+        "shift": 0,
+        "phase": 0,
+        "seed": 71
+      },
+      "r": {
+        "word": null,
+        "ticks": 375,
+        "counts": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [
+            63,
+            88,
+            113,
+            138,
+            188,
+            238
+          ],
+          "period": 35,
+          "centerDrift": 100.5,
+          "deviation": 30
+        }
+      }
+    },
+    "alignShiftWrong": {
+      "word": 247,
+      "n": 0,
+      "o": {
+        "shift": 1,
+        "align": true,
+        "offset": 0.23,
+        "direction": -1,
+        "phase": 0,
+        "seed": 10378
+      },
+      "r": {
+        "word": 299,
+        "ticks": 159,
+        "counts": [
+          22,
+          22,
+          9,
+          22,
+          22,
+          12
+        ],
+        "corrected": true,
+        "quality": "corrected",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13,
+            38,
+            62.5,
+            88,
+            113,
+            138
+          ],
+          "period": 25,
+          "centerDrift": 0.5,
+          "deviation": 0.5
+        }
+      }
+    },
+    "continuousDropRefusal": {
+      "word": 0,
+      "n": 0,
+      "o": {
+        "sync": true,
+        "window": 32,
+        "shift": 0,
+        "period": 0.05,
+        "bad": true,
+        "drop": 1,
+        "phase": 0,
+        "offset": 0.23,
+        "direction": -1,
+        "seed": 71
+      },
+      "r": {
+        "word": null,
+        "ticks": 480,
+        "counts": [
+          6,
+          5,
+          6,
+          5,
+          6,
+          4
+        ],
+        "corrected": false,
+        "quality": "reject",
+        "reason": "invalid",
+        "telemetry": {
+          "centers": [
+            84.5,
+            118,
+            151.5,
+            185,
+            252.5,
+            319.5
+          ],
+          "period": 47,
+          "centerDrift": 143.5,
+          "deviation": 40.5
+        }
+      }
+    }
+  },
+  "acknowledgments": [
+    {
+      "period": -0.05,
+      "yes": false,
+      "bad": false,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": -0.05,
+      "yes": false,
+      "bad": false,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": -0.05,
+      "yes": false,
+      "bad": true,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": -0.05,
+      "yes": false,
+      "bad": true,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": -0.05,
+      "yes": true,
+      "bad": false,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": -0.05,
+      "yes": true,
+      "bad": false,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": -0.05,
+      "yes": true,
+      "bad": true,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": -0.05,
+      "yes": true,
+      "bad": true,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0,
+      "yes": false,
+      "bad": false,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0,
+      "yes": false,
+      "bad": false,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0,
+      "yes": false,
+      "bad": true,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0,
+      "yes": false,
+      "bad": true,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0,
+      "yes": true,
+      "bad": false,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0,
+      "yes": true,
+      "bad": false,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0,
+      "yes": true,
+      "bad": true,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0,
+      "yes": true,
+      "bad": true,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0.05,
+      "yes": false,
+      "bad": false,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0.05,
+      "yes": false,
+      "bad": false,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0.05,
+      "yes": false,
+      "bad": true,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0.05,
+      "yes": false,
+      "bad": true,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0.05,
+      "yes": true,
+      "bad": false,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0.05,
+      "yes": true,
+      "bad": false,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    },
+    {
+      "period": 0.05,
+      "yes": true,
+      "bad": true,
+      "blocked": false,
+      "correct": 256,
+      "wrong": 0,
+      "reject": 0
+    },
+    {
+      "period": 0.05,
+      "yes": true,
+      "bad": true,
+      "blocked": true,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 256
+    }
+  ]
+}

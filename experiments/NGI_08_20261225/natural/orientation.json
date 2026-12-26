@@ -1,0 +1,259 @@
+{
+  "seed": 781122,
+  "fraction": 0.19178569945615961,
+  "literal": 36000,
+  "tests": {
+    "random": {
+      "trials": 512,
+      "correct": 512,
+      "erased": 0,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 145,
+      "maxHalfError": 1.8350357380695632,
+      "maxAngleBound": 2.093023255813957,
+      "firstErasure": null,
+      "firstWrong": null
+    },
+    "plus5": {
+      "trials": 512,
+      "correct": 512,
+      "erased": 0,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 146,
+      "maxHalfError": 1.6642596514429902,
+      "maxAngleBound": 1.8750000000000107,
+      "firstErasure": null,
+      "firstWrong": null
+    },
+    "minus5": {
+      "trials": 512,
+      "correct": 512,
+      "erased": 0,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 132,
+      "maxHalfError": 1.8059523588826143,
+      "maxAngleBound": 2.0930232558139634,
+      "firstErasure": null,
+      "firstWrong": null
+    },
+    "blocked": {
+      "trials": 512,
+      "correct": 0,
+      "erased": 512,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 150,
+      "maxHalfError": 0,
+      "maxAngleBound": 0,
+      "firstErasure": {
+        "w": 2.430031847993721,
+        "d": 1,
+        "q": {
+          "M": 0,
+          "count": 0,
+          "samples": 150,
+          "k": null,
+          "sign": 0,
+          "error": 1.5707963267948966,
+          "ticks": 150
+        }
+      },
+      "firstWrong": null
+    },
+    "drift5": {
+      "trials": 512,
+      "correct": 476,
+      "erased": 2,
+      "bad": 34,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 34,
+      "maxSamples": 150,
+      "maxHalfError": 2.8947378394355927,
+      "maxAngleBound": 2.1428571428571512,
+      "firstErasure": {
+        "w": 1.374053280609696,
+        "d": 1,
+        "q": {
+          "M": 0,
+          "count": 0,
+          "samples": 150,
+          "k": null,
+          "sign": 0,
+          "error": 1.5707963267948966,
+          "ticks": 150
+        }
+      },
+      "firstWrong": {
+        "w": 1.8795238690505205,
+        "d": 1,
+        "q": {
+          "M": 46,
+          "count": 29,
+          "samples": 70,
+          "direction": 1,
+          "sign": 1,
+          "k": 0.9902846408054783,
+          "error": 0.03414774623467165,
+          "ticks": 150
+        }
+      }
+    },
+    "drift5guard": {
+      "trials": 512,
+      "correct": 510,
+      "erased": 2,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 150,
+      "maxHalfError": 2.8947378394355927,
+      "maxAngleBound": 4.344424290007311,
+      "firstErasure": {
+        "w": 1.374053280609696,
+        "d": 1,
+        "q": {
+          "M": 0,
+          "count": 0,
+          "samples": 150,
+          "k": null,
+          "sign": 0,
+          "error": 1.5707963267948966,
+          "ticks": 150
+        }
+      },
+      "firstWrong": null
+    },
+    "drift15": {
+      "trials": 512,
+      "correct": 174,
+      "erased": 258,
+      "bad": 80,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 80,
+      "maxSamples": 150,
+      "maxHalfError": 4.548040726767019,
+      "maxAngleBound": 2.250000000000013,
+      "firstErasure": {
+        "w": 2.430031847993721,
+        "d": 1,
+        "q": {
+          "M": 0,
+          "count": 0,
+          "samples": 150,
+          "k": null,
+          "sign": 0,
+          "error": 1.5707963267948966,
+          "ticks": 150
+        }
+      },
+      "firstWrong": {
+        "w": 1.1975070583318503,
+        "d": 1,
+        "q": {
+          "M": 45,
+          "count": 19,
+          "samples": 61,
+          "direction": 1,
+          "sign": 1,
+          "k": 0.6632251157578452,
+          "error": 0.03490658503988664,
+          "ticks": 150
+        }
+      }
+    },
+    "drift15guard": {
+      "trials": 512,
+      "correct": 254,
+      "erased": 258,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 150,
+      "maxHalfError": 4.548040726767019,
+      "maxAngleBound": 9.034005037783363,
+      "firstErasure": {
+        "w": 2.430031847993721,
+        "d": 1,
+        "q": {
+          "M": 0,
+          "count": 0,
+          "samples": 150,
+          "k": null,
+          "sign": 0,
+          "error": 1.5707963267948966,
+          "ticks": 150
+        }
+      },
+      "firstWrong": null
+    },
+    "noise": {
+      "trials": 512,
+      "correct": 512,
+      "erased": 0,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 145,
+      "maxHalfError": 1.8350357380695632,
+      "maxAngleBound": 2.093023255813957,
+      "firstErasure": null,
+      "firstWrong": null
+    },
+    "severeNoise": {
+      "trials": 512,
+      "correct": 0,
+      "erased": 512,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 150,
+      "maxHalfError": 0,
+      "maxAngleBound": 0,
+      "firstErasure": {
+        "w": 2.430031847993721,
+        "d": 1,
+        "q": {
+          "M": 0,
+          "count": 0,
+          "samples": 150,
+          "k": null,
+          "sign": 0,
+          "error": 1.5707963267948966,
+          "ticks": 150
+        }
+      },
+      "firstWrong": null
+    },
+    "static": {
+      "trials": 6480,
+      "correct": 6480,
+      "erased": 0,
+      "bad": 0,
+      "directionFail": 0,
+      "signFail": 0,
+      "widthFail": 0,
+      "maxSamples": 146,
+      "maxHalfError": 1.6836734693877653,
+      "maxAngleBound": 2.0930232558139763,
+      "firstErasure": null,
+      "firstWrong": null
+    }
+  }
+}

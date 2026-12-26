@@ -1,0 +1,30 @@
+{
+  "inspector": {
+    "histories": 24,
+    "visits": 4608,
+    "checkedBeforeTurn": 4608,
+    "outerCorrect": 1475,
+    "innerCorrect": 1521,
+    "bothCorrect": 485,
+    "counterCorrect": 4608,
+    "maxOldChange": 2.4424906541753444e-15
+  },
+  "twoCounters": {
+    "histories": 24,
+    "visits": 4608,
+    "checkedBeforeTurn": 4608,
+    "bothCorrect": 4608,
+    "labels": 9,
+    "maxOldChange": 2.4424906541753444e-15
+  },
+  "voting": {
+    "histories": 8,
+    "visits": 796,
+    "checkedBeforeTurn": 796,
+    "outerCorrect": 282,
+    "innerCorrect": 249,
+    "bothCorrect": 96,
+    "counterCorrect": 796,
+    "maxOldChange": 2.5396351688300456e-15
+  }
+}

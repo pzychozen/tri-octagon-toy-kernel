@@ -1,0 +1,54 @@
+ledger trust { exact: 2239, substituted: 422, failures: 112 }
+ledger all { exact: 2210, substituted: 0, failures: 0 }
+ledger screen { exact: 2210, substituted: 0, failures: 0 }
+ledger learn { exact: 2212, substituted: 31, failures: 15 }
+ledger margin { exact: 2211, substituted: 25, failures: 12 }
+{
+  turns: 44,
+  total: 352,
+  literal: 44,
+  different: 0,
+  result: {
+    stable: 264,
+    uncalibratedBad: 220,
+    switched: 1320,
+    switchedBad: 1320,
+    periodError: 1.1666666666666572,
+    maxPhaseError: 1.1397467996057529
+  },
+  dual: {
+    pairs: 38,
+    stable: 228,
+    residualMax: 2.2925428870591795,
+    changed: 1140,
+    falseSafe: 474,
+    wrongPass: 468
+  }
+}
+delayed all {"n":147456,"ask":66723,"wrong":5566,"wrongAccept":2783,"sq":21342.12273302225,"cost":0.12824571397569443,"brier":0.14473553285741}
+delayed afterEarly {"n":18432,"ask":14989,"wrong":1529,"wrongAccept":766,"sq":4887.226111132361,"cost":0.24559461805555557,"brier":0.2651489860640387}
+delayed afterLate {"n":55296,"ask":19735,"wrong":1875,"wrongAccept":945,"sq":6819.557196916566,"cost":0.10528790509259259,"brier":0.12332821898358952}
+askOnly all {"n":147456,"ask":42345,"wrong":55327,"wrongAccept":27862,"sq":48321.880768261006,"cost":0.4326443142361111,"brier":0.32770372699829786}
+askOnly afterEarly {"n":18432,"ask":4196,"wrong":12633,"wrongAccept":6351,"sq":9384.574077167681,"cost":0.7309136284722223,"brier":0.5091457290130035}
+askOnly afterLate {"n":55296,"ask":10397,"wrong":39065,"wrongAccept":19648,"sq":28395.685285950494,"cost":0.7440755208333334,"brier":0.5135215076307598}
+audit all {"n":147456,"ask":72056,"wrong":12700,"wrongAccept":6488,"sq":27314.030788186086,"cost":0.1838595920138889,"brier":0.18523512633047204}
+audit afterEarly {"n":18432,"ask":11180,"wrong":6282,"wrongAccept":3215,"sq":8294.585107607641,"cost":0.4621310763888889,"brier":0.4500100427304493}
+audit afterLate {"n":55296,"ask":25446,"wrong":3936,"wrongAccept":2071,"sq":9049.257519576233,"cost":0.16321614583333335,"brier":0.1636512138233549}
+alwaysAsk all {"n":147456,"ask":147456,"wrong":0,"wrongAccept":0,"sq":36864,"cost":0.2,"brier":0.25}
+alwaysTrust all {"n":147456,"ask":0,"wrong":73658,"wrongAccept":73658,"sq":73658,"cost":0.4995252821180556,"brier":0.4995252821180556}
+{
+  otherError: 1.3322676295501878e-15,
+  numError: 8.992806499463768e-15,
+  policyDifferences: 0,
+  maxHold: 6.8833827526759706e-15,
+  retained: 3456
+}
+{ compared: 147456, divergences: 0, maxGap: 1.7208456881689926e-15 }
+askOnly_stationary_first16 { n: 6144, ask: 0, wrong: 300, cost: 0.048828125 }
+askOnly_changed_first16 { n: 6144, ask: 0, wrong: 5846, cost: 0.9514973958333334 }
+audit_stationary_first16 { n: 6144, ask: 790, wrong: 261, cost: 0.06819661458333333 }
+audit_changed_first16 { n: 6144, ask: 2792, wrong: 2975, cost: 0.57509765625 }
+askOnly_stationary_next32 { n: 12288, ask: 0, wrong: 631, cost: 0.051350911458333336 }
+askOnly_changed_next32 { n: 12288, ask: 0, wrong: 11641, cost: 0.9473470052083334 }
+audit_stationary_next32 { n: 12288, ask: 1586, wrong: 548, cost: 0.07041015625000001 }
+audit_changed_next32 { n: 12288, ask: 3479, wrong: 1383, cost: 0.16917317708333335 }

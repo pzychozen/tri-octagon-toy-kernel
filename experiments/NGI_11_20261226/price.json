@@ -1,0 +1,42 @@
+[
+  {
+    "world": "A",
+    "histories": 512,
+    "paid": 943622,
+    "withheld": 104954,
+    "q": 0.8981590099658645,
+    "paidArrival": 0.7501700892942301,
+    "skipArrival": 0.7511576500181032,
+    "net": -0.10092154340987751,
+    "se": 0.0013352823172304118,
+    "costOfTrainingChecks": 94362.20000000001,
+    "trainErrors": 26399,
+    "missed": 2373,
+    "helpfulSkip": 2421,
+    "withholdingVsAlways": -10543.400000000003,
+    "choseCheck": 1,
+    "evalLoss": 26429.8,
+    "always": 131004.60000000105,
+    "never": 26234
+  },
+  {
+    "world": "B",
+    "histories": 512,
+    "paid": 943622,
+    "withheld": 104954,
+    "q": 0.8981590099658645,
+    "paidArrival": 0.7501700892942301,
+    "skipArrival": 0.5500790822646111,
+    "net": 0.10017236050587384,
+    "se": 0.0015674300774199835,
+    "costOfTrainingChecks": 94362.20000000001,
+    "trainErrors": 99617,
+    "missed": 26100,
+    "helpfulSkip": 5044,
+    "withholdingVsAlways": 10560.599999999999,
+    "choseCheck": 512,
+    "evalLoss": 183669.59999999905,
+    "always": 183669.59999999905,
+    "never": 288255
+  }
+]

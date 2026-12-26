@@ -1,0 +1,62 @@
+lasting 27 622 1 1 -1 0.9536355385557459
+lasting 28 624 1 0 -1 0.9536355385557456
+lasting 29 624 1 0 -1 0.953635538555747
+lasting 30 624 1 0 -1 -0.9536355385557469
+brief 27 622 1 1 -1 0.9536355385557459
+brief 28 624 0 0 1 0.9536355385557456
+brief 29 624 0 0 1 0.953635538555747
+brief 30 624 0 0 1 0.9536355385557473
+viewer two 114986 49099 60597.6
+viewer learned 68574 50359 57216.399999999994
+viewer combined 64928 50701 57193.8
+rows 39 388
+identical observed counts [ 372, 92, 228, 108 ] skip success 30 22
+switch skip {"delta":0.60212,"se":0.02584,"result":[{"loss":15.51204,"errors":15.51204,"asks":0,"enabled":1,"ratio":null,"z":null},{"loss":15.6263,"errors":15.6263,"asks":0,"enabled":1,"ratio":null,"z":null},{"loss":15.70638,"errors":15.70638,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+switch fixed {"delta":0,"se":0,"result":[{"loss":13.94323,"errors":12.27376,"asks":16.69466,"enabled":0.9564,"ratio":0.88931,"z":0.28008},{"loss":17.06354,"errors":15.41211,"asks":16.51432,"enabled":0.26246,"ratio":0.40548,"z":0.28069},{"loss":14.03161,"errors":12.3737,"asks":16.5791,"enabled":0.93509,"ratio":0.86962,"z":0.27408}]}
+switch two {"delta":1.57914,"se":0.01738,"result":[{"loss":14.771,"errors":11.98307,"asks":27.87923,"enabled":0.98848,"ratio":0.90226,"z":0.42336},{"loss":20.08428,"errors":17.31803,"asks":27.66243,"enabled":0.14855,"ratio":0.40142,"z":0.42645},{"loss":14.92054,"errors":12.15723,"asks":27.63314,"enabled":0.97682,"ratio":0.88242,"z":0.42419}]}
+switch angle {"delta":-0.04788,"se":0.03598,"result":[{"loss":14.26673,"errors":12.92676,"asks":13.39974,"enabled":0.77441,"ratio":0.89885,"z":0.2834},{"loss":15.96406,"errors":15.5804,"asks":3.83659,"enabled":0.11052,"ratio":0.38913,"z":0.27473},{"loss":14.66393,"errors":13.62109,"asks":10.42839,"enabled":0.57131,"ratio":0.85679,"z":0.27507}]}
+switch mid {"delta":0.17794,"se":0.03854,"result":[{"loss":14.6766,"errors":13.73991,"asks":9.36686,"enabled":0.50031,"ratio":0.89952,"z":0.28083},{"loss":15.90973,"errors":15.58854,"asks":3.21191,"enabled":0.06693,"ratio":0.40924,"z":0.27415},{"loss":14.98587,"errors":14.26563,"asks":7.20247,"enabled":0.34617,"ratio":0.83483,"z":0.27253}]}
+switch noProbe {"delta":0.51685,"se":0.03701,"result":[{"loss":15.2474,"errors":14.97298,"asks":2.74414,"enabled":0.16248,"ratio":0.94077,"z":0.27236},{"loss":15.63516,"errors":15.62728,"asks":0.07878,"enabled":0.0045,"ratio":0.19048,"z":0.34711},{"loss":15.70638,"errors":15.70638,"asks":0,"enabled":0,"ratio":null,"z":null}]}
+switch yOnly {"delta":0.43724,"se":0.02525,"result":[{"loss":15.12936,"errors":14.71289,"asks":4.16471,"enabled":0.14638,"ratio":0.90606,"z":0.28123},{"loss":15.81729,"errors":15.59635,"asks":2.20931,"enabled":0.00103,"ratio":0.42061,"z":0.26448},{"loss":15.40345,"errors":15.111,"asks":2.92448,"enabled":0.05398,"ratio":0.87574,"z":0.26158}]}
+switch privileged {"delta":-0.47908,"se":0.01431,"result":[{"loss":13.94323,"errors":12.27376,"asks":16.69466,"enabled":0.9564,"ratio":0.88931,"z":0.28008},{"loss":15.6263,"errors":15.6263,"asks":0,"enabled":1,"ratio":null,"z":null},{"loss":14.03161,"errors":12.3737,"asks":16.5791,"enabled":0.97712,"ratio":0.86962,"z":0.27408}]}
+stable skip {"delta":1.61676,"se":0.03533,"result":[{"loss":15.52311,"errors":15.52311,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+stable fixed {"delta":0,"se":0,"result":[{"loss":13.90635,"errors":12.24447,"asks":16.61882,"enabled":0.96968,"ratio":0.90528,"z":0.27213}]}
+stable two {"delta":0.88864,"se":0.01348,"result":[{"loss":14.79499,"errors":12.01888,"asks":27.76107,"enabled":0.98978,"ratio":0.90492,"z":0.41957}]}
+stable angle {"delta":0.30547,"se":0.0667,"result":[{"loss":14.21182,"errors":12.89128,"asks":13.2054,"enabled":0.76091,"ratio":0.91427,"z":0.26625}]}
+stable mid {"delta":0.78411,"se":0.08138,"result":[{"loss":14.69046,"errors":13.8291,"asks":8.61361,"enabled":0.44424,"ratio":0.87663,"z":0.26896}]}
+stable noProbe {"delta":1.32809,"se":0.1024,"result":[{"loss":15.23444,"errors":14.94271,"asks":2.91732,"enabled":0.17564,"ratio":0.92429,"z":0.26824}]}
+stable yOnly {"delta":1.16598,"se":0.03706,"result":[{"loss":15.07233,"errors":14.63053,"asks":4.41797,"enabled":0.15845,"ratio":0.87239,"z":0.26098}]}
+stable privileged {"delta":0,"se":0,"result":[{"loss":13.90635,"errors":12.24447,"asks":16.61882,"enabled":0.96968,"ratio":0.90528,"z":0.27213}]}
+biased skip {"delta":-1.70293,"se":0.04818,"result":[{"loss":15.52311,"errors":15.52311,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+biased fixed {"delta":0,"se":0,"result":[{"loss":17.22604,"errors":15.58398,"asks":16.42057,"enabled":0.581,"ratio":0.6091,"z":0.30672}]}
+biased two {"delta":3.01914,"se":0.03463,"result":[{"loss":20.24518,"errors":17.46777,"asks":27.77409,"enabled":0.35763,"ratio":0.51813,"z":0.45308}]}
+biased angle {"delta":-1.25459,"se":0.06253,"result":[{"loss":15.97145,"errors":15.52051,"asks":4.50944,"enabled":0.16138,"ratio":0.6,"z":0.29416}]}
+biased mid {"delta":-1.37282,"se":0.05276,"result":[{"loss":15.85322,"errors":15.50391,"asks":3.49316,"enabled":0.08912,"ratio":0.61987,"z":0.27947}]}
+biased noProbe {"delta":-1.69811,"se":0.04861,"result":[{"loss":15.52793,"errors":15.52344,"asks":0.04492,"enabled":0.00169,"ratio":0.10526,"z":0.27536}]}
+biased yOnly {"delta":-1.49229,"se":0.04296,"result":[{"loss":15.73376,"errors":15.514,"asks":2.19759,"enabled":0.0019,"ratio":0.66312,"z":0.2647}]}
+biased privileged {"delta":-1.70293,"se":0.04818,"result":[{"loss":15.52311,"errors":15.52311,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+follow fixed {"delta":0,"se":0,"result":[{"loss":14.13675,"errors":12.44922,"asks":16.87533,"enabled":0.98033,"ratio":0.91812,"z":0.26714},{"loss":17.10107,"errors":15.44173,"asks":16.59342,"enabled":0.25935,"ratio":0.40467,"z":0.27482},{"loss":14.01953,"errors":12.35579,"asks":16.63737,"enabled":0.92339,"ratio":0.91044,"z":0.27091}]}
+follow angle {"delta":-0.04424,"se":0.05165,"result":[{"loss":14.54844,"errors":13.27572,"asks":12.72721,"enabled":0.72035,"ratio":0.9098,"z":0.26825},{"loss":15.94473,"errors":15.55469,"asks":3.90039,"enabled":0.12034,"ratio":0.39525,"z":0.27408},{"loss":14.63148,"errors":13.61068,"asks":10.20801,"enabled":0.55814,"ratio":0.93276,"z":0.27128}]}
+follow sample {"delta":-0.06072,"se":0.02662,"result":[{"loss":14.34919,"errors":12.85026,"asks":14.98926,"enabled":0.8786,"ratio":0.91327,"z":0.27244},{"loss":16.29059,"errors":15.92611,"asks":3.64486,"enabled":0.10622,"ratio":0.4004,"z":0.49272},{"loss":14.43542,"errors":13.13249,"asks":13.0293,"enabled":0.76341,"ratio":0.91478,"z":0.28906}]}
+follow confident {"delta":-0.03461,"se":0.01952,"result":[{"loss":14.261,"errors":12.68815,"asks":15.72852,"enabled":0.92699,"ratio":0.91273,"z":0.27273},{"loss":16.53262,"errors":16.09017,"asks":4.42448,"enabled":0.11857,"ratio":0.38801,"z":0.52752},{"loss":14.3599,"errors":12.95996,"asks":13.99935,"enabled":0.81857,"ratio":0.92295,"z":0.2855}]}
+follow skip {"delta":0.59824,"se":0.02676,"result":[{"loss":15.78906,"errors":15.78906,"asks":0,"enabled":1,"ratio":null,"z":null},{"loss":15.60091,"errors":15.60091,"asks":0,"enabled":1,"ratio":null,"z":null},{"loss":15.66211,"errors":15.66211,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+follow privileged {"delta":-0.50005,"se":0.01459,"result":[{"loss":14.13675,"errors":12.44922,"asks":16.87533,"enabled":0.98033,"ratio":0.91812,"z":0.26714},{"loss":15.60091,"errors":15.60091,"asks":0,"enabled":1,"ratio":null,"z":null},{"loss":14.01953,"errors":12.35579,"asks":16.63737,"enabled":0.97586,"ratio":0.91044,"z":0.27091}]}
+hold fixed {"delta":0,"se":0,"result":[{"loss":13.93649,"errors":12.2679,"asks":16.68587,"enabled":0.96906,"ratio":0.90198,"z":0.27466}]}
+hold angle {"delta":0.26859,"se":0.06967,"result":[{"loss":14.20508,"errors":12.84049,"asks":13.64583,"enabled":0.79412,"ratio":0.90054,"z":0.27486}]}
+hold sample {"delta":0.15778,"se":0.02875,"result":[{"loss":14.09427,"errors":12.57064,"asks":15.23633,"enabled":0.90902,"ratio":0.903,"z":0.28018}]}
+hold confident {"delta":0.1388,"se":0.02479,"result":[{"loss":14.07529,"errors":12.52637,"asks":15.48926,"enabled":0.92403,"ratio":0.90052,"z":0.28138}]}
+hold skip {"delta":1.56514,"se":0.04396,"result":[{"loss":15.50163,"errors":15.50163,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+hold privileged {"delta":0,"se":0,"result":[{"loss":13.93649,"errors":12.2679,"asks":16.68587,"enabled":0.96906,"ratio":0.90198,"z":0.27466}]}
+weak fixed {"delta":0,"se":0,"result":[{"loss":17.03805,"errors":15.36947,"asks":16.68587,"enabled":0.16803,"ratio":0.38035,"z":0.27466}]}
+weak angle {"delta":-1.26139,"se":0.05131,"result":[{"loss":15.77666,"errors":15.46908,"asks":3.07585,"enabled":0.06204,"ratio":0.40876,"z":0.27781}]}
+weak sample {"delta":-0.89424,"se":0.05408,"result":[{"loss":16.14382,"errors":15.8623,"asks":2.8151,"enabled":0.04724,"ratio":0.3878,"z":0.56892}]}
+weak confident {"delta":-0.67633,"se":0.05477,"result":[{"loss":16.36172,"errors":16.02962,"asks":3.32096,"enabled":0.04152,"ratio":0.39435,"z":0.63184}]}
+weak skip {"delta":-1.53643,"se":0.05182,"result":[{"loss":15.50163,"errors":15.50163,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+weak privileged {"delta":-1.53643,"se":0.05182,"result":[{"loss":15.50163,"errors":15.50163,"asks":0,"enabled":1,"ratio":null,"z":null}]}
+{
+  choices: 103738,
+  holds: 4146,
+  maxGap: 2.4424906541753444e-15,
+  maxOld: 8.018759267702791e-16,
+  maxRetention: 1.5543122344752192e-15
+}

@@ -1,0 +1,3652 @@
+{
+ "rows": [
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    44,
+    106,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    44,
+    106,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    75,
+    44,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    44,
+    106,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    44,
+    106,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    75,
+    44,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    106,
+    44,
+    75,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    106,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    75,
+    106,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    106,
+    44,
+    75,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    106,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": -30,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    75,
+    106,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    44,
+    106,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    44,
+    106,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    75,
+    44,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    44,
+    106,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    44,
+    106,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    75,
+    44,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    106,
+    44,
+    75,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    106,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    75,
+    106,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    106,
+    44,
+    75,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    106,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": -30,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    75,
+    106,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    59,
+    91,
+    75
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    59,
+    91,
+    75,
+    44
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    75,
+    59,
+    91,
+    75,
+    44,
+    106
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    59,
+    91,
+    75,
+    44,
+    106,
+    75
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    91,
+    75,
+    44,
+    106,
+    75,
+    59
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    75,
+    59,
+    91
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    91,
+    59,
+    75,
+    106
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    91,
+    59,
+    75
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    75,
+    91,
+    59
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    59,
+    75,
+    106,
+    44,
+    75,
+    91
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    91,
+    59,
+    75,
+    106,
+    44,
+    75
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": -30,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    75,
+    91,
+    59,
+    75,
+    106,
+    44
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    59,
+    75,
+    91
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    59,
+    75,
+    91,
+    44
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    75,
+    59,
+    75,
+    91,
+    44,
+    106
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    59,
+    75,
+    91,
+    44,
+    106,
+    75
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    75,
+    91,
+    44,
+    106,
+    75,
+    59
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    91,
+    44,
+    106,
+    75,
+    59,
+    75
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    44,
+    91,
+    75,
+    59,
+    75,
+    106
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    91,
+    75,
+    59,
+    75
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    91,
+    75,
+    59
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    59,
+    75,
+    106,
+    44,
+    91,
+    75
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    75,
+    59,
+    75,
+    106,
+    44,
+    91
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": -30,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    91,
+    75,
+    59,
+    75,
+    106,
+    44
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": -29.999999999999996,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    49,
+    66,
+    109,
+    49,
+    66,
+    109
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    66,
+    109,
+    49,
+    66,
+    109,
+    49
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    109,
+    49,
+    66,
+    109,
+    49,
+    66
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    49,
+    66,
+    109,
+    49,
+    66,
+    109
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    66,
+    109,
+    49,
+    66,
+    109,
+    49
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    109,
+    49,
+    66,
+    109,
+    49,
+    66
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    49,
+    109,
+    66,
+    49,
+    109,
+    66
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    66,
+    49,
+    109,
+    66,
+    49,
+    109
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    109,
+    66,
+    49,
+    109,
+    66,
+    49
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    49,
+    109,
+    66,
+    49,
+    109,
+    66
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    66,
+    49,
+    109,
+    66,
+    49,
+    109
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 45,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    109,
+    66,
+    49,
+    109,
+    66,
+    49
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 149.33333333333334,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    49,
+    66,
+    109,
+    93,
+    40,
+    93
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    66,
+    109,
+    93,
+    40,
+    93,
+    49
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    109,
+    93,
+    40,
+    93,
+    49,
+    66
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    93,
+    40,
+    93,
+    49,
+    66,
+    109
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    40,
+    93,
+    49,
+    66,
+    109,
+    93
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    93,
+    49,
+    66,
+    109,
+    93,
+    40
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    49,
+    93,
+    40,
+    93,
+    109,
+    66
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    66,
+    49,
+    93,
+    40,
+    93,
+    109
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    109,
+    66,
+    49,
+    93,
+    40,
+    93
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    93,
+    109,
+    66,
+    49,
+    93,
+    40
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    40,
+    93,
+    109,
+    66,
+    49,
+    93
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 45,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    93,
+    40,
+    93,
+    109,
+    66,
+    49
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    49,
+    66,
+    109,
+    84,
+    58,
+    84
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    66,
+    109,
+    84,
+    58,
+    84,
+    49
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    109,
+    84,
+    58,
+    84,
+    49,
+    66
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    84,
+    58,
+    84,
+    49,
+    66,
+    109
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    58,
+    84,
+    49,
+    66,
+    109,
+    84
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    84,
+    49,
+    66,
+    109,
+    84,
+    58
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    49,
+    84,
+    58,
+    84,
+    109,
+    66
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    66,
+    49,
+    84,
+    58,
+    84,
+    109
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    109,
+    66,
+    49,
+    84,
+    58,
+    84
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    84,
+    109,
+    66,
+    49,
+    84,
+    58
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    58,
+    84,
+    109,
+    66,
+    49,
+    84
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 45,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    84,
+    58,
+    84,
+    109,
+    66,
+    49
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    49,
+    66,
+    109,
+    59,
+    75,
+    91
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    66,
+    109,
+    59,
+    75,
+    91,
+    49
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    109,
+    59,
+    75,
+    91,
+    49,
+    66
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    59,
+    75,
+    91,
+    49,
+    66,
+    109
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    75,
+    91,
+    49,
+    66,
+    109,
+    59
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    91,
+    49,
+    66,
+    109,
+    59,
+    75
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    49,
+    91,
+    75,
+    59,
+    109,
+    66
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    66,
+    49,
+    91,
+    75,
+    59,
+    109
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    109,
+    66,
+    49,
+    91,
+    75,
+    59
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    59,
+    109,
+    66,
+    49,
+    91,
+    75
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    75,
+    59,
+    109,
+    66,
+    49,
+    91
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 45,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    91,
+    75,
+    59,
+    109,
+    66,
+    49
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 44.046225529693295,
+   "period": 149.66666666666666,
+   "verdict": "correct"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    75,
+    44,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    44,
+    106,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    44,
+    106,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    75,
+    44,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    75,
+    44,
+    106,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    44,
+    106,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    75,
+    106,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    106,
+    44,
+    75,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    106,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    44,
+    75,
+    106,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    106,
+    44,
+    75,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 90,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    106,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    106,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    106,
+    75,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    106,
+    106,
+    75,
+    44,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    106,
+    75,
+    44,
+    75,
+    44,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    75,
+    44,
+    106,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    44,
+    75,
+    44,
+    106,
+    106,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    75,
+    44,
+    75,
+    106,
+    106,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    44,
+    75,
+    106,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    44,
+    75,
+    106
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    106,
+    106,
+    44,
+    75,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    75,
+    106,
+    106,
+    44,
+    75,
+    44
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 90,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    106,
+    106,
+    44,
+    75
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    91,
+    75,
+    59
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    91,
+    75,
+    59,
+    75
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    106,
+    91,
+    75,
+    59,
+    75,
+    44
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    91,
+    75,
+    59,
+    75,
+    44,
+    106
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    75,
+    59,
+    75,
+    44,
+    106,
+    91
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    59,
+    75,
+    44,
+    106,
+    91,
+    75
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    75,
+    59,
+    75,
+    91,
+    106,
+    44
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    59,
+    75,
+    91,
+    106
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    59,
+    75,
+    91
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    91,
+    106,
+    44,
+    75,
+    59,
+    75
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    75,
+    91,
+    106,
+    44,
+    75,
+    59
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 90,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    59,
+    75,
+    91,
+    106,
+    44,
+    75
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    75,
+    44,
+    106,
+    59,
+    75,
+    91
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    44,
+    106,
+    59,
+    75,
+    91,
+    75
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    106,
+    59,
+    75,
+    91,
+    75,
+    44
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    59,
+    75,
+    91,
+    75,
+    44,
+    106
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    75,
+    91,
+    75,
+    44,
+    106,
+    59
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    91,
+    75,
+    44,
+    106,
+    59,
+    75
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    75,
+    91,
+    75,
+    59,
+    106,
+    44
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    44,
+    75,
+    91,
+    75,
+    59,
+    106
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    106,
+    44,
+    75,
+    91,
+    75,
+    59
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    59,
+    106,
+    44,
+    75,
+    91,
+    75
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    75,
+    59,
+    106,
+    44,
+    75,
+    91
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 90,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    91,
+    75,
+    59,
+    106,
+    44,
+    75
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 90,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    98,
+    40,
+    87,
+    98,
+    40,
+    87
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    40,
+    87,
+    98,
+    40,
+    87,
+    98
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    87,
+    98,
+    40,
+    87,
+    98,
+    40
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    98,
+    40,
+    87,
+    98,
+    40,
+    87
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    40,
+    87,
+    98,
+    40,
+    87,
+    98
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    87,
+    98,
+    40,
+    87,
+    98,
+    40
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    98,
+    87,
+    40,
+    98,
+    87,
+    40
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    40,
+    98,
+    87,
+    40,
+    98,
+    87
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    87,
+    40,
+    98,
+    87,
+    40,
+    98
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    98,
+    87,
+    40,
+    98,
+    87,
+    40
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    40,
+    98,
+    87,
+    40,
+    98,
+    87
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "plain",
+   "phase": 130,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    87,
+    40,
+    98,
+    87,
+    40,
+    98
+   ],
+   "guess": null,
+   "spin": null,
+   "angle": null,
+   "period": 150,
+   "verdict": "ambiguous"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    98,
+    40,
+    87,
+    63,
+    110,
+    52
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    40,
+    87,
+    63,
+    110,
+    52,
+    98
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    87,
+    63,
+    110,
+    52,
+    98,
+    40
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    63,
+    110,
+    52,
+    98,
+    40,
+    87
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    110,
+    52,
+    98,
+    40,
+    87,
+    63
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    52,
+    98,
+    40,
+    87,
+    63,
+    110
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    98,
+    52,
+    110,
+    63,
+    87,
+    40
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    40,
+    98,
+    52,
+    110,
+    63,
+    87
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    87,
+    40,
+    98,
+    52,
+    110,
+    63
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    63,
+    87,
+    40,
+    98,
+    52,
+    110
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    110,
+    63,
+    87,
+    40,
+    98,
+    52
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "equal",
+   "phase": 130,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    52,
+    110,
+    63,
+    87,
+    40,
+    98
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    98,
+    40,
+    87,
+    69,
+    93,
+    64
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    40,
+    87,
+    69,
+    93,
+    64,
+    98
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    87,
+    69,
+    93,
+    64,
+    98,
+    40
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    69,
+    93,
+    64,
+    98,
+    40,
+    87
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    93,
+    64,
+    98,
+    40,
+    87,
+    69
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    64,
+    98,
+    40,
+    87,
+    69,
+    93
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    98,
+    64,
+    93,
+    69,
+    87,
+    40
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    40,
+    98,
+    64,
+    93,
+    69,
+    87
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    87,
+    40,
+    98,
+    64,
+    93,
+    69
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    69,
+    87,
+    40,
+    98,
+    64,
+    93
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    93,
+    69,
+    87,
+    40,
+    98,
+    64
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "half",
+   "phase": 130,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    64,
+    93,
+    69,
+    87,
+    40,
+    98
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150.33333333333334,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 0,
+   "direction": 1,
+   "counts": [
+    98,
+    40,
+    87,
+    59,
+    75,
+    91
+   ],
+   "guess": 0,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 1,
+   "direction": 1,
+   "counts": [
+    40,
+    87,
+    59,
+    75,
+    91,
+    98
+   ],
+   "guess": 1,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 2,
+   "direction": 1,
+   "counts": [
+    87,
+    59,
+    75,
+    91,
+    98,
+    40
+   ],
+   "guess": 2,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 3,
+   "direction": 1,
+   "counts": [
+    59,
+    75,
+    91,
+    98,
+    40,
+    87
+   ],
+   "guess": 3,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 4,
+   "direction": 1,
+   "counts": [
+    75,
+    91,
+    98,
+    40,
+    87,
+    59
+   ],
+   "guess": 4,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 5,
+   "direction": 1,
+   "counts": [
+    91,
+    98,
+    40,
+    87,
+    59,
+    75
+   ],
+   "guess": 5,
+   "spin": 1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 0,
+   "direction": -1,
+   "counts": [
+    98,
+    91,
+    75,
+    59,
+    87,
+    40
+   ],
+   "guess": 0,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 1,
+   "direction": -1,
+   "counts": [
+    40,
+    98,
+    91,
+    75,
+    59,
+    87
+   ],
+   "guess": 1,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 2,
+   "direction": -1,
+   "counts": [
+    87,
+    40,
+    98,
+    91,
+    75,
+    59
+   ],
+   "guess": 2,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 3,
+   "direction": -1,
+   "counts": [
+    59,
+    87,
+    40,
+    98,
+    91,
+    75
+   ],
+   "guess": 3,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 4,
+   "direction": -1,
+   "counts": [
+    75,
+    59,
+    87,
+    40,
+    98,
+    91
+   ],
+   "guess": 4,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  },
+  {
+   "name": "reference",
+   "phase": 130,
+   "start": 5,
+   "direction": -1,
+   "counts": [
+    91,
+    75,
+    59,
+    87,
+    40,
+    98
+   ],
+   "guess": 5,
+   "spin": -1,
+   "angle": 130.28458810754245,
+   "period": 150,
+   "verdict": "correct"
+  }
+ ]
+}

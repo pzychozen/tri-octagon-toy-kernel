@@ -1,0 +1,390 @@
+[
+  {
+    "h": 9,
+    "mode": "lasting",
+    "cut": 47,
+    "window": [
+      {
+        "t": 47,
+        "advice": -1,
+        "q": 0.9438449535865041,
+        "pay": 0,
+        "cue": null,
+        "r": -1,
+        "y": 0,
+        "updated": 0.7008643343881911,
+        "streak": 1,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 48,
+        "advice": 1,
+        "q": 0.7008643343881911,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.4882562925896672,
+        "streak": 2,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 49,
+        "advice": -1,
+        "q": 0.4882562925896672,
+        "pay": 1,
+        "cue": 1,
+        "r": 1,
+        "y": 1,
+        "updated": 0.3022242560159588,
+        "streak": 3,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 50,
+        "advice": 1,
+        "q": 0.3022242560159588,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.13944622401396395,
+        "streak": 4,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 51,
+        "advice": -1,
+        "q": 0.13944622401396395,
+        "pay": 1,
+        "cue": 1,
+        "r": 1,
+        "y": 1,
+        "updated": -0.002984553987781552,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 52,
+        "advice": 1,
+        "q": -0.002984553987781552,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": -0.12761148473930886,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      }
+    ]
+  },
+  {
+    "h": 9,
+    "mode": "four",
+    "cut": 47,
+    "window": [
+      {
+        "t": 47,
+        "advice": -1,
+        "q": 0.9438449535865041,
+        "pay": 0,
+        "cue": null,
+        "r": -1,
+        "y": 0,
+        "updated": 0.7008643343881911,
+        "streak": 1,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 48,
+        "advice": 1,
+        "q": 0.7008643343881911,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.4882562925896672,
+        "streak": 2,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 49,
+        "advice": -1,
+        "q": 0.4882562925896672,
+        "pay": 1,
+        "cue": 1,
+        "r": 1,
+        "y": 1,
+        "updated": 0.3022242560159588,
+        "streak": 3,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 50,
+        "advice": 1,
+        "q": 0.3022242560159588,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.13944622401396395,
+        "streak": 4,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 51,
+        "advice": -1,
+        "q": 0.13944622401396395,
+        "pay": 1,
+        "cue": 1,
+        "r": 1,
+        "y": 1,
+        "updated": -0.002984553987781552,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      },
+      {
+        "t": 52,
+        "advice": -1,
+        "q": -0.002984553987781552,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.12238851526069114,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      }
+    ]
+  },
+  {
+    "h": 9,
+    "mode": "outage",
+    "cut": 47,
+    "window": [
+      {
+        "t": 47,
+        "advice": -1,
+        "q": 0.9438449535865041,
+        "pay": 0,
+        "cue": null,
+        "r": -1,
+        "y": 0,
+        "updated": 0.7008643343881911,
+        "streak": 1,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 48,
+        "advice": 1,
+        "q": 0.7008643343881911,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.4882562925896672,
+        "streak": 2,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 49,
+        "advice": -1,
+        "q": 0.4882562925896672,
+        "pay": 1,
+        "cue": 1,
+        "r": 1,
+        "y": 1,
+        "updated": 0.3022242560159588,
+        "streak": 3,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 50,
+        "advice": 1,
+        "q": 0.3022242560159588,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.13944622401396395,
+        "streak": 4,
+        "graderOnly": {
+          "quality": 0.050000000000000044,
+          "outage": false
+        }
+      },
+      {
+        "t": 51,
+        "advice": -1,
+        "q": 0.13944622401396395,
+        "pay": 1,
+        "cue": 1,
+        "r": 1,
+        "y": 0,
+        "updated": 0.24701544601221845,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": true
+        }
+      },
+      {
+        "t": 52,
+        "advice": -1,
+        "q": 0.24701544601221845,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 0,
+        "updated": 0.09113851526069114,
+        "streak": 1,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": true
+        }
+      }
+    ]
+  },
+  {
+    "h": 9,
+    "mode": "constant",
+    "cut": 47,
+    "window": [
+      {
+        "t": 47,
+        "advice": -1,
+        "q": 0.9438449535865041,
+        "pay": 0,
+        "cue": null,
+        "r": -1,
+        "y": 0,
+        "updated": 0.7008643343881911,
+        "streak": 1,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      },
+      {
+        "t": 48,
+        "advice": 1,
+        "q": 0.7008643343881911,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.4882562925896672,
+        "streak": 2,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      },
+      {
+        "t": 49,
+        "advice": 1,
+        "q": 0.4882562925896672,
+        "pay": 1,
+        "cue": 1,
+        "r": 1,
+        "y": 1,
+        "updated": 0.5522242560159588,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      },
+      {
+        "t": 50,
+        "advice": -1,
+        "q": 0.5522242560159588,
+        "pay": 0,
+        "cue": null,
+        "r": -1,
+        "y": 1,
+        "updated": 0.608196224013964,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      },
+      {
+        "t": 51,
+        "advice": -1,
+        "q": 0.608196224013964,
+        "pay": 0,
+        "cue": null,
+        "r": -1,
+        "y": 0,
+        "updated": 0.4071716960122185,
+        "streak": 1,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      },
+      {
+        "t": 52,
+        "advice": -1,
+        "q": 0.4071716960122185,
+        "pay": 1,
+        "cue": -1,
+        "r": -1,
+        "y": 1,
+        "updated": 0.48127523401069117,
+        "streak": 0,
+        "graderOnly": {
+          "quality": 0.95,
+          "outage": false
+        }
+      }
+    ]
+  }
+]

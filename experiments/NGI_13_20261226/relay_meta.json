@@ -1,0 +1,14 @@
+{
+  "K": 1200,
+  "delay": 17940,
+  "period": 360,
+  "parityGap": 0,
+  "controls": [
+    "copy",
+    "longest",
+    "avoid",
+    "uniform",
+    "blocked",
+    "watch"
+  ]
+}

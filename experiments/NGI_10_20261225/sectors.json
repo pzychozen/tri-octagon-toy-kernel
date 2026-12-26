@@ -1,0 +1,73 @@
+{
+  "price": 0.1,
+  "degrees": [
+    [
+      40.01288910277414,
+      49.98711089722587
+    ],
+    [
+      209.34677687563445,
+      240.65322312436558
+    ],
+    [
+      299.3467768756344,
+      330.6532231243656
+    ]
+  ],
+  "worlds": {
+    "long": {
+      "visits": 8192,
+      "asks": 499,
+      "errors": 375,
+      "undoComplete": 32,
+      "routeDiff": 0,
+      "askDiff": 0,
+      "digest": "9ce937bba3ee67f94b9aed800ff3addbdc2ad268c66e6b9e02e1e0b58a3612f0"
+    },
+    "brief": {
+      "visits": 8192,
+      "asks": 443,
+      "errors": 392,
+      "undoComplete": 32,
+      "routeDiff": 0,
+      "askDiff": 0,
+      "digest": "ce84b7ea48a3f5d28ae9dcd466a837a9f3e5507c778861de327d0d4d36d1d1bb"
+    },
+    "same": {
+      "visits": 8192,
+      "asks": 344,
+      "errors": 335,
+      "undoComplete": 32,
+      "routeDiff": 0,
+      "askDiff": 0,
+      "digest": "6783d2b2c4e9021a54d6b62babff847cd1ec372ecea472e1af51236e2cd9e104"
+    }
+  },
+  "calibration": [
+    {
+      "bits": 7,
+      "diff": 504,
+      "total": 49421
+    },
+    {
+      "bits": 8,
+      "diff": 504,
+      "total": 49421
+    },
+    {
+      "bits": 10,
+      "diff": 52,
+      "total": 49421
+    },
+    {
+      "bits": 12,
+      "diff": 16,
+      "total": 49421
+    },
+    {
+      "bits": 16,
+      "diff": 0,
+      "total": 49421
+    }
+  ]
+}

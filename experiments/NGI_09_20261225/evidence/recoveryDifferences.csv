@@ -1,0 +1,7 @@
+left,right,mean,lo,hi
+phase,uncertain,0.25,0.0625,0.453125
+phase,frozen,-38.109375,-38.7421875,-37.234375
+phase,stale,-38.4609375,-38.8359375,-38.0625
+phase,targeted,0.3515625,-0.0234375,0.7109375
+phase,periodic,0.3125,-0.0859375,0.6953125
+phase,random,0.234375,-0.109375,0.59375

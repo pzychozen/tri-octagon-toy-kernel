@@ -1,0 +1,14 @@
+{
+  "../NGI_06.md": "30c34971736051d99c2acd20476d39533df1dd78deaae4e3fd6b26e543fff932",
+  "reference.mjs": "1c63e3074c564b6b66a3c20015ebb34cf409c5df0890e308ed3b74b40b33cfd9",
+  "../../NGI_05_20261225/continuous/receiver.mjs": "640f8e34730bb37f5b83844cc65c6441689d564e6c15fdfd6ab1a772ea85fa85",
+  "../../NGI_05_20261225/continuous/results/design.json": "fc36a8fdd9b2e1a3298f5d714ce33c69c31932d689b90bed712e495d3304a758",
+  "../../../notebook/043_Monster_Cube/geometry.json": "05440f7492f263b5909ff5affe5e063923dbcc4423ab98073c3ce9b4e5cc2a0f",
+  "../../../notebook/TriOcta_Lab/web/portal-math.js": "6911c8b16a656ac1c0b8f58fe42ac768ed900f5221092f001b44cb9bba4759a7",
+  "../../../notebook/TriOcta_Lab/web/portal-gate-math.js": "3c739a6ed790f597109ac89063cae4773d9b0d8a60abebb42480ef56ad6ab432",
+  "../../../notebook/TriOcta_Lab/web/portal-mirror.js": "d1d2fa324108e032b9dcff1230a2ce4278eb6fcb3076e185767d4ba94a95568c",
+  "../../../notebook/TriOcta_Lab/web/portal-panel.js": "d8181fb7f78b5b87b4ed114665f052c51a5188a9118cbdd4ce0622aae305d989",
+  "../../../notebook/TriOcta_Lab/web/portal-return.js": "ed4b07cc221b65adad85d1a39480be0aa18af385da8be866bdd891d641d976b2",
+  "../../../notebook/TriOcta_Lab/web/inner-gate.js": "ab63131e91383c97896ee516d4ecc4aceec1d293ace0da736faa6355c1836161",
+  "../../../notebook/TriOcta_Lab/web/cube-math.js": "80eb9491ea0fbfc1798b4342da81711aa55a143f76603ef5a96b59134493a30e"
+}

@@ -1,0 +1,65 @@
+Viewer checks, correct minimum, smallest tick margin 2304 2304 15
+Archived copy 138217
+Archived longest 135993
+Archived avoid 138533
+Archived uniform 133437
+Archived blocked 115237
+Archived watch 138217
+Counter table entries and max computed drive difference 5184 9.992007221626409e-16
+{
+  holds: 192,
+  geoOK: 2304,
+  countOK: 2304,
+  bad: 0,
+  raw: 122,
+  maxOld: 6.994405055138486e-15,
+  maxAngle: 6.467049118441537e-15,
+  incorrectJ: 0,
+  faultStats: {
+    common120: 192,
+    omitInspector: 192,
+    resetCounter: 124,
+    lag: 192,
+    bothTick: 0
+  },
+  minMarginDeg: 0.8905226302771232,
+  within5: 16
+}
+Joint check [right, abstain, wrong] {
+  clean: [ 192, 0, 0 ],
+  common: [ 0, 192, 0 ],
+  extraTick: [ 0, 192, 0 ],
+  counterBranch: [ 0, 192, 0 ],
+  both: [ 0, 0, 192 ],
+  wiring: [ 0, 0, 192 ],
+  fiveDegrees: [ 184, 8, 0 ]
+}
+Fresh geometric 138507 230400 0.6011588541666667 parity 192
+Fresh counter 138507 230400 0.6011588541666667 parity 192
+Fresh label 138507 230400 0.6011588541666667 parity 192
+Fresh uniform 134019 230400 0.5816796875 parity 192
+Geometric minus uniform, approximate history CI 0.01947916666666666 0.018272204131046382 0.020686129202286935
+{
+  routeErrors: 0,
+  maskErrors: 0,
+  peakState: 1.6653345369377348e-16,
+  peakProtected: 6.994405055138486e-15,
+  signDisagreements: [ 0, 0 ]
+}
+Old pilot with joint code {
+  total: 103738,
+  paid: 4146,
+  turns: 2848,
+  deviation: 3.197442310920451e-14,
+  prior: 7.275430258246729e-15
+}
+Dwell by avoided label [
+  [ 0.03823385184233492, 0.19032813061751996, 0.19032813061752 ],
+  [ 0.19032813061751996, 0.03823385184233492, 0.19032813061751988 ],
+  [ 0.19032813061752, 0.19032813061751988, 0.03823385184233492 ]
+]
+Threshold checks, error, suspension probabilities 5673 8.326672684688674e-17 5.676335246463683e-13 0.9553880198810942
+Positive slip degrees, sector errors [preserve offset, center] 5 [ 8, 0 ]
+Positive slip degrees, sector errors [preserve offset, center] 59 [ 88, 0 ]
+Positive slip degrees, sector errors [preserve offset, center] 61 [ 88, 192 ]
+Positive slip degrees, sector errors [preserve offset, center] 120 [ 192, 192 ]

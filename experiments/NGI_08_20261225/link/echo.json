@@ -1,0 +1,332 @@
+{
+  "stats": [
+    {
+      "a": 1,
+      "b": 0,
+      "strict": false,
+      "agreed": 3820,
+      "wrong": 3148,
+      "wrongSameOffset": 620,
+      "wrongReversingSense": 1564,
+      "first": {
+        "j": 1,
+        "y": 125,
+        "i": 1,
+        "q": 5
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "strict": true,
+      "agreed": 988,
+      "wrong": 316,
+      "wrongSameOffset": 20,
+      "wrongReversingSense": 156,
+      "first": {
+        "j": 1,
+        "y": 9,
+        "i": 5,
+        "q": 1
+      }
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "strict": true,
+      "agreed": 643,
+      "wrong": 0,
+      "wrongSameOffset": 0,
+      "wrongReversingSense": 0
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "strict": false,
+      "agreed": 671,
+      "wrong": 28,
+      "wrongSameOffset": 6,
+      "wrongReversingSense": 22,
+      "first": {
+        "j": 10,
+        "y": 51,
+        "i": 5,
+        "q": 4
+      }
+    },
+    {
+      "a": 1,
+      "b": 116,
+      "strict": false,
+      "agreed": 651,
+      "wrong": 8,
+      "wrongSameOffset": 0,
+      "wrongReversingSense": 6,
+      "first": {
+        "j": 48,
+        "y": 241,
+        "i": 5,
+        "q": 2
+      }
+    },
+    {
+      "a": 106,
+      "b": 318,
+      "strict": false,
+      "agreed": 643,
+      "wrong": 0,
+      "wrongSameOffset": 0,
+      "wrongReversingSense": 0
+    }
+  ],
+  "observations": [
+    {
+      "j": 66,
+      "a": 1,
+      "b": 0,
+      "opts": {
+        "shift": 3
+      },
+      "forward": {
+        "word": 195,
+        "ticks": 150,
+        "counts": [
+          4,
+          22,
+          12,
+          9,
+          17,
+          12
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13,
+            38,
+            63,
+            87.5,
+            112.5,
+            138
+          ],
+          "period": 25,
+          "centerDrift": 0.5,
+          "deviation": 0.5
+        }
+      },
+      "returned": {
+        "word": 66,
+        "ticks": 150,
+        "counts": [
+          9,
+          17,
+          12,
+          4,
+          22,
+          12
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            12.5,
+            37.5,
+            63,
+            88,
+            113,
+            138
+          ],
+          "period": 25.1,
+          "centerDrift": 0.5,
+          "deviation": 0.29999999999999716
+        }
+      },
+      "acknowledgment": {
+        "word": 1,
+        "ticks": 25,
+        "counts": [
+          22
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13
+          ],
+          "period": null,
+          "centerDrift": null,
+          "deviation": null
+        }
+      }
+    },
+    {
+      "j": 66,
+      "a": 1,
+      "b": 1,
+      "opts": {
+        "shift": 3
+      },
+      "forward": {
+        "word": 195,
+        "ticks": 150,
+        "counts": [
+          4,
+          22,
+          12,
+          9,
+          17,
+          12
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13,
+            38,
+            63,
+            87.5,
+            112.5,
+            138
+          ],
+          "period": 25,
+          "centerDrift": 0.5,
+          "deviation": 0.5
+        }
+      },
+      "returned": {
+        "word": 162,
+        "ticks": 150,
+        "counts": [
+          9,
+          12,
+          9,
+          9,
+          22,
+          12
+        ],
+        "corrected": true,
+        "quality": "corrected",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            12.5,
+            38,
+            62.5,
+            87.5,
+            113,
+            138
+          ],
+          "period": 25.1,
+          "centerDrift": 0.5,
+          "deviation": 0.3999999999999986
+        }
+      },
+      "acknowledgment": {
+        "word": 0,
+        "ticks": 25,
+        "counts": [
+          4
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13
+          ],
+          "period": null,
+          "centerDrift": null,
+          "deviation": null
+        }
+      }
+    },
+    {
+      "j": 66,
+      "a": 1,
+      "b": 0,
+      "opts": {
+        "shift": 3,
+        "sync": true,
+        "window": 32
+      },
+      "forward": {
+        "word": 66,
+        "ticks": 480,
+        "counts": [
+          11,
+          21,
+          16,
+          5,
+          28,
+          16
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            144.5,
+            176.5,
+            208,
+            240.5,
+            272,
+            304
+          ],
+          "period": 31.9,
+          "centerDrift": 128.5,
+          "deviation": 0.30000000000001137
+        }
+      },
+      "returned": {
+        "word": 66,
+        "ticks": 480,
+        "counts": [
+          11,
+          21,
+          16,
+          5,
+          28,
+          16
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            144.5,
+            176.5,
+            208,
+            240.5,
+            272,
+            304
+          ],
+          "period": 31.9,
+          "centerDrift": 128.5,
+          "deviation": 0.30000000000001137
+        }
+      },
+      "acknowledgment": {
+        "word": 1,
+        "ticks": 25,
+        "counts": [
+          22
+        ],
+        "corrected": false,
+        "quality": "clean",
+        "reason": null,
+        "telemetry": {
+          "centers": [
+            13
+          ],
+          "period": null,
+          "centerDrift": null,
+          "deviation": null
+        }
+      }
+    }
+  ]
+}

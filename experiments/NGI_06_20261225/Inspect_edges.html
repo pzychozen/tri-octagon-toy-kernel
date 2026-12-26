@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NGI 06 · Two edges, one edit</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b1420;--mint:#62e6cb;--ice:#87baff;--amber:#ffbc76;--ink:#eef5ff;--sub:#a9bdd0;--border:#293e51;--warn:#ff92a7;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1130px;margin:auto;padding:26px 28px}
+header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header,.small{color:var(--sub);font-size:13px}
+header{border-bottom:1px solid var(--border);padding-bottom:14px}
+strong{color:var(--mint);letter-spacing:.085em;font-size:13px}
+h1{font-size:clamp(26px,4.5vw,40px);line-height:1.1;margin:22px 0 10px;letter-spacing:-.025em}
+h2{font-size:19px;margin:0 0 6px}
+p{color:var(--sub);margin:6px 0 14px}
+article{display:grid;grid-template-columns:1.04fr 1fr;border-block:1px solid var(--border);margin-top:22px}
+section{padding:22px 0;min-width:0}section:first-child{padding-right:24px}section+section{border-left:1px solid var(--border);padding-left:24px}
+svg{width:100%;display:block;max-height:395px;margin:auto}
+svg text{font-variant-numeric:tabular-nums;font-size:14px}
+nav{justify-content:flex-start;margin:14px 0}
+button{font:inherit;font-size:14px;border-radius:6px;background:#101f2e;border:1px solid #355068;color:var(--ink);padding:8px 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#0c2527;font-weight:600}
+button:hover{border-color:var(--mint)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:8px 2px;border-bottom:1px solid var(--border);text-align:right}
+th{font-weight:500;font-size:13px;color:var(--sub)}
+th:first-child,td:first-child{text-align:left}
+td:nth-child(2){color:var(--sub)}
+td:last-child{font-size:14px}
+.mint{color:var(--mint)}.orange{color:var(--amber)}.blue{color:var(--ice)}.bad{color:var(--warn)}
+#message{min-height:48px;margin:14px 0 5px}
+input{width:100%;margin:8px 0;accent-color:var(--mint);cursor:pointer;display:block}
+#d{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+#rail{height:6px;position:relative;background:#344e68;border-radius:4px;margin:6px 8px}
+#rail span{height:6px;position:absolute;background:var(--mint)}
+footer{padding:14px 0}footer p{margin:0 0 4px}
+@media(max-width:820px){article{display:flex;flex-direction:column}section:first-child,section+section{border:0;padding:15px 0}section+section{border-top:1px solid var(--border)}main{padding:16px}nav{gap:5px}button{padding:7px 8px}}
+</style>
+<main>
+<header><strong>NGI 06 &nbsp; / &nbsp; INNER TRIADS</strong><span>Original layout 01 &nbsp;·&nbsp; Group 0 &nbsp;·&nbsp; Mask 7</span></header>
+<h1>Two edges, one edit</h1>
+<p>Reverse X. Hold Y at −0.5. Keep the signs of X′ and Y′ after their lessons disappear.</p>
+<article>
+<section>
+<h2>Where the outer clock can point</h2>
+<div class="small">Angles in the original input plane, measured from X.</div>
+<svg viewBox="0 0 456 385" role="img" aria-label="Protected arc between the inner edges and the effective direction of the outer reader"></svg>
+<div class="small"><span class="mint">● Inner edges</span> &nbsp; <span class="blue">┄ Before</span> &nbsp; <span class="orange">◆ After</span> &nbsp; · &nbsp; The blue arc allows the new primary signs.</div>
+</section>
+<section>
+<h2>Compare the corrections</h2>
+<nav aria-label="Recorded edits"><button>Two-line rule</button><button>Edges · cap 9</button><button>Edges · no cap</button></nav>
+<table><thead><tr><th>Input</th><th>Before</th><th>After</th><th>Goal</th></tr></thead><tbody></tbody></table>
+<div id="message" aria-live="polite"></div>
+<div class="row" id="d"><label for="r">Length ratio <i>r</i> &nbsp; <span id="ratio"></span></label><span id="cost"></span></div>
+<input id="r" type="range" min=".08" max="1" step=".00001" aria-describedby="desc">
+<div id="rail"><span></span></div>
+<div id="desc" class="small">Drag to vary <i>r</i> at fixed stretch <i>q</i> = 3. The green band satisfies both the sign constraints and the distortion cap of 9.</div>
+</section>
+</article>
+<footer class="small"><p id="source"></p><p>Each inner face holds an edge relative to the same outer reference. The two later gains may change. Only their signs must survive.</p></footer>
+</main>
+<script>
+const data={"axes":[[1,0],[-0.4999999999999999,-0.8660254037844387],[0.2376476137243927,-0.9713514357281312],[-0.9600388262052454,0.27986684722999]],"arc":[1.287140915583691,3.381536017976887],"old":[-0.4999999999999968,-0.5000000000000034,-0.9600388262052466,0.7223912124808496],"choices":[{"r":1,"gains":[0.4999999999999971,-0.5000000000000033,-0.09671651299863428,-0.30397371743822826],"aspect":2.9999999999999996,"normal":0.52359877559831},{"r":0.2160724820975661,"gains":[0.4999999999999968,-0.5000000000000033,-0.3899041097756251,0.08222325880134376],"aspect":6.982313105732705,"normal":1.3640061501121703},{"r":0.144060551586154,"gains":[0.4999999999999971,-0.5000000000000033,-0.42532124202055827,0.18898223650461324],"aspect":10.014257174749945,"normal":1.4371535436184808}],"min":0.1620406037800089,"max":0.288121103172308}
+const $=s=>document.querySelector(s),{cos,sin,PI,hypot,atan2,sqrt,abs}=Math,deg=PI/180
+const point=(t,r)=>[219+r*cos(t),195-r*sin(t)]
+const path=(a,b,r)=>'M '+point(a,r)+' A '+r+' '+r+' 0 0 0 '+point(b,r)
+const arc=(a,b,r,col,w)=>'<path d="'+path(a,b,r)+'" fill="none" stroke="'+col+'" stroke-width="'+w+'"/>'
+const line=(t,r,col,w,dash='')=>'<path d="M 219 195 L '+point(t,r)+'" stroke="'+col+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>'
+const dot=(t,r,col,n=5)=>'<circle cx="'+point(t,r)[0]+'" cy="'+point(t,r)[1]+'" r="'+n+'" fill="'+col+'"/>'
+const label=(x,y,t,col,a='middle')=>'<text x="'+x+'" y="'+y+'" fill="'+col+'" text-anchor="'+a+'">'+t+'</text>'
+const fmt=n=>(n<0?'−':'+')+abs(n).toFixed(5)
+const [L,H]=data.arc,C='#62e6cb',A='#ffbc76',B='#87baff',G='#a9bdd0'
+function draw(t){
+  let s='<circle cx="219" cy="195" r="139" fill="none" stroke="#405469"/>'
+  for(let k=0;k<12;k++)s+=line(k*PI/6,138,'#21394b',1)
+  s+='<path d="M 219 195 L '+point(L,139)+' A 139 139 0 0 0 '+point(H,139)+' Z" fill="#62e6cb" fill-opacity=".09"/>'
+  s+=arc(-PI/6,PI/2,124,B,3)+arc(L,H,139,C,5)+line(L,139,C,1.2)+line(H,139,C,1.2)
+  s+=dot(L,139,C)+dot(H,139,C)+line(2*PI/3,115,B,2.2,'5 4')+dot(2*PI/3,115,B)
+  s+=line(t,139,A,3)+dot(t,139,A,5)+dot(0,0,'#f6fcff',4)
+  s+=label(274,37,'IA · '+(L/deg).toFixed(2)+'°',C,'start')+label(10,255,'IB · '+(H/deg).toFixed(2)+'°',C,'start')
+  s+=label(124,80,'120°',B)+label(366,200,'X · 0°',G,'start')+label(109,332,'Y · −120°',G)
+  s+=label(266,296,'After · '+(t/deg).toFixed(2)+'°',A,'start')
+  $('svg').innerHTML=s
+}
+function update(r,key=-1){
+  const g=data.axes.map(([x,y])=>{
+    const v=-2*y/sqrt(3),u=(x+v/2)*r
+    return .5*(u-v)/sqrt(u*u+v*v+u*v)
+  })
+  const h=(r+1/r+.5)/.75,aspect=(h+sqrt(h*h-4))/2,t=atan2((1-r/2)/sqrt(3),r/2)
+  const pass=g[3]>0&&g[2]<0,cap=aspect<=9
+  if(key>=0){
+    const measured=data.choices[key]
+    if(g.some((x,i)=>abs(x-measured.gains[i])>1e-10)||abs(t-measured.normal)>1e-10||abs(aspect-measured.aspect)>1e-10)throw Error('Inconsistent record')
+    $('#r').value=r
+  }
+  document.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',key===i))
+  $('tbody').innerHTML=g.map((n,i)=>'<tr><td>'+['X','Y','X′','Y′'][i]+'</td><td>'+fmt(data.old[i])+'</td><td>'+fmt(n)+'</td><td class="'+(i===3&&!pass?'bad':'mint')+'">'+['Reversed','Held','Negative',pass?'Positive':'Sign lost'][i]+'</td></tr>').join('')
+  $('#message').innerHTML=pass?(cap?'<span class="mint">Both protected signs survive within the cap.</span>':'<span class="orange">Both signs survive, but distortion exceeds 9.</span>'):'<span class="bad">Y′ loses its positive sign.</span> The new direction falls outside the inner interval.'
+  $('#cost').innerText='Aspect '+aspect.toFixed(3)
+  $('#cost').className=cap?'mint':'bad'
+  $('#ratio').innerText=r.toFixed(5)
+  $('#source').innerText=key>=0?'Recorded edit verified against the live receiver after 4,096 free updates.':'Analytic preview for this layout. The slider recomputes the four gains locally.'
+  draw(t)
+}
+document.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>update(data.choices[i].r,i))
+$('#r').oninput=e=>update(+e.target.value)
+$('#rail span').style.left=(data.min-.08)/.92*100+'%'
+$('#rail span').style.width=(data.max-data.min)/.92*100+'%'
+update(data.choices[1].r,1)
+</script></html>

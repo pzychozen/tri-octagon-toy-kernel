@@ -1,0 +1,3995 @@
+{
+ "scenarios": [
+  {
+   "name": "two-long",
+   "world": "long",
+   "clean": true,
+   "learned": false,
+   "n": 32
+  },
+  {
+   "name": "learned-long",
+   "world": "long",
+   "clean": true,
+   "learned": true,
+   "n": 32
+  },
+  {
+   "name": "two-brief",
+   "world": "brief",
+   "clean": true,
+   "learned": false,
+   "n": 32
+  },
+  {
+   "name": "learned-brief",
+   "world": "brief",
+   "clean": true,
+   "learned": true,
+   "n": 32
+  },
+  {
+   "name": "two-same",
+   "world": "same",
+   "clean": true,
+   "learned": false,
+   "n": 32
+  },
+  {
+   "name": "learned-same",
+   "world": "same",
+   "clean": true,
+   "learned": true,
+   "n": 32
+  },
+  {
+   "name": "alarm311",
+   "quantized": true,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "phase10",
+   "bits": 10,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "phase8",
+   "bits": 8,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "noise01",
+   "jitter": 0.1,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "noise1",
+   "jitter": 1,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "noise16",
+   "jitter": 16,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "shift5",
+   "slip": 5,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "halfTurn",
+   "slip": 180,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "oneFace5",
+   "slip": 5,
+   "single": true,
+   "n": 12,
+   "world": "brief"
+  },
+  {
+   "name": "oneFace180",
+   "slip": 180,
+   "single": true,
+   "n": 12,
+   "world": "brief"
+  }
+ ],
+ "summary": {
+  "two-long": {
+   "histories": 32,
+   "visits": 8192,
+   "asks": 844,
+   "errors": 368,
+   "exactAsks": 844,
+   "exactErrors": 368,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 13,
+   "post12Errors": 12,
+   "post12Asks": 191,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 32,
+   "lagSum": 70,
+   "forward": 1228800,
+   "reverse": 204800,
+   "task": 83608,
+   "hold": 33554432,
+   "setupRadio": 10400,
+   "undoRadio": 10400,
+   "undoHold": 131072,
+   "setupDegrees": 5686.739835883652,
+   "writeDegrees": 207701.3693729263,
+   "plainDegrees": 42444.26277519381,
+   "observations": 16384,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33051621947507,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032250653461886047,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 2.042810365310288e-14,
+   "undoGranted": 32,
+   "undoSigns": 32,
+   "undoGain": 32,
+   "undoOpinions": 32,
+   "undoBase": 32,
+   "undoComplete": 32,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 6061,
+     "mean": 1.2093417073779527,
+     "peak": 3.743465875784428,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 979,
+     "mean": 89.5816439223964,
+     "peak": 140.11701236983407,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 821,
+     "mean": 89.3156274960584,
+     "peak": 131.4468208299952,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 148,
+     "mean": 88.60224102238622,
+     "peak": 122.72450803072098,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 111,
+     "mean": 177.6465188622591,
+     "peak": 178.33051621947507,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 36,
+     "mean": 91.32736808634944,
+     "peak": 111.64827909797437,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 36,
+     "mean": 89.53636650238913,
+     "peak": 107.87844849682659,
+     "miss": 0
+    }
+   ],
+   "probes": [
+    {
+     "deg": 0.1,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 20,
+     "maxError": 0.004030662356365969
+    },
+    {
+     "deg": 1,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 266,
+     "maxError": 0.04030460621724499
+    },
+    {
+     "deg": 5,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 1527,
+     "maxError": 0.2012775624050059
+    },
+    {
+     "deg": 14,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 6161,
+     "maxError": 0.558694657033864
+    },
+    {
+     "deg": 16,
+     "count": 16384,
+     "wrong": 131,
+     "decision": 7215,
+     "maxError": 0.6365572040754954
+    }
+   ],
+   "first": {}
+  },
+  "learned-long": {
+   "histories": 32,
+   "visits": 8192,
+   "asks": 499,
+   "errors": 375,
+   "exactAsks": 499,
+   "exactErrors": 375,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 13,
+   "post12Errors": 23,
+   "post12Asks": 114,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 32,
+   "lagSum": 68,
+   "forward": 1228800,
+   "reverse": 204800,
+   "task": 82918,
+   "hold": 33554432,
+   "setupRadio": 10400,
+   "undoRadio": 10400,
+   "undoHold": 131072,
+   "setupDegrees": 5686.739835883652,
+   "writeDegrees": 207720.0044057796,
+   "plainDegrees": 42438.967201908104,
+   "observations": 16384,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33051621947507,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032250653461886047,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 2.042810365310288e-14,
+   "undoGranted": 32,
+   "undoSigns": 32,
+   "undoGain": 32,
+   "undoOpinions": 32,
+   "undoBase": 32,
+   "undoComplete": 32,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 6064,
+     "mean": 1.209434911092246,
+     "peak": 3.743465875784428,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 977,
+     "mean": 89.68537983739408,
+     "peak": 140.11701236983407,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 818,
+     "mean": 89.42861260564835,
+     "peak": 131.4468208299952,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 149,
+     "mean": 88.61518939556957,
+     "peak": 122.72450803072098,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 112,
+     "mean": 177.64265332360608,
+     "peak": 178.33051621947507,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 36,
+     "mean": 91.3427405252121,
+     "peak": 111.64827909797437,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 36,
+     "mean": 89.52196781306728,
+     "peak": 107.87844849682659,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {}
+  },
+  "two-brief": {
+   "histories": 32,
+   "visits": 8192,
+   "asks": 795,
+   "errors": 398,
+   "exactAsks": 795,
+   "exactErrors": 398,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 12,
+   "post12Errors": 17,
+   "post12Asks": 141,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 32,
+   "lagSum": 13,
+   "forward": 1228800,
+   "reverse": 204800,
+   "task": 83510,
+   "hold": 33554432,
+   "setupRadio": 10400,
+   "undoRadio": 10400,
+   "undoHold": 131072,
+   "setupDegrees": 5686.739835883652,
+   "writeDegrees": 212409.55287542145,
+   "plainDegrees": 42700.90669781008,
+   "observations": 16384,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33026156523715,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032250653461886047,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 2.042810365310288e-14,
+   "undoGranted": 32,
+   "undoSigns": 32,
+   "undoGain": 32,
+   "undoOpinions": 32,
+   "undoBase": 32,
+   "undoComplete": 32,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 6003,
+     "mean": 1.2066001185586597,
+     "peak": 3.72920014458151,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 1008,
+     "mean": 89.23378605233381,
+     "peak": 140.11701236983407,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 846,
+     "mean": 88.73921977852537,
+     "peak": 131.4468208299952,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 151,
+     "mean": 88.64458205174456,
+     "peak": 123.7906658860866,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 116,
+     "mean": 177.69643544250852,
+     "peak": 178.33026156523715,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 34,
+     "mean": 91.89205261791544,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 34,
+     "mean": 88.9072911816277,
+     "peak": 107.87844849682659,
+     "miss": 0
+    }
+   ],
+   "probes": [
+    {
+     "deg": 0.1,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 26,
+     "maxError": 0.0040306591084793356
+    },
+    {
+     "deg": 1,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 278,
+     "maxError": 0.04030460621724499
+    },
+    {
+     "deg": 5,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 1562,
+     "maxError": 0.2012775624050059
+    },
+    {
+     "deg": 14,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 6186,
+     "maxError": 0.5586946540484174
+    },
+    {
+     "deg": 16,
+     "count": 16384,
+     "wrong": 134,
+     "decision": 7237,
+     "maxError": 0.6365572042736805
+    }
+   ],
+   "first": {}
+  },
+  "learned-brief": {
+   "histories": 32,
+   "visits": 8192,
+   "asks": 443,
+   "errors": 392,
+   "exactAsks": 443,
+   "exactErrors": 392,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 12,
+   "post12Errors": 14,
+   "post12Asks": 64,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 32,
+   "lagSum": 12,
+   "forward": 1228800,
+   "reverse": 204800,
+   "task": 82806,
+   "hold": 33554432,
+   "setupRadio": 10400,
+   "undoRadio": 10400,
+   "undoHold": 131072,
+   "setupDegrees": 5686.739835883652,
+   "writeDegrees": 212105.34539477178,
+   "plainDegrees": 42674.80915848068,
+   "observations": 16384,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33026156523715,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032250653461886047,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 2.042810365310288e-14,
+   "undoGranted": 32,
+   "undoSigns": 32,
+   "undoGain": 32,
+   "undoOpinions": 32,
+   "undoBase": 32,
+   "undoComplete": 32,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 6008,
+     "mean": 1.2056565696220047,
+     "peak": 3.72920014458151,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 1005,
+     "mean": 89.27063931012682,
+     "peak": 140.11701236983407,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 842,
+     "mean": 88.76827545535845,
+     "peak": 131.4468208299952,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 152,
+     "mean": 88.58301967971029,
+     "peak": 123.7906658860866,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 117,
+     "mean": 177.6989207598864,
+     "peak": 178.33026156523715,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 34,
+     "mean": 91.74937809550886,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 34,
+     "mean": 89.02966790951656,
+     "peak": 107.87844849682659,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {}
+  },
+  "two-same": {
+   "histories": 32,
+   "visits": 8192,
+   "asks": 619,
+   "errors": 340,
+   "exactAsks": 619,
+   "exactErrors": 340,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 0,
+   "post12Errors": 12,
+   "post12Asks": 21,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 32,
+   "lagSum": 3,
+   "forward": 1228800,
+   "reverse": 204800,
+   "task": 83158,
+   "hold": 33554432,
+   "setupRadio": 10400,
+   "undoRadio": 10400,
+   "undoHold": 131072,
+   "setupDegrees": 5686.739835883652,
+   "writeDegrees": 204197.70242282352,
+   "plainDegrees": 41491.03143579346,
+   "observations": 16384,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.3311926230374,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032257058163723817,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 2.042810365310288e-14,
+   "undoGranted": 32,
+   "undoSigns": 32,
+   "undoGain": 32,
+   "undoOpinions": 32,
+   "undoBase": 32,
+   "undoComplete": 32,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 6084,
+     "mean": 1.1407215329152447,
+     "peak": 3.72920014458151,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 992,
+     "mean": 89.2152987363399,
+     "peak": 140.11701236983407,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 857,
+     "mean": 88.65550905855916,
+     "peak": 131.4468208299952,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 124,
+     "mean": 87.88058789649168,
+     "peak": 123.81320925381887,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 111,
+     "mean": 177.7492254902438,
+     "peak": 178.3311926230374,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 92.03570075919174,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 87.2016391033702,
+     "peak": 103.3289004466686,
+     "miss": 0
+    }
+   ],
+   "probes": [
+    {
+     "deg": 0.1,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 17,
+     "maxError": 0.0040306630935105486
+    },
+    {
+     "deg": 1,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 232,
+     "maxError": 0.04030460621724499
+    },
+    {
+     "deg": 5,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 1355,
+     "maxError": 0.2012775624050059
+    },
+    {
+     "deg": 14,
+     "count": 16384,
+     "wrong": 0,
+     "decision": 5892,
+     "maxError": 0.5586945600481843
+    },
+    {
+     "deg": 16,
+     "count": 16384,
+     "wrong": 157,
+     "decision": 6970,
+     "maxError": 0.6365571988714356
+    }
+   ],
+   "first": {}
+  },
+  "learned-same": {
+   "histories": 32,
+   "visits": 8192,
+   "asks": 344,
+   "errors": 335,
+   "exactAsks": 344,
+   "exactErrors": 335,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 0,
+   "post12Errors": 12,
+   "post12Asks": 14,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 32,
+   "lagSum": 3,
+   "forward": 1228800,
+   "reverse": 204800,
+   "task": 82608,
+   "hold": 33554432,
+   "setupRadio": 10400,
+   "undoRadio": 10400,
+   "undoHold": 131072,
+   "setupDegrees": 5686.739835883652,
+   "writeDegrees": 204056.3628484339,
+   "plainDegrees": 41486.36401912841,
+   "observations": 16384,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.3311926230374,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032257058163723817,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 2.042810365310288e-14,
+   "undoGranted": 32,
+   "undoSigns": 32,
+   "undoGain": 32,
+   "undoOpinions": 32,
+   "undoBase": 32,
+   "undoComplete": 32,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 6087,
+     "mean": 1.140858979865969,
+     "peak": 3.72920014458151,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 990,
+     "mean": 89.24989840512772,
+     "peak": 140.11701236983407,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 854,
+     "mean": 88.67018185111039,
+     "peak": 131.4468208299952,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 125,
+     "mean": 87.7830915645777,
+     "peak": 123.81320925381887,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 112,
+     "mean": 177.73976910259847,
+     "peak": 178.3311926230374,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 91.80930995103375,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 87.3972676324481,
+     "peak": 103.3289004466686,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {}
+  },
+  "alarm311": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 302,
+   "errors": 159,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 1,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 3,
+   "post12Errors": 6,
+   "post12Asks": 46,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31324,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 80767.18610314337,
+   "plainDegrees": 16130.876175392143,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33026156523715,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032228056909788805,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2239,
+     "mean": 1.2225486178154166,
+     "peak": 3.6007257838842412,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 383,
+     "mean": 88.87398694595039,
+     "peak": 139.94225478820806,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 320,
+     "mean": 88.31271178598675,
+     "peak": 131.3248514983579,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 59,
+     "mean": 88.13860191393952,
+     "peak": 123.7906658860866,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.65904722348154,
+     "peak": 178.33026156523715,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 95.31986249824682,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 86.42532446957041,
+     "peak": 102.291728682807,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "alarm": {
+     "h": 3,
+     "r": 90,
+     "k": 0,
+     "t": 45,
+     "a": -1,
+     "p": {
+      "x": 0.20214515292315388,
+      "n": 3
+     },
+     "read": {
+      "x": 0.2021451529231546,
+      "n": 3
+     },
+     "ref": {
+      "ask": true,
+      "route": 1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": 0.05187700880775964,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.2021451529231546,
+       "n": 3
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 373,
+      "received": 373,
+      "forecast": 0.19999999999999996,
+      "alarm": false,
+      "next": 0.05187700880776028,
+      "count": 0,
+      "turn": 1.4603405638708205,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.05187700880776042,
+      "n": 0
+     },
+     "jitter": 0
+    }
+   }
+  },
+  "phase10": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 302,
+   "errors": 158,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 6,
+   "routeDiff": 1,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 6084,
+   "writeQuadrantDiff": 0,
+   "fourths": 4,
+   "post12Errors": 6,
+   "post12Asks": 48,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31324,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 80740.6668481611,
+   "plainDegrees": 16135.866014618005,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.3720414367656,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 0.03922092697055482,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032070125725190968,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2239,
+     "mean": 1.2221198119520142,
+     "peak": 3.594886798435901,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 383,
+     "mean": 88.84778540517786,
+     "peak": 140.06788777568468,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 320,
+     "mean": 88.27417156155715,
+     "peak": 131.80382900300464,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 59,
+     "mean": 88.07367558306814,
+     "peak": 124.18988236730597,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.65598083551063,
+     "peak": 178.3720414367656,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 95.39019968019328,
+     "peak": 111.00479289156782,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 86.42029370723633,
+     "peak": 101.72785267736533,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "score": {
+     "h": 0,
+     "r": 2,
+     "k": 1,
+     "t": 1,
+     "a": -1,
+     "p": {
+      "x": 0.125,
+      "n": 0
+     },
+     "read": {
+      "x": 0.12727364210359637,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": -1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.234375,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.12727364210359637,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 351,
+      "received": 351,
+      "forecast": 0.12903225806451624,
+      "alarm": false,
+      "next": 0.23636443684064684,
+      "count": 0,
+      "turn": -0.04785407289507959,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.23412507754079837,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "ask": {
+     "h": 3,
+     "r": 10,
+     "k": 0,
+     "t": 5,
+     "a": 1,
+     "p": {
+      "x": 0.319610595703125,
+      "n": 0
+     },
+     "read": {
+      "x": 0.3216068352821427,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": 1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.4046592712402344,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.3216068352821427,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": false,
+      "invited": false,
+      "route": 1,
+      "task": 10,
+      "word": 410,
+      "received": 410,
+      "forecast": 0.32258064516129026,
+      "alarm": false,
+      "next": 0.40640598087187485,
+      "count": 0,
+      "turn": -0.03870478014938993,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.40353011686786927,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "route": {
+     "h": 6,
+     "r": 101,
+     "k": 0,
+     "t": 50,
+     "a": 1,
+     "p": {
+      "x": -0.327105800752188,
+      "n": 1
+     },
+     "read": {
+      "x": -0.3079733646488801,
+      "n": 1
+     },
+     "ref": {
+      "ask": false,
+      "route": -1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.16121757565816447,
+       "n": 2
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.3079733646488801,
+       "n": 1
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 215,
+      "received": 215,
+      "forecast": -0.3096774193548387,
+      "alarm": true,
+      "next": -0.14447669406777008,
+      "count": 2,
+      "turn": 1.7685112720781373,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.13817071675188378,
+      "n": 2
+     },
+     "jitter": 0
+    }
+   }
+  },
+  "phase8": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 307,
+   "errors": 156,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 41,
+   "routeDiff": 5,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 3,
+   "scoreDiff": 6084,
+   "writeQuadrantDiff": 0,
+   "fourths": 3,
+   "post12Errors": 5,
+   "post12Asks": 52,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 3,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31334,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 81022.57593839832,
+   "plainDegrees": 16148.921010726146,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.50673819700793,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 0.13451551807628387,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.003175087961434897,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2237,
+     "mean": 1.2311341926327037,
+     "peak": 3.641857398866802,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 384,
+     "mean": 88.9525235353645,
+     "peak": 139.5115006059221,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 321,
+     "mean": 88.44366726869094,
+     "peak": 133.14193352345183,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 59,
+     "mean": 87.85427384715251,
+     "peak": 122.95809119262107,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.66962175807961,
+     "peak": 178.50673819700793,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 95.07014225258824,
+     "peak": 107.79833875760883,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 87.13553600053979,
+     "peak": 101.06297646275834,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "score": {
+     "h": 0,
+     "r": 2,
+     "k": 1,
+     "t": 1,
+     "a": -1,
+     "p": {
+      "x": 0.125,
+      "n": 0
+     },
+     "read": {
+      "x": 0.11318044470893848,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": -1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.234375,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.11318044470893848,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 347,
+      "received": 347,
+      "forecast": 0.11612903225806459,
+      "alarm": false,
+      "next": 0.22403288912032115,
+      "count": 0,
+      "turn": -0.048540867819616085,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.23567799627063443,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "ask": {
+     "h": 1,
+     "r": 20,
+     "k": 0,
+     "t": 10,
+     "a": 1,
+     "p": {
+      "x": 0.3506939550861716,
+      "n": 0
+     },
+     "read": {
+      "x": 0.2805693445497863,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.4318572107004002,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.2805693445497863,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 397,
+      "received": 397,
+      "forecast": 0.2774193548387096,
+      "alarm": false,
+      "next": 0.37049817648106304,
+      "count": 0,
+      "turn": -0.04060065532470114,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.34365935721905927,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "route": {
+     "h": 1,
+     "r": 29,
+     "k": 1,
+     "t": 14,
+     "a": 1,
+     "p": {
+      "x": 0.2810670008291254,
+      "n": 1
+     },
+     "read": {
+      "x": 0.33519187310897464,
+      "n": 1
+     },
+     "ref": {
+      "ask": true,
+      "route": -1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": 0.12093362572548472,
+       "n": 2
+      },
+      "bad": 0
+     },
+     "y": 0,
+     "v": {
+      "before": {
+       "x": 0.33519187310897464,
+       "n": 1
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": false,
+      "invited": false,
+      "route": 1,
+      "task": 10,
+      "word": 414,
+      "received": 414,
+      "forecast": 0.3354838709677419,
+      "alarm": true,
+      "next": 0.16829288897035283,
+      "count": 2,
+      "turn": 1.3504007218275245,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.1422826353419609,
+      "n": 2
+     },
+     "jitter": 0
+    },
+    "count": {
+     "h": 5,
+     "r": 136,
+     "k": 0,
+     "t": 68,
+     "a": 1,
+     "p": {
+      "x": -0.1324510487730303,
+      "n": 0
+     },
+     "read": {
+      "x": -0.22527089986460477,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": 1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.009105332323598489,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.22527089986460477,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 241,
+      "received": 241,
+      "forecast": -0.22580645161290325,
+      "alarm": true,
+      "next": -0.07211203738152919,
+      "count": 1,
+      "turn": 1.4413757954214566,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.09903724726029978,
+      "n": 1
+     },
+     "jitter": 0
+    }
+   }
+  },
+  "noise01": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 303,
+   "errors": 159,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 5,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 6132,
+   "writeQuadrantDiff": 0,
+   "fourths": 4,
+   "post12Errors": 6,
+   "post12Asks": 49,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31326,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 80754.04675856773,
+   "plainDegrees": 16133.257927264083,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.40493669463424,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 0.014672933548988687,
+   "maxHoldDrift": 1.6653345369377348e-15,
+   "maxForecast": 0.003225572979893343,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2239,
+     "mean": 1.222092451332765,
+     "peak": 3.642275870394181,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 383,
+     "mean": 88.85685322895216,
+     "peak": 140.21376214135944,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 320,
+     "mean": 88.29344659446076,
+     "peak": 131.31712138780873,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 59,
+     "mean": 88.14769892255487,
+     "peak": 123.61987214542407,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.65359220999775,
+     "peak": 178.40493669463424,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 95.25369334395413,
+     "peak": 110.98269714096173,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 86.51888939078816,
+     "peak": 102.4138287675173,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "score": {
+     "h": 0,
+     "r": 0,
+     "k": 1,
+     "t": 0,
+     "a": -1,
+     "p": {
+      "x": 0,
+      "n": 0
+     },
+     "read": {
+      "x": 7.07050159149938e-17,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": -1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.125,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 7.07050159149938e-17,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 311,
+      "received": 311,
+      "forecast": 0,
+      "alarm": false,
+      "next": 0.12500000000000097,
+      "count": 0,
+      "turn": -0.05510950062687362,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.1270124125156366,
+      "n": 0
+     },
+     "jitter": -0.05022751386277378
+    },
+    "ask": {
+     "h": 3,
+     "r": 102,
+     "k": 0,
+     "t": 51,
+     "a": -1,
+     "p": {
+      "x": 0.3222929958200689,
+      "n": 0
+     },
+     "read": {
+      "x": 0.31433542203076226,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": -1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.40700637134256024,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.31433542203076226,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 409,
+      "received": 409,
+      "forecast": 0.31612903225806455,
+      "alarm": false,
+      "next": 0.400043494276917,
+      "count": 0,
+      "turn": -0.038284140899555064,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.39840578613190836,
+      "n": 0
+     },
+     "jitter": 0.043301590159535414
+    }
+   }
+  },
+  "noise1": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 330,
+   "errors": 158,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 54,
+   "routeDiff": 11,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 12,
+   "scoreDiff": 6132,
+   "writeQuadrantDiff": 0,
+   "fourths": 2,
+   "post12Errors": 6,
+   "post12Asks": 51,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31380,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 81187.3037174047,
+   "plainDegrees": 16146.982194507564,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 179.19675113545628,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 0.3466925852383611,
+   "maxHoldDrift": 1.6653345369377348e-15,
+   "maxForecast": 0.0032234395167943797,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2235,
+     "mean": 1.2629841985217571,
+     "peak": 4.278031403240266,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 384,
+     "mean": 88.78816823021616,
+     "peak": 140.50802291013366,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 320,
+     "mean": 88.28432987903645,
+     "peak": 130.5369183792325,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 60,
+     "mean": 88.5164920676547,
+     "peak": 120.81112599896531,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.60648054915083,
+     "peak": 179.19675113545628,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 13,
+     "mean": 93.03855918001669,
+     "peak": 111.02917564730228,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 13,
+     "mean": 88.53049944648826,
+     "peak": 103.50306108896683,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "score": {
+     "h": 0,
+     "r": 0,
+     "k": 1,
+     "t": 0,
+     "a": -1,
+     "p": {
+      "x": 0,
+      "n": 0
+     },
+     "read": {
+      "x": 7.07050159149938e-17,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": -1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.125,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 7.07050159149938e-17,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 311,
+      "received": 311,
+      "forecast": 0,
+      "alarm": false,
+      "next": 0.12500000000000097,
+      "count": 0,
+      "turn": -0.06299922005484211,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.1451058138435127,
+      "n": 0
+     },
+     "jitter": -0.5022751386277378
+    },
+    "ask": {
+     "h": 0,
+     "r": 6,
+     "k": 1,
+     "t": 3,
+     "a": 1,
+     "p": {
+      "x": 0.330078125,
+      "n": 0
+     },
+     "read": {
+      "x": 0.295412218094701,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 0,
+      "next": {
+       "x": 0.163818359375,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.295412218094701,
+       "n": 0
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 403,
+      "received": 403,
+      "forecast": 0.2967741935483872,
+      "alarm": true,
+      "next": 0.13348569083286332,
+      "count": 1,
+      "turn": 1.7544985572022207,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.12526162161964538,
+      "n": 1
+     },
+     "jitter": -0.20533081330358982
+    },
+    "route": {
+     "h": 0,
+     "r": 6,
+     "k": 1,
+     "t": 3,
+     "a": 1,
+     "p": {
+      "x": 0.330078125,
+      "n": 0
+     },
+     "read": {
+      "x": 0.295412218094701,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 0,
+      "next": {
+       "x": 0.163818359375,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.295412218094701,
+       "n": 0
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 403,
+      "received": 403,
+      "forecast": 0.2967741935483872,
+      "alarm": true,
+      "next": 0.13348569083286332,
+      "count": 1,
+      "turn": 1.7544985572022207,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.12526162161964538,
+      "n": 1
+     },
+     "jitter": -0.20533081330358982
+    },
+    "count": {
+     "h": 2,
+     "r": 105,
+     "k": 0,
+     "t": 52,
+     "a": -1,
+     "p": {
+      "x": -0.1681471149515799,
+      "n": 2
+     },
+     "read": {
+      "x": -0.2003796507107945,
+      "n": 2
+     },
+     "ref": {
+      "ask": true,
+      "route": 1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.02212872558263243,
+       "n": 0
+      },
+      "bad": 1
+     },
+     "y": 0,
+     "v": {
+      "before": {
+       "x": -0.2003796507107945,
+       "n": 2
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 249,
+      "received": 249,
+      "forecast": -0.19999999999999996,
+      "alarm": true,
+      "next": -0.050332194371945194,
+      "count": 3,
+      "turn": 1.4627103192910533,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.0482006986734389,
+      "n": 3
+     },
+     "jitter": 0.052930188830941916
+    }
+   }
+  },
+  "noise16": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 1022,
+   "errors": 343,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 1010,
+   "routeDiff": 397,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 1104,
+   "scoreDiff": 6132,
+   "writeQuadrantDiff": 14,
+   "fourths": 38,
+   "post12Errors": 35,
+   "post12Asks": 65,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 10,
+   "lagSum": 61,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 32764,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 124896.80989561432,
+   "plainDegrees": 21295.74267409434,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 179.8849761636653,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 1.8471689575729933,
+   "maxHoldDrift": 1.9984014443252818e-15,
+   "maxForecast": 0.0032249891256047047,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 1913,
+     "mean": 8.429334870307644,
+     "peak": 26.68262595683335,
+     "miss": 14
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 470,
+     "mean": 91.67722426366925,
+     "peak": 163.7802638409235,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 331,
+     "mean": 89.60025958575332,
+     "peak": 167.00514284070647,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 138,
+     "mean": 83.58258184474808,
+     "peak": 166.0909527867666,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 65,
+     "mean": 171.96251659416387,
+     "peak": 179.8849761636653,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 73,
+     "mean": 101.39812941081209,
+     "peak": 153.14262112818793,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 82,
+     "mean": 72.09131270392388,
+     "peak": 138.1379988660404,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "score": {
+     "h": 0,
+     "r": 0,
+     "k": 1,
+     "t": 0,
+     "a": -1,
+     "p": {
+      "x": 0,
+      "n": 0
+     },
+     "read": {
+      "x": 7.07050159149938e-17,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": -1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.125,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 7.07050159149938e-17,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 311,
+      "received": 311,
+      "forecast": 0,
+      "alarm": false,
+      "next": 0.12500000000000097,
+      "count": 0,
+      "turn": -0.19449454385431678,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.43792389625357436,
+      "n": 0
+     },
+     "jitter": -8.036402218043804
+    },
+    "ask": {
+     "h": 0,
+     "r": 2,
+     "k": 1,
+     "t": 1,
+     "a": -1,
+     "p": {
+      "x": 0.125,
+      "n": 0
+     },
+     "read": {
+      "x": 0.4379238962535741,
+      "n": 0
+     },
+     "ref": {
+      "ask": true,
+      "route": -1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.234375,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 0.4379238962535741,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": false,
+      "invited": false,
+      "route": -1,
+      "task": 10,
+      "word": 446,
+      "received": 446,
+      "forecast": 0.43870967741935485,
+      "alarm": false,
+      "next": 0.5081834092218773,
+      "count": 0,
+      "turn": 0.14005501737212725,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 0.12547444853774767,
+      "n": 0
+     },
+     "jitter": 9.935967519879341
+    },
+    "route": {
+     "h": 0,
+     "r": 6,
+     "k": 1,
+     "t": 3,
+     "a": 1,
+     "p": {
+      "x": 0.330078125,
+      "n": 0
+     },
+     "read": {
+      "x": -0.2374680641842109,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 0,
+      "next": {
+       "x": 0.163818359375,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.2374680641842109,
+       "n": 0
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 237,
+      "received": 237,
+      "forecast": -0.2387096774193549,
+      "alarm": false,
+      "next": -0.3327845561611845,
+      "count": 0,
+      "turn": -0.014731623196963313,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.2040757981936918,
+      "n": 0
+     },
+     "jitter": -3.285293012857437
+    },
+    "count": {
+     "h": 0,
+     "r": 6,
+     "k": 1,
+     "t": 3,
+     "a": 1,
+     "p": {
+      "x": 0.330078125,
+      "n": 0
+     },
+     "read": {
+      "x": -0.2374680641842109,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 0,
+      "next": {
+       "x": 0.163818359375,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.2374680641842109,
+       "n": 0
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 237,
+      "received": 237,
+      "forecast": -0.2387096774193549,
+      "alarm": false,
+      "next": -0.3327845561611845,
+      "count": 0,
+      "turn": -0.014731623196963313,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.2040757981936918,
+      "n": 0
+     },
+     "jitter": -3.285293012857437
+    },
+    "write": {
+     "h": 0,
+     "r": 99,
+     "k": 1,
+     "t": 49,
+     "a": 1,
+     "p": {
+      "x": 0.9848390509990188,
+      "n": 0
+     },
+     "read": {
+      "x": 1,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": 1,
+      "y": 1,
+      "next": {
+       "x": 0.9867341696241414,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": 1,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": false,
+      "invited": false,
+      "route": 1,
+      "task": 10,
+      "word": 620,
+      "received": 620,
+      "forecast": 1,
+      "alarm": false,
+      "next": 1,
+      "count": 0,
+      "turn": -0.1800788940504966,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": 1,
+      "n": 3
+     },
+     "jitter": -15.270622730255127
+    }
+   }
+  },
+  "shift5": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 314,
+   "errors": 158,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 14,
+   "routeDiff": 2,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 1,
+   "scoreDiff": 4608,
+   "writeQuadrantDiff": 0,
+   "fourths": 5,
+   "post12Errors": 6,
+   "post12Asks": 48,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31348,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 81145.86600747444,
+   "plainDegrees": 16170.52094423151,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33023889476195,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 0.34025441760189634,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.003225015389613617,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 3.9968028886505635e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.993605777301127e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2237,
+     "mean": 1.2223644643599998,
+     "peak": 3.6476938913205097,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 384,
+     "mean": 89.27607703578359,
+     "peak": 140.25267516370928,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 321,
+     "mean": 88.53621644134583,
+     "peak": 131.54124985462497,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 59,
+     "mean": 87.7698041823454,
+     "peak": 123.79011702443258,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.65298465916462,
+     "peak": 178.33023889476195,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 95.4425110117847,
+     "peak": 110.98033466344687,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 86.32323195064134,
+     "peak": 103.34523156774452,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "score": {
+     "h": 0,
+     "r": 64,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.3326630429490204,
+      "n": 1
+     },
+     "read": {
+      "x": -0.5196194832913992,
+      "n": 1
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.4160801625803928,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.5196194832913992,
+       "n": 1
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": false,
+      "invited": false,
+      "route": 1,
+      "task": 10,
+      "word": 148,
+      "received": 148,
+      "forecast": -0.5225806451612903,
+      "alarm": false,
+      "next": -0.5796670478799743,
+      "count": 0,
+      "turn": -1.0744530469298064,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.5796670478799749,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "ask": {
+     "h": 2,
+     "r": 86,
+     "k": 0,
+     "t": 43,
+     "a": -1,
+     "p": {
+      "x": -0.3493519362112013,
+      "n": 1
+     },
+     "read": {
+      "x": -0.31393552227808286,
+      "n": 1
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.43068294418480113,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.31393552227808286,
+       "n": 1
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 213,
+      "received": 213,
+      "forecast": -0.31612903225806455,
+      "alarm": false,
+      "next": -0.3996935819933225,
+      "count": 0,
+      "turn": -1.2563959221114807,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.3996935819933224,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "route": {
+     "h": 6,
+     "r": 101,
+     "k": 0,
+     "t": 50,
+     "a": 1,
+     "p": {
+      "x": -0.327105800752188,
+      "n": 1
+     },
+     "read": {
+      "x": -0.31406085117812726,
+      "n": 1
+     },
+     "ref": {
+      "ask": false,
+      "route": -1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.16121757565816447,
+       "n": 2
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.31406085117812726,
+       "n": 1
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 213,
+      "received": 213,
+      "forecast": -0.31612903225806455,
+      "alarm": true,
+      "next": -0.14980324478086138,
+      "count": 2,
+      "turn": 1.773573814887641,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.14980324478086138,
+      "n": 2
+     },
+     "jitter": 0
+    },
+    "count": {
+     "h": 10,
+     "r": 75,
+     "k": 0,
+     "t": 37,
+     "a": 1,
+     "p": {
+      "x": -0.4166346945735197,
+      "n": 0
+     },
+     "read": {
+      "x": -0.3134867887427804,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": -1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.48955535775182973,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.3134867887427804,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 213,
+      "received": 213,
+      "forecast": -0.31612903225806455,
+      "alarm": true,
+      "next": -0.14930094014993284,
+      "count": 1,
+      "turn": 1.3684964860380595,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.14930094014993336,
+      "n": 1
+     },
+     "jitter": 0
+    }
+   }
+  },
+  "halfTurn": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 326,
+   "errors": 157,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 26,
+   "routeDiff": 2,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 19,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 5,
+   "post12Errors": 6,
+   "post12Asks": 46,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31372,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 84193.91455764987,
+   "plainDegrees": 16130.876175392143,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 179.65477941068656,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032228056909802127,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 3.552713678800501e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2221,
+     "mean": 1.224300136627181,
+     "peak": 3.6007257838842412,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 381,
+     "mean": 89.05917394772838,
+     "peak": 139.94225478820806,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 316,
+     "mean": 88.64413845129356,
+     "peak": 131.3248514983579,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 58,
+     "mean": 88.65117168855605,
+     "peak": 123.7906658860866,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 65,
+     "mean": 178.02860719482902,
+     "peak": 179.65477941068656,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 14,
+     "mean": 89.359291156675,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 17,
+     "mean": 92.17608398317856,
+     "peak": 125.01055063622375,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "ask": {
+     "h": 0,
+     "r": 64,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.3326630429490204,
+      "n": 1
+     },
+     "read": {
+      "x": -0.3326630429490214,
+      "n": 3
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.4160801625803928,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.3326630429490214,
+       "n": 3
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 207,
+      "received": 207,
+      "forecast": -0.3354838709677419,
+      "alarm": false,
+      "next": -0.4160801625803937,
+      "count": 0,
+      "turn": 1.9012286179343472,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.4160801625803934,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "route": {
+     "h": 6,
+     "r": 65,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.8740363601572765,
+      "n": 0
+     },
+     "read": {
+      "x": -0.8740363601572755,
+      "n": 2
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.6397818151376169,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.8740363601572755,
+       "n": 2
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 41,
+      "received": 41,
+      "forecast": -0.8709677419354839,
+      "alarm": true,
+      "next": -0.639781815137616,
+      "count": 3,
+      "turn": 0.8478681459752246,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.6397818151376148,
+      "n": 3
+     },
+     "jitter": 0
+    },
+    "count": {
+     "h": 6,
+     "r": 65,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.8740363601572765,
+      "n": 0
+     },
+     "read": {
+      "x": -0.8740363601572755,
+      "n": 2
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.6397818151376169,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.8740363601572755,
+       "n": 2
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 41,
+      "received": 41,
+      "forecast": -0.8709677419354839,
+      "alarm": true,
+      "next": -0.639781815137616,
+      "count": 3,
+      "turn": 0.8478681459752246,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.6397818151376148,
+      "n": 3
+     },
+     "jitter": 0
+    }
+   }
+  },
+  "oneFace5": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 314,
+   "errors": 158,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 14,
+   "routeDiff": 2,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 1,
+   "scoreDiff": 4608,
+   "writeQuadrantDiff": 0,
+   "fourths": 5,
+   "post12Errors": 6,
+   "post12Asks": 48,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31348,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 81145.86600747444,
+   "plainDegrees": 16170.52094423151,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 4608,
+   "edgeLoss": 4608,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33023889476195,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 0.34025441760189634,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.003225015389613617,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 0.08726646259971838,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 0.08620785396997464,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 0,
+   "undoComplete": 0,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2237,
+     "mean": 1.2223644643599998,
+     "peak": 3.6476938913205097,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 384,
+     "mean": 89.27607703578359,
+     "peak": 140.25267516370928,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 321,
+     "mean": 88.53621644134583,
+     "peak": 131.54124985462497,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 59,
+     "mean": 87.7698041823454,
+     "peak": 123.79011702443258,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.65298465916462,
+     "peak": 178.33023889476195,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 95.4425110117847,
+     "peak": 110.98033466344687,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 86.32323195064134,
+     "peak": 103.34523156774452,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "guard": {
+     "h": 0,
+     "r": 64,
+     "when": "write",
+     "A": 4.440892098500626e-16,
+     "W": 0.08726646259971681,
+     "G": 7.771561172376096e-16,
+     "margin": 9.210369040943357,
+     "wordOK": false,
+     "signOK": true,
+     "marginOK": true,
+     "err": 0.07610910190223485,
+     "edgeReadable": true
+    },
+    "score": {
+     "h": 0,
+     "r": 64,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.3326630429490204,
+      "n": 1
+     },
+     "read": {
+      "x": -0.5196194832913992,
+      "n": 1
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.4160801625803928,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.5196194832913992,
+       "n": 1
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": false,
+      "invited": false,
+      "route": 1,
+      "task": 10,
+      "word": 148,
+      "received": 148,
+      "forecast": -0.5225806451612903,
+      "alarm": false,
+      "next": -0.5796670478799743,
+      "count": 0,
+      "turn": -1.0744530469298064,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.5796670478799749,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "undo": {
+     "h": 0,
+     "granted": 1,
+     "signs": 1,
+     "gain": 1,
+     "opinions": 1,
+     "base": 0
+    },
+    "ask": {
+     "h": 2,
+     "r": 86,
+     "k": 0,
+     "t": 43,
+     "a": -1,
+     "p": {
+      "x": -0.3493519362112013,
+      "n": 1
+     },
+     "read": {
+      "x": -0.31393552227808286,
+      "n": 1
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.43068294418480113,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.31393552227808286,
+       "n": 1
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 213,
+      "received": 213,
+      "forecast": -0.31612903225806455,
+      "alarm": false,
+      "next": -0.3996935819933225,
+      "count": 0,
+      "turn": -1.2563959221114807,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.3996935819933224,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "route": {
+     "h": 6,
+     "r": 101,
+     "k": 0,
+     "t": 50,
+     "a": 1,
+     "p": {
+      "x": -0.327105800752188,
+      "n": 1
+     },
+     "read": {
+      "x": -0.31406085117812726,
+      "n": 1
+     },
+     "ref": {
+      "ask": false,
+      "route": -1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.16121757565816447,
+       "n": 2
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.31406085117812726,
+       "n": 1
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 213,
+      "received": 213,
+      "forecast": -0.31612903225806455,
+      "alarm": true,
+      "next": -0.14980324478086138,
+      "count": 2,
+      "turn": 1.773573814887641,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.14980324478086138,
+      "n": 2
+     },
+     "jitter": 0
+    },
+    "count": {
+     "h": 10,
+     "r": 75,
+     "k": 0,
+     "t": 37,
+     "a": 1,
+     "p": {
+      "x": -0.4166346945735197,
+      "n": 0
+     },
+     "read": {
+      "x": -0.3134867887427804,
+      "n": 0
+     },
+     "ref": {
+      "ask": false,
+      "route": -1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.48955535775182973,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.3134867887427804,
+       "n": 0
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 213,
+      "received": 213,
+      "forecast": -0.31612903225806455,
+      "alarm": true,
+      "next": -0.14930094014993284,
+      "count": 1,
+      "turn": 1.3684964860380595,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.14930094014993336,
+      "n": 1
+     },
+     "jitter": 0
+    }
+   }
+  },
+  "oneFace180": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 326,
+   "errors": 157,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 26,
+   "routeDiff": 2,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 19,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 5,
+   "post12Errors": 6,
+   "post12Asks": 46,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31372,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 84193.91455764987,
+   "plainDegrees": 16130.876175392143,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 4608,
+   "edgeLoss": 4608,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 179.65477941068656,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032228056909802127,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 3.141592653589793,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 2.1042891801424477,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 0,
+   "undoComplete": 0,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2221,
+     "mean": 1.224300136627181,
+     "peak": 3.6007257838842412,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 381,
+     "mean": 89.05917394772838,
+     "peak": 139.94225478820806,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 316,
+     "mean": 88.64413845129356,
+     "peak": 131.3248514983579,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 58,
+     "mean": 88.65117168855605,
+     "peak": 123.7906658860866,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 65,
+     "mean": 178.02860719482902,
+     "peak": 179.65477941068656,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 14,
+     "mean": 89.359291156675,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 17,
+     "mean": 92.17608398317856,
+     "peak": 125.01055063622375,
+     "miss": 0
+    }
+   ],
+   "probes": [],
+   "first": {
+    "guard": {
+     "h": 0,
+     "r": 64,
+     "when": "write",
+     "A": 4.440892098500626e-16,
+     "W": 3.141592653589793,
+     "G": 7.771561172376096e-16,
+     "margin": 9.210369040943357,
+     "wordOK": false,
+     "signOK": true,
+     "marginOK": true,
+     "err": 0.6422540427227962,
+     "edgeReadable": true
+    },
+    "ask": {
+     "h": 0,
+     "r": 64,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.3326630429490204,
+      "n": 1
+     },
+     "read": {
+      "x": -0.3326630429490214,
+      "n": 3
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": -1,
+      "y": 1,
+      "next": {
+       "x": -0.4160801625803928,
+       "n": 0
+      },
+      "bad": 0
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.3326630429490214,
+       "n": 3
+      },
+      "bit": -1,
+      "b": -1,
+      "ask": true,
+      "invited": true,
+      "route": 1,
+      "task": 12,
+      "word": 207,
+      "received": 207,
+      "forecast": -0.3354838709677419,
+      "alarm": false,
+      "next": -0.4160801625803937,
+      "count": 0,
+      "turn": 1.9012286179343472,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.4160801625803934,
+      "n": 0
+     },
+     "jitter": 0
+    },
+    "undo": {
+     "h": 0,
+     "granted": 1,
+     "signs": 1,
+     "gain": 1,
+     "opinions": 1,
+     "base": 0
+    },
+    "route": {
+     "h": 6,
+     "r": 65,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.8740363601572765,
+      "n": 0
+     },
+     "read": {
+      "x": -0.8740363601572755,
+      "n": 2
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.6397818151376169,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.8740363601572755,
+       "n": 2
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 41,
+      "received": 41,
+      "forecast": -0.8709677419354839,
+      "alarm": true,
+      "next": -0.639781815137616,
+      "count": 3,
+      "turn": 0.8478681459752246,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.6397818151376148,
+      "n": 3
+     },
+     "jitter": 0
+    },
+    "count": {
+     "h": 6,
+     "r": 65,
+     "k": 0,
+     "t": 32,
+     "a": -1,
+     "p": {
+      "x": -0.8740363601572765,
+      "n": 0
+     },
+     "read": {
+      "x": -0.8740363601572755,
+      "n": 2
+     },
+     "ref": {
+      "ask": false,
+      "route": 1,
+      "b": 1,
+      "y": 0,
+      "next": {
+       "x": -0.6397818151376169,
+       "n": 1
+      },
+      "bad": 1
+     },
+     "y": 1,
+     "v": {
+      "before": {
+       "x": -0.8740363601572755,
+       "n": 2
+      },
+      "bit": 1,
+      "b": 1,
+      "ask": true,
+      "invited": true,
+      "route": -1,
+      "task": 12,
+      "word": 41,
+      "received": 41,
+      "forecast": -0.8709677419354839,
+      "alarm": true,
+      "next": -0.639781815137616,
+      "count": 3,
+      "turn": 0.8478681459752246,
+      "forward": 150,
+      "reverse": 25
+     },
+     "post": {
+      "x": -0.6397818151376148,
+      "n": 3
+     },
+     "jitter": 0
+    }
+   }
+  },
+  "brief12": {
+   "histories": 12,
+   "visits": 3072,
+   "asks": 302,
+   "errors": 159,
+   "exactAsks": 302,
+   "exactErrors": 159,
+   "askDiff": 0,
+   "routeDiff": 0,
+   "packetDiff": 0,
+   "alarmDiff": 0,
+   "countDiff": 0,
+   "scoreDiff": 0,
+   "writeQuadrantDiff": 0,
+   "fourths": 4,
+   "post12Errors": 6,
+   "post12Asks": 46,
+   "zeroWithoutCheck": 0,
+   "zeroLostSign": 0,
+   "recovered": 12,
+   "lagSum": 1,
+   "forward": 460800,
+   "reverse": 76800,
+   "task": 31324,
+   "hold": 12582912,
+   "setupRadio": 3900,
+   "undoRadio": 3900,
+   "undoHold": 49152,
+   "setupDegrees": 2115.623574749312,
+   "writeDegrees": 80767.18610314337,
+   "plainDegrees": 16130.876175392143,
+   "observations": 6144,
+   "wrongSign": 0,
+   "guardLoss": 0,
+   "gainLoss": 0,
+   "wordLoss": 0,
+   "edgeLoss": 0,
+   "minMargin": 5.073319785622566,
+   "maxTurn": 178.33026156523715,
+   "maxOther": 2.55351295663786e-15,
+   "maxScore": 5.3135905059589854e-15,
+   "maxHoldDrift": 1.887379141862766e-15,
+   "maxForecast": 0.0032228056909788805,
+   "maxOuter": 3.1086244689504383e-15,
+   "maxInner": 4.440892098500626e-15,
+   "maxGain": 3.0531133177191805e-15,
+   "maxEdge": 7.771561172376096e-15,
+   "undoGranted": 12,
+   "undoSigns": 12,
+   "undoGain": 12,
+   "undoOpinions": 12,
+   "undoBase": 12,
+   "undoComplete": 12,
+   "transitions": [
+    {
+     "from": 0,
+     "to": 0,
+     "writes": 2239,
+     "mean": 1.2225486178154166,
+     "peak": 3.6007257838842412,
+     "miss": 0
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "writes": 383,
+     "mean": 88.87398694595039,
+     "peak": 139.94225478820806,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "writes": 320,
+     "mean": 88.31271178598675,
+     "peak": 131.3248514983579,
+     "miss": 0
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "writes": 59,
+     "mean": 88.13860191393952,
+     "peak": 123.7906658860866,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 0,
+     "writes": 47,
+     "mean": 177.65904722348154,
+     "peak": 178.33026156523715,
+     "miss": 0
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "writes": 12,
+     "mean": 95.31986249824682,
+     "peak": 110.95910401148808,
+     "miss": 0
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "writes": 12,
+     "mean": 86.42532446957041,
+     "peak": 102.291728682807,
+     "miss": 0
+    }
+   ],
+   "probes": [
+    {
+     "deg": 0.1,
+     "count": 6144,
+     "wrong": 0,
+     "decision": 9,
+     "maxError": 0.0040306591084793356
+    },
+    {
+     "deg": 1,
+     "count": 6144,
+     "wrong": 0,
+     "decision": 107,
+     "maxError": 0.0403045471586064
+    },
+    {
+     "deg": 5,
+     "count": 6144,
+     "wrong": 0,
+     "decision": 608,
+     "maxError": 0.2012775624050059
+    },
+    {
+     "deg": 14,
+     "count": 6144,
+     "wrong": 0,
+     "decision": 2340,
+     "maxError": 0.5586946540484174
+    },
+    {
+     "deg": 16,
+     "count": 6144,
+     "wrong": 53,
+     "decision": 2728,
+     "maxError": 0.6365571741285441
+    }
+   ],
+   "first": {}
+  }
+ }
+}

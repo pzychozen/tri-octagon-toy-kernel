@@ -1,0 +1,74 @@
+{
+  tests: 18000,
+  margin: 0.32893591569113945,
+  range: [
+    [ 0.86, 4, 5 ],
+    [ 0.89, 8, 9 ],
+    [ 0.91, 12, 13 ],
+    [ 0.93, 16, 17 ],
+    [ 0.95, 21, 22 ]
+  ],
+  singleWindowTests: 97500,
+  twoErrorsOnZero: 381
+}
+{
+  clean: 2500,
+  one: 2500,
+  serial: 2500,
+  blocked: 2500,
+  log: {
+    observed: 0,
+    minOn: 0.0005735889102234069,
+    maxOff: 4.336808689942018e-18
+  }
+}
+{
+  comparisons: 22575,
+  closedGap: -0.0003515299766977158,
+  maxScalePerTick: 0.02999999999999999
+}
+{ periodError: -0.05, correct: 1662, erased: 254, wrong: 584 }
+{ periodError: -0.02, correct: 2500, erased: 0, wrong: 0 }
+{ periodError: -0.01, correct: 2500, erased: 0, wrong: 0 }
+{ periodError: 0, correct: 2500, erased: 0, wrong: 0 }
+{ periodError: 0.01, correct: 2500, erased: 0, wrong: 0 }
+{ periodError: 0.02, correct: 2500, erased: 0, wrong: 0 }
+{ periodError: 0.05, correct: 1774, erased: 336, wrong: 390 }
+{
+  seed: 80417,
+  n: 1024,
+  learned: 1024,
+  ok: 438,
+  refused: 586,
+  harmed: 0,
+  checked: 438,
+  oldRepair: 0,
+  newRepair: 438,
+  veto90: 438,
+  alias180: 438,
+  wrongTag: 438,
+  undo: 438,
+  undoBlocked: 0,
+  evenVeto: 438,
+  maxError: 7.771561172376096e-16,
+  maxErrorUndo: 2.275957200481571e-15
+}
+{
+  seed: 80418,
+  n: 1024,
+  learned: 1024,
+  ok: 416,
+  refused: 608,
+  harmed: 0,
+  checked: 416,
+  oldRepair: 0,
+  newRepair: 416,
+  veto90: 416,
+  alias180: 416,
+  wrongTag: 416,
+  undo: 416,
+  undoBlocked: 0,
+  evenVeto: 416,
+  maxError: 1.0824674490095276e-15,
+  maxErrorUndo: 1.6653345369377348e-15
+}

@@ -1,0 +1,190 @@
+{
+  "N": 16384,
+  "seed": 92113601,
+  "policies": [
+    "pooled",
+    "routed",
+    "held",
+    "fixed",
+    "skip"
+  ],
+  "matches": 245760,
+  "checked": 53739520,
+  "maxScore": 2.733924198139448e-15,
+  "maxAngle": 6.439293542825908e-15,
+  "examples": {
+    "help": {
+      "history": 7,
+      "scenario": "shared",
+      "Aq": 0.7,
+      "Bq": 0.7,
+      "Bprior": [
+        0.7666198461902656,
+        0.04335647191085121,
+        0
+      ],
+      "calibration": {
+        "events": 256,
+        "paid": 256,
+        "errors": 63,
+        "H": 62,
+        "Z": 174
+      },
+      "initialDeg": 36.411017304950974,
+      "finalDeg": 23.09695343436965,
+      "Binput": {
+        "default": -1,
+        "advice": -1,
+        "probe": 0.527638143626973
+      },
+      "Bretained": [
+        0.7666198461902656,
+        0.04335647191085121,
+        0
+      ],
+      "Bgrade": {
+        "pooled": {
+          "pay": false,
+          "err": 0,
+          "y": 1
+        },
+        "routed": {
+          "pay": false,
+          "err": 0,
+          "y": 1
+        },
+        "held": {
+          "pay": true,
+          "err": 1,
+          "y": 0
+        },
+        "fixed": {
+          "pay": true,
+          "err": 1,
+          "y": 0
+        },
+        "skip": {
+          "pay": false,
+          "err": 0,
+          "y": 1
+        }
+      }
+    },
+    "harm": [
+      {
+        "history": 49,
+        "scenario": "shared",
+        "Aq": 0.7,
+        "Bq": 0.7,
+        "Bprior": [
+          3.7983843132607022,
+          0.29373992285551453,
+          2
+        ],
+        "calibration": {
+          "events": 256,
+          "paid": 256,
+          "errors": 64,
+          "H": 64,
+          "Z": 194
+        },
+        "initialDeg": 37.54270035196934,
+        "finalDeg": 12.014396289913728,
+        "Binput": {
+          "default": 1,
+          "advice": 1,
+          "probe": 0.3503454690799117
+        },
+        "Bretained": [
+          3.7983843132607022,
+          0.29373992285551453,
+          2
+        ],
+        "Bgrade": {
+          "pooled": {
+            "pay": false,
+            "err": 1,
+            "y": 0
+          },
+          "routed": {
+            "pay": false,
+            "err": 1,
+            "y": 0
+          },
+          "held": {
+            "pay": true,
+            "err": 1,
+            "y": 0
+          },
+          "fixed": {
+            "pay": true,
+            "err": 1,
+            "y": 0
+          },
+          "skip": {
+            "pay": false,
+            "err": 1,
+            "y": 0
+          }
+        }
+      },
+      {
+        "history": 49,
+        "scenario": "swap",
+        "Aq": 0.7,
+        "Bq": 0.95,
+        "Bprior": [
+          3.7983843132607022,
+          0.29373992285551453,
+          2
+        ],
+        "calibration": {
+          "events": 256,
+          "paid": 256,
+          "errors": 64,
+          "H": 64,
+          "Z": 194
+        },
+        "initialDeg": 37.54270035196934,
+        "finalDeg": 12.014396289913728,
+        "Binput": {
+          "default": 1,
+          "advice": 1,
+          "probe": 0.3503454690799117
+        },
+        "Bretained": [
+          3.7983843132607022,
+          0.29373992285551453,
+          2
+        ],
+        "Bgrade": {
+          "pooled": {
+            "pay": false,
+            "err": 1,
+            "y": 0
+          },
+          "routed": {
+            "pay": true,
+            "err": 0,
+            "y": 1
+          },
+          "held": {
+            "pay": true,
+            "err": 0,
+            "y": 1
+          },
+          "fixed": {
+            "pay": true,
+            "err": 0,
+            "y": 1
+          },
+          "skip": {
+            "pay": false,
+            "err": 1,
+            "y": 0
+          }
+        }
+      }
+    ]
+  }
+}

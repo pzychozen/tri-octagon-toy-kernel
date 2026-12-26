@@ -1,0 +1,145 @@
+{
+  "weights": {
+    "vector": {
+      "broken.corrected.match": [
+        0.31755725190839773,
+        0.20361513310351695
+      ],
+      "large.corrected.conflict": [
+        -4.993023255813939,
+        -0.1732050807568875
+      ],
+      "large.corrected.match": [
+        0.22499999999999978,
+        0.04330127018922195
+      ],
+      "large.plain.match": [
+        0.3642998027613378,
+        0.2845756060561875
+      ],
+      "small.plain.match": [
+        0.3333333333333342,
+        0.2309401076758506
+      ],
+      "steady.corrected.conflict": [
+        -4.008695652173906,
+        -0.17320508075688812
+      ],
+      "steady.corrected.match": [
+        -0.890019011406828,
+        0.11739089598827109
+      ],
+      "steady.plain.conflict": [
+        -6.224324324324328,
+        -0.1732050807568877
+      ],
+      "steady.plain.match": [
+        0.10382409177820065,
+        0.1778415456337417
+      ]
+    },
+    "scalar": {
+      "broken.corrected.match": [
+        0.4351145038167939,
+        0.23511450381679436
+      ],
+      "large.corrected.conflict": [
+        -5.093023255813954,
+        -0.1999999999999997
+      ],
+      "large.corrected.match": [
+        0.25,
+        0.04999999999999998
+      ],
+      "large.plain.match": [
+        0.5285996055226825,
+        0.32859960552268314
+      ],
+      "small.plain.match": [
+        0.4666666666666667,
+        0.2666666666666665
+      ],
+      "steady.corrected.conflict": [
+        -4.108695652173913,
+        -0.19999999999999965
+      ],
+      "steady.corrected.match": [
+        -0.8222433460076045,
+        0.13555133079847792
+      ],
+      "steady.plain.conflict": [
+        -6.324324324324325,
+        -0.2000000000000001
+      ],
+      "steady.plain.match": [
+        0.20650095602294455,
+        0.20535372848948985
+      ]
+    }
+  },
+  "samples": [
+    {
+      "key": "broken.corrected.match",
+      "n": 131,
+      "trust": 0.4351145038167939,
+      "ask": 0.23511450381679436,
+      "action": "trust"
+    },
+    {
+      "key": "large.corrected.conflict",
+      "n": 172,
+      "trust": -5.093023255813954,
+      "ask": -0.1999999999999997,
+      "action": "keep"
+    },
+    {
+      "key": "large.corrected.match",
+      "n": 72,
+      "trust": 0.25,
+      "ask": 0.04999999999999998,
+      "action": "trust"
+    },
+    {
+      "key": "large.plain.match",
+      "n": 507,
+      "trust": 0.5285996055226825,
+      "ask": 0.32859960552268314,
+      "action": "trust"
+    },
+    {
+      "key": "small.plain.match",
+      "n": 165,
+      "trust": 0.4666666666666667,
+      "ask": 0.2666666666666665,
+      "action": "trust"
+    },
+    {
+      "key": "steady.corrected.conflict",
+      "n": 92,
+      "trust": -4.108695652173913,
+      "ask": -0.19999999999999965,
+      "action": "keep"
+    },
+    {
+      "key": "steady.corrected.match",
+      "n": 1052,
+      "trust": -0.8222433460076045,
+      "ask": 0.13555133079847792,
+      "action": "ask"
+    },
+    {
+      "key": "steady.plain.conflict",
+      "n": 37,
+      "trust": -6.324324324324325,
+      "ask": -0.2000000000000001,
+      "action": "keep"
+    },
+    {
+      "key": "steady.plain.match",
+      "n": 1569,
+      "trust": 0.20650095602294455,
+      "ask": 0.20535372848948985,
+      "action": "trust"
+    }
+  ]
+}

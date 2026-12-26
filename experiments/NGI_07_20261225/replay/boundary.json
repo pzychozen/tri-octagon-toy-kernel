@@ -1,0 +1,244 @@
+{
+  "tests": [
+    {
+      "fresh": false,
+      "shift": false,
+      "total": 1024,
+      "alarm": 0,
+      "step3": 0,
+      "step4": 0,
+      "complete": 1024,
+      "preWrong": 0,
+      "accepted": 512,
+      "acceptedFromCorrect": 512,
+      "successful": 512,
+      "lossLater": 0,
+      "lossFromCorrect": 0,
+      "refused": 512,
+      "firstBad": null,
+      "halfCircle": {
+        "count": 1024,
+        "negative": 176,
+        "maxPhaseErrorRad": 3.1086244689504383e-15,
+        "maxWidthErrorRad": 4.440892098500626e-16
+      }
+    },
+    {
+      "fresh": false,
+      "shift": true,
+      "total": 1024,
+      "alarm": 1024,
+      "step3": 296,
+      "step4": 0,
+      "complete": 728,
+      "preWrong": 112,
+      "accepted": 256,
+      "acceptedFromCorrect": 200,
+      "successful": 150,
+      "lossLater": 56,
+      "lossFromCorrect": 50,
+      "refused": 472,
+      "firstBad": {
+        "group": 0,
+        "code": 1,
+        "j": 0,
+        "sequence": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "labels": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "requested": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "before": [
+          -0.5836554413487776,
+          0.9950415888098036,
+          0.6500344340406504,
+          0.33307960406384357
+        ],
+        "after": [
+          0.5836554413487779,
+          0.9950415888098036,
+          0.9469760310770023,
+          -0.7432806180324095
+        ]
+      },
+      "halfCircle": {
+        "count": 728,
+        "negative": 116,
+        "maxPhaseErrorRad": 2.9094646189298464e-15,
+        "maxWidthErrorRad": 4.440892098500626e-16
+      }
+    },
+    {
+      "fresh": true,
+      "shift": false,
+      "total": 1024,
+      "alarm": 0,
+      "step3": 0,
+      "step4": 0,
+      "complete": 1024,
+      "preWrong": 0,
+      "accepted": 512,
+      "acceptedFromCorrect": 512,
+      "successful": 512,
+      "lossLater": 0,
+      "lossFromCorrect": 0,
+      "refused": 512,
+      "firstBad": null,
+      "halfCircle": {
+        "count": 1024,
+        "negative": 256,
+        "maxPhaseErrorRad": 2.886579864025407e-15,
+        "maxWidthErrorRad": 4.440892098500626e-16
+      }
+    },
+    {
+      "fresh": true,
+      "shift": true,
+      "total": 1024,
+      "alarm": 1024,
+      "step3": 292,
+      "step4": 0,
+      "complete": 732,
+      "preWrong": 128,
+      "accepted": 252,
+      "acceptedFromCorrect": 198,
+      "successful": 154,
+      "lossLater": 52,
+      "lossFromCorrect": 44,
+      "refused": 480,
+      "firstBad": {
+        "group": 1,
+        "code": 1,
+        "j": 1,
+        "sequence": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "labels": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "requested": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "before": [
+          -0.9058083954825511,
+          0.8198283901911528,
+          0.7969818381107314,
+          0.9726313262902989
+        ],
+        "after": [
+          -0.9058083954825511,
+          -0.8198283901911532,
+          -0.8772693390387993,
+          0.522012669429283
+        ]
+      },
+      "halfCircle": {
+        "count": 732,
+        "negative": 188,
+        "maxPhaseErrorRad": 3.552713678800501e-15,
+        "maxWidthErrorRad": 4.440892098500626e-16
+      }
+    }
+  ],
+  "special": {
+    "overlap": 0.003,
+    "third": {
+      "w": -179.99999999999997,
+      "angleError": 8.045999847286489e-16,
+      "widthError": 2.220446049250313e-16
+    },
+    "before": {
+      "m": -30.00100000000001,
+      "center": 29.996999999999986,
+      "signals": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "after": {
+      "m": -29.999000000000006,
+      "center": -89.99799999999999,
+      "signals": [
+        1,
+        -1,
+        1,
+        1
+      ]
+    },
+    "repeated": [
+      {
+        "alarm": false,
+        "shown": [
+          [
+            0.5,
+            0
+          ],
+          [
+            -0.24999999999999994,
+            -0.43301270189221935
+          ],
+          [
+            -0.24999999999999994,
+            -0.43301270189221935
+          ],
+          [
+            0.43301270189221935,
+            -0.24999999999999997
+          ]
+        ],
+        "readings": [
+          -1.151917306316258,
+          1.570796326794896
+        ]
+      },
+      {
+        "alarm": false,
+        "shown": [
+          [
+            0.5,
+            0
+          ],
+          [
+            -0.24999999999999994,
+            -0.43301270189221935
+          ],
+          [
+            -0.24999999999999994,
+            -0.43301270189221935
+          ],
+          [
+            0.43301270189221935,
+            -0.24999999999999997
+          ]
+        ],
+        "readings": [
+          -1.151917306316258,
+          1.570796326794896
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+trial,reason,n
+short frame,frame,2304
+missing header pulse,header-pulses,2304
+lost final pulses,count,558
+uncertainty 8,ok,2292
+uniform,tie,2304
+weak,uncertain,2304
+lost final pulses,total,626
+blank final zeros,ok,587
+lost final pulses,range,444
+lost final pulses,ok,48
+lost final pulses,edges,41
+uncertainty 8,uncertain,12

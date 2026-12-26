@@ -1,0 +1,202 @@
+{
+  "out": [
+    {
+      "name": "uniform",
+      "n": 358,
+      "correct": 0,
+      "wrong": 0,
+      "refused": 358,
+      "low": 74,
+      "high": 74,
+      "maxAcceptedError": 0
+    },
+    {
+      "name": "aligned",
+      "n": 358,
+      "correct": 354,
+      "wrong": 0,
+      "refused": 4,
+      "low": 39,
+      "high": 111,
+      "maxAcceptedError": 0.6362107242992059
+    },
+    {
+      "name": "slow",
+      "n": 358,
+      "correct": 0,
+      "wrong": 29,
+      "refused": 329,
+      "low": 41,
+      "high": 117,
+      "maxAcceptedError": 7.010262805759945
+    },
+    {
+      "name": "fast",
+      "n": 358,
+      "correct": 0,
+      "wrong": 30,
+      "refused": 328,
+      "low": 37,
+      "high": 106,
+      "maxAcceptedError": 7.5868289852221045
+    },
+    {
+      "name": "late",
+      "n": 358,
+      "correct": 4,
+      "wrong": 120,
+      "refused": 234,
+      "low": 39,
+      "high": 111,
+      "maxAcceptedError": 2.2400991241715134
+    },
+    {
+      "name": "fine",
+      "n": 358,
+      "correct": 358,
+      "wrong": 0,
+      "refused": 0,
+      "low": 134,
+      "high": 376,
+      "maxAcceptedError": 0.20004150904307927
+    },
+    {
+      "name": "blocked",
+      "n": 358,
+      "correct": 0,
+      "wrong": 0,
+      "refused": 358,
+      "low": 0,
+      "high": 0,
+      "maxAcceptedError": 0
+    },
+    {
+      "name": "three",
+      "n": 358,
+      "correct": 346,
+      "wrong": 0,
+      "refused": 12,
+      "low": 224,
+      "high": 226,
+      "maxAcceptedError": 0.7237608548690048
+    },
+    {
+      "name": "slower",
+      "n": 358,
+      "correct": 350,
+      "wrong": 0,
+      "refused": 8,
+      "low": 235,
+      "high": 238,
+      "maxAcceptedError": 0.6912740248287149
+    },
+    {
+      "name": "faster",
+      "n": 358,
+      "correct": 348,
+      "wrong": 0,
+      "refused": 10,
+      "low": 212,
+      "high": 215,
+      "maxAcceptedError": 0.7181592765963215
+    },
+    {
+      "name": "unmarked",
+      "n": 358,
+      "correct": 0,
+      "wrong": 344,
+      "refused": 14,
+      "low": 224,
+      "high": 226,
+      "maxAcceptedError": 60.723760854869006
+    },
+    {
+      "name": "drift",
+      "n": 358,
+      "correct": 0,
+      "wrong": 130,
+      "refused": 228,
+      "low": 221,
+      "high": 230,
+      "maxAcceptedError": 4.827241234082792
+    },
+    {
+      "name": "off",
+      "n": 358,
+      "correct": 0,
+      "wrong": 0,
+      "refused": 358,
+      "low": 0,
+      "high": 0,
+      "maxAcceptedError": 0
+    }
+  ],
+  "sample": [
+    {
+      "gap": 15,
+      "actual": 41,
+      "ideal": 40.410329269343556,
+      "halfWidth": 7.413239985177837
+    },
+    {
+      "gap": 30,
+      "actual": 44,
+      "ideal": 43.98774963252419,
+      "halfWidth": 15.070692776037669
+    },
+    {
+      "gap": 45,
+      "actual": 49,
+      "ideal": 49.67860360808139,
+      "halfWidth": 21.938348642962282
+    },
+    {
+      "gap": 60,
+      "actual": 57,
+      "ideal": 57.09506890216176,
+      "halfWidth": 29.929307223962336
+    },
+    {
+      "gap": 75,
+      "actual": 66,
+      "ideal": 65.73172566126216,
+      "halfWidth": 37.58676001482217
+    },
+    {
+      "gap": 90,
+      "actual": 75,
+      "ideal": 75,
+      "halfWidth": 45
+    },
+    {
+      "gap": 105,
+      "actual": 84,
+      "ideal": 84.26827433873784,
+      "halfWidth": 52.41323998517784
+    },
+    {
+      "gap": 120,
+      "actual": 93,
+      "ideal": 92.90493109783822,
+      "halfWidth": 60.07069277603768
+    },
+    {
+      "gap": 135,
+      "actual": 100,
+      "ideal": 100.32139639191861,
+      "halfWidth": 66.93834864296228
+    },
+    {
+      "gap": 150,
+      "actual": 106,
+      "ideal": 106.01225036747581,
+      "halfWidth": 74.92930722396234
+    },
+    {
+      "gap": 165,
+      "actual": 109,
+      "ideal": 109.58967073065645,
+      "halfWidth": 82.58676001482216
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+name,writeChanges,additionalWrites,forgoneWrites,historiesWithChange,moreAsk,lessAsk
+always,729,646,83,383,0,2743
+ask,0,0,0,0,4843,0
+decide,54,51,3,36,1211,2128
+screen,44,41,3,28,4,1068
+learnedMargin,44,41,3,28,3066,1068
+clean,953,839,114,467,421,229

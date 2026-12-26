@@ -1,0 +1,138 @@
+{
+  combinations: 186624,
+  maxDrive: 9.992007221626409e-16,
+  n: 24,
+  steps: 4096,
+  summary: [
+    {
+      mode: 'mixed',
+      holds: 1944,
+      unique: 81,
+      maxGap: 2.9976021664879227e-15,
+      maxShell: 4.440892098500626e-16,
+      rawJchanged: 1296
+    },
+    {
+      mode: 'counters',
+      holds: 1944,
+      unique: 81,
+      maxGap: 2.6645352591003757e-15,
+      maxShell: 4.440892098500626e-16,
+      rawJchanged: 0
+    },
+    {
+      mode: 'checked',
+      holds: 1944,
+      unique: 81,
+      maxGap: 2.9976021664879227e-15,
+      maxShell: 4.440892098500626e-16,
+      rawJchanged: 1296
+    },
+    {
+      mode: 'phases',
+      holds: 1944,
+      unique: 81,
+      maxGap: 3.9968028886505635e-15,
+      maxShell: 1.6653345369377348e-16,
+      rawJchanged: 1296
+    }
+  ],
+  modes: [
+    {
+      kind: 'Z',
+      mode: 'mixed',
+      diff: 0,
+      maxH: 1.1102230246251565e-16,
+      maxM: 0,
+      changedJ: 144
+    },
+    {
+      kind: 'Z',
+      mode: 'counters',
+      diff: 0,
+      maxH: 1.1102230246251565e-16,
+      maxM: 0,
+      changedJ: 0
+    },
+    {
+      kind: 'Z',
+      mode: 'checked',
+      diff: 0,
+      maxH: 1.1102230246251565e-16,
+      maxM: 0,
+      changedJ: 144
+    },
+    {
+      kind: 'Z',
+      mode: 'phases',
+      diff: 0,
+      maxH: 1.1102230246251565e-16,
+      maxM: 0,
+      changedJ: 144
+    },
+    {
+      kind: 'I',
+      mode: 'mixed',
+      diff: 144,
+      maxH: 0.26252899935186846,
+      maxM: 0,
+      changedJ: 144
+    },
+    {
+      kind: 'I',
+      mode: 'counters',
+      diff: 0,
+      maxH: 3.3306690738754696e-16,
+      maxM: 0,
+      changedJ: 0
+    },
+    {
+      kind: 'I',
+      mode: 'checked',
+      diff: 144,
+      maxH: 0.26252899935186846,
+      maxM: 0,
+      changedJ: 144
+    },
+    {
+      kind: 'I',
+      mode: 'phases',
+      diff: 192,
+      maxH: 0.26252899935186846,
+      maxM: 0,
+      changedJ: 144
+    },
+    {
+      kind: 'H',
+      mode: 'mixed',
+      diff: 144,
+      maxH: 0.1546735197272403,
+      maxM: 0.9277631869586482,
+      changedJ: 144
+    },
+    {
+      kind: 'H',
+      mode: 'counters',
+      diff: 0,
+      maxH: 2.220446049250313e-16,
+      maxM: 0,
+      changedJ: 0
+    },
+    {
+      kind: 'H',
+      mode: 'checked',
+      diff: 144,
+      maxH: 0.1546735197272403,
+      maxM: 0.9277631869586482,
+      changedJ: 144
+    },
+    {
+      kind: 'H',
+      mode: 'phases',
+      diff: 192,
+      maxH: 0.1546735197272403,
+      maxM: 0.9277631869586482,
+      changedJ: 144
+    }
+  ]
+}

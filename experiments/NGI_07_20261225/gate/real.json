@@ -1,0 +1,22 @@
+{
+  "seed": 963203,
+  "bits": 8,
+  "spacing": 5,
+  "N": 1286,
+  "limit": 2833,
+  "live": 512,
+  "asynchronous": 512,
+  "n": 512,
+  "truth": 0,
+  "first": null,
+  "preGain": 0,
+  "postGain": 3.3306690738754696e-16,
+  "postFree": 3.3306690738754696e-16,
+  "maxError": 0.9214743589743648,
+  "maxWait": 2774,
+  "maxCoordinate": 0,
+  "minimumResidual": 0.0005227003822716343,
+  "maxShut": 4.7704895589362195e-18,
+  "hShift": 0.0017067947849263576,
+  "equivalent": 512
+}

@@ -1,0 +1,96 @@
+{
+  "alpha": 35.6571298247328,
+  "phi": 24.3428701752672,
+  "beta": 38.978425042999916,
+  "seams": [
+    [
+      0,
+      7
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "bounds": [
+    {
+      "s": 0.78,
+      "limit": 9.86834155001059,
+      "strictFraction": 0.1644723591668432,
+      "scaledGap": 0.06350852961085882,
+      "minimumRatio": 0.39
+    },
+    {
+      "s": 0.84,
+      "limit": 6.529607229735035,
+      "strictFraction": 0.10882678716225058,
+      "scaledGap": 0.04618802153517007,
+      "minimumRatio": 0.42
+    },
+    {
+      "s": 0.99,
+      "limit": 0.3347050581221467,
+      "strictFraction": 0.005578417635369111,
+      "scaledGap": 0.002886751345948131,
+      "minimumRatio": 0.495
+    }
+  ],
+  "summary": [
+    {
+      "same": true,
+      "candidates": 108,
+      "kinds": {
+        "seam": 6,
+        "parallel": 12,
+        "opposed": 12,
+        "never": 78
+      },
+      "degreePairs": 1771.9699847224117,
+      "mean": 4.922138846451143,
+      "duty": 0.04557535968936244
+    },
+    {
+      "same": false,
+      "candidates": 216,
+      "kinds": {
+        "seam": 12,
+        "parallel": 24,
+        "opposed": 24,
+        "never": 156
+      },
+      "degreePairs": 3543.939969444826,
+      "mean": 9.844277692902295,
+      "duty": 0.04557535968936248
+    }
+  ],
+  "ties": [
+    {
+      "angle": 24.3428701752672,
+      "unique": 6,
+      "inclusive": 24
+    },
+    {
+      "angle": 35.6571298247328,
+      "unique": 12,
+      "inclusive": 18
+    },
+    {
+      "angle": 38.978425042999916,
+      "unique": 12,
+      "inclusive": 18
+    }
+  ],
+  "checks": {
+    "steps": 7200,
+    "nTipTests": 44766,
+    "nContacts": 126,
+    "nCuts": 120834,
+    "nComparisons": 7243344,
+    "maxCapError": 1.1102230246251565e-15,
+    "maxGapError": 3.400058012914542e-16
+  }
+}

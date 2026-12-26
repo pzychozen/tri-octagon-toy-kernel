@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Triangles and nested shells · NGI 11</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08121d;color:#eaf4fc;--mint:#6ce6cf;--gold:#ffbf84;--dim:#a6bdce;--line:#274057;--sky:#8ebafd;font:15px/1.5 "Segoe UI",system-ui,sans-serif}main{max-width:1150px;width:94%;margin:24px auto 36px}header,.row,nav,.legend,.pair,.controls,aside{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.row{justify-content:space-between}header{color:var(--mint);font-weight:600}small,header,.tag,output{font:600 12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.06em}header span,small,.tag,p,.legend{color:var(--dim)}p{margin:6px 0}header span{letter-spacing:.03em}h1{font-size:clamp(26px,3.4vw,40px);line-height:1.13;letter-spacing:-.032em;margin:20px 0 7px}h2{font-size:21px;line-height:1.24;margin:0 0 9px;letter-spacing:-.015em}article,aside{background:#101f2d;border:1px solid var(--line);border-radius:14px;padding:19px 21px;min-width:0}aside{margin:14px 0;gap:24px}aside>div{min-width:250px;flex:1}.pair{align-items:stretch;gap:14px;margin-top:19px}.pair article{flex:1 1 415px}button{font:inherit;color:inherit;border-radius:7px;padding:6px 11px;background:#192c40;border:1px solid #38516b;cursor:pointer;white-space:nowrap}button:hover{border-color:var(--mint)}button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#0a2330;font-weight:600}nav,.controls{gap:6px}canvas{width:100%;aspect-ratio:500 / 305;display:block;touch-action:pan-y}#shell{cursor:grab;touch-action:none}#shell:active{cursor:grabbing}#dots{cursor:crosshair}.legend{font-size:13px;gap:12px}.legend b{font-size:14px}.legend b:before{content:"●";margin-right:6px}.m{color:var(--mint)}.o{color:var(--gold)}.s{color:var(--sky)}.t{color:#f2f8fd}.line{border-top:1px solid var(--line);padding-top:12px;margin-top:13px}.big{font:600 clamp(17px,2vw,23px)/1.32 Consolas,monospace;letter-spacing:-.02em}.hint{font-size:13px;line-height:1.55}output{display:block;margin-top:8px;color:var(--sky);letter-spacing:0;min-height:19px}input{accent-color:var(--mint);max-width:180px;width:43%;cursor:pointer}.foot{font-size:14px;margin:16px 2px;color:var(--dim)}a{color:var(--mint)}#fan{max-width:255px;flex:none;width:32%}sub{font-size:70%}label{color:var(--dim);font-size:14px}
+@media(max-width:650px){main{margin-top:14px}article,aside{padding:14px}aside{gap:10px}#fan{width:100%;max-width:230px;margin:auto}button{padding:6px 9px}header{gap:3px}h1{margin-top:12px}aside>div{min-width:210px}.legend{gap:8px}}
+</style></head><body><main>
+<header><div>◈ &nbsp; NGI 11 &nbsp; / &nbsp; Geometry</div><span>Counting experiment · Research 043 mesh</span></header>
+<h1>One shared edge, two ways to count</h1>
+<p>At 37 dots per side, each triangle adds 666 dots. The two shells and their center also admit 666 unordered pairs.</p>
+<div class="pair">
+<article>
+<h2>One triangular face</h2>
+<div class="row"><label>Dots per side</label><nav aria-label="Dots per side"><button data-side="37" aria-pressed="true">37</button><button data-side="33">33</button><button data-side="32">32</button></nav></div>
+<canvas id="dots" width="1000" height="610" aria-label="Triangle dot lattice, bottom row shared by all triangles"></canvas>
+<div class="legend"><b class="o" id="edge"></b><b class="m" id="extra"></b></div>
+<div class="line big" id="equation"></div><p class="hint" id="reason"></p>
+<output id="index"></output>
+</article>
+<article>
+<h2>Nested Tri-Octagons</h2>
+<div class="row"><nav aria-label="Line set"><button id="physical" aria-pressed="true">Panel edges</button><button id="pairs" aria-pressed="false">All pairs</button><button id="cross" aria-pressed="false">216 pairs</button></nav><button id="reset">Reset view</button></div>
+<canvas id="shell" width="1000" height="610" aria-label="Two folded shells and their common center. Drag to rotate." tabindex="0"></canvas>
+<div class="legend" id="classes"><b class="m">18 outer</b><b class="o">18 inner</b><b class="t">1 center</b><span>Scale 0.84</span></div>
+<div class="line big" id="links"></div><p class="hint" id="detail"></p>
+<output id="link"></output>
+</article></div>
+<aside>
+<svg id="fan" viewBox="0 0 240 136" role="img" aria-label="Schematic of triangles sharing a common base"></svg>
+<div><div class="row"><label for="faces">Triangles on one edge</label><input id="faces" type="range" min="1" max="11" value="11"><b id="count" class="m"></b></div>
+<div class="big" id="union" style="margin:12px 0 7px"></div><p id="dim"></p>
+<p class="hint">Each triangular face has its own third vertex. The shared edge CD is counted once. The fan is schematic.</p></div>
+</aside>
+<div class="foot"><strong class="t">Where the 216 comes from.</strong> Each welded seam and its immediate neighbors form a group of six. Choose the “216 pairs” overlay to connect outer and inner vertices from different seam groups. The 216 highlighted dots out of 666 are pair labels. BV19 counted selector changes on qualified queries, using a different rule. <a href="README.md">Counting notes</a></div>
+<div class="foot"><strong class="t">Why 32 and 33 are different.</strong> An edge divided into 32 equal intervals has 33 dots including both endpoints. At extension A, the convex hull has 32 triangular facets and the split graph has 36 vertices. These counts describe different objects.</div>
+<div class="foot">The shell plot uses the folded 043 vertices, scaled about the common centroid. The center is a reference point. With 37 dots per side, dot i of mint row j represents the unordered pair (i, j), counting i from zero. Label 0 is the center, 1–18 are outer and 19–36 are inner. This indexing is a choice. The “All pairs” view is a counting overlay. It adds no dynamical coupling or geometric dimension to the kernel.</div>
+</main>
+<script>
+const mesh={"shell":[[0,0.5773502691896257,-0.20710678118654752],[-0.14644660940672624,0.3236973011009816,-0.5],[-0.3535533905932738,-0.03502216650616874,-0.5],[-0.5,-0.28867513459481287,-0.20710678118654752],[-0.5,-0.28867513459481287,0.20710678118654752],[-0.3535533905932738,-0.03502216650616874,0.5],[-0.14644660940672624,0.3236973011009816,0.5],[0,0.5773502691896257,0.20710678118654752],[-0.20710678118654752,-0.28867513459481287,-0.5],[0.20710678118654752,-0.28867513459481287,-0.5],[0.5,-0.28867513459481287,-0.20710678118654752],[0.5,-0.28867513459481287,0.20710678118654752],[0.20710678118654752,-0.28867513459481287,0.5],[-0.20710678118654752,-0.28867513459481287,0.5],[0.3535533905932738,-0.03502216650616874,-0.5],[0.14644660940672624,0.3236973011009816,-0.5],[0.14644660940672624,0.3236973011009816,0.5],[0.3535533905932738,-0.03502216650616874,0.5]],"faces":[[0,1,2,3,4,5,6,7],[3,8,9,10,11,12,13,4],[10,14,15,0,7,16,17,11]]}
+const $=id=>document.getElementById(id),M='#6ce6cf',O='#ffbf84',B='#8ebafd',W='#f3f8ff'
+const center=[0,1,2].map(k=>mesh.shell.reduce((s,v)=>s+v[k],0)/18)
+const V=[center,...mesh.shell,...mesh.shell.map(v=>v.map((x,k)=>center[k]+.84*(x-center[k])))]
+const edges=[],all=[]
+for(const face of mesh.faces)for(let j=0;j<8;j++){
+ const [a,b]=[face[j],face[(j+1)%8]].sort((x,y)=>x-y)
+ if(!edges.some(([x,y])=>x===a+1&&y===b+1))edges.push([a+1,b+1],[a+19,b+19])
+}
+for(let j=1;j<=36;j++)for(let i=0;i<j;i++)all.push([i,j])
+const name=i=>i===0?'Center':i<=18?'Outer '+(i-1):'Inner '+(i-19)
+let side=37,showAll=false,selected=null,points=[],yaw=.37,tilt=.38
+let crossing=false
+const oldKey=$('classes').innerHTML
+const palette=[M,O,'#ac9aff'],sector=[]
+const seamPairs=edges.filter(([a,b])=>a<=18&&mesh.faces.filter(f=>f.includes(a-1)&&f.includes(b-1)).length===2)
+seamPairs.forEach(([a,b],k)=>{
+  for(const [i,j] of edges)if(i===a||i===b||j===a||j===b)sector[i]=sector[j]=k
+})
+const group=i=>i===0?-1:sector[(i-1)%18+1]
+const different=(i,j)=>i>0&&i<=18&&j>18&&group(i)!==group(j)
+if(all.filter(([i,j])=>different(i,j)).length!==216)throw Error('seam classification')
+const context=id=>{const c=$(id).getContext('2d');c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,500,305);return c}
+function dot(c,x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,2*Math.PI);c.fill()}
+function line(c,[x,y],[u,v],color,width){c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.lineWidth=width;c.strokeStyle=color;c.stroke()}
+function triangle(){
+ const c=context('dots'),step=300/(side-1)
+ points=[]
+ for(let j=1;j<=side;j++){
+   const y=20+(j-1)*step*Math.sqrt(3)/2
+   for(let i=0;i<j;i++){
+     const x=250+(i-(j-1)/2)*step
+     const marked=side===37&&selected&&selected[0]===i&&selected[1]===j
+     if(j<side)points.push({i,j,x,y})
+     dot(c,x,y,marked?4.5:2.48,marked?W:j===side?O:crossing&&side===37&&!different(i,j)?'#39536a':M)
+     if(marked){c.strokeStyle=W;c.beginPath();c.arc(x,y,7,0,2*Math.PI);c.stroke()}
+   }
+ }
+ line(c,[100,292],[400,292],O,1)
+ for(const x of [100,400])line(c,[x,288],[x,296],O,1)
+}
+function shell(){
+ const c=context('shell'),{sin,cos}=Math
+ const pts=V.map(([x,y,z])=>{
+   const u=x*cos(yaw)-y*sin(yaw),v=x*sin(yaw)+y*cos(yaw)
+   return [250+201*u,153-201*(z*cos(tilt)+v*sin(tilt)),v*cos(tilt)-z*sin(tilt)]
+ })
+ if(showAll)for(const [i,j] of all)line(c,pts[i],pts[j],!i?'#edfaff44':i<=18&&j>18?'#88b5f434':j<=18?'#6ce6cf31':'#ffbf8431',.7)
+ if(crossing)for(const [i,j] of all)if(different(i,j))line(c,pts[i],pts[j],palette[group(i)]+'45',.9)
+ for(const [i,j] of edges)line(c,pts[i],pts[j],(i<=18?M:O)+(pts[i][2]+pts[j][2]>0?'90':'ef'),1.55)
+ if(selected)line(c,pts[selected[0]],pts[selected[1]],W,2.7)
+ pts.forEach(([x,y],i)=>{
+   const active=selected&&selected.includes(i)
+   dot(c,x,y,active?7:i?4.3:6,'#08151d')
+   dot(c,x,y,active?5:i?2.9:4.3,active||!i?W:crossing?palette[group(i)]:i<=18?M:O)
+ })
+ $('link').textContent=selected?name(selected[0])+' ↔ '+name(selected[1])+(different(...selected)?' · among 216':' · outside 216'):'Drag or use arrow keys to rotate'
+}
+function fan(){
+ const k=+$('faces').value,add=side*(side-1)/2
+ let s=''
+ for(let j=0;j<k;j++){
+   const a=k===1?0:(j/(k-1)-.5)*2.36,x=120+108*Math.sin(a),y=120-108*Math.cos(a)
+   s+='<path d="M60 121L'+x+' '+y+' 180 121Z" fill="#6ce6cf0b" stroke="#68d5c7a1" stroke-width="1"/><circle cx="'+x+'" cy="'+y+'" r="3.5" fill="'+M+'"/>'
+ }
+ $('fan').innerHTML=s+'<path d="M60 121H180" stroke="'+O+'" stroke-width="5" stroke-linecap="round"/>'
+ $('count').textContent=k
+ $('union').textContent=side+' + '+k+' × '+add+' = '+(side+k*add).toLocaleString('en-US')+' dots'
+ const v=k+2
+ $('dim').textContent='Regular '+(k+1)+'D simplex · '+v+' vertices · '+v*(v-1)/2+' edges · '+v*(v-1)*(v-2)/6+' triangular '+(k===1?'face':'faces')+' in total. '+k+ (k===1?' includes CD.':' include CD.')
+}
+function update(){
+ const add=side*(side-1)/2
+ for(const b of document.querySelectorAll('[data-side]'))b.setAttribute('aria-pressed',+b.dataset.side===side)
+ $('physical').setAttribute('aria-pressed',!showAll&&!crossing);$('pairs').setAttribute('aria-pressed',showAll);$('cross').setAttribute('aria-pressed',crossing)
+ $('classes').innerHTML=crossing?palette.map((color,i)=>'<b style="color:'+color+'">Seam '+seamPairs[i].map(x=>x-1).join('–')+'</b>').join(''):oldKey
+ $('edge').textContent=side+' shared';$('extra').textContent=add+' additional'
+ $('equation').textContent=side+' + '+add+' = '+(side+add)+' dots'
+ $('reason').textContent='Rows 1 through '+(side-1)+' add '+add+' dots outside the common base.'
+ $('index').textContent=side===37?'Point to a dot above the base to locate its pair.':'No one-to-one match with 666 pairs.'
+ $('links').textContent=showAll?'306 + 324 + 36 = 666 pairs':'21 + 21 = 42 panel edges'
+ $('detail').textContent=showAll?'306 within shells, 324 between shells, 36 to the center.':'Each shell has 3 octagons with 3 shared seams.'
+ if(crossing){
+   $('links').textContent='18 × 12 = 216 of 666 pairs'
+   $('detail').textContent='Each outer vertex has 12 inner partners in the other two groups.'
+   if(side===37)$('extra').textContent='216 of 666 highlighted'
+ }
+ triangle();shell();fan()
+}
+for(const b of document.querySelectorAll('[data-side]'))b.onclick=()=>{selected=null;side=+b.dataset.side;update()}
+$('physical').onclick=()=>{selected=null;crossing=false;showAll=false;update()}
+$('pairs').onclick=()=>{selected=null;crossing=false;showAll=true;update()}
+$('cross').onclick=()=>{selected=null;crossing=true;side=37;showAll=false;update()}
+$('faces').oninput=fan
+$('reset').onclick=()=>{selected=null;yaw=.37;tilt=.38;update()}
+function mark(e){
+ if(side!==37)return
+ const r=$('dots').getBoundingClientRect(),x=(e.clientX-r.left)*500/r.width,y=(e.clientY-r.top)*305/r.height
+ let best=null,d=8
+ for(const p of points){const dist=Math.hypot(p.x-x,p.y-y);if(dist<d){best=p;d=dist}}
+ selected=best?[best.i,best.j]:null;triangle();shell()
+ $('index').textContent=best?'Row '+best.j+' · index '+best.i+' · pair '+(best.j*(best.j-1)/2+best.i+1):'Point to a mint dot to locate its pair.'
+}
+$('dots').onpointermove=mark;$('dots').onpointerdown=mark
+$('dots').onpointerleave=e=>{if(e.pointerType==='mouse'){selected=null;update()}}
+let last
+$('shell').onpointerdown=e=>{last=[e.clientX,e.clientY];$('shell').setPointerCapture(e.pointerId)}
+$('shell').onlostpointercapture=()=>{last=null}
+$('shell').onpointermove=e=>{if(!last)return;yaw+=(e.clientX-last[0])*.011;tilt+=(e.clientY-last[1])*.011;last=[e.clientX,e.clientY];shell()}
+$('shell').onkeydown=e=>{
+ if(!e.key.startsWith('Arrow'))return;e.preventDefault()
+ yaw+=e.key==='ArrowRight'?.12:e.key==='ArrowLeft'?-.12:0
+ tilt+=e.key==='ArrowDown'?.12:e.key==='ArrowUp'?-.12:0;shell()
+}
+update()
+</script></body></html>

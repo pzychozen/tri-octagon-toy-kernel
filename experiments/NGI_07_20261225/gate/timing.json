@@ -1,0 +1,197 @@
+{
+  "tests": [
+    {
+      "bits": 4,
+      "spacing": 1,
+      "ticks": 18,
+      "pass": 16,
+      "slipWrong": 30,
+      "slipDetected": 2,
+      "maxDutyError": 2.55351295663786e-15,
+      "scaleMin": 0.8396509523510635,
+      "scaleMax": 0.9519316887686501,
+      "minPitch": 0.004952652420021075
+    },
+    {
+      "bits": 4,
+      "spacing": 2,
+      "ticks": 35,
+      "pass": 16,
+      "slipWrong": 0,
+      "slipDetected": 32,
+      "maxDutyError": 3.3306690738754696e-15,
+      "scaleMin": 0.8399629043109587,
+      "scaleMax": 0.9541023833929035,
+      "minPitch": 0.004965976774628178
+    },
+    {
+      "bits": 4,
+      "spacing": 3,
+      "ticks": 52,
+      "pass": 16,
+      "slipWrong": 0,
+      "slipDetected": 32,
+      "maxDutyError": 3.1086244689504383e-15,
+      "scaleMin": 0.840070776620988,
+      "scaleMax": 0.9548404155907441,
+      "minPitch": 0.004969460604901554
+    },
+    {
+      "bits": 8,
+      "spacing": 1,
+      "ticks": 258,
+      "pass": 256,
+      "slipWrong": 510,
+      "slipDetected": 2,
+      "maxDutyError": 3.774758283725532e-15,
+      "scaleMin": 0.8292297634768544,
+      "scaleMax": 0.9604131810412143,
+      "minPitch": 0.0003014510888701416
+    },
+    {
+      "bits": 8,
+      "spacing": 2,
+      "ticks": 515,
+      "pass": 256,
+      "slipWrong": 0,
+      "slipDetected": 512,
+      "maxDutyError": 4.3298697960381105e-15,
+      "scaleMin": 0.8292313190983057,
+      "scaleMax": 0.9605625579561443,
+      "minPitch": 0.00030140760364705255
+    },
+    {
+      "bits": 8,
+      "spacing": 3,
+      "ticks": 772,
+      "pass": 256,
+      "slipWrong": 0,
+      "slipDetected": 512,
+      "maxDutyError": 4.440892098500626e-15,
+      "scaleMin": 0.8292318389796554,
+      "scaleMax": 0.9606124096747433,
+      "minPitch": 0.0003013926948899348
+    },
+    {
+      "bits": 12,
+      "spacing": 1,
+      "ticks": 4098,
+      "pass": 4096,
+      "slipWrong": 8190,
+      "slipDetected": 2,
+      "maxDutyError": 4.9960036108132044e-15,
+      "scaleMin": 0.8284777449463953,
+      "scaleMax": 0.9609747234764402,
+      "minPitch": 0.000018792448645443827
+    },
+    {
+      "bits": 12,
+      "spacing": 2,
+      "ticks": 8195,
+      "pass": 4096,
+      "slipWrong": 0,
+      "slipDetected": 8192,
+      "maxDutyError": 5.329070518200751e-15,
+      "scaleMin": 0.8284777511226343,
+      "scaleMax": 0.9609841143911004,
+      "minPitch": 0.000018792248241306098
+    },
+    {
+      "bits": 12,
+      "spacing": 3,
+      "ticks": 12292,
+      "pass": 4096,
+      "slipWrong": 0,
+      "slipDetected": 8192,
+      "maxDutyError": 4.773959005888173e-15,
+      "scaleMin": 0.8284777531817156,
+      "scaleMax": 0.9609872449283199,
+      "minPitch": 0.00001879218133515881
+    }
+  ],
+  "perturb": {
+    "fixed": {
+      "good": 1,
+      "wrong": 255,
+      "erased": 0,
+      "pulses": 1,
+      "first": {
+        "j": 0,
+        "s": 0.84,
+        "n": 15
+      }
+    },
+    "round2": {
+      "good": 14,
+      "wrong": 242,
+      "erased": 0,
+      "pulses": 14,
+      "first": {
+        "j": 0,
+        "s": 0.83,
+        "n": 2
+      }
+    },
+    "round3": {
+      "good": 132,
+      "wrong": 124,
+      "erased": 0,
+      "pulses": 132,
+      "first": {
+        "j": 3,
+        "s": 0.832,
+        "n": 5
+      }
+    },
+    "round4": {
+      "good": 256,
+      "wrong": 0,
+      "erased": 0,
+      "pulses": 256,
+      "first": null
+    },
+    "round5": {
+      "good": 256,
+      "wrong": 0,
+      "erased": 0,
+      "pulses": 256,
+      "first": null
+    },
+    "drift1e4": {
+      "good": 256,
+      "wrong": 0,
+      "erased": 0,
+      "pulses": 256,
+      "first": null
+    },
+    "tangent": {
+      "good": 128,
+      "wrong": 128,
+      "erased": 0,
+      "pulses": 128,
+      "first": {
+        "j": 1,
+        "s": 0.8300294239661706,
+        "n": 1
+      }
+    },
+    "ease": {
+      "good": 0,
+      "wrong": 254,
+      "erased": 2,
+      "pulses": 175,
+      "first": {
+        "j": 0,
+        "s": 0.8292297634768544,
+        "n": 34
+      }
+    },
+    "calibrated": {
+      "good": 256,
+      "wrong": 0,
+      "erased": 0,
+      "pulses": 256,
+      "first": null
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "visits": 5066,
+  "audits": 76,
+  "paid": 75,
+  "bad": 297,
+  "differences": 0,
+  "holds": 5066,
+  "ticks": 20750336,
+  "turns": 5260,
+  "endpointTurns": 152,
+  "opinionTurnDegrees": 138156.92746392678,
+  "edgeTurnDegrees": 7.887821704103029,
+  "setupDegrees": 1431.1858977416236,
+  "heldDrift": 3.1086244689504383e-15,
+  "maxDeltaScore": 6.494804694057166e-15,
+  "maxDeltaEdgeDeg": 8.5087492607272e-13,
+  "commonTurns": 45594,
+  "inactiveDelta": 2.6645352591003757e-15,
+  "reads": 24472
+}

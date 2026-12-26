@@ -1,0 +1,193 @@
+[
+  {
+    "bank": "original",
+    "name": "secondOther",
+    "eligible": 484,
+    "possible": 100,
+    "below9": 0,
+    "lowestInfimum": 9.357895274323251,
+    "highestInfimum": 112.41840083641694,
+    "firstMiss": {
+      "group": 0,
+      "code": 5,
+      "j": 1,
+      "lo": 0,
+      "hi": 0.10843246642729207,
+      "roots": [
+        -0.5
+      ],
+      "aspects": [
+        11.688798106240641
+      ],
+      "inf": 11.688798106240641
+    },
+    "firstSuccess": null
+  },
+  {
+    "bank": "original",
+    "name": "twoAngles",
+    "eligible": 484,
+    "possible": 100,
+    "below9": 22,
+    "lowestInfimum": 8.653339796026629,
+    "highestInfimum": 112.38618565584164,
+    "firstMiss": {
+      "group": 0,
+      "code": 5,
+      "j": 1,
+      "lo": 0,
+      "hi": 0.10843246642729207,
+      "roots": [
+        -0.5,
+        -0.2376476137243927
+      ],
+      "aspects": [
+        11.688798106240641,
+        10.716184644878433
+      ],
+      "inf": 10.716184644878433
+    },
+    "firstSuccess": {
+      "group": 1,
+      "code": 6,
+      "j": 0,
+      "lo": 7.657124964559704,
+      "hi": "infinite",
+      "roots": [
+        -0.5,
+        -0.08805735183698049
+      ],
+      "aspects": [
+        9.612936561309706,
+        8.811997453853463
+      ],
+      "inf": 8.811997453853463
+    }
+  },
+  {
+    "bank": "original",
+    "name": "changedTwice",
+    "eligible": 512,
+    "possible": 100,
+    "below9": 0,
+    "lowestInfimum": 9.357895274323251,
+    "highestInfimum": 112.41840083641694,
+    "firstMiss": null,
+    "firstSuccess": {
+      "group": 0,
+      "code": 5,
+      "j": 1,
+      "lo": 0,
+      "hi": 0.10843246642729207,
+      "roots": [
+        -0.5
+      ],
+      "aspects": [
+        11.688798106240641
+      ],
+      "inf": 11.688798106240641
+    }
+  },
+  {
+    "bank": "fresh",
+    "name": "secondOther",
+    "eligible": 462,
+    "possible": 120,
+    "below9": 44,
+    "lowestInfimum": 3.1032176113092835,
+    "highestInfimum": 861.1124872115463,
+    "firstMiss": {
+      "group": 3,
+      "code": 5,
+      "j": 0,
+      "lo": 43.33962912072892,
+      "hi": "infinite",
+      "roots": [
+        -0.5
+      ],
+      "aspects": [
+        57.13276716474075
+      ],
+      "inf": 57.13276716474075
+    },
+    "firstSuccess": {
+      "group": 6,
+      "code": 1,
+      "j": 1,
+      "lo": 0,
+      "hi": 0.20141378172039148,
+      "roots": [
+        -0.5
+      ],
+      "aspects": [
+        6.056648631670713
+      ],
+      "inf": 6.056648631670713
+    }
+  },
+  {
+    "bank": "fresh",
+    "name": "twoAngles",
+    "eligible": 462,
+    "possible": 120,
+    "below9": 44,
+    "lowestInfimum": 3.0350210430108238,
+    "highestInfimum": 850.4898393539124,
+    "firstMiss": {
+      "group": 3,
+      "code": 5,
+      "j": 0,
+      "lo": 43.33962912072892,
+      "hi": "infinite",
+      "roots": [
+        -0.5,
+        0.43509285455542485
+      ],
+      "aspects": [
+        57.13276716474075,
+        56.15072429990896
+      ],
+      "inf": 56.15072429990896
+    },
+    "firstSuccess": {
+      "group": 6,
+      "code": 1,
+      "j": 1,
+      "lo": 0,
+      "hi": 0.20141378172039148,
+      "roots": [
+        -0.5,
+        -0.768760987666514
+      ],
+      "aspects": [
+        6.056648631670713,
+        7.811901529378556
+      ],
+      "inf": 6.056648631670713
+    }
+  },
+  {
+    "bank": "fresh",
+    "name": "changedTwice",
+    "eligible": 512,
+    "possible": 120,
+    "below9": 44,
+    "lowestInfimum": 3.1032176113092835,
+    "highestInfimum": 861.1124872115463,
+    "firstMiss": null,
+    "firstSuccess": {
+      "group": 3,
+      "code": 5,
+      "j": 0,
+      "lo": 43.33962912072892,
+      "hi": "infinite",
+      "roots": [
+        -0.5
+      ],
+      "aspects": [
+        57.13276716474075
+      ],
+      "inf": 57.13276716474075
+    }
+  }
+]

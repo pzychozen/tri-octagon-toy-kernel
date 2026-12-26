@@ -1,0 +1,109 @@
+{
+  "proof": {
+    "betaDegrees": 24.342870175267212,
+    "minSeamDistance": 0.41421356237309503,
+    "normalPoseGap": 0.4604486831056103,
+    "f0": -1.3877787807814457e-17,
+    "fb": -0.0035374687828369777,
+    "convex": 0.017015941459267492
+  },
+  "sourceSHA256": "e4de281f7948e3fc5a00a7fb23edf2cfda6a8dab47254f73ed91bb0643a7ef01",
+  "summary": [
+    {
+      "b": 0.78,
+      "role": {
+        "EE": {
+          "pairs": 18,
+          "widthsDeg": [
+            101.77862473
+          ]
+        },
+        "ER": {
+          "pairs": 36,
+          "widthsDeg": [
+            45.56157473
+          ]
+        },
+        "RE": {
+          "pairs": 36,
+          "widthsDeg": [
+            0
+          ]
+        },
+        "RR": {
+          "pairs": 72,
+          "widthsDeg": [
+            83.64048932,
+            92.42369752
+          ]
+        }
+      },
+      "events": 66,
+      "maxError": 1.249000902703301e-16
+    },
+    {
+      "b": 0.84,
+      "role": {
+        "EE": {
+          "pairs": 18,
+          "widthsDeg": [
+            103.50782019
+          ]
+        },
+        "ER": {
+          "pairs": 36,
+          "widthsDeg": [
+            48.13948216
+          ]
+        },
+        "RE": {
+          "pairs": 36,
+          "widthsDeg": [
+            0
+          ]
+        },
+        "RR": {
+          "pairs": 72,
+          "widthsDeg": [
+            85.37592611,
+            96.35537579
+          ]
+        }
+      },
+      "events": 66,
+      "maxError": 1.214306433183765e-16
+    },
+    {
+      "b": 0.99,
+      "role": {
+        "EE": {
+          "pairs": 18,
+          "widthsDeg": [
+            107.81020721
+          ]
+        },
+        "ER": {
+          "pairs": 36,
+          "widthsDeg": [
+            56.558728
+          ]
+        },
+        "RE": {
+          "pairs": 36,
+          "widthsDeg": [
+            0
+          ]
+        },
+        "RR": {
+          "pairs": 72,
+          "widthsDeg": [
+            89.71070997,
+            111.9607122
+          ]
+        }
+      },
+      "events": 72,
+      "maxError": 1.1102230246251565e-16
+    }
+  ]
+}

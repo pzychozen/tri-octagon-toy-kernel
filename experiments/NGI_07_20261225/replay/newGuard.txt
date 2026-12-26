@@ -1,0 +1,43 @@
+{
+  uncoded: {
+    total: 512,
+    invertible: 450,
+    ambiguous: 62,
+    cap9: 472,
+    guard9: 418,
+    first: 512
+  },
+  coded: {
+    total: 512,
+    uncapped: 512,
+    cap9: 466,
+    guard9: 414,
+    worstRead: 1.7763568394002505e-15,
+    low: 0.05755388746439294,
+    lowMid: 0.14717483427373496,
+    changed: 512
+  }
+}
+{"type":"exact","accepted":414,"trueSigns":414,"harmed":0,"margin":414}
+{"type":"wrong","accepted":418,"trueSigns":336,"harmed":82,"margin":312}
+{"type":4,"accepted":418,"trueSigns":418,"harmed":0,"margin":398}
+{"type":8,"accepted":414,"trueSigns":414,"harmed":0,"margin":412}
+{"type":12,"accepted":414,"trueSigns":414,"harmed":0,"margin":414}
+{"type":"relative","accepted":413,"trueSigns":413,"harmed":0,"margin":411}
+{
+  n: 1024,
+  preCorrect: 1024,
+  accepted: 414,
+  success: 414,
+  bad: 0,
+  declineStable: 610,
+  undo: 414,
+  cap9: 466,
+  guard9: 414,
+  secondPossible: 116,
+  maxDecodeRad: 2.6645352591003757e-15,
+  maxGain: 9.020562075079397e-16,
+  maxUndo: 1.1657341758564144e-15,
+  peakAspect: 8.94713464334978,
+  gainP95: 5.551115123125783e-16
+}

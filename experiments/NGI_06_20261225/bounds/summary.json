@@ -1,0 +1,221 @@
+{
+  "inputs": {
+    "design.json": "3a2fb2ce3a35936cfc037436ded37b136f80f5fd6718e99e87274b072920f1dc",
+    "episodes.csv": "e3859a2d82af19cb016fec922fd359a645a8544bf988cc9162b55370f95768d3"
+  },
+  "caps": [
+    3,
+    9,
+    "unbounded"
+  ],
+  "counts": [
+    {
+      "guard": "plain",
+      "requests": 1024,
+      "feasible": 512,
+      "attained": 336,
+      "onlyInfimum": 176,
+      "alternateStrictlyBetter": 280,
+      "supplementary": [
+        336,
+        484,
+        512
+      ],
+      "either": [
+        342,
+        484,
+        512
+      ],
+      "restrictedQ": [
+        338,
+        484,
+        512
+      ],
+      "collapsedAlternate": 100,
+      "replay": [
+        336,
+        448,
+        512
+      ],
+      "ratios": {
+        "supplementary": {
+          "min": 3,
+          "median": 3,
+          "q95": 11.274131256019746,
+          "max": 2086.190282854778
+        },
+        "either": {
+          "min": 1.0003196129046632,
+          "median": 3,
+          "q95": 11.274131256019746,
+          "max": 2085.856789521371
+        },
+        "replay": {
+          "min": 3,
+          "median": 3,
+          "q95": 21.759726756013706,
+          "max": 4171.713339362615
+        }
+      }
+    },
+    {
+      "guard": "later5",
+      "requests": 1024,
+      "feasible": 480,
+      "attained": 288,
+      "onlyInfimum": 192,
+      "alternateStrictlyBetter": 258,
+      "supplementary": [
+        288,
+        440,
+        480
+      ],
+      "either": [
+        310,
+        444,
+        480
+      ],
+      "restrictedQ": [
+        302,
+        442,
+        480
+      ],
+      "collapsedAlternate": 96,
+      "replay": [
+        288,
+        400,
+        480
+      ],
+      "ratios": {
+        "supplementary": {
+          "min": 3,
+          "median": 3,
+          "q95": 12.303306834248247,
+          "max": 800.7124551873801
+        },
+        "either": {
+          "min": 1.0844151877173067,
+          "median": 3,
+          "q95": 11.246534673707593,
+          "max": 799.5065669578266
+        },
+        "replay": {
+          "min": 3,
+          "median": 3,
+          "q95": 29.90358181053589,
+          "max": 2456.7236044751844
+        }
+      }
+    },
+    {
+      "guard": "kept5",
+      "requests": 1024,
+      "feasible": 480,
+      "attained": 288,
+      "onlyInfimum": 192,
+      "alternateStrictlyBetter": 258,
+      "supplementary": [
+        288,
+        440,
+        480
+      ],
+      "either": [
+        310,
+        444,
+        480
+      ],
+      "restrictedQ": [
+        302,
+        442,
+        480
+      ],
+      "collapsedAlternate": 96,
+      "replay": [
+        288,
+        400,
+        480
+      ],
+      "ratios": {
+        "supplementary": {
+          "min": 3,
+          "median": 3,
+          "q95": 12.303306834248247,
+          "max": 800.7124551873801
+        },
+        "either": {
+          "min": 1.0844151877173067,
+          "median": 3,
+          "q95": 11.246534673707593,
+          "max": 799.5065669578266
+        },
+        "replay": {
+          "min": 3,
+          "median": 3,
+          "q95": 33.58842649761435,
+          "max": 2456.7236044751844
+        }
+      }
+    },
+    {
+      "guard": "all5",
+      "requests": 1024,
+      "feasible": 456,
+      "attained": 250,
+      "onlyInfimum": 206,
+      "alternateStrictlyBetter": 252,
+      "supplementary": [
+        250,
+        438,
+        456
+      ],
+      "either": [
+        302,
+        438,
+        456
+      ],
+      "restrictedQ": [
+        278,
+        438,
+        456
+      ],
+      "collapsedAlternate": 86,
+      "replay": [
+        250,
+        390,
+        456
+      ],
+      "ratios": {
+        "supplementary": {
+          "min": 3,
+          "median": 3,
+          "q95": 7.274492366742972,
+          "max": 803.1474576456983
+        },
+        "either": {
+          "min": 1.2109450984609211,
+          "median": 2.92837662928167,
+          "q95": 7.222709446776726,
+          "max": 801.941958618828
+        },
+        "replay": {
+          "min": 3,
+          "median": 3,
+          "q95": 20.397612240013174,
+          "max": 2460.4583744829147
+        }
+      }
+    }
+  ],
+  "stats": {
+    "maxHalfResidual": 1.936228954946273e-13,
+    "maxMinGainResidual": 5.051514762044462e-15,
+    "maxPrimaryResidual": 3.3306690738754696e-16,
+    "maxAspectRelative": 5.351274978693255e-13,
+    "minWitnessSign": 0.0000932213551011277,
+    "minBranchSine": 0.0002767265556558955,
+    "minCapDistance": 0.0001451791942397307,
+    "minDecisionGap": 0.007927631959315938,
+    "minEndpointFromOne": 0.0007985218018440321,
+    "maxCollapsedSine": 6.432490598706546e-16
+  }
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six openings · NGI 09</title>
+<style>
+:root{color-scheme:dark;--bg:#09121c;--panel:#101f2e;--rim:#284052;--text:#f1f6ff;--gray:#aec2d4;--a:#63ead1;--b:#ffc681;--c:#ff8ca4;--blue:#91baff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.48 'Segoe UI',system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:26px}h1,h2,h3,p{margin:0}h1{font-weight:600;font-size:clamp(29px,4vw,44px);line-height:1.17;letter-spacing:-.04em}h2{font-size:21px;font-weight:550}p{font-size:15px;color:var(--gray)}
+header p{max-width:850px;margin:10px 0 20px}small,b,output,.num,footer{font:14px/1.4 Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums}small{letter-spacing:.075em;color:var(--a);font-size:13px}b{font-size:16px;font-weight:600}
+.flex,nav,footer,.bar,.pair{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}nav{margin-bottom:22px}
+.bar,.flex{justify-content:flex-start}.bar{margin-bottom:16px;gap:18px}label{font-size:14px;color:var(--gray);display:flex;gap:8px;align-items:center}
+button,select{font:14px 'Segoe UI',system-ui;color:var(--text);background:#152839;border:1px solid #395268;border-radius:8px;padding:10px 13px;cursor:pointer}button:hover,select:hover{border-color:var(--a)}
+button[aria-pressed=true]{background:#143832;border-color:#3a8276;color:var(--a)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+article,aside{padding:22px;background:var(--panel);border:1px solid var(--rim);border-radius:14px;min-width:0}
+.grid{display:grid;grid-template-columns:1.8fr 1fr;gap:16px}.a{color:var(--a)}.b{color:var(--b)}.c{color:var(--c)}
+svg{display:block;width:100%;margin:12px 0}svg text{font-family:Consolas,monospace}#plot{cursor:crosshair;touch-action:pan-y}
+input{width:100%;accent-color:var(--a);margin:12px 0;cursor:pointer}.legend{font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
+dl{margin:8px 0 16px}dl div{display:flex;justify-content:space-between;gap:5px;padding:9px 0;border-bottom:1px solid var(--rim)}
+dt{color:var(--gray);font-size:14px}dd{margin:0;font:15px/1.4 Consolas,monospace}strong{font-weight:550}
+.note{padding:13px 16px;margin-top:16px;border-radius:7px;border-left:3px solid var(--mark,var(--a));background:#0a1623}.note strong{color:var(--mark,var(--a))}.note p{margin-top:4px;font-size:14px}
+section>p{margin:15px 2px}footer{margin-top:24px;color:var(--gray);font-size:13px}a{color:var(--a)}
+#wheel{max-width:345px;margin:10px auto}
+#counts{display:flex;gap:7px;margin:18px 0}#counts div{flex:1;background:#1c3043;border-radius:6px;height:126px;position:relative;padding:4px;text-align:center}
+#counts i{display:block;position:absolute;bottom:0;left:0;right:0;border-radius:4px;opacity:.5}#counts output{position:relative;z-index:1;color:white}
+@media(max-width:790px){main{padding:18px 12px}.grid{grid-template-columns:1fr}article,aside{padding:15px}.bar{gap:10px}label{flex-wrap:wrap}button,select{padding:8px}#wheel{max-width:260px}.legend{gap:9px}h2{font-size:18px}}
+</style>
+<main>
+<nav><small>TRIOCTA &nbsp; / &nbsp; NGI 09</small><div class="flex"><button aria-pressed="true" id="aTab">Six openings</button><button aria-pressed="false" id="bTab">Changing advice</button></div></nav>
+<section id="timing">
+<header><h1>Which opening came first?</h1><p>The receiver gets six contact lengths in time order. Try a different starting sector or reverse the spin. The second half of the turn can carry a check on the first.</p></header>
+<div class="bar">
+<label>Speed rule<select id="rule"><option value="half">Double angle · half depth</option><option value="plain">Repeat the first three</option><option value="equal">Double angle · equal depth</option><option value="reference">Known reference · half depth</option></select></label>
+<label>Phase<select id="angle"><option>−30°</option><option>45°</option><option>90°</option><option>130°</option></select></label>
+<label>Start<select id="start"><option>A</option><option>B</option><option>C</option><option>A′</option><option>B′</option><option>C′</option></select></label>
+<button id="flip">Reverse spin</button></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))">
+<article><div class="pair"><h2>Sender</h2><small id="sense"></small></div>
+<svg viewBox="0 0 320 320" id="wheel" aria-label="Six sectors in the sender’s coordinates" role="img"></svg>
+<p>The bright dot marks the first sector. The arcs show relative contact times. The fixed angular opening spans 30° in each sector.</p></article>
+<aside><div class="pair"><h2>Receiver</h2><small>960 UPDATES</small></div>
+<div id="counts" aria-label="Observed lengths in updates"></div>
+<dl id="reading"></dl><div class="note" id="verdict" role="status"></div></aside>
+</div>
+<p>Each record covers six complete pulses. On the second trio, the double-angle rule uses twice the phase plus 30°. Half depth reduces the speed variation on those three sectors. A known 30° reference worked equally well at steady speed.</p>
+</section>
+<section id="task" hidden>
+<header><h1>When should the clock check again?</h1><p>One adviser changes reliability without warning. The clock sees whether its chosen road reached the destination on time. The dashed line shows the hidden change for you. The learner never sees it.</p></header>
+<div class="bar"><label>History<select id="history"></select></label><button id="jump">Jump to reversal</button>
+<div class="flex" aria-label="Inspect advice source"><button id="first" aria-pressed="true">Adviser A</button><button id="second" aria-pressed="false">Adviser B</button></div></div>
+<div class="grid">
+<article><div class="pair"><h2>Estimated chance of arriving on time</h2><small>IF FOLLOWED</small></div>
+<svg viewBox="0 0 600 294" id="plot" role="img" aria-label="Adviser estimates before each visit"></svg>
+<div class="legend"><span class="a">● A · changed</span><span class="b">● B · stable</span><span class="c">┆ Hidden reversal</span></div>
+<input type="range" id="time" min="1" max="128" value="1" aria-label="Selected visit">
+<div class="pair"><button id="prev" aria-label="Previous visit">←</button><output id="timeOut"></output><button id="next" aria-label="Next visit">→</button></div>
+<p id="context" style="margin-top:14px"></p></article>
+<aside><div class="pair"><h2 id="detail"></h2><small id="prompt"></small></div>
+<dl id="choices"></dl><div id="alarm" class="note" role="status"></div></aside></div>
+<p>The outer observer compares arrival (1) or a miss (0) with the forecast for the chosen road. An absolute difference above 0.60 schedules a check on this adviser’s next visit. An uncertain forecast can also trigger a check. Checks cost 0.20 each. A deadline miss can occur on both roads.</p>
+</section>
+<footer><span>Isolated numerical replay · No live writes</span><a href="README.md">Research notes ↗</a></footer>
+</main>
+<script>
+const data=/*NUMBERS*/null
+const el=id=>document.getElementById(id),fmt=x=>x.toFixed(1),pct=x=>fmt(100*x)+'%',mint='#63ead1',orange='#ffc681',pink='#ff8ca4',blue='#8ab9ff',ink='#edf6ff'
+const names=['A','B','C','A′','B′','C′'],gaps=[-30,45,90,130]
+const text=(x,y,s,color=ink,size=14,anchor='middle')=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+color+'" text-anchor="'+anchor+'">'+s+'</text>'
+const list=(id,rows)=>el(id).innerHTML=rows.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+b+'</dd></div>').join('')
+function note(id,c,title,body){
+ const n=el(id);n.style.setProperty('--mark',c);n.innerHTML='<strong>'+title+'</strong><p>'+body+'</p>'
+}
+function showGame(game){
+ el('task').hidden=!game;el('timing').hidden=game
+ el('bTab').setAttribute('aria-pressed',game);el('aTab').setAttribute('aria-pressed',!game)
+}
+el('aTab').onclick=()=>showGame(false)
+el('bTab').onclick=()=>showGame(true)
+let dir=1
+const sense=x=>x===1?'Positive':'Negative'
+const point=(r,a)=>[160+r*Math.sin(a*Math.PI/180),160-r*Math.cos(a*Math.PI/180)]
+const arc=(r,a,b,c,w)=>'<path fill="none" stroke-linecap="round" stroke="'+c+'" stroke-width="'+w+'" d="M '+point(r,a).join(' ')+' A '+r+' '+r+' 0 0 1 '+point(r,b).join(' ')+'"/>'
+function wheel(){
+ const phase=gaps[el('angle').selectedIndex],first=el('start').selectedIndex
+ const row=data.turns.find(x=>x.name===el('rule').value&&x.phase===phase&&x.start===first&&x.direction===dir)
+ let svg='<circle cx="160" cy="160" r="92" fill="#0b1723" stroke="#2a4052"/>'
+ for(let j=0;j<60;j++)svg+=arc(140,j*6,j*6+.44,'#537289',j%5?4:9)
+ const loc=point(137,first*60)
+ for(let i=0;i<6;i++){
+   const k=(first+dir*i+6)%6,a=k*60,c=k>2?orange:mint,pt=point(82,a)
+   svg+=arc(112,a-24,a+24,'#263d50',12)+arc(112,a-24,a-24+row.counts[i]*48/150,c,12)+text(...pt.map((v,i)=>v+(i?5:0)),names[k],c,18)
+ }
+ svg+='<circle cx="'+loc[0]+'" cy="'+loc[1]+'" r="6" fill="'+ink+'"/>'+text(160,158,phase+'°',ink,32)+text(160,181,dir===1?'↻  +':'↺  −',blue,22)
+ el('wheel').innerHTML=svg;el('sense').textContent=sense(dir)+' spin'
+ el('counts').innerHTML=row.counts.map(v=>'<div><i style="height:'+v/1.5+'%;background:'+blue+'"></i><output>'+v+'</output></div>').join('')
+ const ok=row.guess!==null
+ list('reading',[['First sector',ok?names[row.guess]:'Unresolved'],['Spin sense',ok?sense(row.spin):'Unresolved'],['Phase',ok?fmt(row.angle)+'°':'Unresolved'],['Sector period',fmt(row.counts.reduce((a,b)=>a+b,0)/3)+' updates']])
+ if(ok)note('verdict',mint,'One matching order','The six readings identify '+names[row.guess]+' first and '+sense(row.spin).toLowerCase()+' spin in the registered frame. A change during the turn can fool this check.')
+ else note('verdict',orange,'More than one match','The period survives, but these durations admit multiple orders. Try the half-depth check without changing the starting sector.')
+}
+for(const id of ['rule','angle','start'])el(id).onchange=wheel
+el('flip').onclick=()=>{dir*=-1;wheel()}
+let who='A'
+el('history').innerHTML=data.traces.map((v,i)=>'<option>'+(i+1)+' / 128</option>').join('')
+el('history').selectedIndex=1
+const X=i=>54+i*4.15,Y=p=>244-p*208
+function draw(){
+ const h=data.traces[el('history').selectedIndex],t=+el('time').value-1
+ const a=h[who][t], [x,advice,route,checked,success,pred,error,trigger,after,bad,rate]=a
+ const tone=who==='A'?mint:orange
+ let g=''
+ for(const p of [0,.25,.5,.75,1])g+='<path stroke="#304255" d="M54 '+Y(p)+'H581"/>'+text(45,Y(p)+5,100*p+'%','#acbfd0',16,'end')
+ for(const i of [0,31,63,95,127])g+=text(X(i),269,i+1,'#acbfd0',16)
+ g+='<path stroke="'+pink+'" stroke-width="1.8" stroke-dasharray="4,5" d="M'+X(h.cut)+' 30V244"/>'+text(X(h.cut),20,'Change · '+(h.cut+1),pink,16)
+ for(const k of ['A','B']){
+  const c=k==='A'?mint:orange
+  g+='<polyline fill="none" stroke="'+c+'" opacity="'+(k===who?1:.65)+'" stroke-linejoin="round" stroke-width="2.7" points="'+h[k].map((v,i)=>X(i)+','+Y((v[0]+1)/2)).join(' ')+'"/>'
+ }
+ g+='<path stroke="#cbdfef" d="M'+X(t)+' 32V246"/><circle r="6" cx="'+X(t)+'" cy="'+Y((x+1)/2)+'" stroke="white" stroke-width="2" fill="'+tone+'"/>'
+ el('plot').innerHTML=g
+ el('first').setAttribute('aria-pressed',who==='A')
+ el('second').setAttribute('aria-pressed',who==='B')
+ el('timeOut').textContent='Visit '+(t+1)+' of 128'
+ const words=s=>s===1?'Change road':'Stay'
+ el('context').textContent='In this history A’s chance of being right when only one road works goes from '+Math.round(100*h.A[0][10])+'% to '+Math.round(100*h.A[127][10])+'%. B stays at '+Math.round(100*h.B[0][10])+'%.'
+ el('detail').textContent='Adviser '+who
+ el('prompt').textContent=checked?'Inspected':'No check'
+ list('choices',[['Advice',words(advice)],['Estimate if followed',pct((x+1)/2)],['Choice',words(route)],['Forecast for choice',pct(pred)],['Observed arrival',success?'On time':'Late'],['Observed − forecast',(error>0?'+':'')+error.toFixed(3)],['Next estimate if followed',pct((1+after)/2)]])
+ const ask=h[who][t+1]?.[7],uncertain=h[who][t+1]?.[3]
+ const it=trigger?'The previous forecast error was large enough to prompt this check. ':checked?'The estimate was uncertain. ':'The clock acted on its estimate. '
+ note('alarm',bad?pink:tone,t===127?'End of history':ask?'Surprise · check next visit':uncertain?'Uncertain · check next visit':'No check due next visit',it+(bad?'Only the other road would have made the deadline.':success?'This road reached the destination.':'Both roads were late. The learner saw only its own result.'))
+}
+const jump=()=>{el('time').value=data.traces[el('history').selectedIndex].cut+1;draw()}
+el('jump').onclick=el('history').onchange=jump
+el('first').onclick=()=>{who='A';draw()};el('second').onclick=()=>{who='B';draw()}
+el('prev').onclick=()=>{el('time').stepDown();draw()};el('next').onclick=()=>{el('time').stepUp();draw()}
+el('time').oninput=draw
+el('plot').onclick=e=>{const b=el('plot').getBoundingClientRect();el('time').value=1+Math.round((600*(e.clientX-b.left)/b.width-54)/4.15);draw()}
+wheel();jump()
+</script></html>

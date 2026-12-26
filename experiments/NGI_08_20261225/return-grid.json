@@ -1,0 +1,171 @@
+[
+  {
+    "L": 25,
+    "distinct": false,
+    "live": true,
+    "bound": 1,
+    "n": 1728,
+    "good": 48,
+    "veto": 1448,
+    "falseGrant": 232,
+    "example": {
+      "j": 1,
+      "sign": -1,
+      "f": -1,
+      "g": -1,
+      "x": 0,
+      "y": 0,
+      "c": 1,
+      "s": 1,
+      "back": 1,
+      "seen": 1,
+      "expected": 1
+    }
+  },
+  {
+    "L": 25,
+    "distinct": true,
+    "live": true,
+    "bound": 1,
+    "n": 1728,
+    "good": 48,
+    "veto": 1680,
+    "falseGrant": 0,
+    "example": null
+  },
+  {
+    "L": 25,
+    "distinct": true,
+    "live": false,
+    "bound": 1,
+    "n": 1728,
+    "good": 48,
+    "veto": 1680,
+    "falseGrant": 0,
+    "example": null
+  },
+  {
+    "L": 25,
+    "distinct": true,
+    "live": false,
+    "bound": 4,
+    "n": 5184,
+    "good": 48,
+    "veto": 5136,
+    "falseGrant": 0,
+    "example": null
+  },
+  {
+    "L": 25,
+    "distinct": true,
+    "live": false,
+    "bound": 5,
+    "n": 6336,
+    "good": 48,
+    "veto": 6214,
+    "falseGrant": 74,
+    "example": {
+      "j": 1,
+      "sign": -1,
+      "f": 1,
+      "g": 1,
+      "x": 1,
+      "y": -5,
+      "c": 2,
+      "s": -1,
+      "back": 18,
+      "seen": 13,
+      "expected": 13
+    }
+  },
+  {
+    "L": 75,
+    "distinct": true,
+    "live": false,
+    "bound": 1,
+    "n": 5328,
+    "good": 148,
+    "veto": 5180,
+    "falseGrant": 0,
+    "example": null
+  },
+  {
+    "L": 75,
+    "distinct": true,
+    "live": false,
+    "bound": 4,
+    "n": 15984,
+    "good": 148,
+    "veto": 15836,
+    "falseGrant": 0,
+    "example": null
+  },
+  {
+    "L": 75,
+    "distinct": true,
+    "live": false,
+    "bound": 5,
+    "n": 19536,
+    "good": 148,
+    "veto": 19114,
+    "falseGrant": 274,
+    "example": {
+      "j": 1,
+      "sign": -1,
+      "f": 1,
+      "g": 1,
+      "x": 1,
+      "y": -5,
+      "c": 2,
+      "s": -1,
+      "back": 43,
+      "seen": 38,
+      "expected": 38
+    }
+  },
+  {
+    "L": 255,
+    "distinct": true,
+    "live": false,
+    "bound": 1,
+    "n": 18288,
+    "good": 508,
+    "veto": 17780,
+    "falseGrant": 0,
+    "example": null
+  },
+  {
+    "L": 255,
+    "distinct": true,
+    "live": false,
+    "bound": 4,
+    "n": 54864,
+    "good": 508,
+    "veto": 54356,
+    "falseGrant": 0,
+    "example": null
+  },
+  {
+    "L": 255,
+    "distinct": true,
+    "live": false,
+    "bound": 5,
+    "n": 67056,
+    "good": 508,
+    "veto": 65554,
+    "falseGrant": 994,
+    "example": {
+      "j": 1,
+      "sign": -1,
+      "f": 1,
+      "g": 1,
+      "x": 1,
+      "y": -5,
+      "c": 2,
+      "s": -1,
+      "back": 133,
+      "seen": 128,
+      "expected": 128
+    }
+  }
+]

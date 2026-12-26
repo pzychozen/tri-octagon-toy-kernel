@@ -1,0 +1,14 @@
+method,untouched,otherDecision,otherScore,beforeDecision,afterN,afterDecision
+follow,16384,0,0,0,9228,8322
+inspect,16384,0,0,0,9228,0
+uncertain,16384,0,0,0,9228,2335
+stale,16384,0,0,0,9228,8322
+random,16384,0,0,0,9228,1340
+periodic,16384,0,0,0,9228,1352
+targeted,16384,0,0,0,9228,2188
+phase,16384,0,0,0,9228,2509
+two,16384,0,0,0,9228,2509
+pooled,16384,7560,9125,0,9228,7614
+shuffled,16384,6964,8983,0,9228,7335
+silent,16384,0,0,0,9228,1529
+frozen,16384,0,0,0,9228,7720

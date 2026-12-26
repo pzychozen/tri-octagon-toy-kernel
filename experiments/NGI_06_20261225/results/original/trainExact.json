@@ -1,0 +1,911 @@
+{
+ "report": {
+  "n": 1024,
+  "feasible": 512,
+  "boundary": 1024,
+  "lessonReject": 1024,
+  "preFail": 896,
+  "tried": 0,
+  "accepted": 0,
+  "refused": 0,
+  "hit": 0,
+  "falseAccept": 0,
+  "refusedIntact": 0,
+  "pair": 0,
+  "allGains": 0,
+  "signs": 0,
+  "damaged": 0,
+  "newDamage": 0,
+  "editedSigns": 0,
+  "deniedFeasible": 0,
+  "safe5": 0,
+  "old1": 0,
+  "later1": 0,
+  "old5": 0,
+  "later5": 0,
+  "postQueryClean": 0,
+  "secondN": 0,
+  "secondPossible": 0,
+  "secondAccept": 0,
+  "secondSuccess": 0,
+  "secondDamage": 0,
+  "secondIntact": 0,
+  "firstChanged": 0,
+  "secondChanged": 0,
+  "max_ratio": 0,
+  "max_powerError": 0,
+  "max_rawError": 0,
+  "max_pairError": 0,
+  "max_laterMovement": 0,
+  "max_extentDrift": 0,
+  "max_waitDrift": 0,
+  "p95": null,
+  "holdWorst": 0
+ },
+ "examples": {
+  "first": {
+   "group": 0,
+   "code": 1,
+   "j": 0,
+   "axes": [
+    [
+     1,
+     0
+    ],
+    [
+     -0.4999999999999999,
+     -0.8660254037844387
+    ],
+    [
+     0.2376476137243927,
+     -0.9713514357281312
+    ],
+    [
+     -0.9600388262052454,
+     0.27986684722999
+    ]
+   ],
+   "labels": [
+    -1,
+    1,
+    1,
+    1
+   ],
+   "requested": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lessons": [
+    {
+     "z": [
+      0.428412843431545,
+      0.002223237083696793
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5895240151311523,
+       2.2049540277080832,
+       1.1367908243627138
+      ],
+      "r": -1.0813484109042464,
+      "i": 0.925056469484853,
+      "gain": -0.7598859762655582,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.2949581580339062,
+      0.5060369661832691
+     ],
+     "wrong": true,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       1.7125410471352485,
+       2.4804745374917623,
+       0.26815408727813783
+      ],
+      "r": 0.3382267347502985,
+      "i": 1.9159257111968253,
+      "gain": 0.17384624534554213,
+      "response": 1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.302786948172471,
+      -0.09170095402512919
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5750689993154621,
+       1.7804463682890708,
+       1.2985534196512838
+      ],
+      "r": -0.9644308946547151,
+      "i": 0.4173315354249132,
+      "gain": -0.9177598215222807,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.1529638509276896,
+      -0.5866570239083819
+     ],
+     "wrong": true,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.4162889040910039,
+       1.393950567092918,
+       2.7322788129438904
+      ],
+      "r": -1.6468257859274005,
+      "i": -1.1590262595092078,
+      "gain": -0.8177716291625936,
+      "response": -1
+     },
+     "stored": null
+    }
+   ],
+   "old": [
+    {
+     "powers": [
+      0.52426297214303,
+      4.298536333489634,
+      1.820424622779054
+     ],
+     "r": -2.535217505991314,
+     "i": 2.1461076948910756,
+     "gain": -0.7632491493019539,
+     "response": -1
+    },
+    {
+     "powers": [
+      1.820424622779054,
+      0.5242629721430304,
+      4.298536333489634
+     ],
+     "r": -0.590975030037278,
+     "i": -3.2686166117530426,
+     "gain": -0.1779181422772151,
+     "response": -1
+    },
+    {
+     "powers": [
+      0.4229991886500533,
+      1.9827956749497069,
+      4.237429064811957
+     ],
+     "r": -2.687113181230779,
+     "i": -1.9525697918413327,
+     "gain": -0.8089786556007973,
+     "response": -1
+    },
+    {
+     "powers": [
+      4.237429064811957,
+      0.422999188650053,
+      1.9827956749497069
+     ],
+     "r": 3.0345316330120773,
+     "i": -1.3508233818692064,
+     "gain": 0.913571984239159,
+     "response": 1
+    }
+   ],
+   "oldSignal": null,
+   "grade": {
+    "group": 0,
+    "code": 1,
+    "j": 0,
+    "feasible": 0,
+    "boundary": 1,
+    "corrupt": 0,
+    "lessonReject": 1,
+    "preFail": 1,
+    "tried": 0,
+    "accepted": 0,
+    "refused": 0,
+    "hit": 0,
+    "falseAccept": 0,
+    "refusedIntact": 0,
+    "pair": 0,
+    "allGains": 0,
+    "signs": 0,
+    "damaged": 0,
+    "newDamage": 0,
+    "editedSigns": 0,
+    "deniedFeasible": 0,
+    "safe5": 0,
+    "old1": 0,
+    "later1": 0,
+    "old5": 0,
+    "later5": 0,
+    "postQueryClean": 0,
+    "ratio": 0,
+    "r": 0,
+    "q": 0,
+    "branch": -1,
+    "powerError": 0,
+    "rawError": 0,
+    "pairError": 0,
+    "laterMovement": 0,
+    "extentDrift": 0,
+    "waitDrift": 0,
+    "holdMotion": 0,
+    "secondN": 0,
+    "secondPossible": 0,
+    "secondAccept": 0,
+    "secondSuccess": 0,
+    "secondDamage": 0,
+    "secondIntact": 0,
+    "firstChanged": 0,
+    "secondChanged": 0
+   }
+  },
+  "impossible": {
+   "group": 0,
+   "code": 1,
+   "j": 0,
+   "axes": [
+    [
+     1,
+     0
+    ],
+    [
+     -0.4999999999999999,
+     -0.8660254037844387
+    ],
+    [
+     0.2376476137243927,
+     -0.9713514357281312
+    ],
+    [
+     -0.9600388262052454,
+     0.27986684722999
+    ]
+   ],
+   "labels": [
+    -1,
+    1,
+    1,
+    1
+   ],
+   "requested": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lessons": [
+    {
+     "z": [
+      0.428412843431545,
+      0.002223237083696793
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5895240151311523,
+       2.2049540277080832,
+       1.1367908243627138
+      ],
+      "r": -1.0813484109042464,
+      "i": 0.925056469484853,
+      "gain": -0.7598859762655582,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.2949581580339062,
+      0.5060369661832691
+     ],
+     "wrong": true,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       1.7125410471352485,
+       2.4804745374917623,
+       0.26815408727813783
+      ],
+      "r": 0.3382267347502985,
+      "i": 1.9159257111968253,
+      "gain": 0.17384624534554213,
+      "response": 1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.302786948172471,
+      -0.09170095402512919
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5750689993154621,
+       1.7804463682890708,
+       1.2985534196512838
+      ],
+      "r": -0.9644308946547151,
+      "i": 0.4173315354249132,
+      "gain": -0.9177598215222807,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.1529638509276896,
+      -0.5866570239083819
+     ],
+     "wrong": true,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.4162889040910039,
+       1.393950567092918,
+       2.7322788129438904
+      ],
+      "r": -1.6468257859274005,
+      "i": -1.1590262595092078,
+      "gain": -0.8177716291625936,
+      "response": -1
+     },
+     "stored": null
+    }
+   ],
+   "old": [
+    {
+     "powers": [
+      0.52426297214303,
+      4.298536333489634,
+      1.820424622779054
+     ],
+     "r": -2.535217505991314,
+     "i": 2.1461076948910756,
+     "gain": -0.7632491493019539,
+     "response": -1
+    },
+    {
+     "powers": [
+      1.820424622779054,
+      0.5242629721430304,
+      4.298536333489634
+     ],
+     "r": -0.590975030037278,
+     "i": -3.2686166117530426,
+     "gain": -0.1779181422772151,
+     "response": -1
+    },
+    {
+     "powers": [
+      0.4229991886500533,
+      1.9827956749497069,
+      4.237429064811957
+     ],
+     "r": -2.687113181230779,
+     "i": -1.9525697918413327,
+     "gain": -0.8089786556007973,
+     "response": -1
+    },
+    {
+     "powers": [
+      4.237429064811957,
+      0.422999188650053,
+      1.9827956749497069
+     ],
+     "r": 3.0345316330120773,
+     "i": -1.3508233818692064,
+     "gain": 0.913571984239159,
+     "response": 1
+    }
+   ],
+   "oldSignal": null,
+   "grade": {
+    "group": 0,
+    "code": 1,
+    "j": 0,
+    "feasible": 0,
+    "boundary": 1,
+    "corrupt": 0,
+    "lessonReject": 1,
+    "preFail": 1,
+    "tried": 0,
+    "accepted": 0,
+    "refused": 0,
+    "hit": 0,
+    "falseAccept": 0,
+    "refusedIntact": 0,
+    "pair": 0,
+    "allGains": 0,
+    "signs": 0,
+    "damaged": 0,
+    "newDamage": 0,
+    "editedSigns": 0,
+    "deniedFeasible": 0,
+    "safe5": 0,
+    "old1": 0,
+    "later1": 0,
+    "old5": 0,
+    "later5": 0,
+    "postQueryClean": 0,
+    "ratio": 0,
+    "r": 0,
+    "q": 0,
+    "branch": -1,
+    "powerError": 0,
+    "rawError": 0,
+    "pairError": 0,
+    "laterMovement": 0,
+    "extentDrift": 0,
+    "waitDrift": 0,
+    "holdMotion": 0,
+    "secondN": 0,
+    "secondPossible": 0,
+    "secondAccept": 0,
+    "secondSuccess": 0,
+    "secondDamage": 0,
+    "secondIntact": 0,
+    "firstChanged": 0,
+    "secondChanged": 0
+   }
+  },
+  "enrollment": {
+   "group": 0,
+   "code": 1,
+   "j": 0,
+   "axes": [
+    [
+     1,
+     0
+    ],
+    [
+     -0.4999999999999999,
+     -0.8660254037844387
+    ],
+    [
+     0.2376476137243927,
+     -0.9713514357281312
+    ],
+    [
+     -0.9600388262052454,
+     0.27986684722999
+    ]
+   ],
+   "labels": [
+    -1,
+    1,
+    1,
+    1
+   ],
+   "requested": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "lessons": [
+    {
+     "z": [
+      0.428412843431545,
+      0.002223237083696793
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5895240151311523,
+       2.2049540277080832,
+       1.1367908243627138
+      ],
+      "r": -1.0813484109042464,
+      "i": 0.925056469484853,
+      "gain": -0.7598859762655582,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.2949581580339062,
+      0.5060369661832691
+     ],
+     "wrong": true,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       1.7125410471352485,
+       2.4804745374917623,
+       0.26815408727813783
+      ],
+      "r": 0.3382267347502985,
+      "i": 1.9159257111968253,
+      "gain": 0.17384624534554213,
+      "response": 1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.302786948172471,
+      -0.09170095402512919
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5750689993154621,
+       1.7804463682890708,
+       1.2985534196512838
+      ],
+      "r": -0.9644308946547151,
+      "i": 0.4173315354249132,
+      "gain": -0.9177598215222807,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.1529638509276896,
+      -0.5866570239083819
+     ],
+     "wrong": true,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.4162889040910039,
+       1.393950567092918,
+       2.7322788129438904
+      ],
+      "r": -1.6468257859274005,
+      "i": -1.1590262595092078,
+      "gain": -0.8177716291625936,
+      "response": -1
+     },
+     "stored": null
+    }
+   ],
+   "old": [
+    {
+     "powers": [
+      0.52426297214303,
+      4.298536333489634,
+      1.820424622779054
+     ],
+     "r": -2.535217505991314,
+     "i": 2.1461076948910756,
+     "gain": -0.7632491493019539,
+     "response": -1
+    },
+    {
+     "powers": [
+      1.820424622779054,
+      0.5242629721430304,
+      4.298536333489634
+     ],
+     "r": -0.590975030037278,
+     "i": -3.2686166117530426,
+     "gain": -0.1779181422772151,
+     "response": -1
+    },
+    {
+     "powers": [
+      0.4229991886500533,
+      1.9827956749497069,
+      4.237429064811957
+     ],
+     "r": -2.687113181230779,
+     "i": -1.9525697918413327,
+     "gain": -0.8089786556007973,
+     "response": -1
+    },
+    {
+     "powers": [
+      4.237429064811957,
+      0.422999188650053,
+      1.9827956749497069
+     ],
+     "r": 3.0345316330120773,
+     "i": -1.3508233818692064,
+     "gain": 0.913571984239159,
+     "response": 1
+    }
+   ],
+   "oldSignal": null,
+   "grade": {
+    "group": 0,
+    "code": 1,
+    "j": 0,
+    "feasible": 0,
+    "boundary": 1,
+    "corrupt": 0,
+    "lessonReject": 1,
+    "preFail": 1,
+    "tried": 0,
+    "accepted": 0,
+    "refused": 0,
+    "hit": 0,
+    "falseAccept": 0,
+    "refusedIntact": 0,
+    "pair": 0,
+    "allGains": 0,
+    "signs": 0,
+    "damaged": 0,
+    "newDamage": 0,
+    "editedSigns": 0,
+    "deniedFeasible": 0,
+    "safe5": 0,
+    "old1": 0,
+    "later1": 0,
+    "old5": 0,
+    "later5": 0,
+    "postQueryClean": 0,
+    "ratio": 0,
+    "r": 0,
+    "q": 0,
+    "branch": -1,
+    "powerError": 0,
+    "rawError": 0,
+    "pairError": 0,
+    "laterMovement": 0,
+    "extentDrift": 0,
+    "waitDrift": 0,
+    "holdMotion": 0,
+    "secondN": 0,
+    "secondPossible": 0,
+    "secondAccept": 0,
+    "secondSuccess": 0,
+    "secondDamage": 0,
+    "secondIntact": 0,
+    "firstChanged": 0,
+    "secondChanged": 0
+   }
+  },
+  "fail": {
+   "group": 0,
+   "code": 5,
+   "j": 1,
+   "axes": [
+    [
+     1,
+     0
+    ],
+    [
+     -0.4999999999999999,
+     -0.8660254037844387
+    ],
+    [
+     0.2376476137243927,
+     -0.9713514357281312
+    ],
+    [
+     -0.9600388262052454,
+     0.27986684722999
+    ]
+   ],
+   "labels": [
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "requested": [
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "lessons": [
+    {
+     "z": [
+      0.4283975882427541,
+      0.004244241748952918
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5924413276583101,
+       2.2064346310764127,
+       1.132392908467226
+      ],
+      "r": -1.076972442113509,
+      "i": 0.9301474165039549,
+      "gain": -0.7568108921547155,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.2962469040675416,
+      0.5052835817292292
+     ],
+     "wrong": true,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       1.7092849834115655,
+       2.482596662426829,
+       0.26928802606675345
+      ],
+      "r": 0.33334263916477425,
+      "i": 1.9167815055033195,
+      "gain": 0.17133585337407664,
+      "response": 1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.30277241906451413,
+      -0.09174891392566846
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.5750249375402922,
+       1.7803801974858324,
+       1.298663652229692
+      ],
+      "r": -0.9644969873174699,
+      "i": 0.41717876561509387,
+      "gain": -0.9178227158060602,
+      "response": -1
+     },
+     "stored": null
+    },
+    {
+     "z": [
+      0.14766390190479464,
+      -0.5880134143588218
+     ],
+     "wrong": false,
+     "corrupt": false,
+     "result": "boundary",
+     "response": {
+      "powers": [
+       0.42330594646482994,
+       1.381889752791537,
+       2.737322584871446
+      ],
+      "r": -1.6363002223666616,
+      "i": -1.1738392657046886,
+      "gain": -0.812544903096926,
+      "response": -1
+     },
+     "stored": null
+    }
+   ],
+   "old": [
+    {
+     "powers": [
+      0.52426297214303,
+      4.298536333489634,
+      1.820424622779054
+     ],
+     "r": -2.535217505991314,
+     "i": 2.1461076948910756,
+     "gain": -0.7632491493019539,
+     "response": -1
+    },
+    {
+     "powers": [
+      1.820424622779054,
+      0.5242629721430304,
+      4.298536333489634
+     ],
+     "r": -0.590975030037278,
+     "i": -3.2686166117530426,
+     "gain": -0.1779181422772151,
+     "response": -1
+    },
+    {
+     "powers": [
+      0.4229991886500533,
+      1.9827956749497069,
+      4.237429064811957
+     ],
+     "r": -2.687113181230779,
+     "i": -1.9525697918413327,
+     "gain": -0.8089786556007973,
+     "response": -1
+    },
+    {
+     "powers": [
+      4.237429064811957,
+      0.422999188650053,
+      1.9827956749497069
+     ],
+     "r": 3.0345316330120773,
+     "i": -1.3508233818692064,
+     "gain": 0.913571984239159,
+     "response": 1
+    }
+   ],
+   "oldSignal": null,
+   "grade": {
+    "group": 0,
+    "code": 5,
+    "j": 1,
+    "feasible": 1,
+    "boundary": 1,
+    "corrupt": 0,
+    "lessonReject": 1,
+    "preFail": 1,
+    "tried": 0,
+    "accepted": 0,
+    "refused": 0,
+    "hit": 0,
+    "falseAccept": 0,
+    "refusedIntact": 0,
+    "pair": 0,
+    "allGains": 0,
+    "signs": 0,
+    "damaged": 0,
+    "newDamage": 0,
+    "editedSigns": 0,
+    "deniedFeasible": 0,
+    "safe5": 0,
+    "old1": 0,
+    "later1": 0,
+    "old5": 0,
+    "later5": 0,
+    "postQueryClean": 0,
+    "ratio": 0,
+    "r": 0,
+    "q": 0,
+    "branch": -1,
+    "powerError": 0,
+    "rawError": 0,
+    "pairError": 0,
+    "laterMovement": 0,
+    "extentDrift": 0,
+    "waitDrift": 0,
+    "holdMotion": 0,
+    "secondN": 0,
+    "secondPossible": 0,
+    "secondAccept": 0,
+    "secondSuccess": 0,
+    "secondDamage": 0,
+    "secondIntact": 0,
+    "firstChanged": 0,
+    "secondChanged": 0
+   }
+  }
+ }
+}

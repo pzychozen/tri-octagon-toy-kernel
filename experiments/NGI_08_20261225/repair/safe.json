@@ -1,0 +1,64 @@
+{
+  "tables": [
+    {
+      "bank": "original",
+      "n": 438,
+      "unique": 438,
+      "identifiedWidth": 254,
+      "compatible": 29490,
+      "wrongBearing": 0,
+      "undo": 438,
+      "badUndo": 0,
+      "other": 0,
+      "badOther": 0,
+      "otherMarginLoss": 0
+    },
+    {
+      "bank": "fresh",
+      "n": 414,
+      "unique": 414,
+      "identifiedWidth": 226,
+      "compatible": 28616,
+      "wrongBearing": 0,
+      "undo": 414,
+      "badUndo": 0,
+      "other": 0,
+      "badOther": 0,
+      "otherMarginLoss": 0
+    }
+  ],
+  "examples": {
+    "original": {
+      "n": 3,
+      "m": 2.9997649479841906,
+      "msg": {
+        "j": 170,
+        "tag": 1
+      },
+      "q": {
+        "bearing": 2.9997649479841906,
+        "delta": 1.0637678159284132,
+        "tag": 1,
+        "low": 127,
+        "high": 254,
+        "count": 128
+      }
+    },
+    "fresh": {
+      "n": 7,
+      "m": 2.4324310022479807,
+      "msg": {
+        "j": 157,
+        "tag": 1
+      },
+      "q": {
+        "bearing": 2.4324310022479807,
+        "delta": 1.1661784469100063,
+        "tag": 1,
+        "low": 155,
+        "high": 254,
+        "count": 100
+      }
+    }
+  }
+}
