@@ -206,6 +206,7 @@ class Handler(BaseHTTPRequestHandler):
                         "planar.js","planar-math.js","planar-plots.js",
                         "portal.js","portal-math.js","portal-plots.js","portal-worker.js",
                         "cube.js","cube-math.js","cube-codes.js","cube-plots.js","cube.css",
+                        "solids.js","solids-math.js","solids-scene.js","solids.css",
                         "rhombic.html","rhombic.js",
                         "listening.html","listening.js",
                         "recovery.html","recovery.js",
@@ -316,6 +317,7 @@ if __name__=="__main__":
     parser.add_argument("--port",type=int,default=0)
     parser.add_argument("--return-lab",action="store_true",help="Open the isolated torus circulation observer")
     parser.add_argument("--focus",action="store_true",help="Open the isolated torus focus workspace")
+    parser.add_argument("--solids",action="store_true",help="Open the static Platonic solids viewer")
     parser.add_argument("--no-browser",action="store_true")
     args=parser.parse_args()
     print("Preparing TriOcta Lab...",flush=True)
@@ -327,7 +329,8 @@ if __name__=="__main__":
         print(url,flush=True)
         print("Keep this console open. Use Quit in the lab to stop the server.",flush=True)
         if not args.no_browser:
-            webbrowser.open(url+("#return" if args.return_lab else "#focus" if args.focus else ""))
+            view = "#return" if args.return_lab else "#focus" if args.focus else "#solids" if args.solids else ""
+            webbrowser.open(url+view)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

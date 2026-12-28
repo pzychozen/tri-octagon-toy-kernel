@@ -93,9 +93,13 @@ function showFocus(){
     m.open({mesh:init.mesh,run,index,shown})
   }).catch(err=>notice('Torus focus • '+err.message))
 }
-let atlasModule
+let atlasModule,solidsModule
 function tab(name,flowView,link){
   if(!$('labClosed').hidden)return
+  if(name!=='solids'){
+    solidsModule?.pause()
+    if(location.hash==='#solids')history.replaceState(null,'',location.pathname+location.search)
+  }
   if(name!=='returnLab')returnModule?.pause()
   if(name!=='focus')focusModule?.pause()
   if(name!=='atlas')atlasModule?.pause()
@@ -114,6 +118,10 @@ function tab(name,flowView,link){
   }
   if(name==='archive')library()
   if(name==='observe')render()
+  if(name==='solids' && init)import('./solids.js').then(mod=>{
+    solidsModule=mod
+    if(!$('solids').hidden)mod.open(init.mesh)
+  }).catch(err=>notice('Solids • '+err.message))
   if(name==='returnLab')showReturn()
   if(name==='focus')showFocus()
   if(name==='observations')obs.open(shown,run,flowView,link)
@@ -133,6 +141,7 @@ $('stackJump').onclick=()=>{
   tab('returnLab')
 }
 $('cubeJump').onclick=()=>tab('observations','cube')
+$('solidsJump').onclick=()=>tab('solids')
 $('rtOrdering').onclick=()=>tab('observations','order')
 $('rtAveraging').onclick=()=>tab('observations','averaging')
 $('flAttractors').onclick=()=>{
@@ -527,6 +536,7 @@ $('exit').onclick=async()=>{
 async function main(){
   init=await api('api/init');tools=init.catalog
   configure();refresh(init.runs)
+  if(location.hash==='#solids'||!$('solids').hidden)tab('solids')
   const live=runs.find(r=>r.key==='live'&&r.status==='complete')
   if(live)await loadRun(live.id)
   if(location.hash==='#return'||location.hash==='#stack')tab('returnLab')
@@ -546,6 +556,7 @@ async function main(){
   const isAtlas=()=>/^#atlas(?:-|$)/.test(location.hash)
   window.addEventListener('hashchange',()=>{
     const view=location.hash.slice(1)
+    if(view==='solids')tab('solids')
     if(view==='return'||view==='stack')tab('returnLab')
     if(view==='focus')tab('focus')
     if(isAtlas())tab('atlas',view.slice(6))
@@ -555,6 +566,6 @@ async function main(){
   if(isAtlas())tab('atlas',location.hash.slice(7))
   const current=runs.find(r=>['running','stopping'].includes(r.status))
   if(current)await follow(current.id,current.key)
-  else if(!live&&!instrument&&!isAtlas()&&!['#ordering','#probe','#retention','#focus','#return','#stack'].includes(location.hash))await start('live')
+  else if(!live&&!instrument&&!isAtlas()&&$('solids').hidden&&!['#ordering','#probe','#retention','#focus','#return','#stack'].includes(location.hash))await start('live')
 }
 main().catch(e=>{notice(e.message);$('empty').textContent=e.message})

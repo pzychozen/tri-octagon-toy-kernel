@@ -669,3 +669,4 @@ public import TriOctagon.StackGrid
 public import TriOctagon.StackContact
 public import TriOctagon.StackImpulse
 public import TriOctagon.StackGuide
+public import TriOctagon.Platonic

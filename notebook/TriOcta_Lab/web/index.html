@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="/probe.css">
 <link rel="stylesheet" href="/seeds.css">
 <link rel="stylesheet" href="/cube.css">
+<link rel="stylesheet" href="/solids.css">
 <link rel="stylesheet" href="/harmonics.css">
 <link rel="stylesheet" href="/portal-gate.css">
 <link rel="stylesheet" href="/atlas.css">
@@ -18,7 +19,7 @@
 <body>
 <header>
 <div class="brand"><img src="/mark.svg" alt="">TriOcta <b>Lab</b></div>
-<nav><button data-tab="observe" class="on">Observatory</button><button data-tab="observations">Observations</button><button data-tab="focus">Torus focus</button><button data-tab="returnLab">Torus return</button><button data-tab="atlas">Math atlas</button><button data-tab="srg" disabled>SRG replay</button><button data-tab="water" disabled>Water &amp; Z</button><button data-tab="sims" disabled>SIMS</button><button data-tab="flow" disabled>Flow lab</button><button data-tab="timeLab">Recursive time</button><button data-tab="scan">Scans</button><button data-tab="archive">Run library <span id="runCount">0</span></button></nav>
+<nav><button data-tab="observe" class="on">Observatory</button><button data-tab="observations">Observations</button><button data-tab="solids">Solids</button><button data-tab="focus">Torus focus</button><button data-tab="returnLab">Torus return</button><button data-tab="atlas">Math atlas</button><button data-tab="srg" disabled>SRG replay</button><button data-tab="water" disabled>Water &amp; Z</button><button data-tab="sims" disabled>SIMS</button><button data-tab="flow" disabled>Flow lab</button><button data-tab="timeLab">Recursive time</button><button data-tab="scan">Scans</button><button data-tab="archive">Run library <span id="runCount">0</span></button></nav>
 <div class="host"><i></i>TORMENT <span>LOCAL</span></div><button class="plain" id="about">Guide</button><button class="plain" id="exit">Quit</button>
 </header>
 <div id="activity" hidden><i></i><button id="activityText"></button><span id="activityDetail"></span><button class="danger" id="stop">Stop run</button></div>
@@ -28,6 +29,7 @@
 <main id="returnLab" hidden aria-label="Torus return"></main>
 <main id="focus" hidden aria-label="Torus focus"></main>
 <main id="atlas" hidden aria-label="Math atlas"></main>
+<main id="solids" hidden aria-label="Platonic solids"></main>
 <main id="observe">
 <aside class="panel controls"><div class="subhead"><h2>Experiment</h2><button id="reset" class="plain">Reset</button></div>
 <div class="scroller">
@@ -46,7 +48,7 @@
 <label><input type="checkbox" id="outer" checked><em></em>Outer 1.00</label>
 <label><input type="checkbox" id="inner" checked><em class="warm"></em>Inner <output id="scaleLabel">0.84</output></label>
 <input type="range" id="scale" aria-label="Inner scale" min="0.5" max="0.99" value="0.84" step="0.01">
-<button class="plain" id="cubeJump">Cubes ↗</button><button class="plain" id="stackJump">Stack layers ↗</button>
+<button class="plain" id="cubeJump">Cubes ↗</button><button class="plain" id="solidsJump">Solids ↗</button><button class="plain" id="stackJump">Stack layers ↗</button>
 <label><input type="checkbox" id="arrows" checked>Phase</label></div>
 <div id="viewNote" class="bar" hidden></div>
 </div>
@@ -698,6 +700,7 @@
 <main id="archive" hidden><aside class="panel menu"><div class="subhead"><h2>Run library</h2><button class="plain" id="refresh">Refresh</button></div><div id="saved"></div></aside>
 <section class="panel workspace" id="detail"></section></main>
 <dialog id="guide"><div class="subhead"><h2>Using TriOcta Lab</h2><button id="close">Close</button></div>
+<p><b>Solids</b> places the five Platonic solids in the cube frame of the folded shell. Pick a face to find its matching vertex on the dual. Try Construction to see how two tetrahedra use the eight corners of a cube. These are static geometric relationships. Orbiting and turning do not advance the kernel.</p>
 <p><b>Math atlas</b> opens independent mathematical experiments. Presets restore all parameters. Drag the 3D views, point at the charts or export the numbers. Sources searches the pinned science collection, including formulas, premises and original line references. These tools do not start runs or write to the kernel.</p>
 <p>The outer shell has unit width. Its inner copy scales around the same centroid. Both follow the same Ω at the same instant. Moving the slider only changes the drawing.</p>
 <p>Choose Cubes in the Observatory or Cube geometry under Observations. Your drawing shows the square guides. Square on rim gives them depth. Spin &amp; resize counter-rotates the shells and cubes. Choose Spinning contact from Placement for the fixed-shell version. At 30° three edges touch. At 60° the other tetrahedron takes over. The sphere, channel and boundary views are independent of recorded runs.</p>

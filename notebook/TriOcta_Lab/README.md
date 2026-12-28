@@ -2,6 +2,8 @@
 
 A local Windows application for the author's TriOcta v4.0 experiments. **One TORMENT state is shown at two sizes.** The simulation and all output stay on this machine.
 
+**[Platonic solids](SOLIDS.md)** opens from **Solids** or [Start Solids.cmd](Start%20Solids.cmd). Try **Tetrahedron → Edge contact at 60°** to place three corners on the welded seams. Compare the five solids, inspect their duals and export their coordinates. This view uses the static shell geometry.
+
 **[Torus return](../047_Torus_Return/README.md)** follows packets between six triangular gaps. Run [Start Return.cmd](Start%20Return.cmd) or open **Torus return**. Choose **Use seed 24** and **Exchange** to see the first reversal at tick 19. Compare own and shifted signals, then export the ledger. This observer only reads recorded states.
 
 **[Layer stack](STACK.md)** opens from **Torus return → Stack layers** or **Observatory → Nested shells → Stack layers ↗**. Arrange up to 27 outer tori, nested Tri-Octagon kernels or pairs. Try **3 × 3 × 3**, then switch between **Side** and **Axial**. Every layer uses the same read-only replay. Save your layout before closing the Lab to reuse it on another launch.

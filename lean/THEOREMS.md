@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5572 named public theorems in 669 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5587 named public theorems in 670 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -5370,6 +5370,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Plateaus.interior_difference`](TriOctagon/Plateaus.lean#L125)
 - [`TriOctagon.Plateaus.continuous_nonzero`](TriOctagon/Plateaus.lean#L139)
 - [`TriOctagon.Plateaus.jump_limit`](TriOctagon/Plateaus.lean#L150)
+
+## Platonic · 15
+
+- [`TriOctagon.Platonic.dual`](TriOctagon/Platonic.lean#L23)
+- [`TriOctagon.Platonic.at_most_five`](TriOctagon/Platonic.lean#L26)
+- [`TriOctagon.Platonic.triangles_or_degree_three`](TriOctagon/Platonic.lean#L33)
+- [`TriOctagon.Platonic.five_rows`](TriOctagon/Platonic.lean#L45)
+- [`TriOctagon.Platonic.positive_corners`](TriOctagon/Platonic.lean#L73)
+- [`TriOctagon.Platonic.opposite_hand`](TriOctagon/Platonic.lean#L76)
+- [`TriOctagon.Platonic.same_tetrahedron`](TriOctagon/Platonic.lean#L79)
+- [`TriOctagon.Platonic.opposite_centroid`](TriOctagon/Platonic.lean#L83)
+- [`TriOctagon.Platonic.square_size`](TriOctagon/Platonic.lean#L92)
+- [`TriOctagon.Platonic.octahedral_centroid`](TriOctagon/Platonic.lean#L96)
+- [`TriOctagon.Platonic.seam_contacts`](TriOctagon/Platonic.lean#L117)
+- [`TriOctagon.Platonic.seam_interior`](TriOctagon/Platonic.lean#L125)
+- [`TriOctagon.Platonic.apex_above_rim`](TriOctagon/Platonic.lean#L134)
+- [`TriOctagon.Platonic.centered_tetrahedron`](TriOctagon/Platonic.lean#L138)
+- [`TriOctagon.Platonic.six_unit_edges`](TriOctagon/Platonic.lean#L145)
 
 ## Ports · 9
 

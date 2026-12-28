@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[The five Platonic solids](PLATONIC.md) adds 15 results on regular mesh counts, duality and geometry. See how a centered unit tetrahedron meets all three seams of the width-one shell, and how alternating cube corners give two tetrahedra.
+
 [Layer stacks and guided collisions](STACK.md) adds 59 results on grid projections, clearance, first contact, equal-mass impact and the return to the guide. A near-tangent example shows exactly where the numerical filter can suppress a real crossing.
 
 [When to ask again](INQUIRY.md) connects 40 new results to NGI 25–28. It covers the memory of excluded delays, forecasts, the price of a report and the letter missing from a synchronized playback.

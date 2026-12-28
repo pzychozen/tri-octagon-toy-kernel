@@ -60,6 +60,7 @@ The average describes a whole turn. The minimum tells you whether the clock can 
 |---|---|
 | Compare runs or export measurements | Open **Scans** or browse the eleven examples in **Run library**. See the [Lab manual](notebook/TriOcta_Lab/README.md). |
 | See how the geometry controls contact | Follow the [cube construction](notebook/TriOcta_Lab/CUBE.md) and the [inner gate experiment](notebook/TriOcta_Lab/HARMONICS.md). |
+| Fit the five Platonic solids to the folded shell | Open [Solids](notebook/TriOcta_Lab/SOLIDS.md) and try **Tetrahedron → Edge contact at 60°**. Compare the [Lean proofs](lean/PLATONIC.md). |
 | Follow a return and watch the pole reverse | Open **Torus return** for [four replay modes](notebook/047_Torus_Return/README.md), [the mirror tests](experiments/NGI_17_Mirror/README.md) and [their Lean results](lean/TORUS_RETURN.md). |
 | Trace a return back to its exit | Open **Cube geometry → Pin clocks → Arrival pins**. Compare [two rejected returns in seed 24](experiments/NGI_21_Spring/README.md), then hide the outer records. |
 | Find a missed encounter | Choose **Missing events** in Arrival pins. See [how later observations reveal an unseen reversal](experiments/NGI_22_Recovery/README.md). |
