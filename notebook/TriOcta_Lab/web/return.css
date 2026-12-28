@@ -63,3 +63,149 @@ main#returnLab{height:auto;display:block;min-height:0;max-width:1720px;padding:1
 @media(max-width:1120px){#returnLab .trGrid{grid-template-columns:210px minmax(0,1fr) 222px;gap:9px}#returnLab .trInputs,#returnLab .trTime,#returnLab .trCard{padding:11px}#returnLab .trChecks span{display:none}main#returnLab{padding:12px}}
 @media(max-width:955px){#returnLab .trGrid{grid-template-columns:215px minmax(0,1fr)}#returnLab .trGrid>aside.trColumn{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:740px){#returnLab .trGrid,#returnLab .trResults,#returnLab .trGrid>aside.trColumn{display:flex;flex-direction:column}#returnLab .trGrid>*,#returnLab .trResults>*{width:100%}#returnLab .trGrid>div.trColumn{order:-1}#returnLab .trInputs{display:grid;grid-template-columns:1fr 1fr;gap:6px 15px}#returnLab .trInputs h2,#returnLab .trInputs h3{grid-column:1/-1}#returnLab .trModes button,#returnLab button{padding:6px;font-size:11px}#returnLab .trModes p{margin:4px 0}#returnLab .trPad,#returnLab .trPlayer{gap:5px;padding:8px}#returnLab .trStage{height:340px}#returnLab .trSlide output{display:block;float:none}#trPlay{min-width:58px}#returnLab .trChecks label{font-size:11px}#returnLab .trChecks{gap:7px}}
+
+/* Stack editor shares the return canvas, replay controls and recorded samples. */
+#returnLab :is(.trsLayers,.trsEditor,.trsFiles,.trsHelp,.trsCamera,.trsChecks){display:none}
+#returnLab:not(.trStacked) .trsNote{display:none}
+#returnLab #trStack{color:#80efe0;background:#0e302f;border-color:#2f8779}
+#returnLab #trStack:hover{background:#174440}
+#returnLab.trStacked :is(.trModes,.trInputs,.trTime,aside.trColumn,.trResults,.trStudy,.trStandardChecks,#trCSV,#trReset,#trEvent){display:none}
+#returnLab.trStacked :is(.trsLayers,.trsEditor,.trsHelp){display:block}
+#returnLab.trStacked :is(.trsFiles,.trsCamera,.trsChecks){display:flex}
+#returnLab.trStacked .trHeader{gap:10px}
+#returnLab.trStacked .trGrid{grid-template-columns:242px minmax(0,1fr) 264px;align-items:start;gap:12px}
+#returnLab.trStacked .trStage{height:clamp(440px,calc(100dvh - 316px),920px)}
+#returnLab.trStacked .trPad{gap:6px;border-bottom:1px solid var(--line2)}
+#returnLab.trStacked .trVista{background:radial-gradient(ellipse at 50% 40%,#142d3b 0%,#0c1b2c 48%,#08121e 84%)}
+#returnLab.trStacked .trPad button{padding:5px 9px}
+#returnLab.trStacked :is(.trsTools,.trsCamera,.trPad>.trFlex){gap:4px;flex-wrap:wrap}
+#returnLab .trsTools{padding-left:5px}
+#returnLab .trsFiles{flex-wrap:wrap;gap:6px}
+#returnLab .trsChecks{gap:9px}
+#returnLab #trToolHint{display:block;font-size:11px}
+#returnLab .trsPair{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:5px;margin:7px 0}
+#returnLab .trsPair select{padding:7px 5px}
+#returnLab #trAdd{width:100%;background:#5ce1cd;color:#071f21;border:0;font-weight:700}
+#returnLab #trAdd:hover{background:#86efdf}
+#returnLab #trLayerList{display:grid;gap:5px;max-height:clamp(164px,calc(100dvh - 650px),335px);position:relative;overflow-y:auto;margin:13px 0 9px;scrollbar-width:thin;scrollbar-color:#35435a transparent}
+#returnLab .trsLayer{display:grid;grid-template-columns:minmax(0,1fr) 32px;align-items:center;border-radius:7px;border:1px solid var(--line2);background:#0c1622}
+#returnLab .trsLayer.isActive{background:color-mix(in srgb,var(--mark) 10%,#0c1622);border-color:var(--mark)}
+#returnLab .trsLayer.isHidden button:first-child{opacity:.55}
+#returnLab .trsLayer button{background:transparent;border:none;border-radius:6px;font-size:13px;min-width:0;padding:7px;color:#e7eef9;outline-offset:-2px}
+#returnLab .trsLayer button:first-child{display:flex;align-items:center;text-align:left;gap:8px}
+#returnLab .trsLayer button:hover{background:#85b8ed18}
+#returnLab .trsLayer b{width:27px;height:27px;border-radius:50%;border:1px solid var(--mark);color:var(--mark);font:600 13px var(--mono);display:grid;place-items:center;flex-shrink:0}
+#returnLab .trsLayer span,#returnLab .trsLayer small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#returnLab .trsLayer small{font:11px var(--mono);color:#b2c3d8;margin-top:2px}
+#returnLab .trsLayer button:last-child{color:var(--mark);font-size:17px;padding:4px}
+#returnLab .trsOrder{display:grid;grid-template-columns:1fr 1fr auto auto;gap:4px}
+#returnLab .trsOrder button{padding:5px 5px;font-size:11px}
+#returnLab .trsSpacing{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:7px;align-items:center;margin:8px 0}
+#returnLab .trsSpacing label{margin:0}
+#returnLab .trsPresets{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:9px}
+#returnLab .trsPresets button{padding:6px 4px}
+#returnLab .trsLayers p,#returnLab .trsEditor p{font-size:11px;line-height:1.48;color:#aec3d6}
+#returnLab #trEdStatus{margin-top:10px;color:var(--teal)}
+#returnLab #trEdStatus:empty{display:none}
+#returnLab .trsEditor #trRestore{font-size:11px;padding:4px 8px}
+#returnLab .trsName{margin:12px 0 10px}
+#returnLab .trsName input,#returnLab .trsSpacing input,#returnLab .trsField input[type=number]{min-width:0;height:29px;background:#0a121e;padding:4px 6px;border-color:#2d4155;font:12px var(--mono)}
+#returnLab .trsName input[type=color]{width:32px;cursor:pointer;padding:2px}
+#returnLab #trLayerName{font:13px "Segoe UI",sans-serif;flex:1}
+#returnLab .trsKinds{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#returnLab .trsKinds label{display:flex;align-items:center;gap:6px;margin:0}
+#returnLab .trsKinds input{accent-color:var(--teal);margin:0}
+#returnLab .trsField{display:grid;grid-template-columns:minmax(0,1fr) 79px 11px;align-items:center;gap:4px;margin:6px 0}
+#returnLab .trsField>label{margin:0}
+#returnLab .trsField>span{font:12px var(--mono);color:var(--dim)}
+#returnLab .trsField input[type=number]{height:24px;padding:0 3px;text-align:right}
+#returnLab .trsField input[type=range]{grid-column:1/-1;margin:0;height:12px}
+#returnLab .trsEditor summary{cursor:pointer;font-size:10px;margin-top:13px;color:#a7c2d9}
+#returnLab .trsEditor summary:hover{color:var(--teal)}
+#returnLab .trsHelp{padding:11px 14px}
+#returnLab .trsHelp summary{cursor:pointer}
+#returnLab .trsHelp p{margin:8px 0}
+#returnLab #trSpan,#returnLab #trLayerNow{font:11px var(--mono);color:#a7c0d8;margin-top:10px}
+#shellOptions:has(#stackJump){flex-wrap:wrap}
+#stackJump{color:var(--teal)}
+@media(max-width:1240px){
+ #returnLab.trStacked .trGrid{grid-template-columns:216px minmax(0,1fr) 228px;gap:8px}
+ #returnLab.trStacked .trCard{padding:11px}
+ #returnLab.trStacked .trPad button{padding:5px 7px}
+ #returnLab.trStacked .trsPresets button,#returnLab.trStacked .trsPair select{font-size:11px}
+}
+@media(max-width:1020px){
+ #returnLab.trStacked .trGrid{grid-template-columns:1fr 1fr;display:grid}
+ #returnLab.trStacked .trGrid>div.trColumn{display:contents}
+ #returnLab.trStacked .trVista{grid-column:1/-1;grid-row:1}
+ #returnLab.trStacked .trsHelp{grid-column:1/-1;order:2}
+ #returnLab.trStacked .trStage{height:clamp(360px,52dvh,580px)}
+ #returnLab.trStacked .trsEditor{order:1}
+}
+@media(max-width:590px){
+ #returnLab.trStacked .trGrid{grid-template-columns:minmax(0,1fr)}
+ #returnLab.trStacked .trStage{height:clamp(290px,40dvh,420px);min-height:280px}
+ #returnLab.trStacked .trChecks label{font-size:11px}
+ #returnLab.trStacked .trPad button{padding:5px 7px;font-size:11px}
+ #returnLab.trStacked .trPad{justify-content:flex-start}
+ #returnLab.trStacked .trsCamera{order:1;width:100%;gap:5px}
+ #returnLab.trStacked #trNow{margin-left:auto;font-size:11px}
+ #returnLab.trStacked #trToolHint{margin:0}
+ #returnLab.trStacked .trChecks{gap:7px}
+ #returnLab.trStacked .trPlayer{gap:4px}
+ #returnLab.trStacked .trPlayer select{width:61px}
+ #returnLab.trStacked .trHeader div.trFlex{gap:4px}
+ #returnLab.trStacked .trsFiles{order:1}
+ #returnLab.trStacked .trHeader button{padding:6px 7px}
+}
+
+
+@media(max-width:1020px) and (min-height:700px){
+ #returnLab.trStacked .trVista{position:sticky;top:0;z-index:1;box-shadow:0 4px 12px #0509147a}
+ #returnLab.trStacked .trStage{height:clamp(250px,34dvh,440px);min-height:250px}
+ #returnLab.trStacked .trsHelp,#returnLab.trStacked :is(input,button,summary,select){scroll-margin-top:calc(34dvh + 215px)}
+}
+
+
+/* Grid controls operate in the same common world as direct layer editing. */
+#returnLab .trsPlane{display:none}
+#returnLab.trStacked .trsPlane{display:flex;align-items:center;flex-wrap:wrap;padding:7px 13px;gap:12px;background:#0e1c2a}
+#returnLab .trsPlane label{display:flex;align-items:center;gap:6px;margin:0;white-space:nowrap}
+#returnLab .trsPlane input{margin:0;accent-color:var(--teal)}
+#returnLab .trsPlane select{padding:4px 6px;width:auto;min-width:106px;margin:0}
+#returnLab #trShowing{margin-left:auto;font-size:11px;color:#acceea}
+#returnLab.trStacked .trStage{height:clamp(415px,calc(100dvh - 358px),920px)}
+#returnLab .trsDials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#returnLab .trsDials label{margin:8px 0 0;font-size:11px}
+#returnLab .trsDials input{width:100%;min-width:0;height:28px;margin:3px 0 0;background:#0a121e;padding:3px 6px;border-color:#2d4155;font:12px var(--mono)}
+#returnLab .trsPitches{grid-template-columns:repeat(2,minmax(0,1fr))}
+#returnLab #trBuild,#returnLab #trOriginal{width:100%;margin-top:8px;padding:5px;font-size:12px}
+#returnLab #trOriginal{background:#192434;border-color:#405570;color:#d0e1f3}
+#returnLab #trOriginal:hover{background:#23364a}
+#returnLab #trCube,#returnLab #trSix{padding:7px 6px;color:#a6ffef;border-color:#307d75;background:#123134;font-weight:600}
+#returnLab #trCube:hover,#returnLab #trSix:hover{background:#1c4746}
+#returnLab .trsDivider{border-bottom:1px solid var(--line2);margin:13px 0}
+#returnLab .trsLayers #trLayerList{max-height:clamp(108px,calc(100dvh - 764px),252px)}
+#returnLab .trsLayers #trEdStatus{margin:5px 0 0;font-size:11px}
+@media(max-width:1020px){
+ #returnLab.trStacked .trStage{height:clamp(260px,32dvh,560px);min-height:260px}
+ #returnLab.trStacked .trsHelp,#returnLab.trStacked :is(input,button,summary,select){scroll-margin-top:calc(32dvh + 272px)}
+}
+@media(max-width:590px){
+ #returnLab.trStacked .trsPlane{gap:7px 10px;padding:6px 8px}
+ #returnLab.trStacked .trsPlane :is(select,label){font-size:11px}
+ #returnLab.trStacked #trShowing{margin-left:0}
+ #returnLab.trStacked .trStage{height:clamp(215px,30dvh,385px);min-height:215px}
+}
+
+/* Guided inter-layer seed collisions */
+#returnLab #trNextHit{padding:5px 9px;font-size:12px;background:#352c1d;border-color:#83652b;color:#ffe3a0}
+#returnLab #trNextHit:hover{background:#4a3b20}
+#returnLab #trHitReport{font:11px var(--mono);color:#a4bbce}
+#returnLab #trHitReport.trImpactHot{color:#ffdd81}
+#returnLab #trImpactDetail{color:#f7d998;min-height:2.4em}
+#returnLab.trStacked .trsPlane{gap:7px 10px;min-height:42px}
+@media(max-width:800px){#returnLab.trStacked #trHitReport{font-size:10px}}
+
+#returnLab #trOverlap{width:100%;margin:6px 0 1px;padding:5px;font-size:12px;color:#ffe1a0;border-color:#786539;background:#30291c}
+#returnLab #trOverlap:hover{background:#493a1f}

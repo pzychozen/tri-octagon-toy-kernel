@@ -665,3 +665,7 @@ public import TriOctagon.SignedPins
 public import TriOctagon.TwoClocks
 public import TriOctagon.HoldSignal
 public import TriOctagon.InnerSurvey
+public import TriOctagon.StackGrid
+public import TriOctagon.StackContact
+public import TriOctagon.StackImpulse
+public import TriOctagon.StackGuide

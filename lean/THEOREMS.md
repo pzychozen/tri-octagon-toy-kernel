@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5513 named public theorems in 665 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5572 named public theorems in 669 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -6614,6 +6614,77 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.Stability.neutral_iff`](TriOctagon/Stability.lean#L92)
 - [`TriOctagon.Stability.fixture`](TriOctagon/Stability.lean#L108)
 - [`TriOctagon.Stability.frequency`](TriOctagon/Stability.lean#L115)
+
+## StackContact · 20
+
+- [`TriOctagon.StackContact.relative_chord`](TriOctagon/StackContact.lean#L24)
+- [`TriOctagon.StackContact.coefficients`](TriOctagon/StackContact.lean#L40)
+- [`TriOctagon.StackContact.speed_nonneg`](TriOctagon/StackContact.lean#L47)
+- [`TriOctagon.StackContact.approaching_moves`](TriOctagon/StackContact.lean#L51)
+- [`TriOctagon.StackContact.completed_square`](TriOctagon/StackContact.lean#L62)
+- [`TriOctagon.StackContact.strict_det`](TriOctagon/StackContact.lean#L69)
+- [`TriOctagon.StackContact.tangent`](TriOctagon/StackContact.lean#L75)
+- [`TriOctagon.StackContact.separating`](TriOctagon/StackContact.lean#L81)
+- [`TriOctagon.StackContact.overlap`](TriOctagon/StackContact.lean#L84)
+- [`TriOctagon.StackContact.stable_root`](TriOctagon/StackContact.lean#L89)
+- [`TriOctagon.StackContact.root_hit`](TriOctagon/StackContact.lean#L101)
+- [`TriOctagon.StackContact.before`](TriOctagon/StackContact.lean#L111)
+- [`TriOctagon.StackContact.unique`](TriOctagon/StackContact.lean#L126)
+- [`TriOctagon.StackContact.entry_iff`](TriOctagon/StackContact.lean#L138)
+- [`TriOctagon.StackContact.geometric_entry`](TriOctagon/StackContact.lean#L176)
+- [`TriOctagon.StackContact.filtered`](TriOctagon/StackContact.lean#L190)
+- [`TriOctagon.StackContact.clipped`](TriOctagon/StackContact.lean#L196)
+- [`TriOctagon.StackContact.normal_nonzero`](TriOctagon/StackContact.lean#L214)
+- [`TriOctagon.StackContact.grazing_example`](TriOctagon/StackContact.lean#L221)
+- [`TriOctagon.StackContact.grazing_filter`](TriOctagon/StackContact.lean#L232)
+
+## StackGrid · 23
+
+- [`TriOctagon.StackGrid.mirror`](TriOctagon/StackGrid.lean#L24)
+- [`TriOctagon.StackGrid.centered_sum`](TriOctagon/StackGrid.lean#L31)
+- [`TriOctagon.StackGrid.pitch_difference`](TriOctagon/StackGrid.lean#L37)
+- [`TriOctagon.StackGrid.adjacent`](TriOctagon/StackGrid.lean#L42)
+- [`TriOctagon.StackGrid.spacing`](TriOctagon/StackGrid.lean#L48)
+- [`TriOctagon.StackGrid.strict_order`](TriOctagon/StackGrid.lean#L54)
+- [`TriOctagon.StackGrid.span_guard`](TriOctagon/StackGrid.lean#L60)
+- [`TriOctagon.StackGrid.rounded_spacing`](TriOctagon/StackGrid.lean#L72)
+- [`TriOctagon.StackGrid.side_eq`](TriOctagon/StackGrid.lean#L86)
+- [`TriOctagon.StackGrid.axial_eq`](TriOctagon/StackGrid.lean#L91)
+- [`TriOctagon.StackGrid.both_views`](TriOctagon/StackGrid.lean#L95)
+- [`TriOctagon.StackGrid.side_depth`](TriOctagon/StackGrid.lean#L100)
+- [`TriOctagon.StackGrid.axial_depth`](TriOctagon/StackGrid.lean#L111)
+- [`TriOctagon.StackGrid.side_sites`](TriOctagon/StackGrid.lean#L122)
+- [`TriOctagon.StackGrid.axial_sites`](TriOctagon/StackGrid.lean#L138)
+- [`TriOctagon.StackGrid.cube`](TriOctagon/StackGrid.lean#L154)
+- [`TriOctagon.StackGrid.tube_diameter`](TriOctagon/StackGrid.lean#L171)
+- [`TriOctagon.StackGrid.outer_diameter`](TriOctagon/StackGrid.lean#L177)
+- [`TriOctagon.StackGrid.overlap_pitches`](TriOctagon/StackGrid.lean#L187)
+- [`TriOctagon.StackGrid.vertical_threshold`](TriOctagon/StackGrid.lean#L194)
+- [`TriOctagon.StackGrid.ordinary_clearance`](TriOctagon/StackGrid.lean#L200)
+- [`TriOctagon.StackGrid.guide_band`](TriOctagon/StackGrid.lean#L211)
+- [`TriOctagon.StackGrid.guide_clearance`](TriOctagon/StackGrid.lean#L217)
+
+## StackGuide · 6
+
+- [`TriOctagon.StackGuide.endpoints`](TriOctagon/StackGuide.lean#L24)
+- [`TriOctagon.StackGuide.remaining`](TriOctagon/StackGuide.lean#L29)
+- [`TriOctagon.StackGuide.deficit`](TriOctagon/StackGuide.lean#L36)
+- [`TriOctagon.StackGuide.envelope`](TriOctagon/StackGuide.lean#L42)
+- [`TriOctagon.StackGuide.peak_iff`](TriOctagon/StackGuide.lean#L53)
+- [`TriOctagon.StackGuide.duration_cap`](TriOctagon/StackGuide.lean#L70)
+
+## StackImpulse · 10
+
+- [`TriOctagon.StackImpulse.unit_normal`](TriOctagon/StackImpulse.lean#L37)
+- [`TriOctagon.StackImpulse.momentum`](TriOctagon/StackImpulse.lean#L41)
+- [`TriOctagon.StackImpulse.tangential`](TriOctagon/StackImpulse.lean#L45)
+- [`TriOctagon.StackImpulse.restitution`](TriOctagon/StackImpulse.lean#L50)
+- [`TriOctagon.StackImpulse.separating`](TriOctagon/StackImpulse.lean#L58)
+- [`TriOctagon.StackImpulse.energy_loss`](TriOctagon/StackImpulse.lean#L63)
+- [`TriOctagon.StackImpulse.closing_loss`](TriOctagon/StackImpulse.lean#L76)
+- [`TriOctagon.StackImpulse.nonincrease`](TriOctagon/StackImpulse.lean#L81)
+- [`TriOctagon.StackImpulse.strict_loss`](TriOctagon/StackImpulse.lean#L87)
+- [`TriOctagon.StackImpulse.elastic`](TriOctagon/StackImpulse.lean#L94)
 
 ## StagedRank · 24
 

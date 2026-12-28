@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[Layer stacks and guided collisions](STACK.md) adds 59 results on grid projections, clearance, first contact, equal-mass impact and the return to the guide. A near-tangent example shows exactly where the numerical filter can suppress a real crossing.
+
 [When to ask again](INQUIRY.md) connects 40 new results to NGI 25–28. It covers the memory of excluded delays, forecasts, the price of a report and the letter missing from a synchronized playback.
 
 [Missed contacts and mirrored packets](RECOVERY.md) adds 22 results for NGI 22. See how a repeated lower pin constrains two signs and when a missing reversal can be reconstructed.

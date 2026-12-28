@@ -128,6 +128,10 @@ function tab(name,flowView,link){
   }).catch(err=>notice('Math atlas • '+err.message))
 }
 all('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab))
+$('stackJump').onclick=()=>{
+  history.replaceState(null,'','#stack')
+  tab('returnLab')
+}
 $('cubeJump').onclick=()=>tab('observations','cube')
 $('rtOrdering').onclick=()=>tab('observations','order')
 $('rtAveraging').onclick=()=>tab('observations','averaging')
@@ -525,7 +529,7 @@ async function main(){
   configure();refresh(init.runs)
   const live=runs.find(r=>r.key==='live'&&r.status==='complete')
   if(live)await loadRun(live.id)
-  if(location.hash==='#return')tab('returnLab')
+  if(location.hash==='#return'||location.hash==='#stack')tab('returnLab')
   if(location.hash==='#focus')tab('focus')
   if(location.hash==='#water')tab('water')
   if(location.hash==='#sims'&&tools.sims_ensemble)tab('sims')
@@ -542,7 +546,7 @@ async function main(){
   const isAtlas=()=>/^#atlas(?:-|$)/.test(location.hash)
   window.addEventListener('hashchange',()=>{
     const view=location.hash.slice(1)
-    if(view==='return')tab('returnLab')
+    if(view==='return'||view==='stack')tab('returnLab')
     if(view==='focus')tab('focus')
     if(isAtlas())tab('atlas',view.slice(6))
     if(instruments.includes(view))tab('observations',view)
@@ -551,6 +555,6 @@ async function main(){
   if(isAtlas())tab('atlas',location.hash.slice(7))
   const current=runs.find(r=>['running','stopping'].includes(r.status))
   if(current)await follow(current.id,current.key)
-  else if(!live&&!instrument&&!isAtlas()&&!['#ordering','#probe','#retention','#focus','#return'].includes(location.hash))await start('live')
+  else if(!live&&!instrument&&!isAtlas()&&!['#ordering','#probe','#retention','#focus','#return','#stack'].includes(location.hash))await start('live')
 }
 main().catch(e=>{notice(e.message);$('empty').textContent=e.message})
