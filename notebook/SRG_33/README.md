@@ -30,6 +30,12 @@ The lattice reflection and a shift by eleven recover the zeta mirror at one half
 
 The first shared height is the first Euler overcount after taking the square root exactly when the shortest permitted side is composite. At the first overcount the radius gap is always half the squared step. Eight alone makes the height one greater than that gap. The pair 3 and 11 wins at both steps 16 and 32.
 
+### Four starts, three starts and the next step
+
+[When the inner marks meet](euler/transitions/README.md) · [Compare neighbouring steps](euler/transitions/compare.html) · [Search results](euler/transitions/summary.md) · [Lean proofs](../../lean/SRG_TRANSITIONS.md)
+
+At every square minus two the inner marks are one step away from the axis. At the next step they coincide. The comparison of 322 with all later steps gives seven smaller positive horizontal separations and 51 smaller positive vertical shortfalls. The marks reopen at 441 with separation 63².
+
 ## Earlier papers
 
 1. [Three starting points, one observable height](height/three_starts.pdf) · 15 pages · [Source](height/three_starts.tex) and [addendum](height/addendum.tex). Pages 9–15 ask how to measure the zeros, test the two circles and octagon, and give a return path where the division of a fixed product really is hidden. A quadratic term of any positive strength breaks the agreement on the fourth reading of a single pulse.

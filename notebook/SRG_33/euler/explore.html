@@ -29,6 +29,7 @@ svg{display:block;width:100%;margin:10px auto}svg text{font:14px system-ui,sans-
 <p class="sm">Each panel uses its own scale. Each <span class="dot">dot</span> marks an ordered start. A centered split has one dot. On narrow arcs, dots can overlap.</p>
 <p class="note" id="pair"></p>
 <p id="gap"></p>
+<p><a id="zoom" href="transitions/compare.html">Enlarge the inner marks and scan smaller gaps →</a></p>
 <details><summary>How the counts work</summary>
 <p>Use the lengths 1 + <i>K</i>i for positive integers i. A length is an atom if it has no nontrivial split into permitted lengths. The diagrams show radii (a + b)/2 and height √(ab) on the shared horizontal line. Reversing the split moves the dot across the central axis.</p>
 <p>For geometry, take the closest divisor pair s, t of <i>K</i> + 1. The first shared product is (<i>K</i> + 1)(<i>K</i> + s)(<i>K</i> + t). For the atom product, choose u and v between 2 and <i>K</i> − 1 with uv ≡ 1 modulo <i>K</i>. Minimize uv(<i>K</i> + u)(<i>K</i> + v).</p>
@@ -76,11 +77,12 @@ function render(k){
  el('summary').innerHTML='<div class="calc">'+(match?'The two events coincide.':'The shared height comes first.')+'</div>'+(k+1)+(match?' is composite. Its closest factors are '+s+' and '+t+'.':' is prime. Regrouping the same atoms gives the first two radii.');
  panel('geometry',G,geo,match,k);panel('euler',E,atom,true,k);
  el('pair').innerHTML='<b>Winning inverse pair</b> &nbsp; '+u+' × '+v+' = '+fmt(u*v)+' ≡ 1 (mod '+k+'). &nbsp; <b>Radius gap</b> &nbsp; '+fmt(radius(atom[0]))+' − '+fmt(radius(atom[1]))+' = '+fmt(k*k/2)+'.';
+ el('zoom').href='transitions/compare.html#'+k;
  const g=k*k/2;
  el('gap').innerHTML='<b>Is the height one more than the gap?</b> &nbsp; '+(4*E===(k*k+2)**2?'Yes. At step eight, 33 = 32 + 1. This is the unique case.':'No. Compare √'+fmt(E)+' with '+fmt(g+1)+'.')+' &nbsp; <a href="successor.pdf">Read the proof</a>';
  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.textContent)===k)));
 }
-for(const n of [3,4,5,8,16,24,32,336]){
+for(const n of [3,4,5,8,16,24,32,322,336,440,441,599]){
  const b=document.createElement('button');b.textContent=n;b.onclick=()=>{el('k').value=n;render(n)};el('fast').append(b);
 }
 el('k').oninput=e=>{if(e.target.validity.valid&&e.target.value)render(+e.target.value)};

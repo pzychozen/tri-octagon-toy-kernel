@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[When the inner marks meet](SRG_TRANSITIONS.md) classifies geometric transitions, proves the two distance cutoffs after 322 and identifies the first square step with a nontrivial square quotient.
+
 [When does the Euler product overcount?](SRG_EULER.md) proves the first duplicated coefficient and shows why the height exceeds the radius gap by one only at step eight.
 
 [Where the mirror sits](SRG_IIIB.md) checks the period-22 argument under explicit analytic hypotheses, moving observers and finite Gram tests.

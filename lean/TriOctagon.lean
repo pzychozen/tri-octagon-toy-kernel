@@ -693,3 +693,10 @@ public import TriOctagon.SRGMovingObserver
 public import TriOctagon.SRGGram
 public import TriOctagon.SRGEuler
 public import TriOctagon.SRGSuccessor
+public import TriOctagon.SRGInnerGap
+public import TriOctagon.SRGEulerGap
+public import TriOctagon.SRGTransition
+public import TriOctagon.SRGReopening
+public import TriOctagon.SRGVerticalGap
+public import TriOctagon.SRGVerticalPrime
+public import TriOctagon.SRGVerticalEuler

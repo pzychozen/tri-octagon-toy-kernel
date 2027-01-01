@@ -11,6 +11,10 @@ The original PDF's closing Lean status records the submission date. **The later 
 
 The [independent argument](FIRST_OVERCOUNT.md) takes a common ordinary prime from two different atom lists. It also describes the signed Euler corrections. For three primes, these include the negative Catalan sequence. The formal series identities about later corrections have separate written proofs and integer checks.
 
+## Consecutive steps
+
+[When the inner marks meet](transitions/README.md) examines the four-to-three transition at 322 → 323 and the reopening at 441. [Compare three steps](transitions/compare.html), filter the gaps and enlarge the inner marks. The [proof map](../../../lean/SRG_TRANSITIONS.md) gives the exact scope of each result.
+
 ## Reproduce the integer checks
 
 Use a copy of this folder, since check.py regenerates results.csv. The calculations use the Python standard library with assertions enabled.
