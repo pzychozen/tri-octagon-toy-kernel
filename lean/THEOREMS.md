@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5987 named public theorems in 691 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **6039 named public theorems in 693 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -6245,6 +6245,49 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SRGContrast.shift_tower`](TriOctagon/SRGContrast.lean#L223)
 - [`TriOctagon.SRGContrast.three_readings`](TriOctagon/SRGContrast.lean#L230)
 
+## SRGEuler · 40
+
+- [`TriOctagon.SRGEuler.parts`](TriOctagon/SRGEuler.lean#L21)
+- [`TriOctagon.SRGEuler.nonempty_prod`](TriOctagon/SRGEuler.lean#L24)
+- [`TriOctagon.SRGEuler.atom_list`](TriOctagon/SRGEuler.lean#L35)
+- [`TriOctagon.SRGEuler.sum_equal`](TriOctagon/SRGEuler.lean#L44)
+- [`TriOctagon.SRGEuler.mem_pair`](TriOctagon/SRGEuler.lean#L53)
+- [`TriOctagon.SRGEuler.unique_below`](TriOctagon/SRGEuler.lean#L58)
+- [`TriOctagon.SRGEuler.lower`](TriOctagon/SRGEuler.lean#L112)
+- [`TriOctagon.SRGEuler.pair_over`](TriOctagon/SRGEuler.lean#L118)
+- [`TriOctagon.SRGEuler.eight_over`](TriOctagon/SRGEuler.lean#L127)
+- [`TriOctagon.SRGEuler.first_over_eight`](TriOctagon/SRGEuler.lean#L132)
+- [`TriOctagon.SRGEuler.only_two`](TriOctagon/SRGEuler.lean#L140)
+- [`TriOctagon.SRGEuler.correction`](TriOctagon/SRGEuler.lean#L160)
+- [`TriOctagon.SRGEuler.normal_form`](TriOctagon/SRGEuler.lean#L163)
+- [`TriOctagon.SRGEuler.prime_factor_atom`](TriOctagon/SRGEuler.lean#L167)
+- [`TriOctagon.SRGEuler.common_prime`](TriOctagon/SRGEuler.lean#L186)
+- [`TriOctagon.SRGEuler.prime_forbidden`](TriOctagon/SRGEuler.lean#L199)
+- [`TriOctagon.SRGEuler.over_at_first_iff`](TriOctagon/SRGEuler.lean#L221)
+- [`TriOctagon.SRGEuler.trade_size`](TriOctagon/SRGEuler.lean#L234)
+- [`TriOctagon.SRGEuler.trade_lower`](TriOctagon/SRGEuler.lean#L239)
+- [`TriOctagon.SRGEuler.member_mod`](TriOctagon/SRGEuler.lean#L258)
+- [`TriOctagon.SRGEuler.relprime`](TriOctagon/SRGEuler.lean#L268)
+- [`TriOctagon.SRGEuler.forbidden_gcd`](TriOctagon/SRGEuler.lean#L273)
+- [`TriOctagon.SRGEuler.divides_prod`](TriOctagon/SRGEuler.lean#L283)
+- [`TriOctagon.SRGEuler.candidate_over`](TriOctagon/SRGEuler.lean#L287)
+- [`TriOctagon.SRGEuler.prime_in_list`](TriOctagon/SRGEuler.lean#L321)
+- [`TriOctagon.SRGEuler.class_gap`](TriOctagon/SRGEuler.lean#L334)
+- [`TriOctagon.SRGEuler.least_residue`](TriOctagon/SRGEuler.lean#L339)
+- [`TriOctagon.SRGEuler.strict_factor`](TriOctagon/SRGEuler.lean#L352)
+- [`TriOctagon.SRGEuler.product_member`](TriOctagon/SRGEuler.lean#L362)
+- [`TriOctagon.SRGEuler.corner_lower`](TriOctagon/SRGEuler.lean#L368)
+- [`TriOctagon.SRGEuler.first_lower`](TriOctagon/SRGEuler.lean#L426)
+- [`TriOctagon.SRGEuler.inverse_residue_minimum`](TriOctagon/SRGEuler.lean#L471)
+- [`TriOctagon.SRGEuler.exists_first`](TriOctagon/SRGEuler.lean#L487)
+- [`TriOctagon.SRGEuler.first_shared_agrees`](TriOctagon/SRGEuler.lean#L497)
+- [`TriOctagon.SRGEuler.atomic_spacing`](TriOctagon/SRGEuler.lean#L601)
+- [`TriOctagon.SRGEuler.first_over_fiber`](TriOctagon/SRGEuler.lean#L719)
+- [`TriOctagon.SRGEuler.first_over_count`](TriOctagon/SRGEuler.lean#L732)
+- [`TriOctagon.SRGEuler.first_over_two_radii`](TriOctagon/SRGEuler.lean#L758)
+- [`TriOctagon.SRGEuler.inverse_pair_unique`](TriOctagon/SRGEuler.lean#L789)
+- [`TriOctagon.SRGEuler.first_over_exact_two`](TriOctagon/SRGEuler.lean#L850)
+
 ## SRGFirstAtoms · 4
 
 - [`TriOctagon.SRGFirstAtoms.atom_in_gap`](TriOctagon/SRGFirstAtoms.lean#L40)
@@ -6566,6 +6609,21 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SRGSpread.single_mode`](TriOctagon/SRGSpread.lean#L102)
 - [`TriOctagon.SRGSpread.fourth_power`](TriOctagon/SRGSpread.lean#L108)
 - [`TriOctagon.SRGSpread.decay_suffices`](TriOctagon/SRGSpread.lean#L127)
+
+## SRGSuccessor · 12
+
+- [`TriOctagon.SRGSuccessor.small_inverse`](TriOctagon/SRGSuccessor.lean#L12)
+- [`TriOctagon.SRGSuccessor.odd_descent`](TriOctagon/SRGSuccessor.lean#L33)
+- [`TriOctagon.SRGSuccessor.even_descent`](TriOctagon/SRGSuccessor.lean#L48)
+- [`TriOctagon.SRGSuccessor.balanced_minimum`](TriOctagon/SRGSuccessor.lean#L62)
+- [`TriOctagon.SRGSuccessor.summit`](TriOctagon/SRGSuccessor.lean#L97)
+- [`TriOctagon.SRGSuccessor.gap_plus_one`](TriOctagon/SRGSuccessor.lean#L115)
+- [`TriOctagon.SRGSuccessor.height_identity`](TriOctagon/SRGSuccessor.lean#L133)
+- [`TriOctagon.SRGSuccessor.first_gap`](TriOctagon/SRGSuccessor.lean#L147)
+- [`TriOctagon.SRGSuccessor.sum_33`](TriOctagon/SRGSuccessor.lean#L160)
+- [`TriOctagon.SRGSuccessor.step_sixteen`](TriOctagon/SRGSuccessor.lean#L168)
+- [`TriOctagon.SRGSuccessor.step_thirty_two`](TriOctagon/SRGSuccessor.lean#L184)
+- [`TriOctagon.SRGSuccessor.three_eleven_iff`](TriOctagon/SRGSuccessor.lean#L195)
 
 ## SRGThreeWay · 27
 

@@ -1,0 +1,4 @@
+Nonunits 136 atoms 112
+first duplicate [(33, 33), (9, 121)]
+ordered splits [(9, 121), (33, 33), (121, 9)]
+PASS

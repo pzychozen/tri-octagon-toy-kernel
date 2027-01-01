@@ -2,6 +2,10 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
+**Research supplement · When the Euler product overcounts**
+
+[Original note](SRG_33/euler/SRG_First_Euler_Overcount.pdf) · [Why 32 + 1 singles out eight](SRG_33/euler/successor.pdf) · [Interactive comparison](SRG_33/euler/explore.html) · [Reproducible checks](SRG_33/euler/README.md) · [Lean proofs](../lean/SRG_EULER.md)
+
 **Research supplement · When two radii first share a height**
 
 [Paper III](SRG_33/sharing/paper_III.pdf) · [Shells, signs and spectral tests](SRG_33/shells/addendum_A.pdf) · [Where the mirror sits](SRG_33/mirror/addendum_B.pdf) · [Explorer and reproducible checks](SRG_33/README.md) · [Lean proofs](../lean/SRG_III.md). At step eight the first shared height is the 24th distinct reading.

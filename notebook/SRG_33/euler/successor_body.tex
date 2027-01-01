@@ -1,0 +1,93 @@
+\begin{document}
+\color{ink}\fontsize{11.9}{15.2}\selectfont
+\pdfbookmark[1]{Why 32 + 1 singles out eight}{title}
+{\fontsize{26}{30}\selectfont\bfseries Why 32 + 1 singles out eight\par}
+\vspace{4pt}
+{\sffamily\fontsize{12}{15}\selectfont\color{sea}A characterization by height and radius at the first Euler overcount\par}
+\vspace{7pt}
+{\bfseries Hilmir Frímann Halldórsson}\quad {\small\color{muted}Tri-Octagon research programme}\par
+{\small\color{muted}Geometric question by Hilmir. First overcount note with ChatGPT. Extension and formal verification by Codex.}\par
+\vspace{4pt}
+
+At step eight, drawing all the ordered starts at height 33 gives two concentric semicircles. The difference between their radii is 32. Is this one-unit difference between a height and a gap specific to eight?
+
+\fig{.96}{radii}
+\captext{All lengths use the same unit. The three horizontal marks lie at \(-56,0,56\). Their vertical coordinate is 33. The horizontal bracket measures the difference of the radii.}
+
+\sub{The theorem}
+Let \(H_k=\{1+ki:i\ge0\}\) for an integer \(k\ge3\). Its atoms are the nonunits which cannot split into two nonunits in \(H_k\). Let \(E_k\) be the least integer with two different unordered atom multisets. It is the first coefficient counted twice by the formal Euler product over atoms. At this product let \(\Delta R_k\) be the larger radius minus the smaller. Then
+\[
+ \boxed{\qquad \sqrt{E_k}=\Delta R_k+1\quad\Longleftrightarrow\quad k=8 .\qquad}
+\]
+At eight the equality reads \(33=(65-33)+1\). This statement uses the arithmetic unit of the progression. Rescaling every geometric length by the same factor also rescales the gap and the unit.
+
+\callout{Two circles of twelve divisions and an octagon motivated Hilmir's reading of 32. The theorem derives 32 from two measured radii. Assigning the extra unit to a shared observable reality remains a separate hypothesis.}
+
+\captext{The companion paper \textit{When does the Euler product overcount?} and the independent proof in the repository establish the minimization used on page 2. The proof files are \name{SRGEuler.lean} and \name{SRGSuccessor.lean}.}
+
+\head{01}{The competing inverse pair}
+The first-overcount theorem gives a minimizing pair \(2\le x,y<k,\ xy\equiv1\pmod k\) and exactly two unordered splits
+\[
+ E_k=xy(k+x)(k+y),\qquad
+ \{xy,(k+x)(k+y)\},\quad \{x(k+y),y(k+x)\}.
+\]
+Their sums differ by \(k^2\). Since a radius is half a sum, \(\Delta R_k=k^2/2\).
+
+\sub{An equality forces a balanced inner split}
+Suppose \(\sqrt{E_k}=1+k^2/2\). The square of an odd half-integer is never integral. Write \(k=2n\), \(n\ge2\). Now \(h=2n^2+1\in H_k\) and \((h,h)\) is a split of \(E_k\). Only the second pair can balance, forcing \(x=y=r\) with
+\[
+ r(r+2n)=2n^2+1,\qquad 1<r<n.
+\]
+This equation alone has spurious solutions. At \(k=30\), \(r=11\) gives \(451^2\), yet the admissible pair \(7,13\) gives \(7\cdot37\cdot13\cdot43=144781<451^2\).
+
+\sub{Descent}
+Put \(u=n-r\). Expanding gives \(u^2+n^2=4un+1\). Therefore
+\[
+ v=4u-n\ge0,\qquad u^2=1+nv,\qquad 10u\le3n .
+\]
+Indeed \(u\ge1\) proves the sign. If \(u>3n/10\), then \((10u-3n)(37n-10u)>0\), whereas expansion gives \(-11n^2-100\). If \(u=1\), then \(v=0,\ n=4\) as desired. Suppose \(u>1\), so \(v\ge1\).
+
+\flag{Even \(n\)}Then \(v\) is even and \(u^2\equiv1\pmod {2n}\). Since \(u\le0.3n<r\), the candidate \(u,u\) is strictly smaller. This contradicts minimality.
+
+\flag{Odd \(n\)}Then \(v\) is odd. If \(v=1\), substituting \(n=4u-1\) gives \(u=4,\ n=15\), already excluded by \(7,13\). Otherwise \(v>1\). The relation \(u^2=1+nv\) gives \(\gcd(u,n)=1\). Thus \(v=4u-n\) is coprime to \(n\) and to \(2n=k\). Choose its least positive inverse \(w\) modulo \(k\). We have \(1<w<k\) and \(v\le n/5=k/10\). Consequently
+\[
+ E_k\le v(v+k)w(w+k)<\frac{22}{100}k^4
+       <\left(1+\frac{k^2}{2}\right)^2 ,
+\]
+again a contradiction. Only \(n=4\) remains. Conversely, \(E_8=9\cdot121=33^2\), with radii 65 and 33, which proves the claim.\done
+
+\captext{Lean checks the descent in natural numbers. The equivalent integer equation is \(4E_k=(k^2+2)^2\). The final theorem \name{height\_identity} also checks the real square root formulation.}
+
+\head{02}{Where do 3 and 11 return?}
+The pair \(3,11\) minimizes the inverse-residue formula at exactly two steps. It must satisfy \(k>11\) and \(k\mid 3\cdot11-1=32\). This leaves 16 and 32. At both steps it actually wins.
+
+\tabstart
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Step&First shared square&First overcount&Two splits at the overcount&Radius gap\\
+\midrule
+16&9\,537&16\,929&\(33\cdot513=81\cdot209\)&128\\
+32&49\,665&49\,665&\(33\cdot1505=129\cdot385\)&512\\
+\bottomrule
+\end{tabular}
+\tabend
+
+\pf Write the competing product as
+\(P=xy[xy+k(x+y)+k^2]\).
+For step 16, \(xy\) starts at 17, 33 or at least 49. The prime 17 is impossible with both factors above one. At 33 the only choice is \(3,11\) up to order. At 49 or more, \(x+y\ge14\), so \(P\ge49\cdot529>16929\). For step 32 the first possible value is 33. The next is at least 65, and \(65\cdot32^2>49665\).\done
+
+\sub{A different appearance of 33}
+At step eight the same two ordinary primes generate the first correction to the formal product. Put \(x_n=n^{-s}\). On the support of 3 and 11 alone the total prime count must be even. The quotient of the true series by the product over its three atoms is \(1-x_{1089}\). Adding the ordinary prime 19 gives a richer pattern. Write \(u=x_{33},v=x_{57},w=x_{209}\). On these three primes the quotient is
+\[
+ K=(1+u+v+w)(1-u)(1-v)(1-w).
+\]
+Indeed the parity condition leaves either zero or two odd exponents after removing prime squares. Define \(b_n\) by \(K=\prod_{n>1}(1-x_n)^{b_n}\), coefficient by coefficient. If \(i,j\) are coprime and positive then \(33^i57^j\) is no proper power. The three exponent vectors are independent. Its coefficient in \(\log K\) therefore comes from \(u^iv^j\) alone and equals \(-b_{33^i57^j}\). Hence
+\[
+ b_{33^i57^j}=\frac{(-1)^{i+j}}{i+j}\binom{i+j}{i},
+ \qquad
+ b_{57\cdot1881^m}=-\frac{1}{m+1}\binom{2m}{m}\quad(m\ge1).
+\]
+The negative Catalan numbers already occur on three primes. Taking \(j=3\) and \(i=6m+1\) gives unbounded positive exponents too. Restriction preserves these coefficients in the full series.
+
+\callout{The Lean proofs cover the first overcount, its radii, the one-unit equality and the inverse pair \(3,11\). The signed correction sequence has a separate formal-series argument and integer replay. It makes no assertion about analytic continuation or the Riemann hypothesis.}
+\end{document}

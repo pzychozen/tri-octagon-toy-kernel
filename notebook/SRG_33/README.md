@@ -24,6 +24,12 @@ At the comparison scale, the signed second shell gives −24. Equal weighting of
 
 The lattice reflection and a shift by eleven recover the zeta mirror at one half. The independent interval calculation isolates thirteen zeros of the two targets through height 32. Individual lattice transforms also give counterexamples to a stronger inference from positive shell counts. The observer and Gram tests specify what the measurement loses.
 
+### First overcount in the product over atoms
+
+[Two-page paper](euler/SRG_First_Euler_Overcount.pdf) · [Why 32 + 1 singles out eight](euler/successor.pdf) · [Interactive comparison](euler/explore.html) · [Proof and checks](euler/README.md) · [Lean coverage](../../lean/SRG_EULER.md)
+
+The first shared height is the first Euler overcount after taking the square root exactly when the shortest permitted side is composite. At the first overcount the radius gap is always half the squared step. Eight alone makes the height one greater than that gap. The pair 3 and 11 wins at both steps 16 and 32.
+
 ## Earlier papers
 
 1. [Three starting points, one observable height](height/three_starts.pdf) · 15 pages · [Source](height/three_starts.tex) and [addendum](height/addendum.tex). Pages 9–15 ask how to measure the zeros, test the two circles and octagon, and give a return path where the division of a fixed product really is hidden. A quadratic term of any positive strength breaks the agreement on the fourth reading of a single pulse.

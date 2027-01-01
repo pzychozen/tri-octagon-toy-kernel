@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'">
+<title>When one height counts twice · SRG</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f4;color:#142e3c;font:16px/1.5 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:36px 32px 50px}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header{border-bottom:2px solid #196f68;padding-bottom:12px}.tag,header{font-size:12px;font-weight:720;letter-spacing:1.6px;color:#106860;text-transform:uppercase}
+h1,h2,strong,.calc{font:normal 44px/1.08 Georgia,serif;margin:24px 0 10px}h2{font-size:26px;margin:9px 0}.calc{font-size:24px;margin:0 0 6px}p{margin:6px 0 14px}
+button,input{padding:7px 12px;border:1px solid #a0b6b3;background:#fff;color:inherit;font:inherit;border-radius:6px}button{cursor:pointer}button[aria-pressed=true]{background:#126963;color:white;border-color:#126963}button:hover{border-color:#0a5a56;box-shadow:0 0 0 1px #0a5a56}input{width:99px}nav{margin:24px 0 14px}#fast{display:flex;flex-wrap:wrap;gap:6px}
+#summary{padding:15px 18px;background:#e1f0ea;border-left:4px solid #126963}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 12px}article{background:white;border:1px solid #dadfdc;padding:20px 22px;border-radius:10px;min-width:0}
+svg{display:block;width:100%;margin:10px auto}svg text{font:14px system-ui,sans-serif}.sm{font-size:14px;color:#455d68}.fact{padding:6px 0 7px 12px;border-left:3px solid #126963;margin:6px 0;font-variant-numeric:tabular-nums}.fact.b{border-color:#a54321}summary{cursor:pointer;color:#126963;font-weight:600}details{margin-top:18px;padding:14px 0;border-top:1px solid #b9cac6}a{color:#126963}.note{margin-top:16px}.dot{color:#a54321;font-weight:bold}
+@media(max-width:780px){#fast{display:grid;grid-template-columns:repeat(4,1fr);width:100%}main{padding:20px 14px}h1{font-size:34px}.grid{grid-template-columns:1fr}article{padding:15px}.calc{font-size:22px}.tag,header{font-size:10px}nav{gap:10px}}
+</style>
+</head>
+<body><main>
+<header><span>Tri-Octagon &nbsp; / &nbsp; SRG Paper III</span><span>Interactive figure &nbsp; · &nbsp; Euler product</span></header>
+<h1>When one height counts twice</h1>
+<p>Two radii can share a height. Do they give different lists of atoms?</p>
+<nav aria-label="Step selection"><label>Step <i>K</i> &nbsp;<input id="k" value="8" type="number" min="3" max="1000" step="1" aria-label="Step from 3 to 1000"></label><div id="fast"></div></nav>
+<div id="summary" role="status"></div>
+<div class="grid">
+<article id="geometry"></article>
+<article id="euler"></article>
+</div>
+<p class="sm">Each panel uses its own scale. Each <span class="dot">dot</span> marks an ordered start. A centered split has one dot. On narrow arcs, dots can overlap.</p>
+<p class="note" id="pair"></p>
+<p id="gap"></p>
+<details><summary>How the counts work</summary>
+<p>Use the lengths 1 + <i>K</i>i for positive integers i. A length is an atom if it has no nontrivial split into permitted lengths. The diagrams show radii (a + b)/2 and height √(ab) on the shared horizontal line. Reversing the split moves the dot across the central axis.</p>
+<p>For geometry, take the closest divisor pair s, t of <i>K</i> + 1. The first shared product is (<i>K</i> + 1)(<i>K</i> + s)(<i>K</i> + t). For the atom product, choose u and v between 2 and <i>K</i> − 1 with uv ≡ 1 modulo <i>K</i>. Minimize uv(<i>K</i> + u)(<i>K</i> + v).</p>
+<p>The figure evaluates these theorems with exact integer products for steps 3 to 1,000. Heights with irrational square roots are rounded for display. The separate Python replay checks the coefficients directly.</p>
+<p><a href="SRG_First_Euler_Overcount.pdf">Two-page paper</a> · <a href="FIRST_OVERCOUNT.md">Independent proof and corrections</a> · <a href="README.md">Reproduction</a></p>
+</details></main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString('en-US',{maximumFractionDigits:3});
+const radius=p=>(p[0]+p[1])/2;
+function solve(k){
+ let d=k+1,s=Math.floor(Math.sqrt(d));while(d%s)s--;const t=d/s;
+ let u,v,E=Infinity;
+ for(let i=2;i<k;i++)for(let j=i;j<k;j++)if((i*j)%k===1){
+   const q=i*j*(k+i)*(k+j);if(q<E){E=q;u=i;v=j;}
+ }
+ const G=d*(k+s)*(k+t);
+ return {k,G,E,u,v,s,t,geo:[[d,(k+s)*(k+t)],[d+k*s,d+k*t]],atom:[[u*v,(k+u)*(k+v)],[u*(k+v),v*(k+u)]]};
+}
+function diagram(n,pairs){
+ const scale=184/radius(pairs[0]),y=204-scale*Math.sqrt(n);
+ let svg='<svg viewBox="0 0 400 235" role="img" aria-label="Two concentric semicircles sharing a height at the marked splits"><path d="M10 204H390 M200 8V204" fill="none" stroke="#bacbc7"/>';
+ svg+='<path d="M10 '+y+'H390" stroke="#638087" stroke-dasharray="4 4"/>';
+ pairs.forEach((pair,i)=>{
+   const color=i?'#a54321':'#126963', r=scale*radius(pair);
+   svg+='<path fill="none" stroke="'+color+'" stroke-width="2" d="M'+(200-r)+' 204a'+r+' '+r+' 0 0 1 '+(2*r)+' 0"/>';
+   const x=(pair[1]-pair[0])*scale/2;
+   for(const q of new Set([200-x,200+x]))svg+='<circle cx="'+q+'" cy="'+y+'" r="4.3" fill="'+color+'" stroke="white" stroke-width="1.2"/>';
+ });
+ const marks=pairs[1][0]===pairs[1][1]?3:4;
+ return svg+'<text x="200" y="227" fill="#455d68" text-anchor="middle">'+marks+' ordered starts</text></svg>';
+}
+function panel(id,n,pairs,match,k){
+ const h=Math.sqrt(n);
+ const title=id==='geometry'?'First shared height':'First Euler overcount';
+ const heading=id==='geometry'?'01 · Geometry':'02 · Atom product';
+ let s='<div class="tag">'+heading+'</div><h2>'+title+'</h2><p class="sm">Height '+(Number.isInteger(h)?'':'≈ ')+fmt(h)+' &nbsp; · &nbsp; Product '+fmt(n)+'</p>'+diagram(n,pairs);
+ for(let i=0;i<2;i++)s+='<div class="fact '+(i?'b':'')+'"><div class="row"><b>'+pairs[i].map(fmt).join(' × ')+'</b><span>R = '+fmt(radius(pairs[i]))+'</span></div></div>';
+ s+='<p class="sm">'+(match?'Two atom lists, one for each radius.':'Both give the atom list {'+[k+1,k+1,2*k+1].map(fmt).join(', ')+'}.')+'</p>';
+ el(id).innerHTML=s;
+}
+function render(k){
+ const {G,E,u,v,s,t,geo,atom}=solve(k),match=G===E;
+ el('summary').innerHTML='<div class="calc">'+(match?'The two events coincide.':'The shared height comes first.')+'</div>'+(k+1)+(match?' is composite. Its closest factors are '+s+' and '+t+'.':' is prime. Regrouping the same atoms gives the first two radii.');
+ panel('geometry',G,geo,match,k);panel('euler',E,atom,true,k);
+ el('pair').innerHTML='<b>Winning inverse pair</b> &nbsp; '+u+' × '+v+' = '+fmt(u*v)+' ≡ 1 (mod '+k+'). &nbsp; <b>Radius gap</b> &nbsp; '+fmt(radius(atom[0]))+' − '+fmt(radius(atom[1]))+' = '+fmt(k*k/2)+'.';
+ const g=k*k/2;
+ el('gap').innerHTML='<b>Is the height one more than the gap?</b> &nbsp; '+(4*E===(k*k+2)**2?'Yes. At step eight, 33 = 32 + 1. This is the unique case.':'No. Compare √'+fmt(E)+' with '+fmt(g+1)+'.')+' &nbsp; <a href="successor.pdf">Read the proof</a>';
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.textContent)===k)));
+}
+for(const n of [3,4,5,8,16,24,32,336]){
+ const b=document.createElement('button');b.textContent=n;b.onclick=()=>{el('k').value=n;render(n)};el('fast').append(b);
+}
+el('k').oninput=e=>{if(e.target.validity.valid&&e.target.value)render(+e.target.value)};
+el('k').onchange=e=>{if(!e.target.value||!e.target.validity.valid){e.target.value=8;render(8)}};
+render(8);
+</script></body></html>

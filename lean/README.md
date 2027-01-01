@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[When does the Euler product overcount?](SRG_EULER.md) proves the first duplicated coefficient and shows why the height exceeds the radius gap by one only at step eight.
+
 [Where the mirror sits](SRG_IIIB.md) checks the period-22 argument under explicit analytic hypotheses, moving observers and finite Gram tests.
 
 [First shared heights and spectral tests](SRG_III.md) covers the closest factor pair, the unique first rank of 24, signed angular flags and finite trace criteria.

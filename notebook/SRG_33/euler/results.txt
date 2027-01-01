@@ -1,0 +1,14 @@
+k  geometry-square   overcount  r  t
+3 100 100 2 2
+4 225 441 3 3
+5 336 336 2 3
+6 637 3025 5 5
+8 1089 1089 3 3
+10 2541 4641 3 7
+12 4225 7225 5 5
+16 9537 16929 3 11
+336 76431937 238918849 41 41
+Checked all first fibres for 3 <= k <= 1000. Independent sieve to n for k <= 16.
+H8 first corrections [(1089, 1), (1881, 1), (3249, 1), (3465, 1), (4225, 1), (4257, 1), (5841, 1), (5985, 1)]
+H8 first double exponent (21945, 2), first negative (62073, -1)
+PASS

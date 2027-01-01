@@ -691,3 +691,5 @@ public import TriOctagon.SRGAngularFlags
 public import TriOctagon.SRGMirror
 public import TriOctagon.SRGMovingObserver
 public import TriOctagon.SRGGram
+public import TriOctagon.SRGEuler
+public import TriOctagon.SRGSuccessor
