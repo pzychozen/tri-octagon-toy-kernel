@@ -24,6 +24,12 @@ At the comparison scale, the signed second shell gives −24. Equal weighting of
 
 The lattice reflection and a shift by eleven recover the zeta mirror at one half. The independent interval calculation isolates thirteen zeros of the two targets through height 32. Individual lattice transforms also give counterexamples to a stronger inference from positive shell counts. The observer and Gram tests specify what the measurement loses.
 
+### Addendum D · Moving weights and arithmetic correlations
+
+[Paper](addendum_D/addendum_D.pdf) · [GPU comparison](addendum_D/scale.html) · [Results and replay](addendum_D/README.md) · [Lean coverage](../../lean/SRG_IIID.md)
+
+On a second trained-reader replay, six readings suffice to reject all four pairs under preservation of their instantaneous similarities. The separate positive moment model has an explicit interpolation error. Retaining its original infinite tail forces a raw lag error above 0.0000046 by lag 59,999. The [growth analysis](addendum_D/analytic_review.md) tests the next family of proposed corrections. The intervening clock study C remains a separate working note.
+
 ### First overcount in the product over atoms
 
 [Two-page paper](euler/SRG_First_Euler_Overcount.pdf) · [Why 32 + 1 singles out eight](euler/successor.pdf) · [Interactive comparison](euler/explore.html) · [Proof and checks](euler/README.md) · [Lean coverage](../../lean/SRG_EULER.md)

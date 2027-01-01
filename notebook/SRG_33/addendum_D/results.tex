@@ -1,0 +1,117 @@
+\head{04}{The first missed correlation}
+For the fitted branch \(Q\), substituting \(s(z)\) into the completed function gives
+\[
+ 3X'/X=9\frac{1+z}{1-z}\,g\left(a+\frac{9z}{(1-z)^2}\right).
+\]
+Apply the functional sending \(b^i\) to \(Q_i\) to the generating kernel
+\[
+ 9\frac{1-z^2}{1-2(1-2\alpha b)z+z^2}.
+\]
+The raw lag \(h_k\) is therefore 18 times the functional on \(T_k(1-2\alpha b)\), including \(k=0\). This is a coefficient identity, with no infinite measure required.
+
+\sub{What is exact by design}
+Since \(T\) shifts the basis, move powers across the inner product to obtain \(\langle e_0,T^k e_0\rangle_A=p_k\) through \(k=2N-2\). For \(2N-1\) place a single \(T\) between two copies of \(e_{N-1}\) and use \(AT=B\). Let \(v=(p_N,\ldots,p_{2N-1})^\top\). At degree \(2N\) the missing moment is the next Schur pivot \(S_N=p_{2N}-v^\top A^{-1}v\). The leading coefficient in the Chebyshev polynomial gives
+\[
+ \boxed{\ h_{2N}-h_{2N}^{\rm model}=9(4\alpha)^{2N}S_N.\ }
+\]
+\tabstart
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+Size&Exact lags&First miss&Normalized deficit\\\midrule
+33&0 to 65&66&\(8.44774214\cdot10^{-192}\)\\
+65&0 to 129&130&\(5.79502697\cdot10^{-422}\)\\\bottomrule
+\end{tabular}\tabend
+The enlarged pivots are strictly positive at both chosen sizes. The arithmetic inputs already encode the matched lags. The choice of sizes supplies no connection to the step-eight theorem.
+
+\sub{Evaluating from a different anchor}
+For \(P\) the derivatives at \(s=1/2\) come from the same completed function. Here the first raw error is already nonzero at lag zero.
+\tabstart
+\begin{tabular}{@{}rrr@{}}
+\toprule
+Size&Maximum normalized error, lags 0 to 64&Intervals passed\\\midrule
+8&\(4.84134\cdot10^{-15}\)&0 of 65\\
+16&\(2.22907\cdot10^{-54}\)&0 of 65\\
+32&\(7.25879\cdot10^{-158}\)&0 of 65\\
+64&\(5.76318\cdot10^{-407}\)&65 of 65\\\bottomrule
+\end{tabular}\tabend
+\callout{The size-64 model passes every earlier raw interval. The raw mass still differs by approximately \(1.47405\cdot10^{-491}\) and the first normalized lag by \(9.10050\cdot10^{-489}\).}
+
+\head{05}{How the infinite tail grows}
+Write \(s=1/2+x\), with \(x>0\) real. Undoing the generating substitution on the fixed tail gives its logarithmic-derivative contribution
+\[
+ D(x)=2x\sum_{j\ge32768}\frac1{x^2+\gamma_j^2}
+ =4x\int_0^\infty\frac{tN(t)}{(x^2+t^2)^2}\,dt,
+\]
+where \(N(t)\) counts the synthetic positive ordinates up to \(t\). The second equality follows by integration by parts. Every additional positive channel has nonnegative contribution here.
+
+\sub{The extra term and its constant}
+Inverting \(\gamma_j=2\pi j/\log j\) gives
+\[
+ N(t)=\frac{t}{2\pi}\left(\log(t/(2\pi))+\log\log t+o(1)\right).
+\]
+After \(t=xu\) the weight \(u^2/(1+u^2)^2\) has integral \(\pi/4\). Its integral against \(\log u\) is also \(\pi/4\), by pairing \(u\) with \(1/u\) and integrating by parts. The tails are integrable with this logarithmic weight. Comparing with the digamma expansion gives
+\[
+ \boxed{\ D(x)-\frac{X'}X(1/2+x)=
+           \frac12\log\log x+\frac12+o(1).\ }
+\]
+Thus the extra mass eventually exceeds the entire target. No additional positive head can undo the excess.
+
+\sub{What happens if the counting law is corrected?}
+Put \(\Phi(t)=(t/(2\pi))(\log(t/(2\pi))-1)\). Replacing the ordinates by solutions of \(j=\Phi(t)\) repairs the leading growth. A stronger obstruction tests just one frequency. A fixed positive mass at ordinate \(\gamma\) contributes a positive multiple of
+\[
+ (x-i\gamma)^{-1}+(x+i\gamma)^{-1}.
+\]
+As \(x=\epsilon+i\gamma\) approaches the boundary its real part diverges. The other channels cannot cancel it. Exact agreement would force \(X(1/2+i\gamma)=0\) by analytic continuation.
+
+\callout{Directed evaluations give \(\lvert\zeta(1/2+i\gamma_{32768})\rvert>0.7\) for D, the smooth replacement and three shifted or further corrected trials. Even their first retained channel rules out exact equality.}
+
+\captext{The companion analytic note gives the constants, root enclosures and a separate obstruction for every finite list of inverse odd powers added to the smooth count with canonical weights. The result leaves other spectral constructions open.}
+
+\head{06}{A finite obstruction for the fixed tail}
+How far can one go by fitting a larger matrix? Use \(M=60000\), \(x=42000\), \(r=(2x-3)/(2x+3)\), and the raw window
+\[
+ W(a)=(1-r^2)\sum_{0\le i,j<M}r^{i+j}a_{|i-j|}.
+\]
+Its coefficients are positive and sum to less than \((1+r)/(1-r)=28000\). Write \(d\) for the raw tail. If the remainder \(a-d\) has a positive semidefinite Gram matrix on this window, then \(W(a)\ge W(d)\).
+
+\sub{A lower bound using only part of the series}
+A cosine at ordinate \(t\) with the stated canonical weight contributes
+\[
+ \frac{12x}{x^2+t^2}\,(1-(r\lambda)^M)(1-(r/\lambda)^M),
+ \qquad \lambda=\frac{it+3/2}{it-3/2}.
+\]
+For real \(t\), the last two factors have product at least \((1-r^M)^2\). An integer calculation gives \(D(x)>4.69\) using just \(32768\le j<2^{30}\). It bounds 15,360 blocks of indices by rational inequalities for \(\pi\) and the logarithm.
+
+\sub{An upper bound without assuming the Riemann hypothesis}
+Pair each zero \(\rho=1/2+it\) with \(1-\rho\) in the Hadamard product. The same kernel formula holds with possibly complex \(t\). We use the first 10,000 units of the finite verification by \href{https://arxiv.org/abs/2004.09765}{Platt and Trudgian}. Above that height the critical strip alone gives \(\lvert\lambda\rvert^{\pm2}\le1+3/10^8\). Both powers in the brackets have magnitude below \(0.014\).
+
+The prefactor has positive real part and magnitude at most \(1.001\) times that real part. The sum of the prefactors is \(6X'/X\) at the chosen real argument. Here \(X'/X<4.41\). Consequently
+\[
+ W(a)-W(h)>6\big(0.986^2\cdot4.69-1.029\cdot4.41\big)>0.13.
+\]
+\callout{At some \(0\le j<60000\), \(a_j-h_j>4.6\cdot10^{-6}\). An unchanged raw tail therefore cannot support a positive fitted model matching through \(2N-1\) when \(N\ge30000\).}
+
+This is an upper bound on the possible range of agreement. The companion finite-window proof also gives a negative quadratic direction in \(B\) or \(A-B\) by that size. Those matrices have the fixed tail subtracted. The result leaves the original arithmetic Gram question open.
+
+\head{07}{Evidence and limits}
+\sub{Two independent numerical paths}
+The original reader records used a Linux CPU run. A fresh Windows CPU replay matched the two checkpoint digests. All eight binary input hashes differed between runs. We reran every integer inequality. The two runs agree on the 400,896 exclusions and on all four seven-reading failures. The shorter prefix results apply to the second run only. The model weights, input text and recurrent states are withheld.
+
+For the 15-reading test a power of two rescales each complex direction before rounding to integers. Such a change is a diagonal congruence. For \(S=2^{47}\), a component error below two units gives a dot-product error at most \(8S+8\). The verifier debits \(253(8S+8)+1\) for each possibly nonzero matrix entry and checks strict diagonal dominance of the remainder after subtracting a proposed integer Cholesky product. The proposal alone proves nothing.
+
+The original amplitude result also tolerates slow common motion. Freeze each six-tick window at its third isometry. With successive operator distances at most \(\delta\), the triangle error is at most \(30\delta\). The target would require
+\[
+ 15/2^{21}\le10(\sqrt{p_5}+30\delta)^2 .
+\]
+The formal bound implies \(\delta>0.00002168\). This uses the weighted-coordinate certificate. The unrestricted-speed result instead needs the synchronous similarities.
+
+\sub{Arithmetic and GPU checks}
+Independent integer intervals at 2,688 bits enclose the 133 arithmetic coefficients through lag 132. Every direct 4,000-bit ball lies strictly inside. The 6,400-bit model replay reproduced the reported bounds. The GPU evaluated 6,744,440,832 terms of two truncated sums at 201 scales. This guided the finite test. The proof on page 7 uses no floating-point GPU result.
+
+\sub{What the proof assistant checks}
+Six Lean modules check 67 named results, including the original 24. They handle finite differences, observation inequalities, conditional interpolation, window algebra and implications of numerical bounds. The checks of the individual traces, positive pivots, special functions, analytic estimates and previous zero verification remain separate. The research archive provides a map of these dependencies.
+
+\callout{A future observation rule can change synchronous similarities or mix directions over time. It must still explain the full stationary Gram law. Matching a density, a short trace or even an extremely accurate finite interval test leaves that question unanswered.}
+
+\captext{Sources and replay instructions accompany this edition. The files FINITE\_WINDOW.md, analytic\_review.md and PREFIXES.md give the longer arguments and numerical tests.}
+\end{document}

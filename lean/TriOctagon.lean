@@ -700,3 +700,9 @@ public import TriOctagon.SRGReopening
 public import TriOctagon.SRGVerticalGap
 public import TriOctagon.SRGVerticalPrime
 public import TriOctagon.SRGVerticalEuler
+public import TriOctagon.SRGDMoving
+public import TriOctagon.SRGDShared
+public import TriOctagon.SRGDCompression
+public import TriOctagon.SRGDHilbert
+public import TriOctagon.SRGDTrace
+public import TriOctagon.SRGDWindow

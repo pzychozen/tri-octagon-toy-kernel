@@ -1,0 +1,129 @@
+\begin{document}
+\color{ink}\fontsize{11.6}{14.8}\selectfont
+\pdfbookmark[1]{Moving weights and arithmetic correlations}{opening}
+{\fontsize{24}{28}\selectfont\bfseries Moving weights and arithmetic correlations\par}
+\vspace{4pt}
+{\sffamily\fontsize{12.2}{15}\selectfont\color{sea}Which measurements survive a change of observer?\par}
+\vspace{8pt}
+\textbf{Hilmir Frímann Halldórsson}\quad{\small\color{muted}Tri-Octagon research programme}
+\captext{Research questions and interpretation by Hilmir. Original Addendum D developed with ChatGPT. Independent replay, extensions and formal verification by Codex.}
+
+\sub{Two tests of the trained clocks}
+We compared eight histories of two trained readers with a fixed arithmetic sequence. Across 400,896 coordinate windows, even arbitrary signed amplitudes could not recover the required inner products. A different test lets a common observer move without a speed limit. If the observer preserves the instantaneous similarity of the histories, the original calculation excludes all four pairs within seven readings. On a second replay six suffice, and one pair admits five.
+
+\sub{What the infinite model gets right}
+A finite matrix and infinitely many rotations produce a positive, nonperiodic sequence. At size 65 a fitted matrix reproduces lags 0 through 129 exactly. At lag 130 the normalized deficit is about \(5.80\cdot10^{-422}\). Another construction passes every earlier interval through lag 64 while missing even the exact mass.
+
+\fig{.945}{scale}
+\captext{The local GPU scan sums 16,777,216 terms at each of 201 scales for D and a smoother trial. The asterisk marks the arithmetic asymptotic through \(x^{-2}\). Only the positive tails are plotted for the models. The integer check on page 7 supplies an independent bound at the marked scale.}
+
+\callout{With D's fixed raw tail, every positive completion overshoots the arithmetic target by more than \(4.6\cdot10^{-6}\) at some lag from 0 to 59,999. This bound does not identify the earliest error.}
+\captext{The exclusions concern specified models. Neither the Riemann hypothesis nor generalized Ramanujan follows.}
+
+\head{01}{Can arbitrary amplitudes rescue a clock?}
+Use the classical completion and the convention of the earlier notes,
+\[
+ X(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s),\quad
+ s(z)=\frac{2+z}{1-z},\qquad
+ 3\frac{X'}X(s(z))=\frac{h_0}2+\sum_{j\ge1}h_jz^j .
+\]
+Set \(m_j=h_j/h_0\). A normalized realization requires real inner products \(\langle Y_i,Y_j\rangle=m_{|i-j|}\). For complex data use the real part of the Hermitian product.
+
+\sub{What the two runs measured}
+Two experimental readers, two assignments of the same names and two continuations give eight 65-reading paths. Each path starts after the introduction and follows 64 updates, either quiet or alternating input and quiet. We tested three banks of 864 complex state coordinates, 46,656 memory entries and 864 derived ordinary and mirrored products. The derived products are extra observations. The full-state norm alone uses the four stored components.
+
+\tabstart
+\begin{tabular}{@{}lrr@{}}
+\toprule
+First adjacent correlation, original run&Minimum&Maximum\\\midrule
+Ordinary and mirrored unit hands&0.349557&0.657701\\
+Products with their amplitudes&0.425888&0.704709\\
+Products weighted by matching memory columns&0.388894&0.665546\\
+Current alone&0.626312&0.815459\\
+Full state, including memory&0.358496&0.396347\\\bottomrule
+\end{tabular}\tabend
+\captext{The target is 0.992858948495. Each readout also varied along equal-lag diagonals. These floating-point comparisons motivated the tests below.}
+
+\sub{The signed-amplitude obstruction}
+Allow \(Y_{tk}=a_{tk}z_{tk}\) with any real multiplier per time and complex coordinate. Write \(D\) for the ten fifth differences on 15 readings and \(G=D^\top D\). For each coordinate line \(z\), an integer certificate verifies strict positivity of
+\[
+ M_{ij}=(G_{ij}-2^{-21}\delta_{ij})\operatorname{Re}(z_i\bar z_j).
+\]
+Summing the quadratic forms over coordinates gives
+\[
+ \sum_{t=0}^9\|\Delta^5Y_t\|^2\ge 2^{-21}\sum_{t=0}^{14}\|Y_t\|^2.
+\]
+Yet a target Gram forces \(p_5=\|\Delta^5Y_t\|^2=252-420m_1+240m_2-90m_3+20m_4-2m_5<3.80904\cdot10^{-8}\).
+Thus \(10p_5<15/2^{21}\). Even as an orthogonal component the bank could carry less than 5.3255\% of the total squared norm on these readings.
+
+\captext{A scalar multiplies both real and imaginary parts. Label mixing and individual changes of phase lie outside this calculation. Each run checked 50,112 lines per path. The paths share two readers.}
+
+\head{02}{How much can a common observer change?}
+For normalized full states let \(c_t\) be their synchronous inner product. A shared isometry at tick \(t\) preserves it even if the isometry changes arbitrarily fast. Let the two output paths \(X_t,Y_t\) both have the target Gram. Their difference energies are
+\[
+ p_r=\binom{2r}{r}+2\sum_{j=1}^r(-1)^j\binom{2r}{r+j}m_j.
+\]
+The discrete product rule and Cauchy–Schwarz give
+\[
+ |\Delta^6c_t|\le\sum_{j=0}^6\binom6j\sqrt{p_jp_{6-j}}\le0.00138364748052 .
+\]
+The terms arise by pairing \(\Delta^jX_t\) and \(\Delta^{6-j}Y_{t+j}\). Perturbing each similarity by at most \(\epsilon\) can alter the sixth difference by at most \(64\epsilon\).
+
+\tabstart
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Reader&Continuation&Original lower bound&Replay lower bound&First failure\\\midrule
+1&Quiet&0.07361695&0.07361664&5\\
+1&Driven&0.00203073&0.00203081&5\\
+2&Quiet&0.01066866&0.01066866&4\\
+2&Driven&0.01222747&0.01222753&6\\\bottomrule
+\end{tabular}\tabend
+\captext{The two middle columns bound the same first seven readings. The final column is the shortest impossible prefix in the second run, allowing each pair a separate observer.}
+
+\sub{A six-reading witness}
+Put \(T_{ij}=m_{|i-j|}\) and choose any real weights \(w_i\) on \(n\) readings. The operator \(\sum_i w_i X_iY_i^\top\) has rank at most \(n\). Its trace and squared Hilbert–Schmidt norm give
+\[
+ \left(\sum_i w_i c_i\right)^2\le n\sum_{i,j} w_iw_jT_{ij}^2 .
+\]
+An exploratory fit on one pair suggested the integer weights
+\[
+ (5774,-26906,51110,-49431,24323,-4867).
+\]
+The absolute sum has to be below 7.945. Each replay pair exceeds 9.796. The choice followed inspection of the records. This is a certificate for those records.
+
+\sub{Why six is sharp here}
+A feasible pair exists exactly when some symmetric \(S\) with diagonal \(c\) satisfies \(T\pm S\succeq0\). Symmetrize the cross block for necessity. For sufficiency use the two paths' block Gram with \(S\) in both off-diagonal blocks and diagonalize by sum and difference. Integer matrix tests certify the preceding feasible prefixes and the failed ones. The fourth pair admits five readings.
+\callout{Changing the observed similarity itself escapes this test. The amplitude test on page 2 and the shared-isometry test here have different hypotheses.}
+
+\head{03}{Building an infinite positive comparison}
+This construction uses the completed function, independently of the recorded histories. Put \(F(w)=X(1/2+\sqrt w)\), \(g=F'/F\), \(a=9/4\), \(\alpha=a/100\). Reflection makes \(F\) single-valued. Define two lists by
+\[
+ P_i=(-100)^i[w^i]g(w),\qquad Q_i=(-100)^i[w^i]g(a+w).
+\]
+A simple term \(t/(1+wt)\) in \(g\) gives mass \(t\) and variable \(y=100t\) at the first anchor. At the second it gives mass \(t/(1+\alpha y)\) and variable \(b=y/(1+\alpha y)\). These lists are computed from derivatives. We have assumed no all-order positivity.
+
+\sub{An explicit infinite sequence}
+For \(j\ge J=32768\) take \(\gamma_j=2\pi j/\log j\) and \(t_j=\gamma_j^{-2}\). The first-anchor tail has moments
+\[
+ R_i=\sum_{j\ge J}100^i t_j^{i+1}
+ =\frac{(2i+2)!}{100}\left(\frac5\pi\right)^{2i+2}
+ [z^{2i+2}]\zeta(2i+2+z,J).
+\]
+This follows by differentiating the absolutely convergent Hurwitz series. The second moments are \(R'_i=\sum_{q\ge0}(-\alpha)^q\binom{i+q}i R_{i+q}\). The bound \(y_j<3\cdot10^{-7}\) controls the alternating remainder at the orders used.
+
+\sub{A finite operator for the remaining moments}
+Take \(p_i=P_i-R_i\) or \(p_i=Q_i-R'_i\). With \(0\le i,j<N\), form
+\[
+ A_{ij}=p_{i+j},\qquad B_{ij}=p_{i+j+1},\qquad T=A^{-1}B .
+\]
+Directed elimination verified positive pivots of \(A,B,A-B\) at each reported size. Thus \(T\) is self-adjoint in the \(A\) metric with spectrum in \((0,1)\). The first \(N-1\) columns shift the monomial basis one place.
+
+For \(P\) put \(L=(I+\alpha T)^{-1}\), \(C=L(I-\alpha T)\). For \(Q\) use \(L=I\), \(C=I-2\alpha T\). Write \(T_k\) for the Chebyshev polynomial. The constructed raw lag is
+\[
+ 18\langle e_0,T_k(C)L e_0\rangle_A+
+ 18\sum_{j\ge J}\frac{t_j}{1+\alpha y_j}\,T_k(1-2\alpha b_j).
+\]
+Each spectral component is a rotation whose squared amplitude is its weight. The masses sum to a finite value. Distinct angles tend to zero, so they have no common finite period. This gives a positive representation for the constructed sequence at all lags.
+\captext{Orthogonal mixing can change the amplitudes of individual coordinates while preserving the Gram matrix. A test that assumes a fixed amplitude for every hand cannot exclude all such mixtures.}
+
+\input{results.tex}

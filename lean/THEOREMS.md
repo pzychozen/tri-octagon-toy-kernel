@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **6116 named public theorems in 700 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **6183 named public theorems in 706 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -6244,6 +6244,91 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SRGContrast.twelfth_obstruction`](TriOctagon/SRGContrast.lean#L207)
 - [`TriOctagon.SRGContrast.shift_tower`](TriOctagon/SRGContrast.lean#L223)
 - [`TriOctagon.SRGContrast.three_readings`](TriOctagon/SRGContrast.lean#L230)
+
+## SRGDCompression · 11
+
+- [`TriOctagon.SRGDCompression.slide`](TriOctagon/SRGDCompression.lean#L23)
+- [`TriOctagon.SRGDCompression.columns`](TriOctagon/SRGDCompression.lean#L33)
+- [`TriOctagon.SRGDCompression.quadrature`](TriOctagon/SRGDCompression.lean#L42)
+- [`TriOctagon.SRGDCompression.wave_prefix`](TriOctagon/SRGDCompression.lean#L74)
+- [`TriOctagon.SRGDCompression.add_tail`](TriOctagon/SRGDCompression.lean#L82)
+- [`TriOctagon.SRGDCompression.first_error`](TriOctagon/SRGDCompression.lean#L97)
+- [`TriOctagon.SRGDCompression.projection_error`](TriOctagon/SRGDCompression.lean#L117)
+- [`TriOctagon.SRGDCompression.head_and_tail`](TriOctagon/SRGDCompression.lean#L127)
+- [`TriOctagon.SRGDCompression.leading_even`](TriOctagon/SRGDCompression.lean#L154)
+- [`TriOctagon.SRGDCompression.raw_first_error`](TriOctagon/SRGDCompression.lean#L172)
+- [`TriOctagon.SRGDCompression.deficit`](TriOctagon/SRGDCompression.lean#L196)
+
+## SRGDHilbert · 16
+
+- [`TriOctagon.SRGDHilbert.differenced`](TriOctagon/SRGDHilbert.lean#L47)
+- [`TriOctagon.SRGDHilbert.levels_block`](TriOctagon/SRGDHilbert.lean#L70)
+- [`TriOctagon.SRGDHilbert.levels_cap`](TriOctagon/SRGDHilbert.lean#L88)
+- [`TriOctagon.SRGDHilbert.norm_bound`](TriOctagon/SRGDHilbert.lean#L102)
+- [`TriOctagon.SRGDHilbert.right_difference`](TriOctagon/SRGDHilbert.lean#L116)
+- [`TriOctagon.SRGDHilbert.left_difference`](TriOctagon/SRGDHilbert.lean#L125)
+- [`TriOctagon.SRGDHilbert.row_value`](TriOctagon/SRGDHilbert.lean#L134)
+- [`TriOctagon.SRGDHilbert.row_bound`](TriOctagon/SRGDHilbert.lean#L140)
+- [`TriOctagon.SRGDHilbert.synchronous_cap`](TriOctagon/SRGDHilbert.lean#L155)
+- [`TriOctagon.SRGDHilbert.synchronous_limit`](TriOctagon/SRGDHilbert.lean#L167)
+- [`TriOctagon.SRGDHilbert.difference_sub`](TriOctagon/SRGDHilbert.lean#L182)
+- [`TriOctagon.SRGDHilbert.fixed_frame`](TriOctagon/SRGDHilbert.lean#L190)
+- [`TriOctagon.SRGDHilbert.fifth_triangle`](TriOctagon/SRGDHilbert.lean#L200)
+- [`TriOctagon.SRGDHilbert.drift`](TriOctagon/SRGDHilbert.lean#L226)
+- [`TriOctagon.SRGDHilbert.moving_fifth`](TriOctagon/SRGDHilbert.lean#L237)
+- [`TriOctagon.SRGDHilbert.moving_speed`](TriOctagon/SRGDHilbert.lean#L271)
+
+## SRGDMoving · 13
+
+- [`TriOctagon.SRGDMoving.toeplitz_fifth`](TriOctagon/SRGDMoving.lean#L25)
+- [`TriOctagon.SRGDMoving.phase_line`](TriOctagon/SRGDMoving.lean#L34)
+- [`TriOctagon.SRGDMoving.nonneg_sq`](TriOctagon/SRGDMoving.lean#L37)
+- [`TriOctagon.SRGDMoving.edge_budget`](TriOctagon/SRGDMoving.lean#L44)
+- [`TriOctagon.SRGDMoving.sum_bounds`](TriOctagon/SRGDMoving.lean#L55)
+- [`TriOctagon.SRGDMoving.energy_limit`](TriOctagon/SRGDMoving.lean#L64)
+- [`TriOctagon.SRGDMoving.impossible_full`](TriOctagon/SRGDMoving.lean#L69)
+- [`TriOctagon.SRGDMoving.two_channels`](TriOctagon/SRGDMoving.lean#L75)
+- [`TriOctagon.SRGDMoving.slow_motion`](TriOctagon/SRGDMoving.lean#L80)
+- [`TriOctagon.SRGDMoving.certified_bank`](TriOctagon/SRGDMoving.lean#L88)
+- [`TriOctagon.SRGDMoving.energy_caps`](TriOctagon/SRGDMoving.lean#L110)
+- [`TriOctagon.SRGDMoving.energy_share`](TriOctagon/SRGDMoving.lean#L125)
+- [`TriOctagon.SRGDMoving.speed_limit`](TriOctagon/SRGDMoving.lean#L132)
+
+## SRGDShared · 10
+
+- [`TriOctagon.SRGDShared.split`](TriOctagon/SRGDShared.lean#L21)
+- [`TriOctagon.SRGDShared.commute`](TriOctagon/SRGDShared.lean#L38)
+- [`TriOctagon.SRGDShared.iter_commute`](TriOctagon/SRGDShared.lean#L43)
+- [`TriOctagon.SRGDShared.step`](TriOctagon/SRGDShared.lean#L51)
+- [`TriOctagon.SRGDShared.sixth_product`](TriOctagon/SRGDShared.lean#L59)
+- [`TriOctagon.SRGDShared.cross_cap`](TriOctagon/SRGDShared.lean#L71)
+- [`TriOctagon.SRGDShared.signed_cap`](TriOctagon/SRGDShared.lean#L85)
+- [`TriOctagon.SRGDShared.six_formula`](TriOctagon/SRGDShared.lean#L99)
+- [`TriOctagon.SRGDShared.distortion`](TriOctagon/SRGDShared.lean#L107)
+- [`TriOctagon.SRGDShared.minimum_distortion`](TriOctagon/SRGDShared.lean#L123)
+
+## SRGDTrace · 5
+
+- [`TriOctagon.SRGDTrace.basis_bound`](TriOctagon/SRGDTrace.lean#L22)
+- [`TriOctagon.SRGDTrace.span_expansion`](TriOctagon/SRGDTrace.lean#L35)
+- [`TriOctagon.SRGDTrace.weighted_trace`](TriOctagon/SRGDTrace.lean#L43)
+- [`TriOctagon.SRGDTrace.common_gram`](TriOctagon/SRGDTrace.lean#L84)
+- [`TriOctagon.SRGDTrace.six_readings`](TriOctagon/SRGDTrace.lean#L90)
+
+## SRGDWindow · 12
+
+- [`TriOctagon.SRGDWindow.positive_remainder`](TriOctagon/SRGDWindow.lean#L21)
+- [`TriOctagon.SRGDWindow.geometric_budget`](TriOctagon/SRGDWindow.lean#L29)
+- [`TriOctagon.SRGDWindow.finite_budget`](TriOctagon/SRGDWindow.lean#L41)
+- [`TriOctagon.SRGDWindow.finite_multiplier`](TriOctagon/SRGDWindow.lean#L67)
+- [`TriOctagon.SRGDWindow.atom_lower`](TriOctagon/SRGDWindow.lean#L74)
+- [`TriOctagon.SRGDWindow.scale_bound`](TriOctagon/SRGDWindow.lean#L79)
+- [`TriOctagon.SRGDWindow.separation`](TriOctagon/SRGDWindow.lean#L97)
+- [`TriOctagon.SRGDWindow.fixed_tail`](TriOctagon/SRGDWindow.lean#L106)
+- [`TriOctagon.SRGDWindow.incompatible_prefix`](TriOctagon/SRGDWindow.lean#L114)
+- [`TriOctagon.SRGDWindow.negative_direction`](TriOctagon/SRGDWindow.lean#L122)
+- [`TriOctagon.SRGDWindow.multiplier_bound`](TriOctagon/SRGDWindow.lean#L128)
+- [`TriOctagon.SRGDWindow.scale_slack`](TriOctagon/SRGDWindow.lean#L133)
 
 ## SRGEuler · 40
 
