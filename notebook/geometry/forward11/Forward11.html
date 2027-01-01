@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Two forward clocks · Where eleven appears</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#143838;--paper:#f6f4ec;--white:#fffefa;--rule:#c8d5cc;--a:#007065;--b:#a24325;--muted:#44635f;--sand:#f8dfaa;--mono:"Cascadia Mono",Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:26px 26px 32px}
+header,footer,.row,.panelTop,.toolbar,.modes,.playback,.transport,.group,.numbers{display:flex;align-items:center}
+header,.row,.panelTop,.modes,.numbers{justify-content:space-between}
+header,.eyebrow,.tag{color:var(--a);text-transform:uppercase;font:700 12px/1.45 var(--mono);letter-spacing:1.3px}
+header{border-bottom:1px solid #b0c1ba;padding-bottom:10px}
+h1,h2,p,h3{margin:0}h1{font:normal clamp(38px,5vw,55px)/1.13 Georgia,serif;letter-spacing:-1.2px;margin:16px 0 8px}
+.lead{font-size:17px;max-width:830px}.toolbar{flex-direction:column;align-items:stretch;gap:12px;background:#143c3c;color:#fff;padding:16px 20px 15px;border-radius:11px;margin:18px 0 15px}
+.modes,.group,.playback,.transport{gap:8px}.modes{border-bottom:1px solid #ffffff38;padding-bottom:13px}.group b{font:normal 13px system-ui;color:#ccdfd8;margin-right:2px}
+button{color:inherit;font:600 14px/1.25 system-ui,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:6px;padding:9px 12px;cursor:pointer;touch-action:manipulation}
+button:hover{background:#e8f2ed}button:disabled{opacity:.48;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #ed9e36;outline-offset:3px}
+.toolbar button{border-color:#ffffff52;font-weight:500}.toolbar button:hover{background:#ffffff26}.toolbar [aria-pressed=true],.toolbar [aria-pressed=true]:hover{color:#103333;background:#deeee4;border-color:#deeee4;font-weight:650}
+#play{width:89px;background:#f9d799;color:#1a3837;border-color:#f9d799;font-weight:700}
+#time{min-width:100px;color:#f9d799;font:bold 18px var(--mono);text-align:center}
+#slider{flex:1;min-width:110px;accent-color:#f9d799;margin:0 5px;cursor:pointer}
+.pair,.lower{display:grid;grid-template-columns:1fr 1fr;gap:15px}.panel{border:1px solid var(--rule);border-radius:11px;background:var(--white);padding:17px 20px}
+h2{font:normal 26px/1.18 Georgia,serif;margin:3px 0 6px}h3{font:normal 23px Georgia,serif;margin-bottom:6px}
+.panelTop{align-items:start;gap:9px}.badge{padding:4px 9px;border-radius:5px;background:#edf2ed;white-space:nowrap;font:600 13px/1.4 var(--mono);margin-top:3px}
+svg{display:block;width:100%;height:auto;max-width:326px;margin:0 auto;font-family:var(--mono)}
+.sub,.note,footer{font-size:14px;color:var(--muted)}.a{color:var(--a)}.b{color:var(--b)}
+.fig{font:normal 25px/1.4 Georgia,serif;text-align:center;margin:0 0 3px}.caption{font-size:14px;text-align:center;color:var(--muted)}
+.numbers{gap:10px;text-align:center}.numbers>div{flex:1}.numbers strong{font-size:20px}.numbers small{display:block;font-weight:500;font-size:14px}.numbers span{font-weight:650}
+.mathband{border-left:3px solid #b87128;padding:8px 16px;margin:14px 0 18px;background:#f2edde;font-size:15px}
+.lower{grid-template-columns:1.12fr 1fr}table{border-spacing:4px;width:100%;margin:8px 0 6px;table-layout:fixed}
+th{font-size:13px;font-weight:600;text-align:left}th:not(:first-child){text-align:center}th,td{padding:0}
+.arrivals th:first-child{width:44%}td button{width:100%;padding:7px 3px;background:#f0f5ef;color:#174643;border-color:transparent;font:600 15px var(--mono)}td button:hover{background:#dae8dd}
+td button.active{background:#174846;color:#fffefa}td button small{display:block;font:normal 11px/1.35 var(--mono);margin-top:3px}
+.flags th{font:600 13px var(--mono);color:var(--a)}.flags th:not(:first-child){color:var(--b)}.flags th:first-child{width:14%}
+#match{font:600 14px/1.5 var(--mono);color:var(--a);margin:10px 0 9px;min-height:21px}
+#guide{margin-top:12px}
+footer{border-top:1px solid #b0c1ba;margin-top:20px;padding-top:14px;display:block;font-size:13px}a{color:var(--a)}
+@media (max-width:845px){.group b{display:none}.panel{padding:14px}.modes,.group,.playback,.transport{gap:5px}.toolbar button{padding:9px}.badge{font-size:12px}.lower{grid-template-columns:1fr 1fr}.arrivals th:first-child{width:39%}}
+@media (max-width:710px){main{padding:15px 12px}header{font-size:10px;letter-spacing:1px}.lead{font-size:15px}.toolbar{margin:15px 0 12px;padding:12px}.toolbar button{font-size:13px;padding:9px 7px}.modes{flex-direction:column;gap:7px}
+.group{width:100%}.group button{flex:1}.playback{flex-wrap:wrap;justify-content:space-between}.transport{gap:6px}#play{width:75px}#time{min-width:75px;font-size:16px}#slider{flex-basis:90%;order:4;width:100%;margin:8px 1px 3px}.pair,.lower{gap:12px;grid-template-columns:1fr}.panel{padding:15px}.panelTop{align-items:center}
+svg{max-width:286px}h2{font-size:23px}.numbers strong{font-size:18px}.fig{font-size:23px}.mathband{font-size:14px;padding:8px 11px}.arrivals th:first-child{width:42%}}
+@media (max-width:420px){.playback #origin{display:none}.transport{gap:4px}#play{width:65px}#time{font-size:15px}.panelTop{flex-wrap:wrap;gap:2px}.panelTop .badge{margin:0}.arrivals th{font-size:12px}.flags tr td button{font-size:14px}.toolbar button{font-size:12px}.fig{font-size:21px}}
+</style></head>
+<body><main>
+<header><span>Tri-Octagon · Phase study</span><span>003 × 043</span></header>
+<h1 id="heading">Two forward clocks</h1>
+<p class="lead" id="lead">One hand gains 120° per tick, the other 90°. Read the first from the second and the gap advances by 30°. Both hands keep moving forward.</p>
+<div class="toolbar">
+<div class="modes">
+<div class="group" role="group" aria-label="Spin direction"><b>Motion</b><button id="same" aria-pressed="true">Both forward</button><button id="opp" aria-pressed="false">Opposite spins</button></div>
+<div class="group" role="group" aria-label="Time observation"><b>Readings</b><button id="integer" aria-pressed="true">Whole ticks</button><button id="fluid" aria-pressed="false">Continuous</button></div>
+</div>
+<div class="playback">
+<div class="transport"><button id="play">▶ Play</button><button id="back" aria-label="Previous whole tick">−1</button><button id="next" aria-label="Next whole tick">+1</button></div>
+<output id="time" for="slider">t = 11</output><input type="range" min="0" max="12" value="11" step="1" id="slider" aria-label="Elapsed ticks">
+<div class="transport"><button id="origin">Zero</button><button id="eleven">11</button><button id="twelve">12</button></div>
+</div></div>
+<div class="pair">
+<section class="panel">
+<div class="panelTop"><div><div class="eyebrow">01 · Fixed frame</div><h2>The two hands</h2></div><span class="badge" id="spin">↺ &nbsp; ↺</span></div>
+<p class="sub">Zero is on the right. Positive angles run counterclockwise.</p>
+<svg viewBox="0 0 340 321" id="fixed" role="img" aria-label="Hands alpha and beta on one dial"></svg>
+<div class="numbers"><div class="a"><strong id="alpha"></strong><small id="alphaTurns"></small></div><div class="b"><strong id="beta"></strong><small id="betaTurns"></small></div></div>
+</section>
+<section class="panel">
+<div class="panelTop"><div><div class="eyebrow">02 · Relative frame</div><h2>Looking from β</h2></div><span class="badge" id="rate"></span></div>
+<p class="sub">Set β to zero and measure the direction of α from there.</p>
+<svg viewBox="0 0 340 321" id="relative" role="img" aria-label="Relative angle from beta to alpha, in twelfths"></svg>
+<div id="formula" class="fig"></div><div class="caption" id="caption"></div>
+</section></div>
+<p class="mathband" id="story" aria-live="polite"></p>
+<div class="lower"><section class="panel">
+<div class="eyebrow">03 · First arrivals</div><h2>What a whole tick misses</h2>
+<p class="sub" id="arrivalGuide"></p>
+<table class="arrivals"><thead><tr><th>First event</th><th>Continuous</th><th>Whole tick</th></tr></thead><tbody id="arr"></tbody></table>
+<p class="sub">Choose a time above to see the event. A relative return means the hands agree. A joint return means both hands point to their original zero.</p>
+<p id="guide" class="note"></p>
+</section>
+<section class="panel"><div class="eyebrow">04 · Observation slots</div><h2>Where the cube records it</h2>
+<p class="sub">Select an angle to visit its first positive whole tick. The table uses one direction from each reverse pair.</p>
+<table class="flags"><thead><tr><th></th><th>V0</th><th>V3</th><th>V6</th><th>V5</th></tr></thead><tbody id="cells"></tbody></table>
+<div id="match"></div><p class="sub" id="slots"></p></section></div>
+<footer>These constant speeds define a proposed clock model. The <a href="https://github.com/pzychozen/tri-octagon-toy-kernel/blob/main/notebook/043_Monster_Cube/flags.csv">cube flag angles</a> provide an observation grid. How a physical system generates the motion remains open. The growth exponent 12/π in <a href="https://github.com/pzychozen/tri-octagon-toy-kernel/blob/main/notebook/003_TriOcta_violations/output/pdf/003_Collapse_construction.pdf#page=4">Paper 003</a> is a separate quantity. Repeating its modulation phase alone leaves that exponent unchanged. All controls work offline.</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), mod=(x,n)=>(x%n+n)%n,near=(a,b)=>Math.abs(a-b)<1e-7,whole=x=>near(x,Math.round(x)),speed=()=>opp?7:1;
+const corners=[0,3,6,5],ends=[[2,1,4,7],[4,7,2,1],[1,2,7,4]],green='#007065',red='#ab4728',dark='#163d3e',gold='#fcd992';
+let t=11,opp=false,fluid=false,running=false,startAt=0,startTime=0,frame=0,lastTime=-1;
+const signed=x=>(x<0?'−':'')+Math.abs(+x.toFixed(2));
+function stamp(x){return whole(x)?String(Math.round(x)):whole(7*x)?Math.round(7*x)+'/7':String(+x.toFixed(4))}
+const deg=x=>{let y=mod(x*30,360);return (near(y,360)||near(y,0)?'0':String(+y.toFixed(2)))+'°'};
+function frac(time,d){if(!whole(time*7))return String(+(time/d).toFixed(4));return whole(time)?Math.round(time)+'/'+d:Math.round(time*7)+'/'+(7*d)}
+function point(x,r){return [170+r*Math.cos(x*Math.PI/6),161-r*Math.sin(x*Math.PI/6)]}
+function line(a,b,c,w,extra=''){return '<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" '+extra+'/>'}
+function circle(a,r,c){return '<circle cx="'+a[0]+'" cy="'+a[1]+'" r="'+r+'" fill="'+c+'"/>'}
+function label(a,txt,c,s){return '<text x="'+a[0]+'" y="'+a[1]+'" fill="'+c+'" font-size="'+s+'" font-weight="bold" text-anchor="middle" dominant-baseline="central">'+txt+'</text>'}
+function arc(x,y,r,c,w){
+ let a=point(x,r),b=point(y,r);
+ if(near(x,y))return '';
+ if(Math.abs(y-x)>=12-1e-7)return '<circle cx="170" cy="161" r="'+r+'" stroke="'+c+'" stroke-width="'+w+'" fill="none"/>';
+ return '<path d="M '+a.join(' ')+' A '+r+' '+r+' 0 '+(Math.abs(y-x)>6?1:0)+' '+(y>x?0:1)+' '+b.join(' ')+'" stroke="'+c+'" fill="none" stroke-width="'+w+'" stroke-linecap="round"/>';
+}
+function axis(obs){
+ let out=circle([170,161],118,'#f2f6ef')+arc(0,12,118,'#d0ded5',2);
+ for(let i=0;i<60;i++){
+   let major=i%5===0,idx=i/5;
+   out+=line(point(idx,major?106:113),point(idx,118),major?'#90aaa1':'#c0d2c9',major?1.8:.85);
+   if(major)out+=label(point(idx,140),obs?idx:idx*30+'°','#3b5d59',obs?15:12);
+ }
+ return out;
+}
+const faces=[axis(false),axis(true)];
+function hand(x,r,col,id,thick,tip){return line([170,161],point(x,r),col,thick)+circle(point(x,r),tip,col)+label(point(x,r),id,'#fffefa',16)}
+function draw(){
+ const a=4*t,b=(opp?-3:3)*t,k=speed()*t;
+ const d=whole(k)?mod(Math.round(k),12):mod(k,12);
+ const fg=faces[0]+arc(b,b+d,98,'#d7b765',4)+line([170,161],point(b,98),'#d6a087',2,'stroke-dasharray="3 4"')+hand(a,117,green,'α',6,12)+hand(b,76,red,'β',4,12)+circle([170,161],6,dark)+circle([170,161],2,'white');
+ $('fixed').innerHTML=fg;
+ const sign=whole(d)&&d===6?'±180°':(d>6?'−':(d>0?'+':''))+deg(d>6?12-d:d);
+ const obs=faces[1]+arc(0,d,118,'#238d7a',6)+line([170,161],point(0,118),'#c27a61',2,'stroke-dasharray="3 4"')+line([170,161],point(d,118),dark,4)+circle(point(d,118),8,dark)+circle(point(d,118),3,gold)+circle([170,161],66,dark)+label([170,152],deg(d),'#fff9de',27)+label([170,184],sign,gold,16);
+ $('relative').innerHTML=obs;
+ $('fixed').setAttribute('aria-label','Fixed frame. Alpha '+deg(a)+', beta '+deg(b));
+ $('relative').setAttribute('aria-label','Relative angle '+deg(d)+', signed '+sign);
+ $('alpha').textContent='α  '+deg(a);$('beta').textContent='β  '+deg(b);
+ $('alphaTurns').textContent='↺  '+frac(t,3)+' turns';$('betaTurns').textContent=(opp?(t?'↻  −':'↻  '):'↺  ')+frac(t,4)+' turns';
+ $('formula').innerHTML='<span class="a">'+frac(t,3)+'</span>'+(opp?' + ':' − ')+'<span class="b">'+frac(t,4)+'</span>'+(whole(t*7)?' = ':' ≈ ')+frac(k,12)+' turns';
+ $('caption').textContent=opp?'Subtracting a clockwise turn adds its magnitude.':'α − β measures how much α gained.';
+ let story='';
+ if(near(t,0))story='Shared start. Both hands point right. The relative reading is zero.';
+ else if(near(t,12))story='First joint return. α has made four full turns and β has made three '+(opp?'in the opposite direction. Their relative reading has completed seven turns.':'in the same direction. Their relative reading has completed one turn.');
+ else if(!opp&&near(t,11))story='Each hand is one of its own steps short of zero. α points to 240° and β to 270°. Their difference is −30°, the same direction as 330°. Neither hand moved backward.';
+ else if(opp&&near(t,11))story='At tick 11 the hands still have one tick to go. Opposite spins give 240° − 90° = 150°. For the first sampled −30° look at tick 5.';
+ else if(near(d,0))story='Relative return. The hands coincide at '+deg(a)+' while their joint return to zero still lies ahead at t = 12.';
+ else if(whole(t))story='At this '+(t%2?'odd tick the two spin choices produce opposite directions.':'even tick the two spin choices produce the same direction.')+' The current reading is '+deg(d)+'.';
+ else if(opp&&whole(d))story='The hands pass a recorded angle at t = '+stamp(t)+'. A detector limited to whole ticks misses this event.';
+ else story='Between ticks the two hands move continuously. The gold arc traces the positive angle from β to α.';
+ $('story').textContent=story;
+ if(whole(d)){
+   const j=mod(d,3),l=mod(-d,4),v=corners[l],f=8*j+v;
+   $('match').textContent='F'+f+'  ·  C'+j+'  ·  V'+v+' → V'+ends[j][l]+'  ·  '+deg(d);
+ }else $('match').textContent='Between the recorded angles';
+ document.querySelectorAll('[data-k]').forEach(btn=>{
+   const active=near(d,+btn.dataset.k);
+   btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',active)
+ });
+}
+function arrivals(){
+ const values=opp?[[1/7,7],[11/7,5],[12/7,12],[12,12]]:[[1,1],[11,11],[12,12],[12,12]];
+ $('arr').replaceChildren();
+ values.forEach((pair,i)=>{
+  const tr=$('arr').insertRow();tr.innerHTML='<th scope="row">'+['+30°','−30° (330°)','Relative return','Joint return'][i]+'</th>';
+  pair.forEach((n,j)=>{
+   const b=document.createElement('button');
+   b.textContent=stamp(n);b.dataset.t=n;b.dataset.fluid=j===0?'1':'0';
+   b.onclick=()=>{pause();fluid=j===0;update(n)};
+   tr.insertCell().append(b);
+  })
+ });
+}
+function selectMode(contrast){
+ opp=contrast;pause();arrivals();
+ $('heading').textContent=opp?'Two opposing clocks':'Two forward clocks';
+ $('lead').textContent=opp?'The first hand advances 120° per tick. The second moves 90° clockwise. Read the first from the second and the gap advances by 210° each tick.':'One hand gains 120° per tick, the other 90°. Read the first from the second and the gap advances by 30°. Both hands keep moving forward.';
+ $('same').setAttribute('aria-pressed',!opp);$('opp').setAttribute('aria-pressed',opp);
+ $('spin').textContent=opp?'α ↺   β ↻':'α ↺   β ↺';$('rate').textContent=opp?'+210° / tick':'+30° / tick';
+ $('arrivalGuide').textContent=opp?'Opposite spins sweep seven twelfths per tick. The two observation schedules disagree.':'With both hands moving forward, the first arrival at each target falls on a whole tick.';
+ $('guide').textContent=opp?'The first meeting at t = 12/7 happens near 205.71°. By tick 12 the hands have met seven times after launch.':'Choose opposite spins to see how a fast crossing can disappear between samples.';
+ $('slots').textContent=opp?'At a whole tick n, the row is n mod 3 and the column is n mod 4. A backward β contributes positively to α − β.':'At a whole tick n, the row is n mod 3 and the column is −n mod 4. The column moves left because the observer subtracts β. The hand β moves forward.';
+ update(t);
+}
+function update(x){
+ t=Math.max(0,Math.min(12,fluid?x:Math.round(x)));
+ $('integer').setAttribute('aria-pressed',!fluid);$('fluid').setAttribute('aria-pressed',fluid);
+ $('slider').step=fluid?'any':'1';$('slider').value=t;$('time').textContent='t = '+stamp(t);
+ $('back').disabled=near(t,0);$('next').disabled=near(t,12);
+ draw();
+ document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('active',near(+b.dataset.t,t)&&fluid===!!+b.dataset.fluid));
+}
+function pause(){
+ cancelAnimationFrame(frame);running=false;$('play').textContent='▶ Play';
+}
+function animate(now){
+ if(!running)return;
+ const value=Math.min(12,startAt+Math.max(0,now-startTime)/1200);
+ const next=fluid?value:Math.floor(value);
+ if(next!==t&&(!fluid||now-lastTime>=28||next===12)){update(next);lastTime=now}
+ if(value>=12)pause();else frame=requestAnimationFrame(animate);
+}
+function play(){
+ if(running){pause();return}
+ if(near(t,12))update(0);
+ running=true;startAt=t;startTime=performance.now();lastTime=-1;$('play').textContent='Ⅱ Pause';
+ frame=requestAnimationFrame(animate);
+}
+for(let j=0;j<3;j++){
+ const tr=$('cells').insertRow();tr.innerHTML='<th scope="row">C'+j+'</th>';
+ for(let l=0;l<4;l++){
+  const k=(4*j+3*l)%12,b=document.createElement('button');
+  b.dataset.k=k;b.innerHTML=(30*k)+'°<small>F'+(8*j+corners[l])+'</small>';
+  b.onclick=()=>{pause();fluid=false;update(mod(k*speed(),12)||12)};
+  tr.insertCell().append(b)
+ }
+}
+$('same').onclick=()=>selectMode(false);$('opp').onclick=()=>selectMode(true);
+$('integer').onclick=()=>{pause();fluid=false;update(t)};
+$('fluid').onclick=()=>{pause();fluid=true;update(t)};
+$('slider').oninput=e=>{pause();update(+e.target.value)};
+$('play').onclick=play;
+$('back').onclick=()=>{pause();update(Math.ceil(t)-1)};
+$('next').onclick=()=>{pause();update(Math.floor(t)+1)};
+$('origin').onclick=()=>{pause();update(0)};
+$('eleven').onclick=()=>{pause();update(11)};
+$('twelve').onclick=()=>{pause();update(12)};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+selectMode(false);
+</script></body></html>

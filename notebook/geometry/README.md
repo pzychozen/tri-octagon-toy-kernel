@@ -2,6 +2,8 @@
 
 **Eight offline labs, research notes and 856 Lean results** · Hilmir Frímann Halldórsson · 1 January 2027
 
+**Companion study** · [Two forward clocks and the eleventh step](forward11/README.md) · [Download the clock lab](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/geometry/forward11/Forward11.html). Its 37 Lean results and replay are separate from the eight-lab collection below.
+
 A moving triangle has two equally good observation points. If the triangle comes back, must each point come back to its own place? The [3B study](exchange/README.md) gives two ways to join **exactly the same recorded triangles**. One exchanges the points. The other returns them.
 
 [Two families and the order of a journey](families/README.md) · [How many states remember the winding?](families/States.md) · [Counting the journeys](families/Counting.md)

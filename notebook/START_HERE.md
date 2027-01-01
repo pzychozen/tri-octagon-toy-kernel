@@ -2,6 +2,8 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
+[Two forward clocks and the eleventh step](geometry/forward11/README.md) · Relative angles, the native sign test and the growth exponent · 37 separate Lean results
+
 **Geometry collection · From 309 to three zeros and two twelves**
 
 [Eight offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Papers and replay](geometry/README.md) · [The octagon and 3B](geometry/exchange/README.md) · [Three zeros](geometry/zeros/README.md) · [Two twelves](geometry/zeros/Twelves.md) · [Two families and the order of a journey](geometry/families/README.md) · [Lean proofs](geometry/lean/README.md)

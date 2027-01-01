@@ -1,0 +1,14 @@
+Forward11.lean SHA-256 f77a1cf5186898441fdc76483d6bb93c70136c159d74da4dd7ef7bed547a72e6
+Twelfths per time unit 1
+First continuous +30, -30, relative return 1 11 12
+First sampled +30, -30, relative return 1 11 12
+Twelfths per time unit 7
+First continuous +30, -30, relative return 1/7 11/7 12/7
+First sampled +30, -30, relative return 7 5 12
+Prepared trials 4320 largest prestage error 1.67e-16
+Aligned response divided by lambda 0.585786437627 3.41421356237
+M3 prestage 0 kicks rad 0 0 0
+M3 prestage 1 kicks rad -0.6509618758 0.6487250123 0.002236863554
+M3 prestage 2 kicks rad -0.5411642343 0.5154051846 0.02575904969
+M3 prestage 401 kicks rad -0.1359659243 -0.1497484536 0.2857143778
+Consecutive / two-step max gaps after 401 0.75455 2.0034e-09
