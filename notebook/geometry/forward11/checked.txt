@@ -28,6 +28,8 @@
 'Beat.measured_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Beat.margin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Beat.discriminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Beat.two_trial_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Beat.nearest_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Beat.kick_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Beat.cubic_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Beat.cubic_lip' depends on axioms: [propext, Classical.choice, Quot.sound]

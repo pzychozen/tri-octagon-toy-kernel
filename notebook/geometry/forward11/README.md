@@ -48,6 +48,14 @@ $$
 
 Consequently the **two kick differences have strictly opposite signs** when the alternative clock pairs are supplied as prestage phases, even if the third channel differs arbitrarily between trials. In Lean, “discriminate” uses the actual native kick function, permits integer phase wraps and quantifies over every odd index. Sign means the sign of a real kick difference before phase wrapping. This does not assert opposite net rotation of full trajectories.
 
+**Distance between trials.** The last bound measures each response from zero. Write $K_1$ and $K_7$ for the two real kick differences at a common odd step under the two supplied bearings. The signs oppose, so their distances from zero add.
+
+$$
+|K_1-K_7| \ge 2(2-\sqrt2)\lambda.
+$$
+
+The bound is sharp over the free third phases. In the formula for $R$, take $(d,b)=(\pi/2,5\pi/4)$ in one trial and its negative in the other. These choices produce $2-\sqrt2$ and its negative. Adding full turns to either argument preserves the response. [The two-trial inequality and edge values](Signals.lean) are checked separately. The angles describe prepared prestages, with the same positive coupling in the two trials. No step here derives a clock from an unprepared orbit.
+
 ### Can the native map actually see such phases?
 
 Yes for one prepared step. At the M3 settings $\epsilon=1/20$, $g=1/5$, $k_i\ge1$, prescribe any complex prestage $v$ with $|v_i|\le1/5$. To solve for an input $x$ iterate
@@ -87,6 +95,6 @@ conda activate torment
 recheck.cmd
 ~~~
 
-Lean 4.37.0-rc2 checks [six supplied statements](Forward11.lean) unchanged plus 31 additions. The [audit](Audit.lean) lists all 37. Run python -I -B evidence.py to rerun just the numerical cases. The compiler checks the contraction and native response algebra, clock arithmetic, two-step readout obstruction and log-law identities. The phase-window interpretation in degrees, existing capture result and numerical trajectories are separate from those declarations.
+Lean 4.37.0-rc2 checks [six supplied statements](Forward11.lean) unchanged plus 33 additions. The [audit](Audit.lean) lists all 39. Run python -I -B evidence.py to rerun just the numerical cases. The compiler checks the contraction and native response algebra, clock arithmetic, two-step readout obstruction and log-law identities. The phase-window interpretation in degrees, existing capture result and numerical trajectories are separate from those declarations.
 
 For a separate check of the recorded cube angles and the two readings at every integer step, run python -B check_ui.py from this folder. Add --browser to exercise the controls in an offline Firefox profile.

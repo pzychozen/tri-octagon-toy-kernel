@@ -2,7 +2,7 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
-[Two forward clocks and the eleventh step](geometry/forward11/README.md) · Relative angles, the native sign test and the growth exponent · 37 separate Lean results
+[Two forward clocks and the eleventh step](geometry/forward11/README.md) · Relative angles, the native sign test and the growth exponent · 39 separate Lean results
 
 **Geometry collection · From 309 to three zeros and two twelves**
 

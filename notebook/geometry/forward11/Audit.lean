@@ -30,6 +30,8 @@ import Preparation
 #print axioms Beat.measured_margin
 #print axioms Beat.margin_pos
 #print axioms Beat.discriminate
+#print axioms Beat.two_trial_distance
+#print axioms Beat.nearest_edges
 #print axioms Beat.kick_limit
 #print axioms Beat.cubic_ball
 #print axioms Beat.cubic_lip
