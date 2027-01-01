@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[First shared heights and spectral tests](SRG_III.md) covers the closest factor pair, the unique first rank of 24, signed angular flags and finite trace criteria.
+
 [Three starts and the signed twelfths](SRG_33.md) connects the first height of 33, the geometry of three zeros and the limits of a single return path to the SRG papers. It also covers the real crossings in the Three-Way sidepaper.
 
 [The five Platonic solids](PLATONIC.md) adds 15 results on regular mesh counts, duality and geometry. See how a centered unit tetrahedron meets all three seams of the width-one shell, and how alternating cube corners give two tetrahedra.

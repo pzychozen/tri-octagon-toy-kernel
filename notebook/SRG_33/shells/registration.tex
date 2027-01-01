@@ -1,0 +1,18 @@
+\head{2A}{Two twelves in the signed shell}
+There is a more specific answer to the question about two circles in the registered lattice. It uses the existing angular convention in \href{https://github.com/pzychozen/trioctagon-physics/blob/33c41d5f6954937f1b7bdd233f48ec1d3374c318/MONSTER_PUBLICATION/v0.1/papers/I/main.tex}{Monster Paper I, §1}. Keep the three rescaled blocks equally weighted. Average their three identical formulas for \(2\Th_{E_8,P}\). This choice preserves channel permutations.
+
+\sub{One signed unit per flag at the second shell}
+At squared norm four every integer vector in a block has a zero coordinate. Each half-integral vector has one exceptional coordinate of magnitude \(3/2\) and seven of magnitude \(1/2\). For a fixed exceptional position there are 128 allowed sign patterns. The even-sum rule on the integer translates forces an odd number of minus signs. Thus a block-position pair contributes
+\[
+             \tfrac13\cdot2\cdot128\cdot\frac{-3}{256}=-1 .
+\]
+This gives one signed unit at each flag \((j,v)\), for block \(j=0,1,2\) and cube vertex \(v=0,\ldots,7\). The average is a sum of single-block moments at the comparison scale.
+
+\sub{The historical registration supplies the partition}
+The angular index is \(n=8j+3k\bmod24\) in units of \(15^\circ\), with octagon label \(0\le k<8\) and Gray vertex \(v=k\mathbin{\mathrm{xor}}\lfloor k/2\rfloor\). Reduction modulo 3 and 8 recovers \(j,k\). The parity of \(n\) is the parity of \(k\), which is the bit-sum parity of \(v\) by cancellation in the Gray formula. Thus the even flags repeat \(\{0,3,5,6\}\) in each block. This is the parity tetrahedron of mask 105. It and its complement belong to both \(D_h\), so both repeated sets are twelve-point Golay codewords.
+
+\fig{.86}{registration/flags}
+\captext{Flag numbers \(8j+v\) on two separated copies of the angular chart. Each signed subtotal is \(-12\). The two angular sets are staggered by \(15^\circ\). They are drawn separately for legibility.}
+
+\sub{What this does and does not identify}
+A \(30^\circ\) step sends \((j,k)\) to \((j+1,k+6)\) modulo \(3,8\). On vertices it acts by \((x,y,z)\mapsto(-x,z,-y)\). Its determinant is \(-1\), so it exchanges the two registrations. A \(60^\circ\) step preserves each. Equal contributions make every twelve-element subtotal \(-12\). What distinguishes these two sets is the angular rule and the code. The SRG sweep has ordered heights fixed by side exchange. It supplies no such rotation. The two \(12+12\) decompositions remain separate.

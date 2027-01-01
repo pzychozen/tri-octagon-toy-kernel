@@ -677,3 +677,14 @@ public import TriOctagon.SRGRigidity
 public import TriOctagon.SRGMarks
 public import TriOctagon.SRGSpectrum
 public import TriOctagon.SRGThreeWay
+public import TriOctagon.SRGShared
+public import TriOctagon.SRGFirstMarks
+public import TriOctagon.SRGClosest
+public import TriOctagon.SRGLevelRank
+public import TriOctagon.SRGTwoBands
+public import TriOctagon.SRGFixedSummits
+public import TriOctagon.SRGFirstAtoms
+public import TriOctagon.SRGShellHecke
+public import TriOctagon.SRGSpread
+public import TriOctagon.SRGTraceTest
+public import TriOctagon.SRGAngularFlags

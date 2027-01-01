@@ -1,0 +1,156 @@
+\head{05}{Counting the levels at step eight}
+Sweep through height 33 inclusive. The squared height \(q=ab\) is an exact label for a level because square root is strictly increasing. We retain every product, even when \(q\) is not a square. Put the shorter length first. Then \(a\le33\) and \(a\le b\le\lfloor1089/a\rfloor\). Rounding the last bound down to an admissible length gives the following complete list of rows.
+
+\tabstart
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+Short side & Largest long side & Unordered splits & Of these, \(h\le25\)\\ \midrule
+9 & 121 & 15 & 8\\
+17 & 57 & 6 & 3\\
+25 & 41 & 3 & 1\\
+33 & 33 & 1 & 0\\ \midrule
+Total &&25&12\\ \bottomrule
+\end{tabular*}
+\tabend
+
+\sub{Which two entries coincide?}
+Below 33 no two unordered splits can give the same height, by Theorem 1 and uniqueness of the roots at a fixed sum. At 33 exactly two splits coincide, the final entries of rows one and four. Thus \(15+6+3+1-1=24\) distinct levels remain.
+
+\fig{.99}{bands}
+\captext{\textbf{Figure 4.} Read left to right within each group. The small number is the rank, the large one \(q=H^2\). The two highlighted levels are the third and fourth summits. Seventeen of the heights are irrational.}
+
+\sub{What is being counted?}
+\tabstart
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Region & Ordered starts & Splits & Distinct radii & Levels\\ \midrule
+\(h<33\) &43&23&14&23\\
+\(h=33\) &3&2&2&1\\
+\(h\le33\) &46&25&15&24\\ \bottomrule
+\end{tabular*}
+\tabend
+Radius 33 already occurs below the boundary, for example at \((9,57)\). This is why the radius column does not add. The rank counts levels, with each shared height counted once.
+
+\head{06}{The rank conjecture}
+Let \(t\ge2\) be integral, \(k=t^2-1\), \(s=t+1\). The first shared height is the summit \(L(s)\). Write \(N(t)=\rk(t^2-1)\). To count it, start with positive indices \(m\le n\). Expanding the product gives
+\[
+ L(m)L(n)\le L(s)^2 \quad\Longleftrightarrow\quad
+ m+n+k mn\le 2s+k s^2 .
+\]
+If \(mn>s^2\) then \(m+n>2s\) by the arithmetic--geometric mean inequality. If \(mn=s^2\), only \(m=n=s\) works. For \(mn<s^2\), we have \(m+n\le mn+1\le s^2=k+2s\), so every such pair works.
+
+\fig{.94}{lattice}
+\captext{\textbf{Figure 5.} At \(t=3\) the grid contains all \(mn<16\) with \(m\le n\), plus \((4,4)\). The two circled index pairs represent one height. Teal marks are at or below height 25. Small grey dots lie beyond the cutoff.}
+
+Define the number of unordered positive index pairs strictly under the hyperbola by
+\begin{equation}
+ D(s)=\sum_{i=1}^{s}\left(\left\lfloor\frac{s^2-1}{i}\right\rfloor+1-i\right).
+\end{equation}
+For fixed \(i\), the second index runs from \(i\) through \(\lfloor(s^2-1)/i\rfloor\). The last summand is zero. The extra summit duplicates the split \((m,n)=(1,s^2-1)\). No other duplication is possible by §§2--3. Hence \(N(t)=D(t+1)\).
+
+\flag{Theorem 4}The equality \(N(t)=\hs-(k+1)=kt\) holds exactly when \(t=3\).
+
+\pf For \(t=2,3,4,5\), equation (6) gives \(11,24,44,68\), while \(kt\) gives \(6,24,60,120\). For the entire remaining range, count at most \(s^2\) entries in row one and \(s^2/2\) in each of the \(t\) remaining rows. Thus \(2N(t)\le(t+2)(t+1)^2\). For \(t\ge6\) the difference
+\[
+ 2(t^2-1)t-(t+2)(t+1)^2=(t+1)(t^2-5t-2)
+\]
+is positive.\done
+
+\head{07}{Why two groups of twelve?}
+\flag{A cut determined by the marks}The summits themselves occur at \(L(1),L(2),\ldots\). In the square family the last summit strictly before the first shared height is \(L(t)\). Include it in the lower group. Let \(P(t)\) count levels through that summit and \(U(t)\) count those strictly above it through \(\hs\).
+
+The previous page's argument still works with \(s=t\), since \(s^2\le k+2s\). This time the summit is new, as sharing has yet to begin. Consequently
+\begin{equation}
+ P(t)=D(t)+1,\qquad U(t)=D(t+1)-D(t)-1 .
+\end{equation}
+\tabstart
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+\(t\)& Step \(k\)& Previous summit & \(\hs\) & Lower & Upper & Total\\ \midrule
+2&3&7&10&4&7&11\\
+\bfseries 3&\bfseries 8&\bfseries 25&\bfseries 33&\bfseries 12&\bfseries 12&\bfseries 24\\
+4&15&61&76&25&19&44\\
+5&24&121&145&45&23&68\\ \bottomrule
+\end{tabular*}
+\tabend
+
+\flag{Theorem 5}The preceding summit divides these levels equally if and only if \(t=3\).
+
+\pf The table handles \(t=2,3\). For \(t\ge4\) compare each term \(w_s(i)=\lfloor(s^2-1)/i\rfloor+1-i\) of \(D(s)\) at \(s=t,t+1\). We prove \(D(t+1)<2D(t)\).
+
+\sub{The interior rows}
+For \(2\le i\le t-2\), let \(a=\lfloor(t^2-1)/i\rfloor\) and \(b=\lfloor(t^2+2t)/i\rfloor\). Then
+\[
+ t^2\le(a+1)i,\qquad bi\le t^2+2t,\qquad i^2+i+2t\le t^2.
+\]
+Combining these three bounds gives
+\[
+ (b+i)i\le t^2+2t+i^2 \le 2t^2-i\le(2a+1)i.
+\]
+Divide by \(i>0\) and rearrange to obtain \(w_{t+1}(i)\le2w_t(i)\).
+
+\sub{The end rows}
+Row 1 saves \(2(t^2-1)-(t^2+2t)=t^2-2t-2\ge6\). Row \(t-1\) grows from 3 to \(5+\lfloor3/(t-1)\rfloor\le6\). Row \(t\) grows from 0 to 3. Row \(t+1\) contributes zero. The saving exceeds the increase, proving the strict inequality and hence \(U(t)<P(t)\).\done
+
+\callout{\textbf{Two appearances of 24.} At step eight the first shared height is level 24. At step 24 the first shared height is 145 and its rank is 68. The counting role and the step size describe different experiments.}
+
+\head{08}{Does 24 single out step eight?}
+\flag{Theorem 6}Among \emph{all} integer steps \(k>1\), the first shared height has rank 24 if and only if \(k=8\). No square assumption is needed.
+
+\pf For \(k>8\), bound (2) exceeds the fourth summit \(1+4k\) because \(\sqrt{k+1}>3\). All splits through that summit are distinct after reflection is identified. The row test of §6 applies with \(s=4\), since \(16<k+8\). This already gives \(D(4)+1=25\) levels. For the remaining steps, use (4) and enumerate the sorted pairs \(a\le b\le\lfloor\hs^2/a\rfloor\), as in §5. The last two rows of the table repeat the counting with fixed summit cutoffs.\done
+
+\tabstart
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Step \(k\) &2&3&4&5&6&7&8\\ \midrule
+First product \(\hs^2\)&45&100&225&336&637&792&1089\\
+Rank at \(\hs\)&9&11&17&16&25&22&24\\
+Count through \(L(3)\)&10&11&12&12&12&12&12\\
+Count through \(L(4)\)&19&20&23&22&24&23&24\\ \bottomrule
+\end{tabular*}
+\tabend
+
+\sub{A counterexample to a tempting shortcut}
+Freeze the third and fourth summits instead of stopping when the circles first share a height. Exactly two steps now give twelve levels in each group. Above step eight the fourth summit already has 25 levels. At step six the cutoffs are 19 and 25. The very next level is \(7\sqrt{13}\), because \(625<637\) and there are no attainable intermediate products. Indeed only \(631\) in that gap is \(1\bmod 6\), and none of \(7,13,19,25\) divides it. The first event is therefore level 25. At step eight the fourth summit \emph{is} the first event. Changing what stops the experiment changes the conclusion.
+
+\sub{Discussion \enspace / \enspace Hilmir's two circles}
+The preceding summit supplies an intrinsic height cut. This was an exploratory observation after enumeration. The two bands at step eight have equal size, yet the lower has 21 ordered starts and seven irrational levels, the upper 25 starts and ten irrational levels. No pairing of levels can preserve either multiplicity or rationality across the bands.
+
+In Paper II [1, §10] two equal circles carry twelve labelled marks each. Exchanging the circles moves every label. Swapping the sides of a diameter fixes \emph{every} height. A map from levels to labels respecting both exchanges would require a fixed label, which does not exist. Aligned rims in that diagram also give 22 distinct marked locations after coincidences.
+
+\callout{\textbf{Scope.} At step eight, \(33=9+24=1+8+24\). The arithmetic unit comes from \(L(i)=1+ki\). Hilmir's final unit for one experienced reality is an interpretation. A cyclic order, a registration between circles and a physical observation law would need independent support.}
+
+\head{09}{What was checked}
+\flag{Formal proof}This paper adds 115 named Lean theorems in seven modules to the TriOcta Lab revision used for Paper II [1]. Its definition of an admissible nonunit and its ordered real-height fibre are used directly. The least-height proof in §2 does not invoke the earlier triple classification. It is compared to that theorem only after the new result is established.
+
+\sub{A guide to the declarations}
+{\fontsize{10.9}{13.8}\selectfont
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Module after \name{SRG} & Selected declarations & Count\\ \midrule
+Shared & \name{continuous\_iff}, \name{at\_bound\_iff}, \name{eight\_least} & 26\\
+FirstMarks & \name{full\_fiber}, \name{radius\_position}, \name{no\_rim\_label} & 8\\
+Closest & \name{first\_least}, \name{first\_count}, \name{same\_first\_iff} & 21\\
+FirstAtoms & \name{pair\_atoms\_iff}, \name{atom\_first\_iff} & 4\\
+LevelRank & \name{levels\_eq\_image}, \name{rank\_eq\_D}, \name{rank\_iff} & 28\\
+TwoBands & \name{equal\_bands\_iff}, \name{rank\_and\_bands} & 16\\
+FixedSummits & \name{fixed\_cut\_iff}, \name{first\_rank\_24\_iff} & 12\\
+\bottomrule
+\end{tabular*}
+\tabend}
+
+\sub{Two independent enumerations}
+The first pass bounded products by \(d^2(2k+1)\), using the witness in §3. The original interactive note instead visits increasing diameters \(D_0\). At any such diameter the smallest attainable product is \(d(D_0-d)\), which increases strictly. Stop only when this exceeds the best shared product so far. Equality must still be included. With the unit admitted use \(d=1\).
+
+A separate checker compared every retained level and ordered mark for steps 2 through 24, with and without the unit. All 46 runs agreed. The comparisons use exact squared heights. JavaScript rendering, visual interpretation, historical sources and the proposed physical meaning remain outside the Lean proofs.
+
+\sub{Context and references}
+{\fontsize{10.8}{13.7}\selectfont
+[1] H. F. Halldórsson. \href{https://github.com/pzychozen/tri-octagon-toy-kernel/tree/fe5d234c552d32a30a6b8e621f8110c0afc34990/notebook/SRG_33}{\emph{Three starting points, one observable height}}, research edition v0.2, §§1--2 and 10. Paper II supplies the marking rule and the labelled-rim hypothesis.
+
+[2] P. Baginski, S. T. Chapman and G. J. Schaeffer. \href{https://doi.org/10.5802/jtnb.615}{\emph{On the Delta set of a singular arithmetical congruence monoid}}, J. Théor. Nombres Bordeaux 20 (2008), 45--59. Background on congruence monoids and factorization.
+
+[3] M. W. Xu and Y. Zhou. \href{https://arxiv.org/abs/2201.00104}{\emph{On product sets of arithmetic progressions}}. Their question concerns the size of finite product sets. Here the stopping variable is the least repeated product. No priority claim is made.\par}
+
+\captext{\textbf{Contributions.} Hilmir proposed the geometric programme. ChatGPT prepared the submitted note and the rank question with Hilmir. Codex independently reconstructed the arguments, developed the extensions, checked the simulation and prepared the revised exposition and Lean proofs. The initial reconstruction had access to proposed results and hints.}

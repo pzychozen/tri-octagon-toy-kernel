@@ -2,6 +2,10 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
+**Research supplement · When two radii first share a height**
+
+[Paper III](SRG_33/sharing/paper_III.pdf) · [Shells, signs and spectral tests](SRG_33/shells/addendum_A.pdf) · [Explorer and reproducible checks](SRG_33/README.md) · [Lean proofs](../lean/SRG_III.md). At step eight the first shared height is the 24th distinct reading.
+
 **Research supplement · SRG and 33**
 
 [Three starting points, one observable height](SRG_33/README.md) · [Lean proofs](../lean/SRG_33.md). Explore what two circles and an octagon can reveal, why a single height hides three preparations, and which experiment can separate them.

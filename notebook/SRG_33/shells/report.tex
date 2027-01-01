@@ -1,0 +1,129 @@
+\newcommand{\Th}{\Theta}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\PP}{\mathcal P}
+\begin{document}
+\color{ink}\fontsize{11.7}{14.85}\selectfont
+\pdfbookmark[1]{Shells, signs and spectral tests}{title}
+{\fontsize{26.4}{29}\selectfont\bfseries Shells, signs and spectral tests\par}
+\vspace{3pt}
+{\sffamily\fontsize{12}{15}\selectfont\color{sea}What can the three marks tell us about arithmetic growth?\par}
+\vspace{6pt}
+{\bfseries Hilmir Frímann Halldórsson}\quad {\small\color{muted}Research programme and original questions}\par
+{\small\color{muted}Independent mathematical review, derivations, computation and Lean work by Codex}\par
+\vspace{6pt}
+
+The number 24 enters the two problems through different operations. At step eight we order real heights without repetition and stop when a second radius reaches the same height. In the lattice calculation we subtract two counts at the \emph{same} energy. What survives if we retain more information than either count?
+
+\tabstart
+\begin{tabular}{@{}lrl@{}}
+\toprule
+\textbf{Experiment}&\textbf{Result}&\textbf{What was measured}\\
+\midrule
+First shared height & \(23+1=24\)&Rank through 33, including irrational levels\\
+Three rescaled blocks & \(179\,280\)&Vectors of squared length four\\
+Leech lattice & \(196\,560\)&Vectors of the same squared length\\
+Difference divided by 720 & \(-24\)&Second coefficient of the discriminant\\
+Three embedded blocks & \(720\)&Vector count before changing units\\
+\bottomrule
+\end{tabular}
+\tabend
+\callout{The sign has an exact geometric reading. On a single rescaled octad, sum the product of all eight coordinates on each shell and double the result. This gives every coefficient of \(\Delta\), including \(-24\). Averaging the three copies gives \(-12-12\) on the two angular classes of Monster Paper I (§2A). A map from the 24 distinct heights to these classes remains open.}
+
+\sub{What survived the objections}
+\flag{Shells}Both scalar arithmetic sequences match on all 121 positive indices. The all-index proof uses classical modular identities. A degree-twelve measurement can also distinguish two registrations invisible to every scalar shell.
+
+\flag{Marks}The indices \(9,33,121\) fit an exact corrected product. The same law holds for a sequence with exponentially growing normalized prime powers. The marks alone cannot enforce a unit spectrum.
+
+\flag{Spectra}A finite matrix decides the unit-circle question for a given finite, paired support. For the classical completed zeta function we certify a positive definite \(65\times65\) matrix. We also construct analytic functions with identical initial measurements and opposite zero-location behaviour.
+
+\sub{Verdict}
+The proposed spread dichotomy is valid under the stated analytic hypotheses. The missing estimate concerns \emph{every} cutoff for the actual arithmetic data. The Riemann hypothesis and generalized Ramanujan remain unproved by this argument. Keep this note separate from the theorem on first sharing.
+
+\captext{Supplement to SRG Paper III \enspace\textperiodcentered\enspace 1 January 2027. Research questions and initial proposals by Hilmir and ChatGPT. No claim of priority.}
+
+\head{01}{Two length scales in rank 24}
+Write \(q=e^{2\pi i z}\), \(\Im z>0\), and give \(x\) energy \(\|x\|^2/2\). Use the registered cube code of Monster Papers I, III and IV. Independently spanning the star and path codes \(C,D_h\) of size 16 and counting the words
+\[
+ G_h=\{(a+c,b+c,a+b+c):a,b\in C,\ c\in D_h\},\qquad h=\pm1,
+\]
+gives \(1+759X^8+2576X^{12}+759X^{16}+X^{24}\) for either choice of path orientation. Each resulting code is doubly even of dimension 12, hence self-dual by polarization. See the independent lattice derivation for the enumeration and closure checks.
+
+\sub{From congruences to counts}
+In Leech coordinates \(x=v/\sqrt8\), write \(v_i=m+2d_i+4t_i\), with \(d\in G_h,\ m=0,1,\ t_i\in\mathbb Z\). The sum rule is \(\sum t_i\equiv m\bmod 2\). Thus, with \(f_a^e=\sum_t e^t q^{(a+4t)^2/16}\) and code weight counts \(W_w\), the parity projection gives
+\[
+ B(z)=\tfrac12\sum_{m=0}^1\sum_{e=\pm1}e^m\sum_w W_w(f_m^e)^{24-w}(f_{m+2}^e)^w .
+\]
+The raw congruences have index \(2^{36}\), cancelled by the length scale. The squared numerator is divisible by 16. The minimum norm is four. The three types have two entries of magnitude 4, eight of magnitude 2, or one of magnitude 3 and 23 units. Their counts total \(1\,104+97\,152+98\,304=196\,560\).
+
+In one pure block \(v/4\in E_8=D_8\cup(D_8+\mathbf1/2)\), with \(D_8\) the even-sum integer lattice. Thus \(x=\sqrt2\,y\) for \(y\in E_8\). The orthogonal sum has index \(2^{12}\) in the Leech lattice. If \(A=\Th_{E_8}^3\), its physical series is \(A(2z)\). The comparison below uses \(A(z)\).
+
+\sub{The exact span}
+By \href{https://websites.umich.edu/lagarias/678books/modbook121020.pdf}{even unimodular theta transformation (Dolgachev, Lecture 7)} and the level-one valence bound, \(\Th_{E_8}=E_4\). The constant and first coefficient determine weight 12. Since the two root counts are \(720\) and zero, \(A,B\) span \(M_{12}\). In the basis \(E_{12},\Delta\) their cusp coefficients are \(432000/691,-65520/691\) respectively. The Eisenstein coefficient at \(n>0\) is \(65520\sigma_{11}(n)/691\). Inverting gives
+\[
+ \boxed{\tau(n)=\frac{A_n-B_n}{720}}\qquad
+ \boxed{\sigma_{11}(n)=\frac{91A_n+600B_n}{65520}} .
+\]
+Adding \(A(2z)\) gives a third direction at level two, by comparison through \(q^2\). The product \(\Delta=q\prod_{m\ge1}(1-q^m)^{24}\) already fixes \(\tau(2)=-24\).
+
+\captext{With \(J=j-744\), \(j=A/\Delta\), one gets \(B/\Delta=J+24\). The coefficient of \(q\) is \(196\,884=300+98\,280+98\,304\), the Griess dimension. Only the middle summand counts antipodal lines.}
+
+\head{02}{Where a choice of orientation survives}
+For a homogeneous harmonic polynomial \(P\) of degree \(d>0\) set
+\(\Th_{L,P}=\sum_{x\in L}P(x)q^{\|x\|^2/2}\). On our even unimodular lattices of rank \(l\), Poisson summation gives weight \(l/2+d\). In the Gaussian Fourier transform harmonicity removes all contraction terms. The independent derivation records the transform and the coordinate sums explicitly.
+
+\sub{An octad reads the sign}
+On one comparison block take \(P(y)=\prod_{i=1}^8 y_i\). The polynomial is harmonic because each variable occurs only once. A coordinate reflection cancels the integer coset. On the half-integer part the first shell has 128 products equal to \(1/256\). The series is cuspidal of weight 12, so \(2\Th_{E_8,P}=\Delta\). The parity projection also gives
+\[
+ \Delta=qF(q)^8,\qquad F(q)=\sum_{a\ge0}(-1)^a(2a+1)q^{a(a+1)/2}.
+\]
+At \(q^2\) one of the eight factors supplies \(-3q\) and the others supply 1. Thus \(-24=8(-3)\) has a direct signed expansion. With the physical coordinates the moment itself becomes \(8\Delta(2z)\), by homogeneity and the energy change.
+
+\sub{A measurement that distinguishes the two cube registrations}
+For a four-vertex path support \(p\), repeat it in all three blocks to obtain a set \(S_p\) of twelve coordinates. Let \(P_p(x)=\prod_{i\in S_p}x_i\). Form \(H\) by averaging \(P_p\) over the twelve positive paths and subtracting the average over the twelve negative paths. Fix the coordinate chart throughout.
+
+\flag{Claim}For the registered Leech lattice \(\Lambda_h\),
+\[
+             \Th_{\Lambda_h,H}=-h\,\tfrac38\,\Delta^2 .
+\]
+\pf On the Leech lattice every positive-degree harmonic sum starts at order at least two. Below degree twelve the valence bound forces zero. At degree twelve the weight is 24, so only a multiple of \(\Delta^2\) is possible. The two sparse types at norm four contribute zero. In the odd type the exceptional entry supplies a relative factor \(-3\) inside \(S_p\), and 1 outside. Character orthogonality gives the first coefficient for \(P_p\) as
+\[
+ 8^{-6}(12-3\cdot12)\sum_{d\in G_h}(-1)^{|S_p\cap d|}
+       =-\tfrac38\,\mathbf1_{S_p\in G_h}.
+\]
+Summing the three blocks in the binary code shows \(S_p\in G_h\) exactly when \(p\in D_h\). The two path families are disjoint. Averaging proves the claim.\done
+
+\callout{The sign records a fixed coordinate registration. Reflection exchanges the two choices. The amplitude is a convolution of known coefficients. In particular \(\Delta^2\) fails the Hecke eigenform test since \(T_2\Delta^2\) has a linear term. No full Monster invariance is asserted.}
+
+\input{registration.tex}
+\head{03}{What the three marks actually imply}
+The starts \((9,121),(33,33),(121,9)\) come from one height with two radii. Arithmetic enters by evaluating a sequence at the side lengths. For \(f=\tau\) or \(f=\sigma_{11}\), the Hecke identities at distinct primes \(p,q\) imply
+\[
+ f(pq)^2=(f(p^2)+p^{11})(f(q^2)+q^{11}).
+\]
+At \(3,11\) the cusp values are \(-113643,134722224,498319933\). The corrected factors \(63504\) and \(285809990544\) multiply to \(134722224^2\). The raw product fails even in sign. For \(a(n)=f(n)n^{-11/2}\), \(a(p^2)+1=a(p)^2\). The unit comes from the Hecke determinant. The special role of SRG here is the selection of indices.
+
+\sub{A control with exactly the same law}
+Set \(T=a(p)\) real, \(u_0=1,u_1=T,u_{r+1}=Tu_r-u_{r-1}\). The invariant
+\[
+ Q(u,v)=u^2-Tuv+v^2=Q(v,Tv-u)
+\]
+is positive definite precisely for \(|T|<2\), by completing the square. In that range all solutions are bounded. At \(T=\pm2\) the canonical solution is \((\pm1)^r(r+1)\), although the roots still have modulus one. Beyond the endpoints a reciprocal root grows. For \(\sigma_{11}\) the roots are \(p^{11/2}\) and \(p^{-11/2}\). This Eisenstein example is outside the cuspidal target.
+
+Even within formal Hecke systems set \(a(3)=a(11)=1/\sqrt2\). All three products equal \(1/4\). Set \(a(5)=0\) or \(5/2\) and extend by recurrence and multiplicativity. The marks agree while the pairs at five are \(\{\pm i\}\) and \(\{2,1/2\}\).
+
+For the normalized swap \(J(a,b)(u,v)=(bv,au)/\sqrt{ab}\), \(a,b>0\), the same return gives \(I\), the crossed one gives \(\operatorname{diag}(a/b,b/a)\). Identifying this ratio with a spectral modulus would assume the missing link.
+
+\sub{Why absolute estimates stop too early}
+Keep all the internal signs in \(F\) from §2. Taking absolute values in the final circle integral still gives an upper estimate of size at least order \(n^6\), uniformly in \(0<r<1\). With \(T_a=a(a+1)/2\), Parseval and the power mean give
+\[
+ r^{1-n}\int_0^1|F(re^{2\pi it})|^8\,\dd t
+ \ \ge\ r^{1-n}\Big(\sum_{a\ge0}(2a+1)^2r^{2T_a}\Big)^4\ \gg\ n^6 .
+\]
+Retain \(a\le K=\lfloor\sqrt{n-1}/3\rfloor\), since \(8T_K\le n-1\). The retained sum without powers of \(r\) grows as \(K^3\). Conversely bounded \(y^6|\Delta(z)|\), \(y=\Im z\), at \(r=e^{-2\pi/n}\) gives order at most \(n^6\). The optimized estimate loses a factor of order \(\sqrt p\) at primes. This lower bound concerns the estimate alone.
+
+\captext{For the cusp sequence the classical prime bound is due to \href{https://www.numdam.org/article/PMIHES_1974__43__273_0.pdf}{Deligne}. Recovering it independently from these signed sums would require further cancellation. In particular, a bound \(O_\eps(n^{11/2+\eps})\) on all prime powers for every \(\eps>0\) would suffice by the radius of convergence of the local generating function.}
+\input{spectra.tex}

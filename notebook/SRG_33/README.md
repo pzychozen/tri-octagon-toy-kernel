@@ -10,7 +10,17 @@ On a circle with a split diameter, the height above the split is the square root
 
 Even an experiment that treats both sides alike can tell the middle start apart. What would keep the three starts indistinguishable forever?
 
-## Papers
+## Paper III and its supplements
+
+[When two radii first share a height](sharing/paper_III.pdf) · [Source](sharing/paper_III.tex) · [Download the offline explorer](sharing/explore.html) · [Lean coverage](../../lean/SRG_III.md)
+
+Paper III allows any number of starts and asks for the earliest meeting of two distinct radii. At step four, a four-start event precedes the first triple. At step eight, the two stopping rules agree. Among all integer steps greater than one, eight alone places the first shared height at rank 24. The previous summit, 25, divides the sweep into twelve levels through 25 and twelve more through 33.
+
+[Addendum A • Shells, signs and spectral tests](shells/addendum_A.pdf) · [Source](shells/addendum_A.tex) · [Coordinate derivation](shells/independent/theta/DERIVATION.md) · [Spectral tests](shells/independent/spectral/FIRST_PASS.md) · [Interval certificate](shells/certificate/CERTIFICATE.md)
+
+At the comparison scale, the signed second shell gives −24. Equal weighting of three octads and the historical Gray labelling give two angular classes worth −12 each. A map between those classes and the two height bands remains open. The classical 65 by 65 moment matrix is positive definite by a finite integer calculation. Neither the Riemann hypothesis nor generalized Ramanujan follows.
+
+## Earlier papers
 
 1. [Three starting points, one observable height](height/three_starts.pdf) · 15 pages · [Source](height/three_starts.tex) and [addendum](height/addendum.tex). Pages 9–15 ask how to measure the zeros, test the two circles and octagon, and give a return path where the division of a fixed product really is hidden. A quadratic term of any positive strength breaks the agreement on the fourth reading of a single pulse.
 2. [Three constants and the arithmetic of 33](constants/constants.pdf) · 9 pages · [Source](constants/constants.tex). The companion separates historical claims about the constants, factorization in a fixed monoid, the successor operation across levels and a proposed way to obtain cubic spectral weights.
@@ -31,7 +41,20 @@ python -B height\check_addendum.py
 python -B constants\verify_arithmetic.py
 ~~~
 
-The first and third commands write tables. The bundled vector plots allow a direct build with Tectonic and Times New Roman, Arial and Cambria Math. To redraw the plots, use the two scripts in the height directory with ReportLab and the plot script in the Three-Way directory with NumPy and Matplotlib.
+For Paper III and A, use the same directory and environment. The calculation uses Python 3.11 and mpmath 1.3.0. Save the HTML file locally and open it in a browser to explore both stopping rules.
+
+~~~cmd
+python -B sharing\enumerate.py
+python -B shells\independent\theta\check.py
+python -B shells\registration\flags.py
+python -B shells\independent\spectral\probe.py
+python -B shells\prefix.py
+python -B shells\certificate\certify.py
+~~~
+
+To render these papers, run `tectonic --untrusted paper_III.tex` inside sharing and `tectonic --untrusted addendum_A.tex` inside shells. The bundled vector graphics can be regenerated with sharing/figures.py and shells/registration/diagram.py using Windows Arial and ReportLab.
+
+In the earlier papers' replay, the first and third commands write tables. The bundled vector plots allow a direct build with Tectonic and Times New Roman, Arial and Cambria Math. To redraw the plots, use the two scripts in the height directory with ReportLab and the plot script in the Three-Way directory with NumPy and Matplotlib.
 
 ~~~cmd
 cd height

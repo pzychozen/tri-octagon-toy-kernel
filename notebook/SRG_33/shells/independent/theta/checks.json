@@ -1,0 +1,24 @@
+{
+  "cube_isometries_checked": 48,
+  "golay_word_counts": [
+    4096,
+    4096
+  ],
+  "limit_inclusive": 121,
+  "minimum_e8": 240,
+  "minimum_leech": 196560,
+  "path_moment_times_eight_q2": -3,
+  "paths_per_chirality": 12,
+  "positive_shells_checked": 121,
+  "representative_masks_hex": [
+    "0x8b8b8b",
+    "0x1b1b1b"
+  ],
+  "status": "PASS",
+  "tau_121": 498319933,
+  "unordered_hecke_pairs_including_one": {
+    "sigma11": 308,
+    "sigma3": 308,
+    "tau": 308
+  }
+}

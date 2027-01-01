@@ -1,0 +1,111 @@
+\head{04}{A finite decision at a single place}
+At an unramified finite place write \(P(z)=\prod_{j=1}^r(1-\alpha_jz)\), with \(|\prod\alpha_j|=1\). As a proposed arithmetic input use \(F=\log P-r\log(1-z)\) at zero. Put \(F'=\sum_{m\ge0}\ell_{m+1}z^m,\ \ell_0=0\). Then \(\ell_m=r-\sum_j\alpha_j^m\) for \(m\ge1\). The middle channel of the three-place comparison gives
+\[
+ c_m=\ell_{m-1}-2\ell_m+\ell_{m+1}
+     =\sum_j(2-\alpha_j-\alpha_j^{-1})\alpha_j^m,\qquad m\ge1 .
+\]
+At unit moduli the weights are \(|1-\alpha_j|^2\). Otherwise the determinant condition forces some \(|\alpha_j|>1\). In \((1-z)^2F'\) the corresponding pole is interior and survives. Coincidences add multiplicities. Without the determinant premise, the single node \(1/2\) defeats this forward test.
+
+\sub{A stronger finite test with ordinary power traces}
+First check that the multiset is invariant under \(z\mapsto1/\bar z\), a necessary condition. Combine equal nodes into distinct nonzero \(z_i\) with positive weights \(w_i\), paired by \(z_{\sigma i}=1/\bar z_i\) with equal weights. Let \(d\) be their number, \(p_m=\sum_i w_i z_i^m\), so \(p_{-m}=\overline{p_m}\).
+
+\flag{Theorem}Every node is on the unit circle if and only if the Hermitian matrix \(T=[p_{s-r}]_{0\le r,s<d}\) is positive semidefinite.
+
+\pf Write \(g(x)=\sum_{s<d}a_s x^s\). Direct expansion gives
+\[
+ a^*Ta=\sum_i w_i\,g(z_i)\overline{g(z_{\sigma i})}.
+\]
+On the circle this is a sum of squares. If a node moves, interpolate values \(1,-1\) at it and its partner, zero at all other nodes. Lagrange interpolation gives degree below \(d\) and the value \(-w_i-w_{\sigma i}<0\).\done
+
+For \(\pm2,\pm1/2\), every odd trace vanishes. The minor on indices 0 and 2 is \(4^2-(17/2)^2=-225/4\). If \(d\) is unknown the rank \(r\) gives a safe size bound. Traces follow from Newton identities or \(-zP'/P\).
+
+\sub{The order is sharp in general}
+For \(d\ge2\), take \(d-2\) distinct unit nodes away from 1 and \(e^u,e^{-u}\), with unit weights. At \(u=0\) the leading block of size \(d-1\) is strictly positive because a nonzero polynomial of degree below \(d-1\) cannot vanish at all \(d-1\) distinct nodes. By continuity this persists for small \(u>0\), although the full test fails.
+
+\captext{The theorem and negative witness are in Lean. Sharpness uses continuity outside Lean. At general places one needs the full parameters. Standard local factors may omit constituents. The spectral pass explains the conditional Weil-group version, including archimedean scaling.}
+
+\sub{Scope of the comparison}
+The target in \href{https://github.com/openai/math/blob/c2ab1aacf3956511db957253dc2a81f987ce529a/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.tex}{OpenAI, \emph{The arithmetic tensor curve VII} (30 December 2026), Theorems 1.1--1.2}, concerns unitary cuspidal representations over number fields. The all-place assertion includes ramified and archimedean places. The next test addresses only zero locations. It supplies neither cohomological multiplicities nor pole classification. We take the statements as targets and make no judgment on their proofs.\par
+\captext{Source commit c2ab1aac. The linked text specifies the comparison targets. The analytic inputs are listed in §5.}
+
+\head{05}{A global test without a zero table}
+Use a pole-cleared entire completion \(X\) of order one with \(X(2)\ne0\), zeros in the closed critical strip and zero multiset stable under \(\rho\mapsto1-\bar\rho\). For
+\(X=\xi=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)\) these are classical inputs from continuation, the functional equation, growth and Euler product. In the shell setting, rearrangement in \(\Re s>1\) gives
+\[
+ S(s)=\sum_{n\ge1}\sigma_{11}(n)n^{-s-11}=\zeta(s)\zeta(s+11).
+\]
+The second factor stays regular and nonzero in the open strip. Thus \(S\) recovers the very same zeros with multiplicities. Near 2 use \(S'/S-\zeta'/\zeta(s+11)\) for the zeta term. This use of an infinite series exceeds any finite shell table.
+
+\sub{The middle difference cancels the derivative factor}
+Set \(s(z)=(2+z)/(1-z)\), \(F(z)=\log X(s(z))\) locally, and define \(\ell,c\) as in §4 with \(c_0=\ell_1\). Then
+\[
+ C(z)=\sum_{m\ge0}c_m z^m=(1-z)^2 F'(z)=3(X'/X)(s(z)).
+\]
+Indeed \(s'=3/(1-z)^2\). The disk maps onto \(\Re s>1/2\). A zero to the right gives a pole at \((\rho-2)/(\rho+1)\). Reflection handles the left. These are all the possible interior poles, and none cancels.
+
+Write \(D=X'/X,\ M=3[D(2)-D(-1)]\), \(\lambda_\rho=(\rho+1)/(\rho-2)\). Subtract two values of the Hadamard logarithmic derivative, separating any zero at zero. The constant cancels and the summands are locally \(O(|\rho|^{-2})\), summable by order one. Expansion of \(3/(s(z)-\rho)\) gives
+\[
+ w_\rho=\frac9{(2-\rho)(1+\rho)},\qquad
+ M=\sum_\rho w_\rho,\qquad c_m=\sum_\rho w_\rho\lambda_\rho^m\quad(m\ge1).
+\]
+On the line \(|\lambda_\rho|=1,\ w_\rho=|1-\lambda_\rho|^2\). Zeros are repeated according to multiplicity. In particular a central zero is allowed.
+
+\callout{All zeros lie on the line exactly when \(|c_m|\le M\) for every \(m\ge1\). Equivalently every Toeplitz matrix with moments \(b_0=M,\ b_m=c_m,\ b_{-m}=\bar c_m\) is positive semidefinite. Necessity follows by integrating squares. The two-index minors give the bound. A bounded sequence cannot have a disk pole.}
+
+\sub{When one value determines the mass}
+The conjugate functional equation in its usual form \(X(s)=\omega\overline{X(1-\bar s)}\) with constant \(\omega\) gives \(M=2\Re c_0\). Zero symmetry by itself is insufficient. For \(X=(s-1/2)e^{-s}\), \(M=4\) but \(2\Re c_0=-2\). Use the two-point formula unless the stronger input is available.
+
+\captext{For comparison see \href{https://www.numdam.org/item/AIF_2007__57_5_1689_0/}{Lagarias on automorphic Li coefficients} and \href{https://arxiv.org/abs/1404.7276}{Sekatskii on generalized Li criteria}. The anchor, middle difference and spread here are explicit choices.}
+
+\head{06}{What the spectral spread detects}
+Use modes \(m>0\) on one frequency axis with amplitude \(c_m/m^2\), their conjugates at \(-m\), no DC component or aliasing, and unit spacing. Absorb the factor of two into \(\eps>0\). This encoding is an additional choice. Put \(e_m=|c_m|^2/m^4\) and
+\[
+ \Psi_N=\frac{\sum_{m\le N}m e_m}{\eps+\sum_{m\le N}e_m},\qquad
+ N-\Psi_N=\frac{N\eps+\sum_{m\le N}(N-m)e_m}{\eps+\sum_{m\le N}e_m},
+ \qquad m\ge1 .
+\]
+
+\sub{Two ways to test boundedness}
+For \emph{any} fixed nonnegative masses, \(\sup_N\Psi_N<\infty\) is equivalent to \(\sum_{m\ge1}m e_m<\infty\). Indeed a cap \(C\) bounds \(\sum_{m\le N}(m-C)e_m\) by \(C\eps\). The negative part is finite and \(m-C\ge m/2\) eventually. The converse follows from the denominator floor. For this encoding a cap gives \(|c_m|=O(m^{3/2})\), already enough to exclude an interior pole. Conversely bounded coefficients suffice.
+
+\flag{Stronger conclusion}For either input in §§4--5, violation implies \(\Psi_N=N-O(1)\). Let \(r<1\) be the smallest pole modulus. Subtract the finitely many nearest simple principal parts. On a slightly larger circle of radius \(R<1\) before any further pole, Cauchy's estimate gives
+\[
+ c_m=r^{-m}\sum_{j=1}^J b_j\omega_j^m+O(R^{-m})
+\]
+with distinct unit phases and nonzero \(b_j\). Across any \(J\) consecutive indices the scaled leading terms form a fixed invertible Vandermonde matrix times a vector of fixed positive norm. Thus some term in the last block is large, and the denominator is \(\gg r^{-2N}/N^4\) for large \(N\). Also \(|c_m|\ll r^{-m}\). In the deficit numerator the early half including \(N\eps\) gives \(O(Nr^{-N})\), the later half \(O(r^{-2N}N^{-4}\sum_{j\ge0}jr^{2j})\). Division proves the assertion.\done
+
+\sub{What the January recursion changes}
+In §§1.1--1.6 of the January 2026 paper the observable averages the anisotropic shell radius. The multiplier is \(-\rho^2(1+\beta\tanh(\Psi/L))\). For the mean-intensity reading of the brackets, \(\mathcal C_\Psi\) scales the input spectrum by \(e^L/\sqrt{\eps^2+\langle|\widehat\Th|^2\rangle}\). The actual update is
+\[
+ \Th_{t+1}=\mathcal C_\Psi\big(\alpha(t)[\Th_t+\Delta t\,\mathcal G_\Psi(\Th_t)+
+             \mathcal N(D(\Th_t,t))]\big).
+\]
+At fixed \(\eps=1\) a mode at radius 3 with energy 1 then 4 reads \(3/2\) then \(12/5\). Exact scale invariance fails. A unit mass at \(N\) reads \(N/(1+\eps)\) despite fixed energy. The feedback and nonlinear injection need a proof that they generate the prescribed arithmetic data. No such identity has been found.
+
+\captext{Replay with \(\eps=1\). From cutoff 4 to 128 the local readings at 2 rose from \(1.139\) to \(1.210\) for the cusp input and \(3.998\) to \(127.9995\) for the Eisenstein control. The signed control in §4 reached \(127.570\). The separate classical \(\xi\) calculation rose from \(0.166916\) at 4 to \(0.168515\) at 64. No common numerical scale across the inputs is assumed.}
+
+\head{07}{A finite certificate and its exact limit}
+Project three consecutive \(c\)'s off their mean. The squared norm is
+\[
+ E_m=\tfrac13\sum_{0\le i<j\le2}|c_{m+i}-c_{m+j}|^2,\qquad
+ B_*=\tfrac M3(6M-4\Re c_1-2\Re c_2).
+\]
+On the line, weighted Cauchy--Schwarz gives \(E_m\le B_*\) by integrating the projected squared norm \(3-|1+\lambda+\lambda^2|^2/3\) against the weights in §5 and multiplying by \(M\). Conversely a uniform cap bounds first differences and excludes disk poles.
+
+\sub{Classical computation from the germ at 2}
+An independent Euler-transformed eta calculation uses directed integer intervals at 1280 bits, a tail bound on \(|s-2|=1/2\), and exact Schur complement witnesses for the lower matrix after deducting a row error bound. It yields \(M\approx0.41439738918,\ B_*\approx0.00487703971\) and certifies
+\[
+ |c_m|<0.993M\ (1\le m\le64),\qquad E_m<0.424 B_*\ (1\le m\le62).
+\]
+The entire \(65\times65\) matrix of §5 is strictly positive definite. See \name{certificate/CERTIFICATE.md} for proof and replay. This is an interval computation outside Lean.
+
+\sub{Even an exact prefix can be preserved}
+Fix \(m\ge0\), \(d=m+2\). Take a real symmetric order-one completion as in §5 with all zeros on the line and infinitely many distinct pairs, for example \(\cosh(s-1/2)\). Write \(u=(s-2)(s+1)\). Take one copy of \(d\) distinct line pairs as
+\(P(u)=\prod(1+x_j u)\), \(x_j=(9/4+\gamma_j^2)^{-1}\) for ordinates \(\pm\gamma_j\ne0\). Take two further high pairs \(Q=(1+xu)(1+yu)\).
+
+Fix \(0<a<1/2\), put \(b=(9/4-(a+iT)^2)^{-1}\) and choose large \(T\) with \(|b|^2=xy\), possible by continuity. Set \(V=(1+bu)(1+\bar b u)\). Construct \(U\) from the Taylor polynomial of \(PQ/V\) through degree \(d-1\) at zero, adding the leading term of \(P\) of degree \(d\). As the high pairs recede, \(U\to P\) coefficientwise. Its roots stay real, simple and below \(-9/4\) by disjoint sign-change intervals.
+
+Replace \(X\) by \(XUV/(PQ)\). The denominator cancels selected zeros. The new entire function has the same symmetries, order and strip, with an off-line quartet from \(V\). Its ratio to \(X\) is \(1+O(u^d)\) near zero and \(1+O(1/u)\) at infinity. Thus \(c_0,\ldots,c_m\) agree exactly, even after logarithmic differentiation.\done
+
+\callout{The missing input is arithmetic. This nonconstant rational change cannot be a ratio of two normalized, absolutely convergent ordinary Dirichlet series with identical completion factors. Along the positive real axis such a ratio approaches 1 exponentially. The construction rules out inference from analytic symmetry and a finite prefix alone.}
+\end{document}
