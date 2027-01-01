@@ -14,7 +14,7 @@ import tempfile
 BASE = Path(__file__).resolve().parent
 MODULES = BASE / "modules"
 PIN = "ee879ec9dbc5340970da043fd2c002f640454e80"
-TOTAL = 652
+TOTAL = 776
 
 
 def kernel_dir(explicit):

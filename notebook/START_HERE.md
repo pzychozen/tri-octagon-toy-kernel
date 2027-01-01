@@ -2,9 +2,9 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
-**Geometry collection · From 309 to the observer clock**
+**Geometry collection · From 309 to three zeros and two twelves**
 
-[Five offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Papers and replay](geometry/README.md) · [The octagon and 3B](geometry/exchange/README.md) · [Lean proofs](geometry/lean/README.md)
+[Seven offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Papers and replay](geometry/README.md) · [The octagon and 3B](geometry/exchange/README.md) · [Three zeros](geometry/zeros/README.md) · [Two twelves](geometry/zeros/Twelves.md) · [Lean proofs](geometry/lean/README.md)
 
 **Research supplement · When the Euler product overcounts**
 

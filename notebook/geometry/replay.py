@@ -53,6 +53,16 @@ def main(tmp):
     assert visits(root)==visits(BASE/'exchange')
     run('exchange','native.py')
     run('exchange','lab.py')
+    run('zeros','cross/trace.py')
+    for name in ('progress.csv','Three_Zeros_3B.html'):
+        assert (BASE/'zeros'/name).read_text(encoding='utf8') == (tmp/'zeros'/name).read_text(encoding='utf8'),name
+    assert (root/'side_events.csv').read_text() == (tmp/'zeros/side_events.csv').read_text()
+    result=run('zeros','arb/order.py')
+    recorded=(tmp/'zeros/arb/order.txt').read_text(encoding='utf8').splitlines()
+    # Interval display precision can vary. Compare the complete event words.
+    words=lambda lines:[s for s in lines if s.startswith(('muA','Spread in millionths','Confirmed two'))]
+    assert len(words(result))==11 and words(result)==words(recorded)
+    run('zeros','compare.py')
     print('All numerical checks passed. Run lean/verify.py separately.')
 if __name__=='__main__':
     with tempfile.TemporaryDirectory(prefix='srg-geometry-') as d:main(Path(d))

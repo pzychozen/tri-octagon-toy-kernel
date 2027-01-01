@@ -2,12 +2,17 @@
 
 [Geometry collection](../README.md) · [Sources](modules/) · [Verification transcript](checked.txt) · [Verifier](verify.py)
 
-The geometry suite has **652 named theorems across 59 modules**. It includes 475 results from the preceding observer review, 85 from the diagonal and substep study, 61 additional phase, host and four-zero results, and 31 square-step results. Counts include supporting lemmas. The suite imports the existing TriOcta Lab kernel. It has its own build and audit, so these counts are separate from the default kernel inventory.
+The geometry suite has **776 named theorems across 70 modules**. It includes 475 results from the preceding observer review, 85 from the diagonal and substep study, 61 additional phase, host and four-zero results, 31 square-step results and 124 results in the three zeros, two twelves and rank study. Counts include supporting lemmas. The suite imports the existing TriOcta Lab kernel. It has its own build and audit, so these counts are separate from the default kernel inventory.
 
 ## Reading paths
 
 | Question | Start here |
 |---|---|
+| How do three zeros control the distance between optimizers? | [Supplied algebra](modules/SRGGap.lean), [Native operator, gap and sharp bound](modules/Merger.lean) |
+| What does an ordered crossing list retain? | [Two-bit rule and minimum number of states](modules/CrossingWord.lean) |
+| How are the two twelve-point sets selected? | [Comparison families](modules/TwoDials.lean), [No shared rim marks](modules/Rims.lean) |
+| Which steps have equal rank and span? | [Small steps](modules/SmallSpan.lean), [All larger steps](modules/LargeSpan.lean), [Equivalence and ordering obstruction](modules/HeightSpan.lean) |
+| How fast does the rank grow? | [Exact row count](modules/ExactRank.lean), [Upper bound and ratio limit](modules/LargeDecay.lean), [Lower bound](modules/LargeLower.lean) |
 | Which lag maximizes the harmonic interaction? | [Phase](modules/Phase.lean) |
 | Why 309, and which comparison fixes the scale? | [Bridge](modules/Bridge.lean), [Threshold](modules/Threshold.lean), [FourZeros](modules/FourZeros.lean), [Host](modules/Host.lean) |
 | What do 441 and 900 share? | [Pairs](modules/SRGReopeningPairs.lean), [Family](modules/SRGReopeningFamily.lean), [Excess](modules/SRGReopeningExcess.lean) |
@@ -27,7 +32,7 @@ Start at the repository root with Python 3.11, Git and elan available. On Window
 conda activate torment
 cd lean
 lake exe cache get
-lake build TriOctagon.ABCCorridor TriOctagon.ABCIdentityStage TriOctagon.Alternating TriOctagon.CriticalProjection TriOctagon.FlightTheorem TriOctagon.Magnetic TriOctagon.Native TriOctagon.SRGReopening TriOctagon.StripLift TriOctagon.Symmetry
+lake build TriOctagon.ABCCorridor TriOctagon.ABCIdentityStage TriOctagon.Alternating TriOctagon.CriticalProjection TriOctagon.FlightTheorem TriOctagon.Magnetic TriOctagon.Native TriOctagon.SRGClosest TriOctagon.SRGFixedSummits TriOctagon.SRGLevelRank TriOctagon.SRGReopening TriOctagon.SRGTwoBands TriOctagon.StripLift TriOctagon.Symmetry
 cd ..
 python -B notebook/geometry/lean/verify.py --jobs 4
 ~~~

@@ -1,8 +1,10 @@
 # Tri-Octagon geometry
 
-**Five offline labs, research notes and 652 Lean results** · Hilmir Frímann Halldórsson · 1 January 2027
+**Seven offline labs, research notes and 776 Lean results** · Hilmir Frímann Halldórsson · 1 January 2027
 
 A moving triangle has two equally good observation points. If the triangle comes back, must each point come back to its own place? The [3B study](exchange/README.md) gives two ways to join **exactly the same recorded triangles**. One exchanges the points. The other returns them.
+
+[Where the three zeros meet](zeros/README.md) · [How three octagons give two twelves](zeros/Twelves.md) · [Why 33 − 9 matches the level count](zeros/Span.md)
 
 [Download the 3B clock lab](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/geometry/exchange/The_3B_Clock.html) · [Read the five-page paper](exchange/output/pdf/When_the_observer_changes_sides.pdf) · [Browse the Lean proofs](lean/README.md)
 
@@ -12,6 +14,8 @@ Save a lab as HTML and open it in a browser. GitHub’s file view shows the sour
 
 | Question | Research | What to try |
 |---|---|---|
+| Can the same counts give different outcomes? | [Three zeros and the two observers](zeros/README.md) · [The full clock range](zeros/Order.md) | [Three zeros](zeros/Three_Zeros_3B.html) — choose **B = C → All six**. |
+| How do 24 levels fit between 9 and 33? | [Three octagons and two twelves](zeros/Twelves.md) · [The all-step rank theorem](zeros/Span.md) | [Two twelves](zeros/Two_Twelves.html) — compare both rims, then switch between rank and band. |
 | Why does the step 309 appear? | [Four marks and the sharp bound](309/README.md) · [Phase response](309/Phase.md) | [Four phases](309/lab.html) — choose 60°, then apply the first update. |
 | Why do 441 and 900 go together? | [Square steps and a counting law](441/README.md) | [Earlier comparison](../SRG_33/euler/transitions/README.md) · [Run the integer check](441/reopening.py) |
 | Why can one triangle have two optimal observation points? | [Vesica and the twelfth](vesica-g/README.md) · [First entry](vesica-g/First.md) | [Two origins](vesica-g/lab.html) — move from the centroid to the midpoint. |

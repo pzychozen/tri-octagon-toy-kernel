@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3B · Where the three zeros meet</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;margin:auto;padding:26px 3%;background:#081720;color:#f0f6ee;font:16px/1.55 system-ui}h1,h2,p{margin:0}h1{font:clamp(36px,5vw,54px)/1.1 Georgia;margin:12px 0}h2{font:28px Georgia}p{color:#b8ccd4;max-width:89ch;margin:10px 0}.cap{font:600 12px/1.45 monospace;letter-spacing:1px;text-transform:uppercase;color:#75e4cd}.bar,.keys{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.keys{margin:18px 0 9px}button{flex:1;min-width:85px;font:600 15px system-ui;background:#193140;color:#ecf7f0;border-radius:6px;border:1px solid #345765;padding:9px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#183e40;color:#85f3df;border-color:#78e1ce}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}.card,details{background:#10232f;border:1px solid #2a4454;padding:18px;border-radius:13px;min-width:0}svg{width:100%;display:block;max-height:304px}svg text{font:13px monospace;paint-order:stroke;stroke:#10232f;stroke-width:3}.hint{font-size:14px;margin:6px 0}.gold{color:#ffd076}.mono{font:14px/1.6 monospace}.num{font:22px Georgia}.opts{display:flex;gap:12px;flex-wrap:wrap}.opts button{flex:0 1 auto;min-width:60px;font-size:13px}summary{cursor:pointer}details{margin-top:16px}strong{color:#edf5f4}
+@media(max-width:730px){.pair{grid-template-columns:1fr}.card{padding:13px}.keys button{min-width:27%}svg{max-height:240px}}
+</style>
+<header class="bar"><span class="cap">Tri-Octagon &nbsp; / &nbsp; SRG</span><span class="cap">3B &nbsp; · &nbsp; Second update</span></header>
+<h1>Where the three zeros meet</h1>
+<p>Two clock schedules pass through the same recorded triangles and give 40 side events each. Six events reverse order. Select a test to compare where it occurs on the two paths.</p>
+<div class="keys" id="keys"></div><div class="bar"><p class="hint" id="explain"></p><div class="opts"><button id="zoom">Zoom in</button><button id="wide">All six</button></div></div>
+<div class="pair" id="panels"></div>
+<p id="message" class="gold"></p><p class="hint">Each plot enlarges its own short segment around the merger. Both use the same axes. The dashed lines are the six side tests. The paths run upward. Gold marks the ray B = C with A &lt; B. The white circle is the equilateral state.</p>
+<details><summary>How to read the diagram</summary><p>A, B and C are the squared lengths of the sides opposite the three vertices. Form G = (B + C − 2A, C + A − 2B, A + B − 2C). The plot uses horizontal coordinate G₁ and vertical coordinate (G₃ − G₂)/√3. Both vanish precisely when all three components vanish. The two optimal origins have separation L, with L⁴ = (2/3)⁵ ‖G‖².</p>
+<p>For the complete closed relative path, count transverse crossings of the gold ray. Each changes which continuous square-root branch connects back to the starting point. Odd counts exchange the observers, even counts restore them. The test requires a nonzero contrast, a start off the chosen ray and transverse events. At the critical clock spread, about 3.6608872363%, the two observation points merge, and the branch label ceases to distinguish them.</p>
+<p>The ordered tests shown below each diagram refer to events 15–20 out of 40. Their local fractions belong to the amplitude leg of the second update. The clock spread is dimensionless. This construction uses the staggered progress rule of the 3B study, outside the ordinary bounded launch region. Plotted coordinates are rounded. The interval calculations are in the companion replay.</p></details>
+<script>
+const runs=@@DATA@@;
+const labels={meanA:'2A = B + C',eqB:'C = A',meanC:'2C = A + B',eqA:'B = C',meanB:'2B = C + A',eqC:'A = B'};
+let selected='eqA',zoom=true;
+const $=x=>document.getElementById(x);
+for(let key in labels){let b=document.createElement('button');b.id=key;b.textContent=labels[key];b.onclick=()=>{selected=key;draw()};$('keys').appendChild(b)}
+function panel(run,i){
+ let ink=i?'#ffaf8d':'#79e8d5',d=run.events.find(e=>e[3]===selected),m=run.events.indexOf(d),k=zoom?125/Math.max(...run.events.map(e=>Math.hypot(...e[6])*(e==d?1:.28))):136/run.peak;
+ const proj=([x,y])=>[220+x*k,150-y*k],dot=([x,y],r,c,w,f)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+c+'" stroke-width="'+w+'" fill="'+f+'"/>',
+ line=([x,y],[u,v],c,w,dash)=>'<line x1="'+x+'" x2="'+u+'" y1="'+y+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>';
+ let a='';
+ for(let b=0;b<6;b++){let x=450*Math.cos(b*Math.PI/6),y=450*Math.sin(b*Math.PI/6);a+=line([220+x,150+y],[220-x,150-y],'#42606e',1,'4 4')}
+ a+=line([220,150],[425,150],'#ffd076',2,'')+'<text x="428" y="141" text-anchor="end" fill="#ffd076">A &lt; B = C</text>';
+ a+='<polyline points="'+run.pts.map(p=>proj(p).join(',')).join(' ')+'" fill="none" stroke="'+ink+'" stroke-width="2.5"/>';
+ a+=dot([220,150],5,'white',1.5,'#10232f');
+ for(let e of run.events)if(e!==d)a+=dot(proj(e[6]),3,ink,1.4,'#10232f');
+ const P=proj(d[6]);a+=dot(P,8,'#ffd076',2,'#10232f')+dot(P,3,ink,1,ink);
+ let order=run.events.map((e,j)=>'<span style="color:'+(j==m?'#ffd076':'#a5bfca')+'">'+(e[3][0]=='m'?'μ':'=')+e[3].slice(-1)+'</span>').join(' → ');
+ return '<section class="card"><div class="bar"><span class="cap" style="color:'+ink+'">Spread '+(i?'3.6609%':'3.6608%')+'</span><h2 style="color:'+ink+'">'+(i?'Return':'Exchange')+'</h2></div><svg viewBox="0 0 440 300" role="img" aria-label="Projection of the SRG contrast at the second amplitude stage">'+a+'</svg><div class="bar"><span class="num gold">Event '+(m+15)+'</span><span class="mono">t = '+Number(d[2]).toFixed(10)+'</span></div><p class="mono">'+order+'</p><div class="hint" style="color:'+ink+'">'+(i?'4 gold-ray crossings · winding −2':'3 gold-ray crossings · winding −3')+'</div></section>';
+}
+function draw(){
+ for(let a in labels)$(a).setAttribute('aria-pressed',a===selected);
+ $('zoom').setAttribute('aria-pressed',zoom);$('wide').setAttribute('aria-pressed',!zoom);
+ $('panels').innerHTML=runs.map(panel).join('');
+ $('explain').textContent='μA means A equals the mean of B and C.  =A means B equals C. Cycle the letters for B and C.';
+ $('message').textContent=selected==='eqA'?'On the left, B = C when A is longer. On the right, B = C when A is shorter. That one extra gold-ray crossing changes the result.':'The same equality occurs on opposite rays. Select B = C to see the crossing that changes the gold-ray count.';
+}
+$('zoom').onclick=()=>{zoom=true;draw()};$('wide').onclick=()=>{zoom=false;draw()};draw()
+</script></html>

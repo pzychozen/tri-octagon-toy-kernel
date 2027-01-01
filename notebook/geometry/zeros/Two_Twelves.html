@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two twelves · Tri-Octagon</title>
+<style>
+:root{--ink:#102d38;--dull:#445e68;--paper:#f7f6ef;--rule:#d6dbd4;--teal:#007365;--gold:#a44520;--sea:#76e1cd;--sun:#ffbd79}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+main{max-width:1140px;margin:auto;padding:26px clamp(14px,4vw,44px)}
+header,nav,.row,.legend,.jump{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule);padding-bottom:13px}
+.tag,header{font:700 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.55px;color:var(--teal)}
+h1,h2,p{margin:0}h1{font:clamp(45px,6vw,76px)/1.04 Georgia,serif;letter-spacing:-.04em;margin:22px 0 12px}
+h2{font:clamp(25px,3vw,34px)/1.2 Georgia,serif;letter-spacing:-.02em}p{color:var(--dull);max-width:80ch;margin:10px 0}
+nav{justify-content:start;margin:24px 0 16px;border-bottom:1px solid var(--rule);gap:14px}
+button{border:1px solid #b2c0bf;background:transparent;color:inherit;cursor:pointer;font:600 14px/1.4 system-ui,sans-serif;padding:8px 12px;border-radius:6px}
+button:hover{background:#e5ebe5}button:focus-visible,input:focus-visible{outline:3px solid #ed9035;outline-offset:2px}
+nav button{border:0;border-radius:0;padding:8px 5px 12px;border-bottom:3px solid transparent;color:var(--dull)}
+nav button[aria-pressed=true]{border-color:var(--teal);color:var(--teal)}
+.grid{display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(16px,3vw,40px);align-items:center}
+article{background:var(--ink);border-radius:14px;padding:16px;color:#f9faee;min-width:0}
+.legend{font-size:14px;justify-content:center;gap:20px}
+svg{display:block;width:100%;overflow:visible}svg text{font:14px ui-monospace,monospace;fill:#d5e9ea}
+#fig{max-height:435px}#fig [data-j]:not([data-j="-1"]){cursor:pointer}#fig [data-j]:not([data-j="-1"]):hover{stroke:#fff;stroke-width:3}
+#fig .focus{font:26px Georgia,serif;fill:white}
+.controls{margin-top:20px}.controls .row{justify-content:start;gap:6px}.controls button[aria-pressed=true],.jump button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+#measure{font:32px Georgia,serif;color:var(--teal);margin-top:12px}#desc{min-height:5.2em}
+aside{min-width:0}input[type=range]{accent-color:var(--teal);width:100%;margin:13px 0}
+.tip{font-size:14px}#axis{margin:10px auto 0}#axis text{fill:var(--dull);font-size:14px}
+.band{border-top:1px solid var(--rule);margin-top:20px;padding-top:18px}
+footer{color:var(--dull);font-size:13px;border-top:1px solid var(--rule);margin-top:22px;padding-top:15px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding-top:16px}.grid{grid-template-columns:1fr}nav{gap:3px;margin-top:15px}nav button{font-size:13px;padding:8px 4px}article{padding:10px}#fig{max-height:350px}.legend{gap:8px;font-size:12px}p{font-size:15px}#desc{min-height:0}.jump{justify-content:start;gap:5px}.jump button{padding:6px 9px}#fig text:not(.focus){font-size:17px}#axis text{font-size:28px}}
+</style></head><body><main>
+<header><span>Tri-Octagon &nbsp; / &nbsp; Geometry</span><span>Lab 07</span></header>
+<h1>Two twelves</h1>
+<p>Three octagons share one compass. Follow the side tests to see two twelve-point grids, then compare them with the heights from 9 to 33.</p>
+<nav aria-label="Experiment"><button id="mode0">01 · Side tests</button><button id="mode1">02 · Two rims</button><button id="mode2">03 · Heights</button></nav>
+<div class="grid"><article>
+<svg id="fig" viewBox="0 0 480 420" role="img" aria-label="Observation directions"></svg>
+<div class="legend"><span style="color:var(--sea)">● &nbsp;Two equal sides</span><span style="color:var(--sun)">◆ &nbsp;One side at the mean</span></div>
+</article>
+<aside>
+<div class="tag" id="kicker"></div><h2 id="title"></h2>
+<div id="measure" aria-live="polite"></div><p id="desc"></p>
+<div class="controls">
+<div class="row" id="family"><button id="side0">All sides</button><button id="side1">A</button><button id="side2">B</button><button id="side3">C</button></div>
+<div class="row" id="rims" hidden><button id="offset">15° offset</button><button id="aligned">Align both</button></div>
+<div class="row" id="mapping" hidden><button id="ordered">In rank order</button><button id="interleave">By band</button></div>
+<div id="readout">
+<input id="pick" aria-label="Select position" type="range" min="1" max="24" value="1" step="1">
+<div class="jump"><button id="prev" aria-label="Previous">←</button><button id="first">1</button><button id="lower">12</button><button id="upper">13</button><button id="last">24</button><button id="next" aria-label="Next">→</button></div>
+</div>
+<p class="tip" id="caption"></p></div>
+</aside></div>
+<div class="band">
+<div class="row"><h2>24 levels, 23 gaps</h2><span class="tag">Step 8 &nbsp;·&nbsp; 33 − 9 = 24</span></div>
+<svg id="axis" viewBox="0 0 920 99" role="img" aria-label="The 24 attainable heights plotted on a linear scale with the band cut at 25"></svg>
+<p id="detail"></p>
+<p class="tip">Every tick marks a distinct height √(ab), with a and b drawn from 9, 17, 25, 33, … . The lower twelve span 9 through 25. The next twelve lie above 25 through 33. The horizontal scale shows the actual heights.</p>
+</div>
+<footer>Hilmir Frímann Halldórsson &nbsp; · &nbsp; Tri-Octagon research &nbsp; · &nbsp; The compass uses both antipodes of the moving observer. Registering its marks on separate rims or assigning ranks to them is a geometric choice. No physical time scale is assumed.</footer>
+</main>
+<script>
+"use strict";
+const by=id=>document.getElementById(id),put=(id,s)=>by(id).textContent=s,active=(id,x)=>by(id).setAttribute('aria-pressed',String(x));
+const sets=new Map();
+for(let a=9;a<=33;a+=8)for(let b=a;a*b<=1089;b+=8){
+  const q=a*b;
+  if(!sets.has(q))sets.set(q,[]);
+  sets.get(q).push(a+' × '+b);
+}
+const Q=[...sets.keys()].sort((a,b)=>a-b),sea='#76e1cd',sun='#ffbd79',pi=Math.PI;
+let mode=0,side=0,flat=false,bands=false,selected=0;
+const sideOf=j=>[1,3,2][j%3],mark=i=>mode===2&&bands?2*(i%12)+(i>=12?1:0):i;
+const circle=(x,y,r,s,w,f='none')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+s+'" stroke-width="'+w+'" fill="'+f+'"/>',
+line=(x,y,u,v,s,w=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+s+'" stroke-width="'+w+'"/>',
+label=(x,y,s,c='')=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="middle" class="'+c+'">'+s+'</text>',
+point=(j,r,x=240)=>[x+r*Math.cos(j*pi/12),210-r*Math.sin(j*pi/12)],
+coords=a=>a.map(p=>p.join(',')).join(' '),
+poly=(a,c,w)=>'<polygon points="'+coords(a)+'" fill="none" stroke="'+c+'" stroke-width="'+w+'"/>',
+list=(n,f)=>Array.from({length:n},(_,k)=>f(k));
+function dot(x,y,odd,focus,j){
+ const c=odd?sun:sea;
+ return '<g data-j="'+j+'">'+(focus?circle(x,y,12,'#fff',2):'')+
+ (odd?'<path d="M'+x+' '+(y-7)+'l7 7 -7 7 -7 -7z" fill="'+c+'"/>':circle(x,y,6,c,1,c))+circle(x,y,12,'none',0,'transparent')+'</g>';
+}
+function draw(){
+ for(let i=0;i<3;i++)active('mode'+i,i===mode);
+ for(let i=0;i<4;i++)active('side'+i,i===side);
+ for(let [id,x] of [['offset',!flat],['aligned',flat],['ordered',!bands],['interleave',bands]])active(id,x);
+ by('family').hidden=mode!==0;by('rims').hidden=mode!==1;by('mapping').hidden=mode!==2;by('readout').hidden=mode===1;
+ const h=Math.sqrt(Q[selected]),j=mark(selected),odd=j%2,who=' ABC'[sideOf(j)];
+ let art='';
+ if(mode===1){
+   const r=129;
+   const pts=[];
+   for(let n=0;n<2;n++){
+     const x=240+(n-0.5)*r;
+     art+=circle(x,210,r,n?sun:sea,1.6)+circle(x,210,3,'white',1,'white');
+     for(let a=0;a<12;a++)pts.push([...point(a*2+(flat?0:n),r,x),n]);
+   }
+   art+=line(175.5,210,304.5,210,'#9ebcc2')+label(240,230,'L');
+   for(let [x,y,n] of pts)art+=dot(x,y,n,false,-1);
+   for(let f of [-1,1])art+=circle(240,210+f*r*Math.sqrt(3)/2,12,'white',1.5);
+   const distinct=new Set(pts.map(([x,y])=>[x.toFixed(6),y.toFixed(6)].join('/'))).size;
+   put('kicker','Proposed placement');put('title','One radius apart');
+   put('measure',distinct+' distinct locations');
+   put('desc',flat?'With both grids aligned to the line of centres, the two white rings each enclose a shared mark. Twenty-four labels occupy twenty-two locations.':'Give each centre the other as a point on its rim. Keep the 15° offset from the side tests. The white rings show where the circles intersect. Neither intersection carries both marks.');
+   put('caption','Choosing the centres and assigning a grid to each are extra steps. The side tests already fix the relative offset on the compass.');
+ }else{
+   art+=circle(240,210,165,'#60808c',1);
+   if(mode===0)for(let i=0;i<3;i++)if(!side||side===sideOf(i)){
+     art+=poly(list(8,k=>point(i+3*k,165)),side?'#a1c1cb':'#50707c',side?2:1.2);
+   }
+   if(mode===2)for(let i=0;i<2;i++)art+=poly(list(12,k=>point(i+2*k,165)),i?'#a57755':'#418d88',1.5);
+   for(let i=0;i<24;i++){
+     const m=mark(i),[x,y]=point(m,165),shown=mode!==0||!side||side===sideOf(m);
+     if(!shown)continue;
+     art+=dot(x,y,m%2,i===selected,i)+label(...point(m,192),mode===2?i+1:' ABC'[sideOf(m)]);
+   }
+   art+=label(240,197,(15*j)+'°','focus')+label(240,227,mode===0?(odd?'Mean ':'Equal ')+who:'Rank '+(selected+1));
+   const eq=['B = C','A = C','A = B'],mu=['2A = B + C','2B = A + C','2C = A + B'];
+   if(mode===0){
+     put('kicker','Derived directions');put('title',side?'Eight marks for '+(' ABC'[side]):'Three interleaved octagons');
+     put('measure',(odd?mu:eq)[sideOf(j)-1]);
+     put('desc','A, B and C are squared lengths. Each letter contributes four equal-side marks and four mean marks. Across all three letters, each family repeats every 30°. The second starts 15° later.');
+     put('caption','Turn the compass with the slider or select a mark. A step of 15° switches families. A half-turn preserves the family and exchanges the two origins.');
+   }else{
+     put('kicker','Two possible assignments');put('title','Height '+Number(h.toFixed(4))+' · rank '+(selected+1));
+     put('measure','√'+Q[selected]+' at '+(j*15)+'°');
+     put('desc',bands?'The first twelve go to the equal-side grid. The next twelve go to the mean grid. Each group stays together by type, while adjacent marks now jump between the two bands.':'Place increasing heights around the compass in order. Adjacent marks switch type, so each band contains six of each. Ranks twelve places apart now point in opposite directions.');
+     put('caption','Compare ranks 12 and 13. Either assignment requires a starting mark and an orientation. The heights alone supply neither choice.');
+   }
+ }
+ by('fig').innerHTML=art;
+ by('pick').value=selected+1;
+ for(let [id,i] of [['first',0],['lower',11],['upper',12],['last',23]])active(id,i===selected);
+ const X=h=>35+(h-9)*850/24;
+ let ticks=line(35,50,885,50,'#859795',1.5);
+ for(let [i,q] of Q.entries()){
+   const x=X(Math.sqrt(q)),c=i<12?'#007365':'#a44520';
+   ticks+=line(x,33,x,66,c,2.5);
+   if(mode===2&&i===selected)ticks+=circle(x,23,6,c,1,c);
+ }
+ for(let a of [9,17,25,33])ticks+=label(X(a),84,a);
+ by('axis').innerHTML=ticks;
+ put('detail',mode===2?'Rank '+(selected+1)+'  ·  Squared height '+Q[selected]+' = '+sets.get(Q[selected]).join(' = ')+(selected?'  ·  Gap from the previous level '+(h-Math.sqrt(Q[selected-1])).toFixed(5):'  ·  Lowest attainable height'):'At height 33, two unordered splits meet for the first time. Their products agree at 9 × 121 = 33 × 33 = 1089.');
+}
+function select(i){selected=(i+24)%24;if(mode===0&&side&&sideOf(selected)!==side)side=0;draw()}
+for(let i=0;i<3;i++)by('mode'+i).onclick=()=>{mode=i;side=0;draw()};
+for(let i=0;i<4;i++)by('side'+i).onclick=()=>{side=i;if(i&&sideOf(selected)!==i)selected=[0,0,2,1][i];draw()};
+for(let [id,i] of [['first',0],['lower',11],['upper',12],['last',23]])by(id).onclick=()=>select(i);
+by('prev').onclick=()=>select(selected-(mode===0&&side?3:1));by('next').onclick=()=>select(selected+(mode===0&&side?3:1));
+by('pick').oninput=e=>select(+e.target.value-1);
+by('fig').onclick=e=>{const g=e.target.closest('[data-j]');if(g&&mode!==1)select(+g.dataset.j)};
+by('aligned').onclick=()=>{flat=true;draw()};by('offset').onclick=()=>{flat=false;draw()};
+by('ordered').onclick=()=>{bands=false;draw()};by('interleave').onclick=()=>{bands=true;draw()};
+draw();
+</script></body></html>

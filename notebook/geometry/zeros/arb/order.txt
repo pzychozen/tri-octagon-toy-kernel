@@ -1,0 +1,26 @@
+Period 3 alpha [2.129220319192644709 +/- 1.37e-19] trace of co-rotating derivative [131.4250754 +/- 1.33e-8]
+contraction q < 2^-100, centered residual after preconditioning < 2^-300
+Tangency update 1 d [0.036250690937176559178 +/- 4.68e-22] time [0.44817695943268247501 +/- 9.87e-22] F_d [-28.0 +/- 0.0205] F_tt [1.48e+3 +/- 1.92]
+Tangency update 2 d [0.035707345080495278819 +/- 1.57e-22] time [0.44810548071006195130 +/- 4.43e-21] F_d [-25.3 +/- 0.0526] F_tt [1.30e+3 +/- 2.00]
+Other amplitude rectangles excluding a double root 574
+Common merger d [0.03660887236339729690444 +/- 3.31e-24] time [0.4417106221990240948662 +/- 2.08e-23] squared side [0.93668385003203873104 +/- 1.48e-21]
+Event =C slope [-5.3500874514483 +/- 1.59e-15]
+Event muB slope [-0.67646954612721 +/- 3.08e-15]
+Event =A slope [0.19839685845665 +/- 4.39e-15]
+Event muC slope [0.77133959577704 +/- 1.55e-15]
+Event =B slope [1.4762331470779 +/- 3.00e-14]
+Event muA slope [3.5187616193583 +/- 3.54e-15]
+Jacobian determinant [-1018.231790124544 +/- 4.68e-13]
+Minimum separation coefficient [3.82198714062049180 +/- 3.50e-18] minimizing progress derivative [0.581593541339193607 +/- 4.32e-19]
+At the merger, time coefficient [3.71066362012673848 +/- 2.68e-18]
+Spread in millionths 0 events 36 updates (12, 12, 12) gold [-1, -1, -1] winding -3
+muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+
+Spread in millionths 36000 events 38 updates (12, 14, 12) gold [-1, -1, -1] winding -3
+muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- =C++ =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+
+Spread in millionths 36608 events 40 updates (14, 14, 12) gold [-1, -1, -1] winding -3
+muA-- =B+- muC++ =A-+ muB-- =C+- =C++ =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- =C++ =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+
+Spread in millionths 36609 events 40 updates (14, 14, 12) gold [-1, 1, -1, -1] winding -2
+muA-- =B+- muC++ =A-+ muB-- =C+- =C++ =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ =C-- muB+- =A++ muC-+ =B-- muA+- =C++ =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+
+Spread in millionths 37000 events 40 updates (14, 14, 12) gold [-1, 1, -1, -1] winding -2
+muA-- =B+- muC++ =A-+ muB-- =C+- =C++ =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ =C-- muB+- =A++ muC-+ =B-- muA+- =C++ =C+- muA++ =B-+ muC-- =A+- muB++ =C-+ muA-- =B+- muC++ =A-+ muB-- =C+- muA++ =B-+ muC-- =A+- muB++ =C-+
+Confirmed two insertions and reversal of events 15 through 20.
