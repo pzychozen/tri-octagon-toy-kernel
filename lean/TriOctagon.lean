@@ -688,3 +688,6 @@ public import TriOctagon.SRGShellHecke
 public import TriOctagon.SRGSpread
 public import TriOctagon.SRGTraceTest
 public import TriOctagon.SRGAngularFlags
+public import TriOctagon.SRGMirror
+public import TriOctagon.SRGMovingObserver
+public import TriOctagon.SRGGram

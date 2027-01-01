@@ -20,6 +20,10 @@ Paper III allows any number of starts and asks for the earliest meeting of two d
 
 At the comparison scale, the signed second shell gives −24. Equal weighting of three octads and the historical Gray labelling give two angular classes worth −12 each. A map between those classes and the two height bands remains open. The classical 65 by 65 moment matrix is positive definite by a finite integer calculation. Neither the Riemann hypothesis nor generalized Ramanujan follows.
 
+[Addendum B • Where the mirror sits](mirror/addendum_B.pdf) · [From lattice points to zeros](mirror/Lattice_Points_to_Zeros.pdf) · [One-cell experiment](mirror/Spectral_Mirror.html) · [Reproduction and original replay](mirror/README.md) · [Lean coverage](../../lean/SRG_IIIB.md)
+
+The lattice reflection and a shift by eleven recover the zeta mirror at one half. The independent interval calculation isolates thirteen zeros of the two targets through height 32. Individual lattice transforms also give counterexamples to a stronger inference from positive shell counts. The observer and Gram tests specify what the measurement loses.
+
 ## Earlier papers
 
 1. [Three starting points, one observable height](height/three_starts.pdf) · 15 pages · [Source](height/three_starts.tex) and [addendum](height/addendum.tex). Pages 9–15 ask how to measure the zeros, test the two circles and octagon, and give a return path where the division of a fixed product really is hidden. A quadratic term of any positive strength breaks the agreement on the fourth reading of a single pulse.

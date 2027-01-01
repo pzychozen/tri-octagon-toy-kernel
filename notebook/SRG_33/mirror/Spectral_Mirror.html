@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spectral mirror · A one-cell experiment</title><style>
+:root{color-scheme:dark;--a:#82e1c6;--bright:#fff8eb;--b:#ffdc8f;--edge:#315360;--bg:#0d2331}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--bright);font:17px/1.45 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:28px clamp(15px,4vw,44px)}header,footer{padding:9px 0;display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--a);letter-spacing:1.6px;text-transform:uppercase}
+header{border-bottom:1px solid var(--edge)}footer{border-top:1px solid var(--edge);margin-top:25px}
+h1{font:600 clamp(34px,5vw,48px)/1.12 Georgia,serif;letter-spacing:-1px;margin:27px 0 10px}h2{font-size:19px;margin:0 0 9px}p{margin:8px 0;color:#d1e3e6}
+small,.small{font-size:14px;line-height:1.4;color:#bed5d9}b{color:var(--b)}.toolbar{display:flex;align-items:center;gap:18px 32px;flex-wrap:wrap;margin:21px 0}
+button{background:#142f3d;color:#e5f4f1;cursor:pointer;padding:9px 15px;border:1px solid #597984;font-size:16px;font-weight:650}button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#13323e}label{cursor:pointer;display:flex;align-items:center;gap:8px}input{width:20px;height:20px;accent-color:var(--a)}
+.panel{display:grid;grid-template-columns:1fr 1.16fr;gap:22px;border-top:1px solid var(--edge);padding-top:18px}figure{margin:0;min-width:0}canvas,svg{display:block;width:100%}canvas{max-width:296px;margin:14px auto 17px}
+svg{max-width:435px;margin:auto}output{display:block;margin:19px 0 14px;padding:15px 19px;border-left:4px solid var(--a);background:#193948;font-size:17px}
+.formula{font-family:Georgia,serif;font-size:20px;color:#ffdb99}summary{cursor:pointer;color:#9ce0d5;font-weight:700}details{margin-top:17px}details p{font-size:16px}svg text{font:15px system-ui;fill:#d0e1e4}
+@media(max-width:680px){.panel{grid-template-columns:1fr}header,footer{font-size:10px}main{padding-top:12px}.toolbar{margin-top:15px}.panel figure+figure{border-top:1px solid var(--edge);padding-top:16px}button{font-size:15px}}
+</style>
+<main>
+<header><span>Tri-Octagon Physics &nbsp; / &nbsp; Ψ recursion</span><span>Control experiment</span></header>
+<h1>Same energy, different zeros</h1>
+<p>Slide a wave one cell to the left. Its Fourier power stays the same. Does the position of the observer matter? Try the shift, then move the observer with it.</p>
+<div class="toolbar"><div role="group" aria-label="Wave position"><button aria-pressed="true" id="b0">Original</button><button aria-pressed="false" id="b1">Shift one cell</button></div><label><input id="track" type="checkbox">Move the observer too</label></div>
+<div class="panel">
+<figure><h2>01 &nbsp; Field at the starting step</h2>
+<canvas width="624" height="624" id="grid" role="img" aria-label="24 by 24 periodic field with a white line at the observed column"></canvas>
+<figcaption class="small">The white line marks the observed column. Warm colours show positive values and blue shows negative. All four active Fourier modes have radius 4.</figcaption></figure>
+<figure><h2>02 &nbsp; Zeros of the test factor</h2>
+<svg id="plane" viewBox="0 0 430 320" role="img" aria-label="One period of test-factor zeros, horizontal axis is the real part and vertical axis is the imaginary part"></svg>
+<figcaption class="small" id="coords"></figcaption></figure>
+</div>
+<output id="read" aria-live="polite"></output>
+<p class="small">The coloured points belong to an auxiliary function constructed from the observed column. This tests how much information the Ψ measurement preserves. It makes no claim about an off-line zero of Riemann’s ζ or Ramanujan’s L-function.</p>
+<details><summary>Follow the calculation</summary>
+<p>On the periodic grid let x and y run in steps of 2π/24. For shift j = 0 or 1 use</p>
+<p class="formula">Θⱼ(x,y) = 3 cos(4x + jπ/3) + 2 cos(4y).</p>
+<p>At the selected column x₀, substitute y = i w log 2 into the original trigonometric polynomial. This is an extra measurement we chose for the test. The power spectrum alone does not specify it.</p>
+<p class="formula">H(w) = 2a + 2 cosh(w log 16), &nbsp; a = 1.5 cos(4x₀ + jπ/3).</p>
+<p>Set z = 16ʷ. The equation H(w) = 0 becomes z² + 2az + 1 = 0. The two roots are reciprocal. When |a| &lt; 1 both lie on the unit circle. When a &gt; 1 they have different radii. The plot uses the normalized coordinate s = w + ½ and shows one imaginary period of length 2π/log 16. The dashed line displays the reflection axis.</p>
+<p>Moving x₀ with the field cancels the shift. The two states then agree in their own coordinates. The original January recursion commutes with a grid translation whenever its optional modulation and feature map respect translations. Under those conditions the entire sequence of Fourier energies agrees, even with the pointwise nonlinear term enabled.</p>
+<p>One exact link with the modular example comes from combining three scaled copies of Δ. The Mellin transform of Δ(it) + 2a · 16⁶ Δ(16it) + 16¹² Δ(256it), multiplied by 16<sup>u−6</sup>, equals H(u − 6) times the Mellin transform of Δ. This changes the original function and adds zeros of the test factor.</p>
+</details>
+<footer><span>SRG Paper III &nbsp;·&nbsp; Addendum B</span><span>Analytic illustration</span></footer>
+</main>
+<script>
+const $=s=>document.getElementById(s), pi=Math.PI, L=Math.log(16), period=2*pi/L;
+let j=0;
+function show(q){
+ j=q;const follow=$('track').checked,x0=follow?-j:0,a=(follow||j===0)?1.5:.75;
+ for(let k=0;k<=1;k++)$('b'+k).setAttribute('aria-pressed',k===j);
+ const ctx=$('grid').getContext('2d');
+ ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);
+ for(let x=0;x<24;x++)for(let y=0;y<24;y++){
+ const v=3*Math.cos((x-12+j)*pi/3)+2*Math.cos((y-12)*pi/3),r=Math.abs(v)/5,
+ color=(v>0?[255,188,92]:[70,152,220]).map((t,i)=>Math.round(t*r+[20,43,58][i]*(1-r)));
+ ctx.fillStyle='rgb('+color.join(',')+')';ctx.fillRect(x*26,y*26,25,25)}
+ ctx.strokeStyle='white';ctx.lineWidth=4;ctx.strokeRect((12+x0)*26,2,25,620);
+ const X=x=>56+344*x,Y=y=>266-242*y/period;
+ let g='<rect x="56" y="24" width="344" height="242" fill="#142f3e"/>';
+ for(let i=0;i<5;i++){
+ const x=X(i/4),y=Y(i*period/4);
+ g+='<path d="M56 '+y+' H400 M'+x+' 24 V266" fill="none" stroke="#32505e"/><text text-anchor="middle" x="'+x+'" y="287">'+i/4+'</text><text text-anchor="end" x="48" y="'+(y+5)+'">'+(i*period/4).toFixed(2)+'</text>'}
+ g+='<text x="10" y="14">Im(s)</text><text text-anchor="middle" x="228" y="313">Re(s)</text><path d="M228 24 V266" stroke="#81e2c7" stroke-width="2" stroke-dasharray="5 5"/>';
+ const d=a>1?Math.acosh(a)/L:0,t=a>1?period/2:Math.acos(-a)/L,pts=[[.5-d,t],[.5+d,period-t]];
+ for(const [x,y] of pts)g+='<circle r="8" fill="#ffdc8f" stroke="#0a2134" stroke-width="2" cx="'+X(x)+'" cy="'+Y(y)+'"/>';
+ $('plane').innerHTML=g;
+ $('coords').innerHTML='<b>a = '+a+'</b> &nbsp; · &nbsp; '+pts.map(([x,y])=>x.toFixed(5)+' + '+y.toFixed(5)+'i').join(' &nbsp; and &nbsp; ');
+ $('read').innerHTML=a===.75?'<b>Fixed observer.</b> The field moved. The measured constant fell from 3 to 1.5. The two roots now lie on the axis at different heights.':(j?'<b>Moving observer.</b> Moving the reference column with the wave restores the original pair.':'<b>Original field.</b> Two roots share one height. Reflection exchanges them.');
+}
+$('b0').onclick=()=>show(0);$('b1').onclick=()=>show(1);$('track').onchange=()=>show(j);show(0)
+</script></html>

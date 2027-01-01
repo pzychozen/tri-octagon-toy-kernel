@@ -1,0 +1,88 @@
+\head{03}{Whose zero moves with the field?}
+Give a \(24\times24\) torus its usual angular spacing \(2\pi/24\). Consider the two initial fields
+\[
+ f_j(x,y)=3\cos(4x+j\pi/3)+2\cos(4y),\qquad j=0,1 .
+\]
+The second is the first shifted left one cell. A Fourier coefficient picks up a phase of unit modulus. With a translation-invariant scalar modulation and a feature map commuting with translation, the January 2026 update commutes with the same shift. Its power-dependent multiplier, pointwise injection and mean-energy normalization all respect it. Induction gives identical modal powers and spread at every defined step. The 24-update numerical check is one illustration.
+
+\sub{A signed quantity that the power record loses}
+Fix column \(m\) and put \(x_0=2\pi m/24\). Evaluate the stated polynomial at \(y=iw\log 2\). This extra choice gives
+\[
+ H_a(w)=2a+2\cosh(w\log16),\qquad
+ a=\tfrac32\cos((m+j)\pi/3).
+\]
+Half the column mean already determines \(a\). Equivalently one signed projection of the unitary Fourier mode at \((4,0)\) suffices. In the joint coordinates of field and observer only \(m+j\) matters. Taking \(m=-j\) restores the original reading.
+
+\fig{.97}{observer}
+\captext{Nine consecutive half-column means from the periodic grid. The frame marks the observer's column. The last row gives the real parts of the two auxiliary zeros in one imaginary period of \(s=w+1/2\).}
+
+Set \(z=16^w\). The equation becomes \(z^2+2az+1=0\). Each root has unit modulus exactly when \(|a|\le1\). The real parts coincide at \(a=3/4\), but the heights differ. Adding a multiple of \(\cos(24y)-1\) changes none of the samples and can change the continued zeros. A grid alone supplies no unique analytic extension.
+
+\sub{A control on actual modular data}
+Let \(D(t)=\Delta(it)\) here and \(m=16\). Combine \(D(t)+2am^6D(mt)+m^{12}D(m^2t)\). Mellin scaling and multiplication by \(m^{u-6}\) give \(H_a(u-6)M_\Delta(u)\). Both tested inputs are positive for \(t>0\) and both transforms have reflection about 6. At \(a=3/2\) the extra factor supplies an off-axis pair. This changes the arithmetic function.
+
+\captext{The observer example fixes a spatial reference. The earlier Z-method separates a scheduled observation from native state. An identification with a physical clock would need a further rule.}
+
+\head{04}{A test of the next coefficient}
+Let \(X(s)=s(s-1)\ZZ(s)/2\). Set \(s(z)=(2+z)/(1-z)\) and
+\[
+ C(z)=(1-z)^2\frac{\dd}{\dd z}\log X(s(z))
+     =3(X'/X)(s(z))=\sum_{n\ge0}c_nz^n .
+\]
+The first equality defines a germ at the Euler anchor 2. Use the real moments \(h_0=2c_0,\ h_{\pm n}=c_n\) for \(n>0\). On the line the order-one factorization gives the positive representation
+\[
+ h_n=\sum_\rho\frac9{|\rho-2|^2}
+         \left(\frac{\rho+1}{\rho-2}\right)^n.
+\]
+The sum at zero uses the reflected value at \(-1\), explaining the doubled mass. This direction assumes the desired zero location. Conversely positive semidefiniteness of \(T_N=(h_{j-k})_{0\le j,k\le N}\) at all sizes forces \(|c_n|\le h_0\). That excludes a logarithmic-derivative pole in the disk. Reflection handles the other half of the strip.
+
+\sub{How the recursive test gets ahead}
+For a strictly positive preceding block, eliminate the interior indices of \(T_n\). The two endpoints have equal residual variance \(v>0\) by reversal. If \(p\) is the predicted next moment the endpoint matrix and update are
+\[
+ \begin{pmatrix}v&h_n-p\\h_n-p&v\end{pmatrix},\qquad
+ r_n=(h_n-p)/v,\qquad v'=v(1-r_n^2).
+\]
+Thus \(p-v<h_n<p+v\) is the exact interval for strict positivity. At equality, stop and analyze the singular case. Clipping the ratio would change the question.
+
+\tabstart
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Input}&\textbf{First scalar failure}&\textbf{First negative pivot}\\
+\midrule
+\(X\) & None through 65 & None through 65\\
+\(H_{3/4}\), alone or with \(X\) & None through 24 & None through 24\\
+\(H_{3/2}\), alone or with \(X\) & 5 & 3\\
+\bottomrule
+\end{tabular}
+\tabend
+Here \(H\) is evaluated at \(s-1/2\). The initial ball computations and direct determinants were checked at 4096 and 5120 bits through lag 24 or failure. An independent integer calculation extends the classical test. The interval at lag 65 has radius about \(4.00390\cdot10^{-185}\). The actual reflection coefficient is between \(0.999784552163\) and \(0.999784552164\). This proves strict positivity of the \(66\times66\) matrix.
+
+\callout{Multiply \(X\) by \(1+(10^{-184}/66)[(s-2)(s+1)/9]^{66}\). The bracket becomes \(z/(1-z)^2\). The first change is \(+10^{-184}\) at lag 65, exceeding the full interval width. All scalar tests still pass through 65. This reflected control changes the arithmetic and can add zeros outside the strip.}
+
+\head{05}{What a geometric realization would cost}
+Could signed readings \(v_n\) give the arithmetic correlations directly in a real Hilbert space? The required identity is \(\langle v_i,v_j\rangle=h_{i-j}\). Constructing a space by declaring these to be its inner products would first require the positivity we seek.
+
+\sub{An obstruction without a table of zeros}
+Assume such vectors exist. Their norms are fixed by \(h_0\). For \(0<r<1\), put \(V(r)=\sum_{n\ge0}r^nv_n\). Sum the diagonals of its squared norm. Continuation on the positive real radius is legitimate since \(s(r)\ge2\). The log derivative there gives
+\[
+ (1-r^2)\|V(r)\|^2=2C(r)=3\log\frac1{1-r}+O(1)
+ \qquad (r\uparrow1).
+\]
+Indeed the digamma function \(\Gamma'(s/2)/\Gamma(s/2)\) grows as \(\log(s/2)\), and \(\zeta'/\zeta(s)\to0\). This excludes two natural candidates.
+
+\flag{A finite linear shift}Its scalar generating function \(C(r)+c_0\) would be a matrix resolvent entry, hence rational. A rational function cannot diverge logarithmically. A cyclic shift of order 24 already forces \(h_{24}=h_0\), contradicting the strict finite check.
+
+\flag{A bounded source and overlapping differences}If \(v_n=\sum_{j=0}^d A_jx_{n+j}\) with fixed bounded maps and \(\sum A_j=0\), the filter is a sum of first differences. For bounded \(x_n\) each has a bounded Abel sum by telescoping. This contradicts the displayed growth. It applies to projected overlapping triples and to the middle comparison. It leaves nonlinear readouts and moving references open.
+
+\sub{A finite lower bound for the middle comparison}
+For \(v_n=x_n-2x_{n+1}+x_{n+2}\), summing a square of side 33 telescopes twice. The exact interval computation on the first 65 moments gives
+\[
+ 207486.83<\left\|\sum_{i,j=0}^{32}v_{i+j}\right\|^2
+  =\|x_{66}-2x_{33}+x_0\|^2\le16\max_{0\le i\le66}\|x_i\|^2 .
+\]
+The source norm must exceed \(113.87\) somewhere in that range at the given normalization. The accompanying Gram note derives the conditional asymptotic \(\|x_N\|^2\sim N^3\log N\). The phase note derives a necessary mass near angle zero.
+
+\callout{An all-orders positive representation of the unmodified arithmetic data would suffice. No such representation is supplied. The classical prime bound for \(\Delta\), its global zero-location question and generalized local temperedness are separate statements.}
+
+\captext{The repository provides the two independent computations, the source and references, the interactive observer, and a map of 41 Lean theorems. The interval code and the analytic inputs to the quotient theorem are outside the Lean verification. No priority claim is made.}
+\end{document}

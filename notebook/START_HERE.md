@@ -4,7 +4,7 @@ Started 24 December 2026 · Local research notebook for the author, Codex and GP
 
 **Research supplement · When two radii first share a height**
 
-[Paper III](SRG_33/sharing/paper_III.pdf) · [Shells, signs and spectral tests](SRG_33/shells/addendum_A.pdf) · [Explorer and reproducible checks](SRG_33/README.md) · [Lean proofs](../lean/SRG_III.md). At step eight the first shared height is the 24th distinct reading.
+[Paper III](SRG_33/sharing/paper_III.pdf) · [Shells, signs and spectral tests](SRG_33/shells/addendum_A.pdf) · [Where the mirror sits](SRG_33/mirror/addendum_B.pdf) · [Explorer and reproducible checks](SRG_33/README.md) · [Lean proofs](../lean/SRG_III.md). At step eight the first shared height is the 24th distinct reading.
 
 **Research supplement · SRG and 33**
 

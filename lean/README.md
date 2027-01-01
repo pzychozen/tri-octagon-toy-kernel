@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[Where the mirror sits](SRG_IIIB.md) checks the period-22 argument under explicit analytic hypotheses, moving observers and finite Gram tests.
+
 [First shared heights and spectral tests](SRG_III.md) covers the closest factor pair, the unique first rank of 24, signed angular flags and finite trace criteria.
 
 [Three starts and the signed twelfths](SRG_33.md) connects the first height of 33, the geometry of three zeros and the limits of a single return path to the SRG papers. It also covers the real crossings in the Three-Way sidepaper.

@@ -1,6 +1,6 @@
 # Theorem index
 
-Lean checked **5946 named public theorems in 688 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
+Lean checked **5987 named public theorems in 691 modules**. The count excludes private lemmas, generated equations, projections and constructors. Several theorems can support one research claim. Follow a link to inspect the hypotheses and proof.
 
 Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for source scope.
 
@@ -6278,6 +6278,24 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SRGFixedSummits.small_first_rank`](TriOctagon/SRGFixedSummits.lean#L211)
 - [`TriOctagon.SRGFixedSummits.first_rank_24_iff`](TriOctagon/SRGFixedSummits.lean#L257)
 
+## SRGGram · 15
+
+- [`TriOctagon.SRGGram.orbit`](TriOctagon/SRGGram.lean#L28)
+- [`TriOctagon.SRGGram.identity`](TriOctagon/SRGGram.lean#L44)
+- [`TriOctagon.SRGGram.positive`](TriOctagon/SRGGram.lean#L53)
+- [`TriOctagon.SRGGram.diagonal`](TriOctagon/SRGGram.lean#L56)
+- [`TriOctagon.SRGGram.individual`](TriOctagon/SRGGram.lean#L59)
+- [`TriOctagon.SRGGram.return_lag`](TriOctagon/SRGGram.lean#L64)
+- [`TriOctagon.SRGGram.no_cyclic`](TriOctagon/SRGGram.lean#L69)
+- [`TriOctagon.SRGGram.triangle`](TriOctagon/SRGGram.lean#L78)
+- [`TriOctagon.SRGGram.triangle_bound`](TriOctagon/SRGGram.lean#L91)
+- [`TriOctagon.SRGGram.triangular_moment`](TriOctagon/SRGGram.lean#L98)
+- [`TriOctagon.SRGGram.pivot_pos`](TriOctagon/SRGGram.lean#L110)
+- [`TriOctagon.SRGGram.schur`](TriOctagon/SRGGram.lean#L117)
+- [`TriOctagon.SRGGram.width`](TriOctagon/SRGGram.lean#L124)
+- [`TriOctagon.SRGGram.triangle_cost`](TriOctagon/SRGGram.lean#L131)
+- [`TriOctagon.SRGGram.perturbed`](TriOctagon/SRGGram.lean#L143)
+
 ## SRGHilbert · 42
 
 - [`TriOctagon.SRGHilbert.shifted`](TriOctagon/SRGHilbert.lean#L29)
@@ -6363,6 +6381,38 @@ Reproduce with `python verify.py`. See the [claim register](COVERAGE.md) for sou
 - [`TriOctagon.SRGMarks.eighth_separates`](TriOctagon/SRGMarks.lean#L58)
 - [`TriOctagon.SRGMarks.recover_weights`](TriOctagon/SRGMarks.lean#L81)
 - [`TriOctagon.SRGMarks.equal_contributions`](TriOctagon/SRGMarks.lean#L92)
+
+## SRGMirror · 14
+
+- [`TriOctagon.SRGMirror.factor_reflection`](TriOctagon/SRGMirror.lean#L22)
+- [`TriOctagon.SRGMirror.doubled`](TriOctagon/SRGMirror.lean#L26)
+- [`TriOctagon.SRGMirror.normalized`](TriOctagon/SRGMirror.lean#L29)
+- [`TriOctagon.SRGMirror.weight_independent`](TriOctagon/SRGMirror.lean#L31)
+- [`TriOctagon.SRGMirror.fixed_iff`](TriOctagon/SRGMirror.lean#L33)
+- [`TriOctagon.SRGMirror.isolate_orders`](TriOctagon/SRGMirror.lean#L38)
+- [`TriOctagon.SRGMirror.regular_ratio`](TriOctagon/SRGMirror.lean#L42)
+- [`TriOctagon.SRGMirror.nonvanishing`](TriOctagon/SRGMirror.lean#L50)
+- [`TriOctagon.SRGMirror.period`](TriOctagon/SRGMirror.lean#L53)
+- [`TriOctagon.SRGMirror.translate`](TriOctagon/SRGMirror.lean#L58)
+- [`TriOctagon.SRGMirror.global_growth`](TriOctagon/SRGMirror.lean#L74)
+- [`TriOctagon.SRGMirror.rigidity`](TriOctagon/SRGMirror.lean#L87)
+- [`TriOctagon.SRGMirror.lone_zero`](TriOctagon/SRGMirror.lean#L103)
+- [`TriOctagon.SRGMirror.mixture`](TriOctagon/SRGMirror.lean#L115)
+
+## SRGMovingObserver · 12
+
+- [`TriOctagon.SRGMovingObserver.reciprocal`](TriOctagon/SRGMovingObserver.lean#L21)
+- [`TriOctagon.SRGMovingObserver.cartesian`](TriOctagon/SRGMovingObserver.lean#L27)
+- [`TriOctagon.SRGMovingObserver.on_circle_iff`](TriOctagon/SRGMovingObserver.lean#L36)
+- [`TriOctagon.SRGMovingObserver.test_pair`](TriOctagon/SRGMovingObserver.lean#L63)
+- [`TriOctagon.SRGMovingObserver.dilated`](TriOctagon/SRGMovingObserver.lean#L68)
+- [`TriOctagon.SRGMovingObserver.observer`](TriOctagon/SRGMovingObserver.lean#L76)
+- [`TriOctagon.SRGMovingObserver.pointwise`](TriOctagon/SRGMovingObserver.lean#L79)
+- [`TriOctagon.SRGMovingObserver.phase`](TriOctagon/SRGMovingObserver.lean#L86)
+- [`TriOctagon.SRGMovingObserver.equal_power`](TriOctagon/SRGMovingObserver.lean#L95)
+- [`TriOctagon.SRGMovingObserver.equivariant_history`](TriOctagon/SRGMovingObserver.lean#L101)
+- [`TriOctagon.SRGMovingObserver.whole_history`](TriOctagon/SRGMovingObserver.lean#L108)
+- [`TriOctagon.SRGMovingObserver.one_cell`](TriOctagon/SRGMovingObserver.lean#L120)
 
 ## SRGObservation · 24
 

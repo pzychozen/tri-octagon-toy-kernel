@@ -1,0 +1,85 @@
+\newcommand{\ZZ}{\mathcal Z}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\begin{document}
+\color{ink}\fontsize{11.7}{14.8}\selectfont
+\pdfbookmark[1]{Where the mirror sits}{title}
+{\fontsize{27}{30}\selectfont\bfseries Where the mirror sits\par}
+\vspace{3pt}
+{\sffamily\fontsize{12}{15}\selectfont\color{sea}Two lattice reflections, a moving observer and an arithmetic test\par}
+\vspace{6pt}
+{\bfseries Hilmir Frímann Halldórsson}\quad {\small\color{muted}Tri-Octagon research programme}\par
+{\small\color{muted}Initial derivation and controls with ChatGPT. Independent checks and extensions by Codex.}\par
+\vspace{6pt}
+
+A reflection can send a zero to itself or to a second zero at the same height. How much of the geometry is needed to distinguish the two cases?
+
+\sub{The origin of one half}
+At the comparison scale of Addendum A, \(A=\Theta_{E_8^3}\) and \(B=\Theta_{\rm Leech}\) have rank 24 and modular weight 12. The Eisenstein combination \(E=(91A+600B)/691\) has divisor exponent 11. In its product of two zeta functions one argument is shifted by 11. In the other coordinate the lattice reflection therefore reads
+\[
+    12-(s+11)=1-s,\qquad x=1-x\ \Longleftrightarrow\ x=\tfrac12 .
+\]
+A second use of the lattice reflection isolates the correct factor. Conjugation then gives the horizontal reflection \(s\mapsto1-\overline s\). This reasoning fixes an axis. It also works at other even Eisenstein weights \(k\ge4\), since \(k-(k-1)=1\).
+
+\sub{What the shell counts can settle}
+\fig{.94}{ordinates}
+\captext{The horizontal scale gives imaginary height. Dots show intervals isolated by full rectangle counts, enlarged for visibility. The dashed marker is the original cutoff. The two rows represent different functions.}
+
+Using 32 shells and rigorous error bounds, the independent computation finds four zeros of \(\zeta(s)\) and nine of \(L(\Delta,s+11/2)\) up to height 32 in the unit strip. Each is simple. A reflection-invariant box with exactly one zero forces that zero onto the axis.
+
+\callout{Both individual lattice transforms have certified zeros away from their own symmetry line. Thus nonnegative shells and the weight-12 reflection leave room for pairs. The arithmetic combination being tested matters.}
+
+\sub{Two further limits}
+Fourier power records lose the choice of observer column. And a realization of the arithmetic moments by overlapping differences would need an unbounded source. Neither observation decides the Riemann hypothesis, the corresponding all-height question for \(\Delta\), or generalized Ramanujan at primes and other places.
+
+\head{01}{Why the quotient has period 22}
+Use even unimodular theta transformation, the level-one weight-12 basis and the Eisenstein expansion. Independently of zeta reflection, sum \((mz+n)^{-12}\) over integer pairs other than zero. The \(m=0\) term is \(2\zeta(12)\). For \(m>0\), differentiating the cotangent partial fractions gives \((2\pi)^{12}\sum_{\ell\ge1}\ell^{11}e^{2\pi i m\ell z}/11!\). The negative rows double this. Normalize the constant using the even Bernoulli value. Thus \(E=1+C\sum_{n\ge1}\sigma_{11}(n)q^n,\ C=65520/691\), as determined by the constant and first coefficient.
+
+\sub{One reflection isolates a product, a second isolates a factor}
+For \(\Rea u>12\), expand the divisor series and separate \(n=de\). Folding the constant-subtracted Mellin integral at 1 by \(E(i/t)=t^{12}E(it)\) gives
+\[
+\begin{aligned}
+ M(u)&=C(2\pi)^{-u}\Gamma(u)\zeta(u)\zeta(u-11)\\
+ &=\frac1{u-12}-\frac1u+\int_1^\infty(E(it)-1)(t^{u-1}+t^{11-u})\,\dd t .
+\end{aligned}
+\]
+The second line continues meromorphically and is invariant under \(u\mapsto12-u\). Continue individual factors by \href{https://dlmf.nist.gov/25.2}{Euler--Maclaurin}. For \(0<\Rea s<1\), \(M(s+11)=M(1-s)\) compares the zero order at \(s\) to the sum of those at \(1-s,-10-s\). The shifted factor at \(s+11\) is nonzero. Now \(M(-10-s)=M(22+s)\ne0\) by the Euler product on the right. All factors on the left are regular, so \(-10-s\) contributes no zero.
+
+\sub{Recovering the full functional equation}
+Write \(\ZZ(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s)\). By \href{https://dlmf.nist.gov/5.5.E5}{duplication} and six gamma recurrences,
+\[
+ M(u)=\frac{C}{128\pi^6}
+ \prod_{j=1}^6(u-(2j-1))\,\ZZ(u)\ZZ(u-11).
+\]
+The polynomial is invariant. Cancel it meromorphically. Then \(Q(s)=\ZZ(1-s)/\ZZ(s)\) satisfies \(Q(s)Q(s+11)=1\), hence \(Q(s+22)=Q(s)\).
+
+Euler--Maclaurin and the \href{https://dlmf.nist.gov/25.11.E14}{Bernoulli values} give \(\zeta(0)=-1/2\) and zeros at negative even integers. Thus \(\ZZ\) has only the poles 0 and 1. The quotient is holomorphic on \(\Rea s>1\), hence everywhere by periodicity. On \(2\le\Rea s\le24\), the reciprocal Dirichlet series bounds \(1/\zeta(s)\). Sixteen Euler--Maclaurin corrections at 1 bound \(\zeta(1-s)\) polynomially since the remainder exponent has real part at least \(-23+32=9\). The two gamma exponentials cancel by \href{https://dlmf.nist.gov/5.11.E9}{vertical Stirling estimates}. Translate this polynomial bound globally. Cauchy estimates make \(Q\) a polynomial, and the reciprocal identity forbids a root. The residues \(-1,1\) of \(\ZZ\) give \(Q(1)=1\). Thus \(\ZZ(1-s)=\ZZ(s)\).\done
+
+\captext{The growth step is essential. The nonconstant entire function \(\exp(\cos(\pi s)\sin^2(\pi s))\) satisfies the same reciprocal shift and reflection identities and equals 1 both at the centre and at the anchor \(s=1\).}
+
+\head{02}{The geometry permits off-axis pairs}
+For \(f\) of weight 12 write \(u=6+w\), \(f=\sum a_n q^n\). Folding the integral and substituting \(t=e^x\) gives
+\[
+ M_f(6+w)=\frac{12a_0}{w^2-36}
+ +\int_0^\infty e^{6x}\sum_{n\ge1}a_n e^{-2\pi n e^x}(e^{wx}+e^{-wx})\,\dd x.
+\]
+Take \(D=(A-B)/720=\Delta\). For the cusp target use \(M_D\) at \(w=s-1/2\). For the zeta target use \((w^2-36)M_E\) at \(w=s+5\). At \(w=6\) the latter equals 12 after removing the pole. The other factors preserve zero multiplicity.
+
+\sub{A count over the entire boundary}
+The original note used incomplete gamma functions. The independent calculation reconstructs the coefficients from coordinates and uses polynomial integration in \(x\). It bounds omitted shells by packing, truncates at \(x=4\), and uses Taylor expansions on sixteen subintervals. The combined analytic error after pole removal is below \(10^{-52}\) on \(|\Rea w|\le6,\ |\Ima w|\le32\). The 448-bit ball arithmetic encloses numerical errors separately.
+
+For a polynomial expanded as \(\sum b_j z^j\) about a segment midpoint with half-length \(r\), accept only if \(|b_0|>\eps+\sum_{j\ge1}|b_j|r^j\). Otherwise bisect. Each accepted image lies in a disk excluding zero. Sum the changes of argument and use Rouché's theorem. The counts at heights \(16,18,32\) are \(1,1,4\) for zeta and \(2,3,9\) for the normalized cusp series. The thirteen disjoint one-zero boxes have half-width \(10^{-16}\). The independent method uses no ordinates as inputs.
+
+\sub{Controls from the two lattices themselves}
+\fig{.89}{controls}
+\captext{Real part of the original Mellin variable \(u\). Each row shows one certified pair. The two pure transforms are Epstein zeta functions up to the stated scaling and completion. The bottom row uses \((9A+59B)/68\).}
+
+For \(f=E+cD\), \(9/25\le c\le12/25\), the coefficient of \(c\) in the pole-cleared transform is negative at \(w=0,1/2\) since \(\Delta(it)>0\). Enclosures at the worst endpoints give values above \(10^{-4}\) at 0 and below \(-3\cdot10^{-4}\) at \(1/2\). Every such convex mixture therefore has a pair in \(5.5<u<6.5\) away from 6. The mixture need not itself arise from one lattice.
+
+\callout{This control stays within the original two-dimensional span. Write \(E+cD=aA+(1-a)B\) where \(a=91/691+c/720\). The plotted \(9:59\) mixture has \(a=9/68\). The symmetry survives while the Euler coefficients change. These examples concern lattice transforms and mixtures. They give no violation for either primitive target.}
+
+\captext{The exact centres, interval constants and independent winding calculation accompany this paper in \name{contour/}. The original graphic uses a different pole-clearing factor and the same zeros in the strip.}
+
+\input{observer.tex}
