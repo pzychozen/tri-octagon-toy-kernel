@@ -1,8 +1,10 @@
 # Tri-Octagon geometry
 
-**Seven offline labs, research notes and 776 Lean results** · Hilmir Frímann Halldórsson · 1 January 2027
+**Eight offline labs, research notes and 856 Lean results** · Hilmir Frímann Halldórsson · 1 January 2027
 
 A moving triangle has two equally good observation points. If the triangle comes back, must each point come back to its own place? The [3B study](exchange/README.md) gives two ways to join **exactly the same recorded triangles**. One exchanges the points. The other returns them.
+
+[Two families and the order of a journey](families/README.md) · [How many states remember the winding?](families/States.md) · [Counting the journeys](families/Counting.md)
 
 [Where the three zeros meet](zeros/README.md) · [How three octagons give two twelves](zeros/Twelves.md) · [Why 33 − 9 matches the level count](zeros/Span.md)
 
@@ -14,6 +16,7 @@ Save a lab as HTML and open it in a browser. GitHub’s file view shows the sour
 
 | Question | Research | What to try |
 |---|---|---|
+| Can two kinds of crossing remember a whole turn? | [Two families](families/README.md) · [The minimum number of states](families/States.md) | [Lab 08](families/Two_Families.html) — compare paths I and III, then the two closest 3B schedules. |
 | Can the same counts give different outcomes? | [Three zeros and the two observers](zeros/README.md) · [The full clock range](zeros/Order.md) | [Three zeros](zeros/Three_Zeros_3B.html) — choose **B = C → All six**. |
 | How do 24 levels fit between 9 and 33? | [Three octagons and two twelves](zeros/Twelves.md) · [The all-step rank theorem](zeros/Span.md) | [Two twelves](zeros/Two_Twelves.html) — compare both rims, then switch between rank and band. |
 | Why does the step 309 appear? | [Four marks and the sharp bound](309/README.md) · [Phase response](309/Phase.md) | [Four phases](309/lab.html) — choose 60°, then apply the first update. |

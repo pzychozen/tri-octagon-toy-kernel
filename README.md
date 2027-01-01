@@ -58,7 +58,8 @@ The average describes a whole turn. The minimum tells you whether the clock can 
 
 | If you want to… | Start here |
 |---|---|
-| See where the octagon comes from | [Download seven offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip). Open **05-The-3B-clock → Find the octagon**. [Read the result](notebook/geometry/exchange/README.md) or [check the 776 geometry theorems](notebook/geometry/lean/README.md). |
+| See where the octagon comes from | [Download eight offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip). Open **05-The-3B-clock → Find the octagon**. [Read the result](notebook/geometry/exchange/README.md) or [check the 856 geometry theorems](notebook/geometry/lean/README.md). |
+| Count turns from two types of crossing | [Two families and the order of a journey](notebook/geometry/families/README.md) · [Minimum states for every winding limit](notebook/geometry/families/States.md) · [Counting walks with identical totals](notebook/geometry/families/Counting.md) |
 | Explore three zeros and two twelves | [Observer merger and crossing order](notebook/geometry/zeros/README.md) · [Where the two grids of twelve come from](notebook/geometry/zeros/Twelves.md) · [Why only step eight has rank equal to span](notebook/geometry/zeros/Span.md) |
 | Compare runs or export measurements | Open **Scans** or browse the eleven examples in **Run library**. See the [Lab manual](notebook/TriOcta_Lab/README.md). |
 | See how the geometry controls contact | Follow the [cube construction](notebook/TriOcta_Lab/CUBE.md) and the [inner gate experiment](notebook/TriOcta_Lab/HARMONICS.md). |

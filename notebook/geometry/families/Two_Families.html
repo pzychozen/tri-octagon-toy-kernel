@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Two crossing families · Tri-Octagon</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#091820;--fg:#f3efe4;--a:#75e4ce;--b:#ffd078;--quiet:#b0c5ce;--hair:#30505b;--box:#102530}body{margin:auto;max-width:1160px;padding:22px 4% 40px;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}h1,h2,p{margin:0}h1{font:clamp(37px,5vw,62px)/1.1 Georgia,serif;letter-spacing:-1.4px;margin:18px 0 10px}h2{font:24px/1.25 Georgia,serif}p{color:var(--quiet);max-width:80ch;margin:7px 0}.small{font-size:14px}.label{color:var(--a);font:bold 12px/1.5 monospace;letter-spacing:1.4px;text-transform:uppercase}.flex{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{border-bottom:1px solid var(--hair);padding-bottom:12px}.board{background:var(--box);border:1px solid var(--hair);border-radius:12px;padding:18px;min-width:0}.grid{display:grid;grid-template-columns:0.93fr 1.23fr;gap:14px;margin:14px 0}button{font:600 15px system-ui;border-radius:6px;border:1px solid #42606c;padding:9px 15px;color:var(--fg);background:#162f3b;cursor:pointer}button:hover,button[aria-pressed=true]{background:#1c4245;border-color:var(--a);color:var(--a)}button:focus-visible,summary:focus-visible{outline:2px solid white;outline-offset:2px}button:disabled{opacity:.45;cursor:default}button.go{background:var(--a);color:#081d21;min-width:86px}.paths{display:flex;gap:8px;margin-top:20px}.paths button{flex:1}.a{color:var(--a)}.b{color:var(--b)}
+svg{width:100%;display:block;overflow:visible}#wheel{max-width:340px;margin:auto}#trace{margin:12px 0 4px}svg text{font:13px monospace;fill:var(--quiet)}.score{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid var(--hair);padding-top:12px;margin-top:8px}.number{font:25px Georgia,serif;margin-top:3px}.mono{font:14px/1.5 monospace}.track{display:grid;grid-template-columns:repeat(24,1fr);gap:4px;margin:14px 0}.track button{min-width:0;padding:7px 0;font:600 15px monospace}.track .a{background:#133c3e}.track .b{background:#3a3427}.track .active{outline:2px solid #fff;outline-offset:1px}.track .future{opacity:.48}.seek{flex:auto;accent-color:var(--a);min-width:120px}.eventBox{flex:1;display:flex;align-items:center;gap:10px}details{margin-top:14px}summary{cursor:pointer;font-weight:600}details p{margin-top:12px}a{color:var(--a)}@media(max-width:760px){.grid{grid-template-columns:1fr}.track{grid-template-columns:repeat(12,1fr);gap:6px}body{padding:15px 4%}.board{padding:14px}#wheel{max-width:260px}.eventBox{flex-basis:100%}.paths button{padding:9px 6px}.label{font-size:11px}.number{font-size:22px}}
+
+[hidden]{display:none!important}
+body{font-variant-numeric:tabular-nums}
+h1{font-size:clamp(35px,4.7vw,56px)}
+nav{display:flex;gap:20px;border-bottom:1px solid var(--hair);margin:12px 0 14px}
+nav button,nav button:hover,nav button[aria-pressed=true]{border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;padding:8px 0 9px;color:var(--quiet)}
+nav button:hover,nav button[aria-pressed=true]{color:var(--a);border-bottom-color:var(--a)}
+.choices,.picks,.sense{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.choices{justify-content:space-between;gap:10px}
+.choices button{padding:7px 11px;font-size:14px}
+.sense span{margin-right:4px}
+.sense button{padding:7px 10px}
+#p5,#p6{font-variant-numeric:tabular-nums}
+#lead{max-width:93ch}
+#sign{margin-top:10px}
+#caption{min-height:3.1em}
+#trace{max-height:204px}
+#trace text{font-size:14px}
+.track{grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:6px}
+.track button{border:1px solid transparent;min-width:0;line-height:1.1}
+.track .back{color:#a3b8c1;background:#142c38;border-color:#304b57;border-style:dashed}
+.track .future{opacity:.64}
+.track button:hover{border-color:var(--fg)}
+.track button:focus-visible,input:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.readings{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:12px 26px;border-top:1px solid var(--hair);margin-top:14px;padding-top:15px}
+.readings p{margin-top:5px;font-size:14px}
+#limit{padding:10px 13px;border-left:3px solid var(--b);background:#333027;color:#ffe4af;margin:14px 0 0;max-width:none}
+footer{color:var(--quiet);border-top:1px solid var(--hair);margin-top:20px;padding-top:14px;font-size:13px}
+#step{min-width:66px;text-align:right}
+#play{min-width:86px}
+#pos{margin:0;cursor:pointer}
+#wheel{max-width:304px}
+@media(max-width:930px){.choices{align-items:flex-start}.choices button{padding:7px 9px}.grid{grid-template-columns:1fr 1.15fr}.track{gap:4px}}
+@media(max-width:760px){
+  .grid{grid-template-columns:1fr}
+  nav{gap:14px}nav button{font-size:14px}
+  .choices button{font-size:13px;padding:7px 9px}
+  .picks{flex:1 1 100%}.picks button{flex:1}
+  .sense span{margin-right:0}
+  #wheel{max-width:225px}
+  #trace text{font-size:17px}
+  .readings{grid-template-columns:1fr;gap:8px}
+  .readings>div{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:5px}
+  .readings .number{margin:0}
+  .readings p{grid-column:1/-1;margin:0 0 4px}
+  .track{grid-template-columns:repeat(var(--mobile),minmax(0,1fr));gap:6px 4px}
+  .track button{font-size:15px;padding:8px 0}
+  #caption{min-height:0}
+  .eventBox{margin-top:8px}
+}
+</style></head><body>
+<header class="flex label"><span>Tri-Octagon &nbsp; / &nbsp; Geometry</span><span>Two families</span></header>
+<h1 id="headline">Same 24 crossings. Three histories.</h1>
+<p id="lead"></p>
+<nav aria-label="Path source"><button id="walks">01 · Constructed paths</button><button id="orbits">02 · 3B schedules</button></nav>
+<div class="choices">
+<div class="picks" id="paths" role="group" aria-label="Constructed histories"><button id="p0">Path I</button><button id="p1">Path II</button><button id="p2">Path III</button></div>
+<div class="picks" id="spreads" role="group" aria-label="Maximum spread between clocks" hidden><button id="p3">0%</button><button id="p4">3.6%</button><button id="p5">3.6608%</button><button id="p6">3.6609%</button><button id="p7">3.7%</button></div>
+<div class="sense" role="group" aria-label="Direction of the first M"><span class="small">First M</span><button id="ccw">↺ Counterclockwise</button><button id="cw">↻ Clockwise</button></div>
+</div>
+<p id="sign" class="small"></p>
+<div class="grid">
+<section class="board"><div class="flex label"><span>Observer direction</span><span id="bearing" class="b"></span></div>
+<svg viewBox="0 0 340 310" id="wheel" role="img" aria-label="Twenty-four bearings around one circle. White follows the first observer and grey follows its opposite."></svg>
+<div class="flex small"><span class="a">● &nbsp;E &nbsp; Two equal sides</span><span class="b">◆ &nbsp;M &nbsp; Mean test</span></div>
+</section>
+<section class="board"><div class="flex label"><span>Contrast turns by crossing</span><span id="dir"></span></div>
+<svg id="trace" viewBox="0 0 460 180" role="img" aria-label="Running contrast turns by event number"></svg>
+<div class="score"><div><div class="small">Net turns</div><div class="number b" id="net"></div></div><div><div class="small">Observers</div><div class="number a" id="out"></div></div></div>
+<p id="caption" class="small"></p>
+</section></div>
+<section class="board">
+<div class="flex"><h2>Read only E and M</h2><div class="mono" id="tally"></div></div>
+<div class="track" id="track"></div>
+<div class="flex"><button id="play" class="go">Replay</button><button id="prev" aria-label="Previous crossing">−</button><button id="next" aria-label="Next crossing">+</button><div class="eventBox"><input type="range" min="0" max="24" value="24" class="seek" id="pos" aria-label="Crossing number"><span class="mono" id="step"></span></div></div>
+<p class="small">Tap a letter to step through the record. Grey letters with dashed borders show cancelled pairs. Each adjacent EE or MM retraces a boundary. Keep cancelling until the surviving letters alternate.</p>
+<div class="readings">
+<div><span class="small">After cancellation</span><div class="number b" id="reduced"></div><p id="cleaned"></p></div>
+<div><span class="small">Two-bit reader</span><div class="number a" id="bits"></div><p id="bitNote"></p></div>
+<div><span class="small">Five-state reader</span><div class="number b"><span id="residue"></span> → <span id="estimate"></span></div><p id="fiveNote"></p></div>
+</div>
+<p id="limit" hidden></p>
+</section>
+<details class="board"><summary>Why does the starting sector matter?</summary>
+<p>A, B and C are squared side lengths. The equal-side family E tests B = C and its cyclic variants. The mean family M tests 2A = B + C and its variants. The test rays alternate every 30° in the side-contrast plane. The relative observer bearing turns by half as much, giving the 15° spacing on this dial.</p>
+<p>The dial starts halfway between two marks. Each event moves to the next sector centre, passing a single mark on the way. The dotted line marks the starting bearing. Choosing the opposite initial sector parity reverses the sign of every step. The letters alone preserve the magnitude of the net turns and the final exchange.</p>
+<p>The constructed examples use four six-step blocks. At a block boundary MEMEME moves six sectors in the chosen direction and EMEMEM moves six the other way. Paths I, II and III use two, three and four MEMEME blocks respectively, with all remaining blocks placed last.</p>
+<p>The five 3B records use the ordered tests from one unstable relative return with different progress schedules. These reconstructions show the sequence of sectors. The equal intervals on the horizontal axis measure crossing number. The original event times and the evolving shape within each sector are omitted.</p>
+</details>
+<details class="board"><summary>How do the two readers work?</summary>
+<p>Start at 00. Toggle the first bit on M. On E, toggle the second bit if the first is 1. At closure the second bit gives the exchange result for any winding. A full turn of the contrast moves the observer through 180°.</p>
+<p>The other reader starts in state 0. On M replace s by −s and on E replace it by 1 − s, always modulo five. At closure the output is the smaller of s and 5 − s. This gives the winding magnitude when at most two turns are possible. Try 3.6608% and 3.6609% to see how three turns and two turns can give the same output.</p>
+</details>
+<footer>Hilmir Frímann Halldórsson · Tri-Octagon geometry &nbsp; / &nbsp; <a href="https://github.com/pzychozen/tri-octagon-toy-kernel/blob/7d4e25458ff87e31002e8a36eb737ae5ed2b6c4c/notebook/geometry/zeros/Order.md">3B crossing order</a> · <a href="https://github.com/pzychozen/tri-octagon-toy-kernel/blob/7d4e25458ff87e31002e8a36eb737ae5ed2b6c4c/notebook/geometry/zeros/Twelves.md">Two twelves</a></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), put=(id,x)=>$(id).textContent=x;
+const active=(id,x)=>$(id).setAttribute('aria-pressed',String(x));
+const signed=x=>String(x).replace('-','−'), F='MEMEME', H='EMEMEM';
+const words=[F+F+H+H,F+F+F+H,F.repeat(4),
+// E/M projection of the five ordered progress.csv records.
+'MEMEMEMEMEMEMEMEMEMEMEMEMEMEMEMEMEME',
+'MEMEMEMEMEMEMEMEMEEEMEMEMEMEMEMEMEMEME',
+'MEMEMEEEMEMEMEMEMEMEEEMEMEMEMEMEMEMEMEME',
+'MEMEMEEEMEMEMEEMEMEMEEMEMEMEMEMEMEMEMEME',
+'MEMEMEEEMEMEMEEMEMEMEEMEMEMEMEMEMEMEMEME'];
+let path=1,n=24,timer=null,sense=1;
+const xy=(angle,r)=>[170+r*Math.cos(angle*Math.PI/180),155-r*Math.sin(angle*Math.PI/180)];
+const line=([x,y],[u,v],ink,w=1,dash='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+ink+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>';
+const dot=([x,y],r,ink)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+ink+'"/>';
+const tx=(x,y,s)=>'<text text-anchor="middle" x="'+x+'" y="'+y+'">'+s+'</text>';
+function stop(){clearInterval(timer);timer=null}
+function at(j){stop();n=j;draw()}
+
+function select(i){
+  stop();path=i;
+  const lab=i>=3, m=words[i].length;
+  n=m;
+  active('walks',!lab);active('orbits',lab);
+  $('paths').hidden=lab;$('spreads').hidden=!lab;
+  put('headline',lab?'One orbit. Five crossing records.':'Same 24 crossings. Three histories.');
+  put('lead',lab?'The 3B triangle returns after three updates, up to a common rotation. Compare the two clock spreads 3.6608% and 3.6609%. Both give 40 crossings. Only one exchanges the observers.':'Each path crosses each of six lines four times. Follow the white observer to see which paths return it to the start and which take it to the opposite point.');
+  for(let j=0;j<words.length;j++)active('p'+j,i===j);
+  $('pos').max=m;
+  $('track').style.setProperty('--cols',m===24?24:m/2);
+  $('track').style.setProperty('--mobile',m%12===0?12:10);
+  $('track').innerHTML=Array.from(words[i]).map((e,k)=>'<button aria-label="Crossing '+(k+1)+' '+e+'" class="'+(e==='M'?'b':'a')+'">'+e+'</button>').join('');
+  Array.from($('track').children).forEach((b,k)=>b.onclick=()=>at(k+1));
+  draw()
+}
+function draw(){
+  const word=words[path],m=word.length,end=n===m,lab=path>=3;
+  active('ccw',sense===1);active('cw',sense===-1);
+  put('sign', lab?(sense===-1?'Published 3B direction · The first M moves clockwise.':'Reflected convention · The same 3B letters now give the opposite signed turn count.'):
+    'Choose the direction of the first crossing. The order of the letters stays fixed.');
+  const steps=[0], stack=[],cancel=new Set();
+  let bit=0,parity=0,state=0,ec=0;
+  for(let i=0;i<m;i++){
+    const e=word[i]==='E';
+    steps.push(steps[i]+(e===(i%2===1)?sense:-sense));
+    if(i>=n)continue;
+    if(e){parity^=bit;ec++}else bit^=1;
+    state=(5+Number(e)-state)%5;
+    if(stack.length&&word[stack[stack.length-1]]===word[i]){
+      cancel.add(stack.pop());cancel.add(i)
+    }else stack.push(i)
+  }
+  const k=steps[n],angle=k*15+7.5*sense;
+let wheel='<circle cx="170" cy="155" r="126" stroke="#54727e" fill="none"/><circle cx="170" cy="155" r="95" stroke="#294854" fill="none"/>';
+for(let j=0;j<24;j++){let a=15*j,[x,y]=xy(a,126);wheel+=line(xy(a,98),xy(a,118),'#32525a');wheel+=j%2?'<rect width="8" height="8" fill="#ffd078" x="'+(x-4)+'" y="'+(y-4)+'" transform="rotate(45 '+x+' '+y+')"/>':dot([x,y],4.8,'#75e4ce')}
+wheel+=line([170,155],xy(7.5*sense,148),'#e2e9ed',1.5,'3 4')+line(xy(angle+180,126),[170,155],'#6c8a96',2)+line([170,155],xy(angle,126),'#f2f4ef',2.5)+dot(xy(angle+180,126),7,'#799ba4')+dot([170,155],4,'white')+dot(xy(angle,126),8,'#fff')+dot(xy(angle,126),4,'#17333b');
+$('wheel').innerHTML=wheel;$('bearing').textContent=signed(15*k)+'° from start';
+
+  const lo=Math.floor(Math.min(...steps)/12),hi=Math.ceil(Math.max(...steps)/12);
+  const Y=v=>151-132*(v/12-lo)/(hi-lo),pt=i=>[34+(404*i/m),Y(steps[i])];
+  let graph='';
+  for(let j=lo;j<=hi;j++){
+    const y=Y(12*j);
+    graph+=line([34,y],[438,y],'#385762',1,'4 4')+tx(13,y+4,signed(j))
+  }
+  const space=m===40||m===38?10:m===36?9:6;
+  for(let i=0;i<m;i+=space)graph+=tx(pt(i)[0],175,i);
+  graph+=tx(438,175,m);
+  for(let i=1;i<=m;i++)graph+=line(pt(i-1),pt(i),i<=n?'#80e7d3':'#526e7b',i<=n?3:1.8,i<=n?'':'3 4');
+  graph+=dot(pt(n),5,'#ffd078');$('trace').innerHTML=graph;
+  put('net',k%12===0?signed(k/12):signed(k)+' / 12');
+  put('out',end?(k%24?'Exchanged':'Returned'):(n?'In progress':'Start'));
+  put('dir',end?'Closed':n?(k>steps[n-1]?'Counterclockwise':'Clockwise'):'Ready');
+  const captions=[
+    'The second half retraces the first. No net turn remains.',
+    'One contrast turn survives. The white observer finishes opposite its starting point.',
+    'Two contrast turns give one full observer turn. Path I reaches the same endpoint by retracing its steps.'
+  ];
+  put('caption',end?(lab?(stack.length===36?'Three contrast turns survive. The observer travels a net one and a half turns.':'Two contrast turns survive. The observer makes a full net turn and returns.'):captions[path]):
+    'The graph counts signed steps. Exchange is evaluated when the full path closes.');
+  put('step',n+' / '+m);$('pos').value=n;
+  put('play',timer?'Pause':end?'Replay':'Play');$('next').disabled=end;$('prev').disabled=!n;
+  put('tally',ec+' E   ·   '+(n-ec)+' M   ·   '+stack.length+' left after cancellation');
+  Array.from($('track').children).forEach((b,i)=>{
+    b.classList.toggle('active',i===n-1);b.classList.toggle('future',i>=n);
+    b.classList.toggle('back',cancel.has(i));
+    if(i===n-1)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');
+  });
+  put('reduced',stack.length+' / 12');
+  put('cleaned',end?('Absolute turns · '+stack.length/12):'Uncancelled steps so far');
+  put('bits',''+bit+parity);
+  put('bitNote',end?(parity?'Last bit 1 · Exchange':'Last bit 0 · Return'):'Read the last bit at closure.');
+  put('residue',state);put('estimate',end?Math.min(state,5-state):'—');
+  put('fiveNote',end?'Final state → estimated turns':'State → output at closure');
+  $('limit').hidden=!end||stack.length<=24;
+  put('limit','Outside the two-turn bound. State 3 gives min(3, 5 − 3) = 2. The 36 surviving letters give 3 turns. At 3.6609%, the 24 surviving letters give 2 turns and the same five-state output.');
+}
+$('walks').onclick=()=>{sense=1;select(1)};
+$('orbits').onclick=()=>{sense=-1;select(5)};
+$('ccw').onclick=()=>{sense=1;at(n)};
+$('cw').onclick=()=>{sense=-1;at(n)};
+for(let i=0;i<words.length;i++)$('p'+i).onclick=()=>select(i);
+$('pos').oninput=()=>at(Number($('pos').value));
+$('prev').onclick=()=>at(n-1);$('next').onclick=()=>at(n+1);
+$('play').onclick=()=>{
+  if(timer){stop();draw();return}
+  const m=words[path].length;
+  if(n===m)n=0;
+  timer=setInterval(()=>{n++;if(n===m)stop();draw()},290);
+  draw()
+};
+select(1)
+</script></body></html>

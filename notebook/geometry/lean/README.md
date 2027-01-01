@@ -2,12 +2,14 @@
 
 [Geometry collection](../README.md) · [Sources](modules/) · [Verification transcript](checked.txt) · [Verifier](verify.py)
 
-The geometry suite has **776 named theorems across 70 modules**. It includes 475 results from the preceding observer review, 85 from the diagonal and substep study, 61 additional phase, host and four-zero results, 31 square-step results and 124 results in the three zeros, two twelves and rank study. Counts include supporting lemmas. The suite imports the existing TriOcta Lab kernel. It has its own build and audit, so these counts are separate from the default kernel inventory.
+The geometry suite has **856 named theorems across 77 modules**. It includes 475 results from the preceding observer review, 85 from the diagonal and substep study, 61 additional phase, host and four-zero results, 31 square-step results, 124 results in the three zeros, two twelves and rank study, and 80 results in the two-family study. These last 80 include the 17 supplied statements once. Counts include supporting lemmas. The suite imports the existing TriOcta Lab kernel. It has its own build and audit, so these counts are separate from the default kernel inventory.
 
 ## Reading paths
 
 | Question | Start here |
 |---|---|
+| What survives after removing side names? | [Supplied discrete proofs](modules/TwoFamilies.lean), [Unique cancellation](modules/CancelTurns.lean), [Every binary assignment](modules/ColorTurns.lean), [Distinct visits](modules/MarkedTour.lean) |
+| How much state is necessary? | [Period bound](modules/TurnBound.lean), [Exact minimum for every limit](modules/TurnReader.lean), [Fixed 24-letter case](modules/FixedWords.lean) |
 | How do three zeros control the distance between optimizers? | [Supplied algebra](modules/SRGGap.lean), [Native operator, gap and sharp bound](modules/Merger.lean) |
 | What does an ordered crossing list retain? | [Two-bit rule and minimum number of states](modules/CrossingWord.lean) |
 | How are the two twelve-point sets selected? | [Comparison families](modules/TwoDials.lean), [No shared rim marks](modules/Rims.lean) |

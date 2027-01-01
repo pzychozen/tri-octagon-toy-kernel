@@ -63,6 +63,12 @@ def main(tmp):
     words=lambda lines:[s for s in lines if s.startswith(('muA','Spread in millionths','Confirmed two'))]
     assert len(words(result))==11 and words(result)==words(recorded)
     run('zeros','compare.py')
+    # Retain the original replay alongside its checked public edition.
+    f = BASE / 'families'
+    assert (f/'source/TwoFamilies.lean').read_bytes() == (BASE/'lean/modules/TwoFamilies.lean').read_bytes()
+    original = run('families','source/check.py','../zeros')
+    assert original == (f/'source/check.log').read_text(encoding='utf8').splitlines()
+    run('families','verify.py')
     print('All numerical checks passed. Run lean/verify.py separately.')
 if __name__=='__main__':
     with tempfile.TemporaryDirectory(prefix='srg-geometry-') as d:main(Path(d))

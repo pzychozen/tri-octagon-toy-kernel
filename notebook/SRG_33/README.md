@@ -12,7 +12,7 @@ Even an experiment that treats both sides alike can tell the middle start apart.
 
 ## Further geometry
 
-[Four phases and 309](../geometry/309/README.md) · [Why 441 and 900 go together](../geometry/441/README.md) · [The two optimal origins](../geometry/vesica-g/README.md) · [The 3B clock and the octagon](../geometry/exchange/README.md) · [From three octagons to two twelves](../geometry/zeros/Twelves.md) · [Rank, span and the all-step counting formula](../geometry/zeros/Span.md) · [All seven labs and Lean verification](../geometry/README.md)
+[Four phases and 309](../geometry/309/README.md) · [Why 441 and 900 go together](../geometry/441/README.md) · [The two optimal origins](../geometry/vesica-g/README.md) · [The 3B clock and the octagon](../geometry/exchange/README.md) · [From three octagons to two twelves](../geometry/zeros/Twelves.md) · [Rank, span and the all-step counting formula](../geometry/zeros/Span.md) · [Which walks visit every mark?](../geometry/families/README.md) · [All eight labs and Lean verification](../geometry/README.md)
 
 ## Paper III and its supplements
 

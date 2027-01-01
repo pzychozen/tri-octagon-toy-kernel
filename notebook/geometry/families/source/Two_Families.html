@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two twelves · Three histories</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#091820;--fg:#f3efe4;--a:#75e4ce;--b:#ffd078;--quiet:#b0c5ce;--hair:#30505b;--box:#102530}body{margin:auto;max-width:1160px;padding:22px 4% 40px;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}h1,h2,p{margin:0}h1{font:clamp(37px,5vw,62px)/1.1 Georgia,serif;letter-spacing:-1.4px;margin:18px 0 10px}h2{font:24px/1.25 Georgia,serif}p{color:var(--quiet);max-width:80ch;margin:7px 0}.small{font-size:14px}.label{color:var(--a);font:bold 12px/1.5 monospace;letter-spacing:1.4px;text-transform:uppercase}.flex{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{border-bottom:1px solid var(--hair);padding-bottom:12px}.board{background:var(--box);border:1px solid var(--hair);border-radius:12px;padding:18px;min-width:0}.grid{display:grid;grid-template-columns:0.93fr 1.23fr;gap:14px;margin:14px 0}button{font:600 15px system-ui;border-radius:6px;border:1px solid #42606c;padding:9px 15px;color:var(--fg);background:#162f3b;cursor:pointer}button:hover,button[aria-pressed=true]{background:#1c4245;border-color:var(--a);color:var(--a)}button:focus-visible,summary:focus-visible{outline:2px solid white;outline-offset:2px}button:disabled{opacity:.45;cursor:default}button.go{background:var(--a);color:#081d21;min-width:86px}.paths{display:flex;gap:8px;margin-top:20px}.paths button{flex:1}.a{color:var(--a)}.b{color:var(--b)}
+svg{width:100%;display:block;overflow:visible}#wheel{max-width:340px;margin:auto}#trace{margin:12px 0 4px}svg text{font:13px monospace;fill:var(--quiet)}.score{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid var(--hair);padding-top:12px;margin-top:8px}.number{font:25px Georgia,serif;margin-top:3px}.mono{font:14px/1.5 monospace}.track{display:grid;grid-template-columns:repeat(24,1fr);gap:4px;margin:14px 0}.track button{min-width:0;padding:7px 0;font:600 15px monospace}.track .a{background:#133c3e}.track .b{background:#3a3427}.track .active{outline:2px solid #fff;outline-offset:1px}.track .future{opacity:.48}.seek{flex:auto;accent-color:var(--a);min-width:120px}.eventBox{flex:1;display:flex;align-items:center;gap:10px}details{margin-top:14px}summary{cursor:pointer;font-weight:600}details p{margin-top:12px}a{color:var(--a)}@media(max-width:760px){.grid{grid-template-columns:1fr}.track{grid-template-columns:repeat(12,1fr);gap:6px}body{padding:15px 4%}.board{padding:14px}#wheel{max-width:260px}.eventBox{flex-basis:100%}.paths button{padding:9px 6px}.label{font-size:11px}.number{font-size:22px}}
+</style></head><body>
+<header class="flex label"><span>Tri-Octagon &nbsp; / &nbsp; geometry</span><span>Two twelves</span></header>
+<h1>Same 24 crossings. Three histories.</h1>
+<p>Every path crosses each of the six lines four times. Follow the white observer and watch what happens when you change the order.</p>
+<nav class="paths" aria-label="Constructed histories"><button id="p0">Path I</button><button id="p1">Path II</button><button id="p2">Path III</button></nav>
+<div class="grid">
+<section class="board"><div class="flex label"><span>Observer direction</span><span id="bearing" class="b"></span></div>
+<svg viewBox="0 0 340 310" id="wheel" role="img" aria-label="Twenty-four bearings around one circle. White follows the first observer and grey follows its opposite."></svg>
+<div class="flex small"><span class="a">● &nbsp;E &nbsp; Two equal sides</span><span class="b">◆ &nbsp;M &nbsp; Mean of squares</span></div>
+</section>
+<section class="board"><div class="flex label"><span>Net turns of the side contrast</span><span id="dir"></span></div>
+<svg id="trace" viewBox="0 0 460 180" role="img" aria-label="Net turn count versus crossing number"></svg>
+<div class="score"><div><div class="small">Net turns</div><div class="number b" id="net"></div></div><div><div class="small">Observers</div><div class="number a" id="out"></div></div></div>
+<p id="caption" class="small"></p>
+</section></div>
+<section class="board">
+<div class="flex"><h2>Read only E and M</h2><div class="mono" id="tally"></div></div>
+<div class="track" id="track"></div>
+<div class="flex"><button id="play" class="go">Replay</button><button id="prev" aria-label="Previous crossing">−</button><button id="next" aria-label="Next crossing">+</button><div class="eventBox"><input type="range" min="0" max="24" value="24" class="seek" id="pos" aria-label="Crossing number"><span class="mono" id="step"></span></div></div>
+<p class="small">Tap a letter to jump to that crossing. Each adjacent EE or MM retraces one step. Repeatedly cancel those pairs to find the distance travelled after backtracking is removed.</p>
+</section>
+<details class="board"><summary>Where do the turns come from?</summary>
+<p>The labelled triangle has squared sides A, B, C. One family tests B = C and its cyclic variants. The other tests 2A = B + C and its variants. They alternate at 30° intervals in the side-contrast plane. The observer’s relative bearing turns through half that angle, which gives the 15° spacing on the dial.</p>
+<p>These are constructed sector walks, independent of any orbit schedule. They start midway between two marks and take one step per crossing. The graph measures turns in the contrast plane, where 12 steps in one direction make a full turn. The observer travels 180° in that time. The dotted radius marks the starting point. The starting sector sets a drawing convention. Reversing that convention reverses the sign of every turn.</p>
+<p>Every path here is built from four blocks of six alternating crossings. Choose six forward steps with MEMEME, or six backward with EMEMEM at a block boundary. One reversal replaces a half-turn forward with a half-turn backward.</p>
+<p>A two-bit reader toggles its first bit on M. On E it toggles its second bit if its first is set. The second bit gives exchange at closure. To distinguish zero, one and two turns when those are the only possibilities, use five states. From state zero, replace s by −s on M or 1−s on E, modulo 5. At the end return the smaller of s and 5−s. Three turns fall outside this bound.</p>
+<p><a href="https://github.com/pzychozen/tri-octagon-toy-kernel/blob/7d4e25458ff87e31002e8a36eb737ae5ed2b6c4c/notebook/geometry/zeros/Twelves.md">Read the two-twelves derivation</a></p>
+</details>
+<script>
+const $=s=>document.getElementById(s),F='MEMEME',H='EMEMEM',words=[F+F+H+H,F+F+F+H,F.repeat(4)];
+const label=['The path goes out and retraces its steps. No net turn remains.','One full contrast turn survives. The observer finishes opposite its starting point.','Two full contrast turns survive. The observer finishes where it started, just as on Path I.'];
+let path=1,n=24,timer=null;
+const xy=(angle,r)=>[170+r*Math.cos(angle*Math.PI/180),155-r*Math.sin(angle*Math.PI/180)];
+const line=([x,y],[u,v],ink,w=1,dash='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+ink+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>';
+const dot=([x,y],r,ink)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+ink+'"/>';
+const tx=(x,y,s)=>'<text text-anchor="middle" x="'+x+'" y="'+y+'">'+s+'</text>';
+function stop(){clearInterval(timer);timer=null}
+function at(j){stop();n=j;draw()}
+function set(i){path=i;for(let j=0;j<3;j++)$('p'+j).setAttribute('aria-pressed',i===j);
+$('track').innerHTML=Array.from(words[i]).map((e,k)=>'<button aria-label="Crossing '+(k+1)+' '+e+'" class="'+(e==='M'?'b':'a')+'">'+e+'</button>').join('');
+Array.from($('track').children).forEach((b,k)=>b.onclick=()=>at(k+1));at(24)}
+function draw(){
+const w=words[path];let steps=[0],k=0;
+for(let letter of w){k+=(k%2===0)===(letter==='M')?1:-1;steps.push(k)}
+k=steps[n];const angle=k*15+7.5;
+let wheel='<circle cx="170" cy="155" r="126" stroke="#54727e" fill="none"/><circle cx="170" cy="155" r="95" stroke="#294854" fill="none"/>';
+for(let j=0;j<24;j++){let a=15*j,[x,y]=xy(a,126);wheel+=line(xy(a,98),xy(a,118),'#32525a');wheel+=j%2?'<rect width="8" height="8" fill="#ffd078" x="'+(x-4)+'" y="'+(y-4)+'" transform="rotate(45 '+x+' '+y+')"/>':dot([x,y],4.8,'#75e4ce')}
+wheel+=line([170,155],xy(7.5,145),'#e2e9ed',1.5,'3 4')+line(xy(angle+180,126),[170,155],'#6c8a96',2)+line([170,155],xy(angle,126),'#f2f4ef',2.5)+dot(xy(angle+180,126),7,'#799ba4')+dot([170,155],4,'white')+dot(xy(angle,126),8,'#fff')+dot(xy(angle,126),4,'#17333b');
+$('wheel').innerHTML=wheel;$('bearing').textContent=(15*k)+'° from start';
+const pt=i=>[32+17*i,150-5.5*steps[i]];let graph='';
+for(let j=0;j<3;j++){let y=150-66*j;graph+=line([32,y],[440,y],'#385762',1,'4 4')+tx(13,y+4,j)}
+for(let i=0;i<=24;i+=6)graph+=tx(32+17*i,174,i);
+for(let i=1;i<=24;i++)graph+=line(pt(i-1),pt(i),i<=n?'#80e7d3':'#526e7b',i<=n?3:1.8,i<=n?'':'3 4');
+graph+=dot(pt(n),5,'#ffd078');$('trace').innerHTML=graph;
+$('net').textContent=(k%12===0?k/12:k+' / 12');$('out').textContent=n===24?(k%24?'Exchanged':'Returned'):(n?'In progress':'Start');
+$('dir').textContent=n===24?'Closed':n?(steps[n]>steps[n-1]?'Forward':'Backward'):'Ready';
+$('caption').textContent=n===24?label[path]:'The counter follows the signed motion. Exchange is evaluated when the comparison closes.';
+$('step').textContent=n+' / 24';$('pos').value=n;$('play').textContent=timer?'Pause':n===24?'Replay':'Play';$('next').disabled=n===24;$('prev').disabled=!n;
+let e=w.slice(0,n).split('E').length-1;$('tally').textContent=e+' E   ·   '+(n-e)+' M   ·   '+Math.abs(k)+' left after cancellation';
+Array.from($('track').children).forEach((b,i)=>{b.classList.toggle('active',i===n-1);b.classList.toggle('future',i>=n)})}
+for(let i=0;i<3;i++)$('p'+i).onclick=()=>set(i);
+$('pos').oninput=()=>at(Number($('pos').value));$('prev').onclick=()=>at(n-1);$('next').onclick=()=>at(n+1);
+$('play').onclick=()=>{if(timer){stop();draw();return}if(n===24)n=0;timer=setInterval(()=>{n++;if(n===24)stop();draw()},290);draw()};set(1)
+</script></body></html>

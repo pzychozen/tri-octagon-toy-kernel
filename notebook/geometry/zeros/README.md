@@ -2,7 +2,7 @@
 
 **Hilmir Frímann Halldórsson · Tri-Octagon geometry · 1 January 2027**
 
-[Download both labs with the geometry collection](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Geometry index](../README.md) · [Lean audit](../lean/checked.txt)
+[Download both labs with the geometry collection](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Geometry index](../README.md) · [Next study · Two families](../families/README.md) · [Lean audit](../lean/checked.txt)
 
 The three zeros are the components of the original graph operator evaluated on the three squared sides. Their sum is always zero. When all vanish on a triangle of positive size, the vertices form an equilateral triangle and **the two optimal observation points become one**.
 

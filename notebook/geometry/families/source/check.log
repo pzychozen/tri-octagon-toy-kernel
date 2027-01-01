@@ -1,0 +1,22 @@
+MEMEMEMEMEMEEMEMEMEMEMEM (4, 4, 4, 4, 4, 4) 0 0 0
+MEMEMEMEMEMEMEMEMEEMEMEM (4, 4, 4, 4, 4, 4) 1 1 1
+MEMEMEMEMEMEMEMEMEMEMEME (4, 4, 4, 4, 4, 4) 2 0 2
+signed winding counts with four of each line [(-2, 1), (-1, 1456), (0, 8748), (1, 1456), (2, 1)]
+net turns, exchange bit, five-state magnitude (1, 1, 1)
+net turns, exchange bit, five-state magnitude (2, 0, 2)
+net turns, exchange bit, five-state magnitude (3, 1, 2)
+four-state pair maps excluded 256
+residue split at 8 Counter({0: 13, 1: 11})
+('3A', 'chord') 22 12
+('3A', 'stages') 52 12
+('3B', 'chord') 0 0
+('3B', 'stages') 36 36
+('4', 'chord') 24 12
+('4', 'stages') 60 12
+0 36 36
+36000 38 36
+36608 40 36
+36609 40 24
+37000 40 24
+Published tables passed
+PASS

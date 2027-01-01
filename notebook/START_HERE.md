@@ -4,7 +4,7 @@ Started 24 December 2026 · Local research notebook for the author, Codex and GP
 
 **Geometry collection · From 309 to three zeros and two twelves**
 
-[Seven offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Papers and replay](geometry/README.md) · [The octagon and 3B](geometry/exchange/README.md) · [Three zeros](geometry/zeros/README.md) · [Two twelves](geometry/zeros/Twelves.md) · [Lean proofs](geometry/lean/README.md)
+[Eight offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Papers and replay](geometry/README.md) · [The octagon and 3B](geometry/exchange/README.md) · [Three zeros](geometry/zeros/README.md) · [Two twelves](geometry/zeros/Twelves.md) · [Two families and the order of a journey](geometry/families/README.md) · [Lean proofs](geometry/lean/README.md)
 
 **Research supplement · When the Euler product overcounts**
 

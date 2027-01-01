@@ -1,36 +1,60 @@
 kernel source checks passed for 210 files
-modules source checks passed for 70 files
+modules source checks passed for 77 files
 Lean (version 4.37.0-rc2, x86_64-w64-windows-gnu, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
 Checking Endpoint
-Checking Native309
 Checking SRGFourMarks
+Checking Native309
+Checking TwoFamilies
 Checking CrossingWord
 Checking Diagonal
 'ObserverExchange.three_interior_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking ExactRank
-Checking LargeSpan
+'TwoFamilies.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.opposite_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.erase_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.step2_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.track2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.step5_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.track5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.closed5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.three_turn_alias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.unsigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.exact5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.five_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoFamilies.witnesses' does not depend on any axioms
 Checking SmallSpan
-Checking Host
 'TriOctagon.Endpoint.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.Endpoint.not_a_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LargeSpan
+Checking Host
 Checking SRGGap
-'SRGGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking MirrorLaws
 Checking NoFlow
+'SRGGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Phase
 'VesicaMirrors.adjacent_if_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
 'VesicaMirrors.equal_chords_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'VesicaMirrors.unique_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
 'VesicaMirrors.square_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking Phase
 Checking SRGReopeningPairs
 Checking VesicaFlight
 Checking VesicaG
+Checking CancelTurns
+Checking TurnBound
 Checking Arrival
 Checking LargeDecay
 Checking SRGReopeningFamily
-Checking LargeLower
+Checking ColorTurns
 'TriOctagon.Arrival.fourier_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.Arrival.interior_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MarkedTour
+Checking FixedWords
+Checking TurnReader
+Checking LargeLower
 Checking SRGReopeningExcess
 Checking Bridge
 Checking Tail
@@ -55,6 +79,11 @@ Checking CycleSign
 Checking Axis
 Checking Deform
 Checking CycleChord
+'TriOctagon.VesicaDeform.optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriOctagon.VesicaDeform.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriOctagon.VesicaDeform.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fold
+Checking Confinement
 'TriOctagon.VesicaTail.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaTail.steps_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaTail.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -62,14 +91,9 @@ Checking CycleChord
 'TriOctagon.VesicaTail.no_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaTail.only_duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaTail.duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriOctagon.VesicaDeform.optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriOctagon.VesicaDeform.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriOctagon.VesicaDeform.score' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking Confinement
-Checking Rates
-Checking Fold
 'TriOctagon.CycleChord.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking Radius
+Checking Rates
 'TriOctagon.MirrorConfinement.all_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.MirrorConfinement.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.MirrorConfinement.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -81,39 +105,39 @@ Checking Segment
 'TriOctagon.MirrorFold.right_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.MirrorFold.end_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking CycleCost
-'TriOctagon.VesicaRates.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriOctagon.VesicaRates.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaRadius.match_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaRadius.signed_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking CycleKick
+'TriOctagon.VesicaRates.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriOctagon.VesicaRates.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking CycleSelector
 Checking Collision
 Checking Common
-Checking Exchange
 'TriOctagon.CycleCost.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking VesicaEntrance
+Checking Exchange
+Checking CycleStages
 'TriOctagon.DiagonalCollision.equal_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.DiagonalCollision.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.DiagonalCollision.not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.DiagonalCollision.no_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking VesicaMiss
+Checking VesicaEntrance
 'TriOctagon.MirrorCommon.maximin' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.MirrorCommon.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.MirrorCommon.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking VesicaProjection
+Checking VesicaMiss
 'TriOctagon.VesicaExchange.selector_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaExchange.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaExchange.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.VesicaExchange.no_continuous_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking CycleStages
-'TriOctagon.CycleSelector.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking Parity
+Checking VesicaProjection
 'TriOctagon.CycleStages.family' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking VesicaCapture
+Checking Parity
+'TriOctagon.CycleSelector.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.OriginParity.exists_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.OriginParity.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking Compare
 Checking Quarter
+Checking VesicaCapture
 'TriOctagon.OriginQuarter.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriOctagon.OriginQuarter.square' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking Compass
@@ -143,7 +167,9 @@ Arrival verified 18 named theorems
 Axis verified 15 named theorems
 Bridge verified 6 named theorems
 Calibration verified 9 named theorems
+CancelTurns verified 14 named theorems
 Collision verified 17 named theorems
+ColorTurns verified 8 named theorems
 Common verified 9 named theorems
 Compare verified 14 named theorems
 Compass verified 8 named theorems
@@ -163,6 +189,7 @@ Edges verified 7 named theorems
 Endpoint verified 22 named theorems
 ExactRank verified 14 named theorems
 Exchange verified 17 named theorems
+FixedWords verified 4 named theorems
 Fold verified 28 named theorems
 Four verified 8 named theorems
 FourZeros verified 6 named theorems
@@ -171,6 +198,7 @@ Host verified 16 named theorems
 LargeDecay verified 13 named theorems
 LargeLower verified 10 named theorems
 LargeSpan verified 12 named theorems
+MarkedTour verified 7 named theorems
 Merger verified 40 named theorems
 MirrorLaws verified 19 named theorems
 Native309 verified 10 named theorems
@@ -195,7 +223,10 @@ SRGReopeningFamily verified 8 named theorems
 SRGReopeningPairs verified 17 named theorems
 Tail verified 28 named theorems
 Threshold verified 7 named theorems
+TurnBound verified 20 named theorems
+TurnReader verified 10 named theorems
 TwoDials verified 5 named theorems
+TwoFamilies verified 17 named theorems
 VesicaCapture verified 3 named theorems
 VesicaEntrance verified 3 named theorems
 VesicaFirst verified 5 named theorems
@@ -209,4 +240,4 @@ WindowBounds verified 13 named theorems
 WindowExample verified 7 named theorems
 WindowMirror verified 5 named theorems
 WindowOther verified 4 named theorems
-776 named theorems. Only propext, Classical.choice and Quot.sound allowed.
+856 named theorems. Only propext, Classical.choice and Quot.sound allowed.
