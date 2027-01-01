@@ -1,0 +1,127 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm,headheight=15pt,headsep=13pt,footskip=25pt]{geometry}
+\usepackage{fontspec,amsmath,unicode-math,graphicx,xcolor,fancyhdr,hyperref}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmathfont{Cambria Math}
+\definecolor{ink}{HTML}{17304A}
+\definecolor{sea}{HTML}{007164}
+\definecolor{line}{HTML}{BECED6}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,
+pdftitle={Three-Way crossings and equilibria},
+pdfauthor={AI-assisted mathematical analysis with Codex}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{ink}\textbf{THREE-WAY}\quad Mathematical corrigendum}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}Research working paper\quad / \quad v0.1}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Reciprocal geometry and scalar dynamics}
+\fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage\ \ / \ \ 3}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{2pt}\setlength{\belowdisplayshortskip}{3pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{sea}#1\par}}
+\newcommand{\topic}[1]{\vspace{3pt}{\sffamily\bfseries\large\color{ink}#1\par}}
+\newcommand{\note}[1]{{\small\color{ink}#1\par}}
+\newcommand{\heading}[1]{{\sffamily\bfseries\fontsize{21}{24}\selectfont\color{ink}#1\par}}
+\newcommand{\graph}[1]{\noindent\includegraphics[width=\linewidth]{#1.pdf}\par}
+\begin{document}
+\kicker{01 \quad FIGURE 4 \quad / \quad APPENDIX C}
+\heading{Three-Way crossings and equilibria}
+\note{Original model by Hilmir Frímann Halldórsson \quad $\cdot$ \quad AI-assisted analysis with Codex \quad $\cdot$ \quad 31 December 2026}
+Both curves in the May 2025 draft [1] meet their own reciprocals at exactly the same two points,
+\(\boldsymbol{(-1,1)}\) and \(\boldsymbol{(1,1)}\). Neither meets its reciprocal at height \(-1\). A third visible mark near \(x=0.79\) lies close to a turning point. This distinction matters because the scalar dynamics in the same draft have a different set of equilibria.
+
+\topic{Which functions are plotted?}
+Write \(y=x^2\) for real \(x\). Following the displayed formulas on page 13 of [1], put
+\[
+ f(x)=F(x^2),\qquad F(y)=\frac{N(y)}{D(y)}
+ =\frac{Ay^2-By+1}{y^2-By+A},\qquad
+ (A,B)=\begin{cases}(9,9)&\text{for } f_1,\\(\pi,e)&\text{for } f_2.\end{cases}
+\]
+The reciprocal is \(1/f\). Both graphs are defined together only when \(ND\ne 0\). For \(y\ne0\), coefficient reversal gives \(y^2N(1/y)=D(y)\) and \(y^2D(1/y)=N(y)\). Thus \(F(1/y)=1/F(y)\) wherever both sides are defined. Also \(f(-x)=f(x)\).
+
+\graph{crossings}
+\note{\textbf{Figure 1.} Fresh evaluation of the two printed functions and their reciprocals. The horizontal guides indicate the two candidate levels. Each curve is split at its own real poles before clipping the display. The diamond singles out the right-hand local minimum of \(f_1\) shown in panel B.}
+
+\topic{Why the crossings are exact}
+On the common domain \(f=1/f\) requires \(f=1\) or \(f=-1\). Subtraction and addition give
+\[
+ N-D=(A-1)(y-1)(y+1),\qquad
+ N+D=(A+1)(y-1)^2+2(A+1-B)y .
+\]
+For \(A>1,\ B<A+1,\ y\ge0\), the sum is strictly positive. The difference vanishes only at \(y=1\), where \(N=D=A+1-B>0\). Hence \(x=\pm1\) and \(f=1\). This proof covers both examples. The two abscissas come from squaring \(x\), while the shared height follows from coefficient reversal.
+
+The graphs cross transversely. At \(x=1\) their slopes are \(4(A-1)/(A+1-B)\) for \(f\) and its negative for \(1/f\). At \(x=-1\) both signs reverse. In particular \(f_1'(1)=32\), so a coarse grid can miss the exact height even when it samples near the crossing.
+
+\newpage
+\kicker{02 \quad THE MARKER AND THE DOMAIN}
+\heading{A minimum, a pole and a crossing}
+\topic{How to check the extra mark}
+The caption of Figure 4 in [1] assigns the black markers to intersections. The printed image appears to include a mark below the horizontal axis near \(x=0.79\). Its precise data coordinates are unavailable. We can test the interpretation directly from the formula. For \(f_1\), differentiation gives
+\[
+ f_1'(x)=\frac{16x(-9y^2+20y-9)}{(y^2-9y+9)^2},\qquad y=x^2 .
+\]
+The derivative changes from negative to positive at the smaller positive critical abscissa
+\[
+ x_0=\sqrt{\frac{10-\sqrt{19}}9}\approx0.791700,\quad
+ f_1(x_0)\approx-0.294614,\quad 1/f_1(x_0)\approx-3.394275 .
+\]
+Thus the location is consistent with a minimum. The level calculation on page 1 excludes \emph{every} additional real crossing regardless of how the mark was made.
+
+\topic{The coefficient discrepancy changes the plot}
+Page 14 of [1] refers to the integer pair \((9,1)\). The October reconstruction [2] records evidence for both conventions. Keeping the numerator's constant term equal to one, the formula on page 13 has \(A=B=9\). Its real poles satisfy \(x^2=(9\pm\sqrt{45})/2\), and its zeros satisfy \(x^2=(9\pm\sqrt{45})/18\). Taking \(A=9, B=1\) makes both discriminants negative. The two crossings survive, but the real zeros and poles disappear. The second plotted pair also has no real zeros or poles since \(e^2<4\pi\).
+
+\topic{What happens at a denominator zero?}
+For \(n(x)=N(x^2)\), \(d(x)=D(x^2)\) and a simple zero \(r\) of \(d\), a nonzero \(n(r)\) gives a pole with residue \(n(r)/d'(r)\). If \(n(r)=0\), cancellation gives the finite limit \(n'(r)/d'(r)\). This corrects the derivative-ratio argument on page 14. At \(B=A+1,\ A>1\), for instance,
+\[
+ F(y)=\frac{(y-1)(Ay-1)}{(y-1)(y-A)} .
+\]
+The displayed fraction is undefined at \(y=1\). The reduced expression has value \(-1\) there. If \(A>1\) and \(B>A+1\), the equation \(N+D=0\) instead has two distinct positive roots with product one. Neither equals one, so both yield genuine negative-level crossings on lifting to \(x=\pm\sqrt y\).
+
+\topic{An optional ratio measurement for SRG}
+To compare with SRG multiplication geometry, take positive labelled factors \(a,b\), set \(y=a/b\), \(R=(a+b)/2\), \(X=(a-b)/2\) and \(z=X/R\). Applying the Cayley coordinate \(C(u)=(u-1)/(u+1)\) gives \(z=C(y)\). Direct substitution yields
+\[
+ C(F(y))=\frac{N-D}{N+D}
+ =\frac{2(A-1)z}{(A+1-B)+(A+1+B)z^2}.
+\]
+Assume \(A>1,\ B<A+1,\ D\ne0\). Swapping the labels reverses the sign. At the same height \(\sqrt{ab}=33\), the integer example gives
+\[
+\begin{array}{c|ccc}
+ (a,b)&(9,121)&(33,33)&(121,9)\\
+ \hline
+ F_{9,9}(a/b)&5569/122049&1&122049/5569
+\end{array}
+\]
+Access to this ratio distinguishes all three starts. Even the unsigned reading \(|C(F)|\) distinguishes the middle pair from both extremes. Height alone supplies neither reading.
+
+\newpage
+\kicker{03 \quad THE SCALAR EQUATION}
+\heading{The endpoints are limiting values}
+Section 3.4 of [1] states that the normalized coupling reaches stable equilibria at \(\pm1\) for \(\Gamma>1\). Section 8 repeats this claim. Equations (13) and (14) instead give
+\[
+ \frac{d\lambda}{d\tau}=g_\Gamma(\lambda)=\tanh(\Gamma\lambda)-\lambda,\qquad
+ \lambda_*=\tanh(\Gamma\lambda_*).
+\]
+For every finite real \(\Gamma\), all fixed points satisfy \(|\lambda_*|<1\). For an exact control, take \(\Gamma=\log 3>1\). The three equilibria are \(0,\pm1/2\) because \(\tanh((\log 3)/2)=1/2\).
+
+\graph{equilibria}
+\note{\textbf{Figure 2.} Stable equilibria in green and the unstable zero branch in dashed orange. The two nonzero branches use the exact parameterization \(\Gamma=\operatorname{artanh}(\lambda_*)/\lambda_*\). The point at \(\Gamma=1\) has zero linear growth rate.}
+
+\topic{Counting and stability}
+For \(s>0\) and \(\Gamma\le1\), monotonicity gives \(\tanh(\Gamma s)\le\tanh(s)<s\). Oddness therefore leaves zero as the unique equilibrium, attracting from either side. This sign argument includes \(\Gamma=1\), where linearization alone is inconclusive.
+
+For \(\Gamma>1\), strict concavity on the positive axis follows from
+\[
+ g_\Gamma''(s)=-2\Gamma^2\tanh(\Gamma s)\,\operatorname{sech}^2(\Gamma s)<0 .
+\]
+We have \(g_\Gamma(0)=0\), \(g_\Gamma'(0)=\Gamma-1>0\) and \(g_\Gamma(1)<0\). Strict concavity makes \(g_\Gamma(s)/s\) strictly decreasing for \(s>0\). Thus exactly one positive root \(u_\Gamma\) exists, attracting from both sides on that half-line. Oddness gives the negative branch and zero is unstable. For each fixed \(0<c<1\), eventually \(\tanh(\Gamma c)>c\), so \(c<u_\Gamma<1\). This proves \(u_\Gamma\to1\). Appendix A and Figure 3 in [1] already suggest this limit.
+
+\topic{Suggested replacement for the original claim}
+For finite gain above one, the scalar dynamics have two stable branches inside the unit interval and an unstable equilibrium at zero. The reciprocal graphs meet at height one for both signs of the input. Their intersections follow from algebra. Interpreting them as a physical observation would require a separate relation between the plotted variable, the coupling and a measurement.
+
+\vfill
+\note{\textbf{Scope and acknowledgments.} Hilmir Frímann Halldórsson developed the original model. Codex assisted with the analysis, checks and redrawn figures. This working paper addresses the displayed equations and their interpretation. It does not evaluate gravitational-wave simulations or detector claims.}
+\note{\textbf{[1]} H. F. Halldórsson and ChatGPT o4-mini-high, \emph{The Three-Way Quantum Gravitational Wave Model}, dated 1 May 2025, pp. 5, 8, 10, 12–14. \href{https://zenodo.org/records/17240087/files/three_way_final_draft.pdf}{Zenodo 17240087, file three\_way\_final\_draft.pdf}, in a multi-file record dated 1 October 2025.}
+\note{\textbf{[2]} \href{https://github.com/pzychozen/trioctagon-physics/tree/main/papers/three_way_reconstruction}{\emph{Three-Way Reciprocal Geometry}}, reconstruction v0.1, 5 October 2026, especially the historical coefficients, level sets and four examples. The present note rederives those real identities and adds the marker test, scalar control and factor-pair comparison.}
+\end{document}

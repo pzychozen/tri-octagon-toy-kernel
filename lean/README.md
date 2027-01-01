@@ -1,5 +1,7 @@
 # Lean proofs for TriOcta Lab
 
+[Three starts and the signed twelfths](SRG_33.md) connects the first height of 33, the geometry of three zeros and the limits of a single return path to the SRG papers. It also covers the real crossings in the Three-Way sidepaper.
+
 [The five Platonic solids](PLATONIC.md) adds 15 results on regular mesh counts, duality and geometry. See how a centered unit tetrahedron meets all three seams of the width-one shell, and how alternating cube corners give two tetrahedra.
 
 [Layer stacks and guided collisions](STACK.md) adds 59 results on grid projections, clearance, first contact, equal-mass impact and the return to the guide. A near-tangent example shows exactly where the numerical filter can suppress a real crossing.

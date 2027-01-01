@@ -2,6 +2,10 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
+**Research supplement · SRG and 33**
+
+[Three starting points, one observable height](SRG_33/README.md) · [Lean proofs](../lean/SRG_33.md). Explore what two circles and an octagon can reveal, why a single height hides three preparations, and which experiment can separate them.
+
 **047 · Torus return**
 
 [Follow a packet from one gap to another](047_Torus_Return/README.md) · [Twelve openings](047_Torus_Return/gates.md) · [Recognizing a return](047_Torus_Return/identity.md). Step through a reversal, then compare the effects of changing the delay and sharing one radius.

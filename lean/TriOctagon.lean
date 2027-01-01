@@ -670,3 +670,10 @@ public import TriOctagon.StackContact
 public import TriOctagon.StackImpulse
 public import TriOctagon.StackGuide
 public import TriOctagon.Platonic
+public import TriOctagon.SRGHilbert
+public import TriOctagon.SRGContrast
+public import TriOctagon.SRGObservation
+public import TriOctagon.SRGRigidity
+public import TriOctagon.SRGMarks
+public import TriOctagon.SRGSpectrum
+public import TriOctagon.SRGThreeWay

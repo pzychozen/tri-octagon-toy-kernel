@@ -1,0 +1,234 @@
+% Compile twice with XeLaTeX. The two vector PDFs are included.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=23mm,bottom=23mm,left=24mm,right=24mm,headheight=22pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage{amsmath,unicode-math,graphicx,booktabs,fancyhdr,xcolor,hyperref}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmathfont{Cambria Math}
+\definecolor{ink}{HTML}{132D41}
+\definecolor{sea}{HTML}{006B66}
+\definecolor{rust}{HTML}{9C441F}
+\definecolor{muted}{HTML}{415C6E}
+\definecolor{ruleblue}{HTML}{B7CCCE}
+\definecolor{tint}{HTML}{EBF5F3}
+\hypersetup{pdftitle={Three constants and the arithmetic of 33},colorlinks=true,urlcolor=sea,linkcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8.5}{10}\selectfont\bfseries\color{sea} SRG \quad / \quad ARITHMETIC \quad\textperiodcentered\quad SPECTRAL GEOMETRY}
+\fancyhead[R]{\sffamily\fontsize{8.5}{10}\selectfont\color{muted}SRG  /  33}
+\fancyfoot[L]{\sffamily\fontsize{8.5}{10}\selectfont\color{muted}RESEARCH EDITION \quad / \quad v0.2 \qquad THREE CONSTANTS}
+\fancyfoot[R]{\sffamily\small\bfseries\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ruleblue}\leaders\hrule height .5pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{ruleblue}\leaders\hrule height .5pt\hfill}\vskip 5pt}
+\setlength\parindent{0pt}\setlength\parskip{5.3pt}
+\setlength\abovedisplayskip{6pt}\setlength\belowdisplayskip{6pt}
+\setlength\abovedisplayshortskip{4pt}\setlength\belowdisplayshortskip{5pt}
+\setlength\emergencystretch{2em}
+\raggedbottom
+\newcommand{\head}[2]{\newpage\pdfbookmark[1]{#2}{p#1}{\sffamily\bfseries\color{sea}\fontsize{10}{12}\selectfont #1\quad\textperiodcentered\quad}\hspace{2pt}{\fontsize{21.4}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\sffamily\bfseries\fontsize{11.1}{13}\selectfont\color{sea}#1}\par\nobreak}
+\newcommand{\captext}[1]{\par{\sffamily\fontsize{9.1}{12}\selectfont\color{muted}#1\par}}
+\newcommand{\flag}[1]{{\sffamily\bfseries\color{rust}#1}\enspace}
+\newcommand{\pf}{\textit{Proof.}\enspace}
+\newcommand{\done}{\unskip\nobreak\hfill{\color{sea}\(\mdlgwhtsquare\)}}
+\newcommand{\callout}[1]{\par\vspace{3pt}{\setlength\fboxsep{9pt}\colorbox{tint}{\parbox{\dimexpr\linewidth-18pt\relax}{\color{ink}\sffamily\fontsize{10.4}{13.7}\selectfont #1}}}\par}
+\newcommand{\tabstart}{\par\smallskip\begingroup\centering\setlength\tabcolsep{5pt}\renewcommand{\arraystretch}{1.19}}
+\newcommand{\tabend}{\par\endgroup\smallskip}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\one}{\mathbf 1}
+\begin{document}
+\color{ink}
+\fontsize{11.8}{15.2}\selectfont
+\pdfbookmark[1]{Three constants and the arithmetic of 33}{title}
+{\fontsize{24}{28}\selectfont\bfseries Three constants and the arithmetic of 33\par}
+{\sffamily\fontsize{12}{15}\selectfont\color{sea}Signed twelfths, Hilbert monoids and a conditional cubic law\par}
+\smallskip
+\textbf{Hilmir Frímann Halldórsson}\quad SRG framework and research questions\par
+\captext{AI-assisted working paper. Codex analysis and verification of the December 2026 research note.}
+
+\flag{Abstract}A coincidence of numerical values can come from several measurements. We separate the historical lock equation, two spectral limits, a test of existing factors and a shift applied to all nonnegative inputs. We then give a boundary calculation that explains why an inverse cube could appear, conditional on how a field is driven and where it is measured.
+
+\sub{The sign that matters in the lock equation}
+The July 2025 fusion manuscript [4, pp.\,3--4 and 19--20] assigns roles to geometry, growth and packing. The later geometric account [6] associates \(\pi\) with a circle, \(e\) with a distance from the origin and the golden ratio \(\varphi\) with a spiral. These are design motivations. Solving the printed equation gives
+\[
+ \pi e\varphi=\gamma^{-1}\zeta(3),\qquad
+ \gamma_*=\frac{\zeta(3)}{\pi e\varphi}=0.086994747517035\ldots
+\]
+This agrees with a report of about \(0.087\) at its stated precision. The earlier dark-energy note [5, Eq.\,(2)] uses the same relation but its glossary gives the Euler--Mascheroni constant near \(0.577\). Substitution gives roughly \(2.083\) on the right against \(13.818\) on the left. The two uses must be distinguished.
+
+\sub{What counts as an independent test?}
+A formula evaluating \(\gamma_*\) or a fit penalizing departures from the displayed equation already uses its target. A test would specify an independent estimate, its input measurements and units, and its uncertainty before comparing it with \(\gamma_*\). The three constants also need an admissible class of alternatives before one can claim necessity. Keeping a product fixed permits continuous redistributions.
+
+The number 33 raises a different selection question. Earlier project notes [7] record \(24+9=3(3+8)=32+1\). For the two-circle interpretation and an experimental prediction see \emph{Three starting points, one observable height}, §§10--11. The present paper derives and bounds a separate arithmetic route.
+
+\callout{\textbf{Result in brief.} The equalities between the two signed limits and the stated numbers are exact. No automatic identification of a geometric length with a spectral subtraction follows. The new flux calculation fixes an exponent under its premises and leaves the calibration open.}
+\head{01}{When does the distance equal a sixth?}
+
+\textbf{Hilmir’s question.} Can the distance between three zeros be the difference between the signed twelfths? Numerically the difference is \(1/12-(-1/12)=1/6\). A zero output alone supplies no metric on the inputs.
+
+\textbf{Deduction for real readings.} With \(J\) the all-ones matrix, \(G=J-3I\) and \(P=-G/3=I-J/3\), we have \(P=P^\top=P^2\). Its range is the zero-sum plane. The three coordinates of \(Gv=0\) are identical zeros, at zero distance in their value space. For the ordered product pairs \((9,121),(33,33),(121,9)\), the input heights are all 33. The signed horizontal coordinates \(X=(a-b)/2\) are \(-56,0,56\), with separations \(56,56,112\). No common linear scale can give all three separations the same positive value. A line marked \(-1/12,0,+1/12\) has adjacent gaps \(1/12\) and span \(1/6\). Its real contrast is \((1/4,0,-1/4)\).
+
+\sub{A conditional exact answer from the triangle}
+
+\textbf{Proposed model.} Let \(v_i\) be angles in full turns. For unoriented lines, angles differing by \(L=1/2\) turn represent the same line. Use the ordinary shortest distance modulo \(L\) and apply the integer matrix \(G\) in this additive quotient. This choice describes a measurement that cannot distinguish either direction on a line. It changes the domain of the contrast.
+
+\textbf{Theorem.} On \(\mathbb R/L\mathbb Z\), three distinct inputs have zero contrast exactly when they are a translate of \(0,L/3,-L/3\), in any order. Subtracting any two output coordinates shows that \(3(v_i-v_j)=0\) in the quotient. There are exactly three such offsets and distinctness uses them all. Substitution proves the converse. Thus each shortest angular distance for lines is \(1/6\) of a full turn. Directed rays give \(L=1\) and distance \(1/3\) instead.
+
+The three side lines of an equilateral triangle realize this example at \(0^\circ,60^\circ,120^\circ\). Its inradius \(r=a\sqrt3/6\) for side length \(a\) gives the separate identity
+\[
+ d_{\mathrm{line}}=1/6=2(r/a)^2=(+1/12)-(-1/12).
+\]
+In 24 full-turn sectors, \(G(-4,0,4)=(12,0,-12)\), zero modulo 12 and nonzero modulo 24. The signed twelfths can serve as the endpoints of a symmetric interval about the midpoint of two adjacent lifted zeros. Taking the three inputs themselves to be \(-1/12,0,1/12\) fails even modulo \(1/2\). The accompanying paper on three starts, §9, gives a map from factor exponents. A physical implementation remains open.
+
+\sub{A different meaning of zero in multiplicative residues}
+
+\textbf{Proposed algebraic comparison.} In the abelian group of invertible residues modulo \(K\), the multiplicative version of \(G\) sends \(u\) to entries \(u_1u_2u_3/u_i^3\). This preserves coordinatewise multiplication. The neutral output is \((1,1,1)\). Dividing all inputs by \(u_1\) leaves the output unchanged. The kernel then has the exact form \((1,r,r^{-1})\) with \(r^3=1\), since the first output forces the last two inputs to be inverses. Modulo 9, \((1,4,7)\) works. Modulo 8 every unit squares to 1, so only \(r=1\) works. This comparison needs no cyclic-group hypothesis. Modular zero is a nonunit and has no reciprocal. All entries of \(\mathcal H_8\) reduce to 1 modulo 8, so this group map cannot reveal their hidden factorization. An alternative real map on positive triples is \(G\log u\), sending products to sums with exactly the positive diagonal as kernel.
+
+\head{02}{Two signs on a periodic loop}
+
+\textbf{Normalization in SRG Origins [3], §5.} Write \(L_N\) for the unit-loop Laplacian with nonconstant eigenvalues \(\lambda_j=4N^2\sin^2(\pi j/N)\), \(1\le j<N\), and \(Z_N(p)=\sum_j\lambda_j^{-p}\). Remove the constant mode throughout. Define
+\[
+ C_N=\frac{N}{2\pi}\cot\frac{\pi}{2N}-\frac{N^2}{\pi^2}.
+\]
+The positive trace, the subtracted trace and the calibrated cubic sum are different measurements.
+
+\textbf{Deductions.} Twice logarithmically differentiating the sine multiplication formula, or summing its shifted cosecant partial fractions, gives
+\(\sum_{j=0}^{N-1}\csc^2(x+\pi j/N)=N^2\csc^2(Nx)\).
+Subtract the \(j=0\) term and take \(x\to0\) to obtain \(Z_N(1)=(1-N^{-2})/12\). More generally, pair the modes at \(j,N-j\). For \(1\le j\le N/2\), \(2N\sin(\pi j/N)\ge4j\). Dominated convergence for \(p>1/2\) gives
+\[
+ \lim_N Z_N(p)=\frac{2\zeta(2p)}{(2\pi)^{2p}}.
+\]
+A midpoint mode for even \(N\) counts once. In particular \(p=3/2\) gives \(\zeta(3)/(4\pi^3)\). The additional multiplier \(4\pi^2/(e\varphi)\) gives
+\(\gamma_*=\zeta(3)/(\pi e\varphi)=0.0869947475170350025\ldots\),
+where \(\varphi\) is the golden ratio. This exceeds \(1/12\) by approximately \(0.003661414184\).
+
+\textbf{Finite-size caveat.} Expanding the cotangent partial fraction at \(x=\pi/(2N)\), using \(x\cot x=1-2\sum_{j\ge1}\zeta(2j)(x/\pi)^{2j}\), yields
+\[
+ C_N=-\frac{1}{2\pi^2}\sum_{j\ge1}\frac{\zeta(2j)}{(4N^2)^{j-1}}.
+\]
+The first term is \(-1/12\). Bounding the remaining zeta values by \(\zeta(2)\) bounds the magnitude of the tail by \(1/[12(4N^2-1)]\). For every finite \(N\ge2\),
+\[
+ \frac16-\frac1{12N^2}<Z_N(1)-C_N<\frac16 .
+\]
+At \(N=24\) the gap is about \(0.1665457987\). Exact equality with the sixth belongs to the limits.
+
+
+\sub{A check from the generating function}
+For \(t>0\), set \(g(t)=1/(e^t-1)\). The convergent Laurent expansion at zero begins
+\[
+ g(t)=t^{-1}-1/2+t/12-t^3/720+O(t^5).
+\]
+Its derivative with \(1/t^2\) added has limit \(+1/12\). The sum \(\sum_{n\ge1}n e^{-nt}=-g'(t)\) with \(1/t^2\) removed has limit \(-1/12\). Their difference is exactly \(1/6\), the Bernoulli number \(B_2\). This calculation [3, §5.3a] uses a specified damping rule. Ordinary partial sums of positive integers diverge.
+
+\callout{\textbf{Control.} The smallest loop with three distinct vertices gives \(Z_3(1)=2/27\). Even the exact finite formula distinguishes a three-site cycle from the filled equilateral triangle.}
+
+\head{02A}{A probe that selects the cubic exponent}
+
+\textbf{Proposed extension.} Add a continuous normal coordinate \(y\ge0\). Take the decaying harmonic field \(u''(y)=L_Nu(y)\) with mean-zero normal flux \(-u'(0)=f\). Use orthonormal Fourier modes for the uniform probability measure on the ring. A unit point mass at site 0 minus the uniform background has nonconstant coefficients \(f_j=1\) in this normalization, i.e. its density is \(N\mathbf1_{\{0\}}-1\). Then
+\[
+ u_j(y)=\frac{e^{-\sqrt{\lambda_j}y}}{\sqrt{\lambda_j}},\qquad
+ \|u(0)\|^2=Z_N(1),\qquad
+ 2\int_0^\infty\|u(y)\|^2\,dy=Z_N(3/2).
+\]
+The factor 2 counts two identical sides. One side gives half the mass. The inverse square comes from the flux-to-value response. Integrating over penetration depth contributes the third inverse power. The Dirichlet-to-Neumann operator sending boundary value to outward normal flux is \(\sqrt{L_N}\). Summing the finite sine progression gives
+\[
+ \frac1{4\pi}\operatorname{tr}\sqrt{L_N}-\frac{N^2}{\pi^2}=C_N.
+\]
+Thus one extension supports all three calculations, given separate choices of observation and subtraction.
+
+\textbf{Control and open question.} A flat spectrum of boundary \emph{values} instead of boundary flux gives two-sided mass \(Z_N(1/2)\), diverging logarithmically since \(4j\le2N\sin(\pi j/N)\le 2\pi j\) on the half ring. The proposed probe singles out the cubic exponent conditional on the flux law and a volume measurement. Neither the law nor \(4\pi^2/(e\varphi)\) follows from the original spectrum alone. No identification with a native SRG evolution is being made.
+
+
+\sub{Why this is a conditional explanation}
+For one mode of eigenvalue \(\lambda>0\), the decaying solution must be \(A e^{-\sqrt\lambda y}\). Imposing unit flux gives \(A=\lambda^{-1/2}\). The squared amplitude at the boundary is \(1/\lambda\), and the two-sided integral of the decay factor alone is \(1/\sqrt\lambda\). Multiplying yields \(\lambda^{-3/2}\). This is a finite-dimensional example of a standard extension method [8]. It uses an added spatial coordinate and equal modal flux. The original ring spectrum by itself does not prescribe either.
+\callout{\textbf{A test.} A mode with twice the decay rate should contribute one quarter as much to the boundary squared norm and one eighth as much to the integrated squared norm at equal flux. Measuring these two ratios tests the mechanism independently of the overall gain.}
+
+\head{02B}{What a distance on the loop measures}
+
+\textbf{Deduction.} Move the point flux by \(\ell\) sites. The squared norm of the difference of the two boundary fields is
+\[
+ D(t)=\sum_{j=1}^{N-1}\frac{4\sin^2(\pi j\ell/N)}{\lambda_j}
+     =t(1-t),\qquad t=\ell/N.
+\]
+Indeed, the squared modulus of the sum of \(\ell\) successive unit phases is the sine-square ratio. Orthogonality sums that squared modulus over all modes to \(N\ell\). The omitted zero mode contributes \(\ell^2\). Divide by \(N^2\). The formula extends continuously to the unit circle. It also equals the effective resistance between two points of a wire of total resistance one, by the two parallel paths of resistances \(t,1-t\). The field norm distance itself is \(\sqrt D\).
+
+For two independent uniform points the continuum mean of \(D\) is \(1/6\), exactly the gap of the signed limits. For the uniform \(N\)-cycle including self-pairs, the exact mean is
+\[
+ \frac1N\sum_{\ell=0}^{N-1}D(\ell/N)=\frac{N^3-N}{6N^3}=2Z_N(1).
+\]
+The numerator before reduction is the maximal two-step modulus of §4 with \(k=N\). This identity identifies a shared polynomial, with no requirement that the base equal the number of sites. A single pair with \(D=1/6\) requires the irrational shorter arc \((1-1/\sqrt3)/2\), impossible on a finite regular cycle. Three equally distant circular sites require shorter arcs \(1/3\), yielding \(D=2/9\).
+
+\textbf{Sharp finite-support obstruction.} For independent draws from \(m\) distinct sites \(0\le x_1<\cdots<x_m<1\) with positive weights \(w_i\) summing to one, put \(y_i=\sum_{j<i} w_j+w_i/2\). Then
+\[
+ \mathbb E D(|X-X'|)=\frac{1-\sum_i w_i^3}{6}
+ -2\operatorname{Var}_w(x_i-y_i)\ \le\ \frac{1-m^{-2}}6 .
+\]
+Collecting coefficients of the sorted \(x_i\) gives \(\mathbb E|X-X'|=4\operatorname{Cov}_w(x,y)\), since the weighted mean of \(y\) is \(1/2\). The mean squared difference is \(2\operatorname{Var}_w(x)\). Partition a uniform interval into lengths \(w_i\) to get \(\operatorname{Var}_w(y)=(1-\sum w_i^3)/12\) by total variance around the interval midpoints. Complete the square and use convexity of the cube. Equality requires equal weights and equal spacings, up to rotation. With three sites the maximum is \(4/27\), below \(1/6\) by \(1/54\).
+
+\textbf{Alternative sampling.} Average uniformly over the three \emph{distinct} pairs. For lifts \(-t,0,t\) with \(0<t<1/2\), the mean is \([2D(t)+D(2t)]/3\). It equals \(1/6\) only at \(t=1/6\), since the other root \(1/2\) repeats endpoints. The individual values are \(5/36,5/36,8/36\). On 24 sectors this configuration is unique up to rotation and reflection. Circular gaps \(a,b,c\) must sum to 24 and their squares to 288. If \(a\) is smallest then \(1\le a\le8\) and \((b-c)^2=3a(16-a)\), a square only at 4, yielding gaps \(4,4,16\). The lift matters. Sites \(0,8,16\) project to the same three line classes modulo 12 and have mean \(2/9\). These controls separate a line angle, a resistance, and a mean over selected pairs.
+
+\head{03}{The two arithmetic operations}
+
+\textbf{A. Existing candidate.} Test 33 in \(\mathcal H_8\). It has residue 1. Its only proper divisors above 1 are 3 and 11, both outside. Thus 33 is an atom. It is not a prime element there. It divides \(9\cdot121\) in this monoid since the quotient is 33, but divides neither factor. For integer \(m>0\) set \(\mathcal H_m=\{1+jm:j\ge0\}\) with integer \(j\). Test membership, exclude the unit and look for two factors in the same monoid above one. Every nonunit factors into atoms by strong induction on its ordinary integer value, since a nontrivial split makes both factors strictly smaller.
+
+\textbf{B. Shift then test, working interpretation.} At \(k=3,n=1,x=1\), first form \(T(x)=2\). This is outside \(\mathcal H_9\). The alternative multiplier rule \(1+9x=10\) would pass a different input test. At \(x=27\), \(T(x)=28\) splits as \(4\cdot7\) in \(\mathcal H_3\). It is an atom at 9 and 27 since each smallest possible two-factor product exceeds 28. It is outside at 81. The code retains every input including \(0\mapsto1\) at each tested level.
+
+For integer \(k>2,n\ge0,K_n=k^{n+1},x\ge0\) integral, membership after shifting is equivalent to \(K_n\mid x\). The pullback product is \(x+y+xy\) since \(T(x)T(y)=T(x+y+xy)\), whereas \(T(3)T(6)=28\ne T(18)=19\). This reparametrizes the same accepted monoid.
+
+\textbf{Deduction for composite bases.} For \(x>0\) and \(k=\prod p^{e_p}\), the number of accepted levels is exactly \(\min_{p\mid k}\lfloor v_p(x)/e_p\rfloor\). The levels are an initial segment starting at zero. Among them a nonunit can only move from reducible to atom, since the possible factors form nested decreasing sets. No later level restores a lost witness. At \(x=0\) all levels give the unit. For \(x=32\) the only admissible \((k,n)\) are \((4,0),(8,0),(16,0),(32,0),(4,1)\), by divisibility of 32. In particular 33 is outside \(\mathcal H_{24}\) and all \(\mathcal H_{3^{n+1}}\).
+
+\textbf{Factorization controls.} In \(\mathcal H_3\), \(100=4\cdot25=10^2\) has distinct factorizations of equal length, each atom pairing two primes of residue \(-1\). In \(\mathcal H_8\), \(105^2=9\cdot25\cdot49\) has lengths 2 and 3, since no proper nonempty subproduct of \(3,5,7\) gives residue 1 and all three square to 1. In \(\mathcal H_9\), \(10^6=64\cdot15625\) has lengths 6 and 2. The residues 2 and 5 are inverses of order six. The half-factorial list \(m=1,2,3,4,6\) follows from the standard totient criterion \(\phi_{\rm E}(m)\le2\) [1]. This excludes a universal loss of equal lengths above three. In \(\mathcal H_4\) and \(\mathcal H_8\), every factorization of \(33^N\) pairs the \(2N\) primes of a common residue of order two. Thus both \(33^2=9\cdot121\) and \(33^4=9^2\cdot121^2\) preserve lengths.
+
+
+\callout{\textbf{Negative control.} The residues \(0,+1,-1\) describe three classes. They do not enumerate every raw input to the shift. In particular, \(0\mapsto1\) supplies a unit at every level, and the initial index \(n=0\) is essential.}
+
+\head{04}{Why 24 and 33 appear together}
+
+\textbf{Proposed criterion.} The largest modulus making \(K_{n+2}\equiv K_n\) for every \(n\ge0\) is \(B=k^3-k\), since \(K_{n+2}-K_n=k^n B\) and the first difference is \(B\). Requiring a different lag \(r\ge1\) gives \(k^{r+1}-k\) by the same proof. The lag is a choice. With lag two \(k^2\) is idempotent modulo \(B\). Its class is the intersection of multiples of \(k\) and \(\mathcal H_{k^2-1}\) by coprimality. At \(k=3\) the alternating residues are 3 and 9 modulo 24. The next positive representative of 9 is 33. The class with unit adjoined is
+\[
+ M_{9,24}=\{1\}\cup(3\mathbb N\cap\mathcal H_8).
+\]
+The element 121 is outside. In contrast \(M_{33,33}=\{1\}\cup33\mathbb N\) contains 66, which cannot be generated by powers of 33.
+
+\textbf{Length calculation and extension.} For a nonunit \(3^A11^B\) in \(M_{9,24}\), use \(B\) locally for the exponent. Membership is exactly \(A\ge1\) and \(A+B\) even. On this support the atoms are 9 and \(3\cdot11^b\) for odd positive \(b\). The latter have just one factor 3. For \(A\ge3\) split off 9, and for \(A=2,B\ge2\) split off 33. If \(B=0\) the length is \(A/2\). Otherwise the exact set is
+\[
+ \left\{\lfloor A/2\rfloor+1,\ldots,\min\left(A,(A+B)/2\right)\right\}.
+\]
+Indeed, \(q\) copies of 9 leave \(A-2q\) other atoms, each using an odd positive number of elevens. This is possible exactly for \(1\le A-2q\le B\), because parity already agrees and one atom can take all surplus pairs of elevens. The total length is \(A-q\). Putting \(A=B=N\) proves the companion's interval through \(N\). For example \(33^3=9\cdot3993\) gives lengths 3 and 2. The proof also works for any collection of primes other than 3 congruent to 3 modulo 8, with \(B\) their total multiplicity, since any partition into the required odd block sizes works. This is a special-case deduction with no priority claim.
+
+
+\sub{What general theory already supplies}
+In [1, Theorem 2.1], \(d=\gcd(9,24)=3\) and the residual modulus is \(8\). The first pure power of three admitted is \(9\). Theorem 3.1 gives the set of gaps in lengths \(\Delta=\{1\}\) from \(\alpha=1,\ \beta=2\). It explains the absence of gaps inside each length interval. The exponent count above also gives the endpoints. For \(M_{33,33}\), Corollary 4.5 gives the same gap set for a different reason, since 33 is composite. Neither statement identifies either monoid with \(\mathcal H_{24}\).
+
+\sub{A converse for 33}
+With the counting convention of the height paper, \(8\) is the only positive modulus whose \emph{first} triple occurs at 33. A triple at 33 requires its balanced pair, so the modulus divides 32. For 1 and 2 all seven proper nonunit divisors of 1089 work. For 16 and 32 only 33 works. Both 4 and 8 give three, but modulo 4 the height 21 already gives \((9,49),(21,21),(49,9)\). The height paper proves minimality for 8. Independently, 8 is the largest modulus for which every odd square is 1. Consecutive even neighbours yield divisibility by 8 and \(3^2-1=8\) bounds the modulus. Choosing this property still requires motivation.
+
+\head{05}{Signed residues and travelling modes}
+
+\textbf{A comparison of residues.} The classes \(0,\pm1\) are distinct for \(K>2\) and exhaust the classes at 3. For \(K>3\), residue 2 is outside these classes. This counts nonunits too. The fixed integers \(17,289\) reduce to \((2,1),(8,1),(17,19)\) at \(3,9,27\). Choosing 26 instead at 27 would change the integer.
+
+For real \(s>1\), let \(F_s(a;K)=K^{-s}\zeta(s,a/K)\), \(1\le a\le K\). These are sums over positive integers in the indicated classes, with \(a=K\) representing zero. Write \(D_s=F_s(1;K)-F_s(K-1;K)\) and \(R_s=\zeta(s)-F_s(K;K)-F_s(1;K)-F_s(K-1;K)\) for the remainder at \(K\ge3\). Pairing \(jK+1\) with \((j+1)K-1\) gives a strict positive difference at \(K>2\) and zero at 2. The remaining weight vanishes at 3 and contains \(2^{-s}\) at \(K>3\). At \(K=4\) the signed differences for \(s=2,3,4\) are \(0.915966,0.968946,0.988945\), with remainders \(0.308425,0.131475,0.063417\). These thresholds do not select the exponent. At \(s=3\), the signed sum is \(\sum_{j\in\mathbb Z}(1+jK)^{-3}\). Differentiating the squared cosecant partial fraction [2] away from poles, justified by locally uniform convergence, gives \(D_3=(\pi/K)^3\cot(\pi/K)\csc^2(\pi/K)\).
+
+\textbf{Proposed connection.} In the continuum version of §2 use complex fields and project the flux onto the translation sector \(u(x+1/K,y)=e^{2\pi i/K}u(x,y)\). Exactly frequencies \(m\equiv1\bmod K\) survive by Fourier orthogonality. Positive frequencies are members of \(\mathcal H_K\), and negative frequencies have magnitudes congruent to \(-1\). Since \(\lambda_m=(2\pi m)^2\), each surviving mode contributes \((2\pi|m|)^{-3}\) to the two-sided integrated squared norm. Subtracting negative-frequency mass from positive-frequency mass yields \(D_3/(2\pi)^3\). This requires complex directional resolution and a specified translation character. It tests membership alone. It cannot tell which frequencies are atoms. The index \(2n+3\) in a tower diagnostic, the modulus \(k^{n+1}\) and the spectral exponent \(3/2\) remain separate choices.
+
+
+\sub{A distinction about levels}
+For example \(17\equiv-1\bmod 9\) gives \(289\equiv1\bmod9\). Keeping the number 17 fixed gives \(289\equiv19\bmod27\). Replacing 17 by 26 at the new level is a different experiment. No inverse sum above has a zero denominator.
+\callout{\textbf{Boundary of the deduction.} Membership is selected by the translation sector. The cubic weight is selected by the imposed normal flux and the depth integral. Neither operation selects a unique modulus, a physical receiver or the multiplicity of hidden preparations.}
+
+\head{06}{Verification and sources}
+The accompanying program \texttt{verify\_arithmetic.py} uses integer and rational arithmetic for equalities and 60-decimal-digit numerical controls for the traces and series. Its finite runs cover 15,470 existing candidates, 10,440 unfiltered shifts, 820 nonunit exponent pairs, 27 signed comparisons and 11 ring sizes. It checks the angular kernels and every triple of distinct marks containing zero on a 24-site circle. The proofs above carry the general conclusions.
+
+\sub{References}
+{\fontsize{10.9}{13.7}\selectfont
+[1] P. Baginski, S. T. Chapman and G. J. Schaeffer. \href{https://www.numdam.org/item/JTNB_2008__20_1_45_0.pdf}{\emph{On the Delta set of a singular arithmetical congruence monoid}}. J. Théor. Nombres Bordeaux 20 (2008), 45--59. Theorems 1.1, 2.1, 3.1 and Corollary 4.5.\par
+[2] NIST Digital Library of Mathematical Functions. \href{https://dlmf.nist.gov/25.11\#E1}{25.11.1}, \href{https://dlmf.nist.gov/4.22\#E4}{4.22.4}, and \href{https://dlmf.nist.gov/25.6}{§25.6}. Hurwitz series, partial fractions and integer values.\par
+[3] H. F. Halldórsson. \href{https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ORIGINS_FROM_GEOMETRY_TO_RECURSION/publication/v0.1.1}{\emph{SRG Origins}}, v0.1.1, 21 October 2026. §§3, 5, 6 and 8.3.\par
+[4] H. F. Halldórsson and ChatGPT. \href{https://zenodo.org/records/17253999}{\emph{Symbolic Recursion and SRG Fusion}}. Manuscript dated 15 July 2025, Eq.\,(1) and Appendix A.\par
+[5] H. F. Halldórsson and ChatGPT. \href{https://zenodo.org/records/15872156}{\emph{Recursive Dark Energy and Vacuum Feedback}}. Manuscript dated 13 July 2025, pp.\,4 and 6.\par
+[6] H. F. Halldórsson. \href{https://github.com/pzychozen/trioctagon-physics/tree/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/papers/GEOMETRIC_ORIGINS_AND_NORMALIZATION/publication/v0.2}{\emph{Geometric Origins and Normalization}}, v0.2, historical account of three constants.\par
+[7] Tri-Octagon Toy Kernel. \href{https://github.com/pzychozen/tri-octagon-toy-kernel/blob/6dc274f9e60003408a6ff4a542f2973e240bd821/experiments/NGI_11_20261226/counts/README.md}{\emph{33, 37 and 666 in the Tri-Octagon}}. The account of March is retrospective.\par
+[8] P. R. Stinga and J. L. Torrea. \href{https://arxiv.org/abs/0910.2569}{\emph{Extension problem and Harnack's inequality for some fractional operators}}. Background on fractional powers. The ring calculation here is elementary.\par}
+\sub{Status}
+The proposed flux experiment and angular representations are model choices. The inequalities and arithmetic calculations are deductions with their displayed premises. The results do not require a reinterpretation of the historical simulations. No priority or independent experimental confirmation is claimed.
+\end{document}

@@ -1,0 +1,166 @@
+\head{08}{How far apart are three zeros?}
+\flag{Hilmir's question}Can the distance between the three zeros equal the difference of the signed twelfths? The answer depends on which objects carry the distance. For the positions in (6) it is exactly the full span. For three distinct \emph{unoriented lines} it can be every pairwise angle.
+
+\begin{center}
+\includegraphics[width=.995\linewidth]{distance.pdf}
+\end{center}
+\captext{\textbf{Figure 3.} The ruler measures relative displacement. The triangle measures direction modulo a half turn. Reversing a side line leaves its direction class unchanged. Neither drawing locates three different values in the real zero vector.}
+
+\sub{The ruler in equation (6)}
+At \(k=3\), \(K=3^{n+1}\) and \(D=12K\). Subtract \(D\) and divide by \(D\). At every level the ordered positions become \((-1/12,0,1/12)\). Thus
+\[
+  \frac{(D+K)-(D-K)}{D}=\frac{2}{k(k+1)}
+       =\frac16=\frac1{12}-\left(-\frac1{12}\right) \quad(k=3).
+\]
+Among integers \(k>2\), the equality requires \(k=3\), since \(k(k+1)=12\). Replacing \(D\) by \(15K\) changes the span to \(2/15\) while \(Gw\) still vanishes modulo \(3K\). This separates the choice of ruler from the modular test. In (3) the values of \(G(33,33,33)\) have zero separation. The horizontal locations in Figure 1 instead have gaps \(56,56\) and span \(112\).
+
+\sub{The direction of a line}
+Measure angles in full turns, identifying angles that differ by \(L\). Use \(L=1/2\) for lines, \(L=1\) for arrows. Apply the integer matrix \(G\) modulo \(L\). If the three outputs vanish, subtracting rows gives \(3(v_i-v_j)=0\bmod L\). Distinct inputs must therefore occupy all three classes \(\alpha,\alpha+L/3,\alpha-L/3\). Substitution proves the converse. Every shortest distance is \(L/3\).
+
+\callout{\textbf{A geometric realization.} The three side lines of the equilateral reference triangle have directions \(0^\circ,60^\circ,120^\circ\) modulo \(180^\circ\). Every pair is separated by \(60^\circ\), or \(1/6\) of one turn. Oriented edges give \(1/3\) instead. A rotation cannot change the sign of a squared inradius.}
+
+\head{09}{From factor counts to three directions}
+\flag{Proposed correspondence}How could the three starts select three lines without drawing an arbitrary label on each one? For the base-three question, count the factors of \(3\) on each side. Let \(\nu_3(a)\) be the exponent of \(3\) in \(a\), with \(\nu_3(1)=0\). Define
+\[
+ d(a,b)=\nu_3(a)-\nu_3(b), \qquad j=d(a,b)\bmod 3.
+\]
+Represent \(j\) by \(-1,0,1\). This count ignores a common integer scale, reverses sign when the sides are exchanged, and adds when the ordered pairs are multiplied component by component. Each statement follows from prime factorization.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Pair & \(d\) & \(j\) & \(36+3j\) & \(1+3j\bmod9\) & Axis in turns\\
+\midrule
+\((9,121)\) & \(2\)&\(-1\)&33&7&\(-1/6\)\\
+\((33,33)\) & \(0\)&0&36&1&0\\
+\((121,9)\)&\(-2\)&1&39&4&\(1/6\)\\
+\bottomrule
+\end{tabular*}
+\tabend
+
+\sub{What the shift preserves}
+With \(K=k^{n+1}\), the map \(j\mapsto 1+Kj\bmod kK\) sends addition modulo \(k\) to multiplication of units. Indeed \(k\mid K\), so
+\[
+  (1+Kj)(1+K\ell)\equiv 1+K(j+\ell)\pmod{kK}.
+\]
+Two images coincide exactly when \(k\mid j-\ell\). They exhaust the units reducing to \(1\bmod K\). At base three this gives the three shifted residues in the table since \(36\equiv0\bmod9\). The multiplicative form of a contrast row is \(u_1u_2u_3/u_i^3\). All three rows give \(1\bmod9\) here. Only the middle residue is itself \(1\bmod9\). All three pass modulo \(3\).
+
+\sub{Why an axis gives a sixth}
+An additive embedding of the three labels into angles modulo \(1/2\) must send \(1\) to a nonzero angle whose triple is zero. The only choices are \(1/6\) and \(-1/6\) modulo \(1/2\). They reverse the same picture. Thus the factor count fixes the three directions up to an origin and reversal \emph{once this kind of representation is chosen}. It doubles the signed ruler offsets. The offsets themselves do not give three angular zeros modulo \(1/2\).
+
+\callout{\textbf{Limit of this bridge.} At height \(65=5\cdot13\) the three pairs contain no factor of \(3\), so the same map collapses them. The map uses data hidden from a height sensor. It does not turn the integer displacements of Figure 1 into signed twelfths.}
+
+\head{10}{Two circles, one octagon, one record}
+\flag{Author's hypothesis}Hilmir Frímann Halldórsson proposes counting the geometric construction and the reality experienced through it separately. In this interpretation each circle carries twelve labelled divisions. The octagon contributes eight. The last one stands for a single experienced reality.
+\[
+   \underbrace{12+12}_{\text{two circles}}
+       +\underbrace{8}_{\text{octagon}}
+       +\underbrace{1}_{\text{one observed reality}}=33 .
+\]
+A mathematical version of the last label is \emph{one output record}. Its existence does not imply that all preparations give the same record. Nor does this count apply the Hilbert successor test to the 32 geometric labels.
+
+\begin{center}
+\includegraphics[width=.98\linewidth]{marks.pdf}
+\end{center}
+\captext{\textbf{Figure 4.} Each rim has twelve labelled marks. Two marks coincide across the rims when the equal circles are one radius apart and both grids include the line of centres. The octagon is drawn separately to show the count. The output is a record, without a new spatial position.}
+
+\sub{Which count survives a change of placement?}
+Label a mark by its carrier and its index on that carrier. Disjoint union always gives 32 labelled marks. If marks at a common location are identified, the two intersection angles on the left circle are \(\pm60^\circ\), and on the right \(120^\circ,240^\circ\). With both grids aligned as drawn, the circles have \(24-2=22\) distinct marked locations. A disjoint octagon gives 30 locations. Rotate one grid by \(15^\circ\) and both coincidences disappear. Twelve divisions and the labelled counting rule are substantive choices.
+
+\sub{What would explain a common output?}
+A sum over unlabelled marks can erase the orientation of a pattern. To test how far this goes, take the three possible orientations of the previous page. Measure directions about each shape's own centre. Assume the three shapes turn together and retain the identity of their grids, including coincident marks. Ask which circular harmonics can distinguish the three orientations.
+
+\callout{\textbf{Prediction.} The first seven positive harmonics cannot separate the orientations. The eighth can do so through the octagon alone. The experiment on the next page needs neither a labelled factor nor a probe of an individual mark.}
+
+\head{11}{The first angular signal that separates them}
+\flag{Conditional theorem}Let a regular grid have \(m\) marks of equal weight and initial angle \(\delta\) in turns. For a common rotation \(\theta\) define the complex angular moment at integer frequency \(s\ge 0\) by
+\[
+ M_{m,s}(\theta)=\sum_{j=0}^{m-1}
+ e^{2\pi i s(\theta+\delta+j/m)}
+ =\begin{cases}m e^{2\pi i s(\theta+\delta)} & m\mid s,\\0 & m\nmid s.\end{cases}
+\]
+The sum is geometric. Its ratio has \(m\)-th power one. Multiplying the sum by one minus the ratio gives zero, so the sum vanishes unless the ratio equals one. Add the moments of the three grids, allowing each its own \(\delta\). The zeroth moment counts 32. Frequencies 1 through 7 vanish for every rotation. At frequency 8 only the octagon contributes.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Orientation \(\theta\) & \(-1/6\)& \(0\)& \(+1/6\)\\
+\midrule
+Eighth moment, \(\delta_8=0\) & \(-4-4\sqrt3\,i\)&\(8\)&\(-4+4\sqrt3\,i\)\\
+Real part only & \(-4\)&\(8\)&\(-4\)\\
+Magnitude only & \(8\)&\(8\)&\(8\)\\
+\bottomrule
+\end{tabular*}
+\tabend
+
+\sub{Why this can last for every experiment}
+Let each action add a known common rotation. Every finite sequence preserves the initial angular differences. Any measurement built from the first seven moments and the mark count therefore gives the same transcript, even if the next rotation depends on the record. More generally a response \(L(\theta)\) can never separate these three preparations under all common rotations exactly when \(L(\theta+1/6)=L(\theta)\) for every \(\theta\). The forward implication uses a rotation to any chosen angle. The converse follows by iteration.
+
+\sub{A minimal counterexperiment}
+Read the eighth moment against a fixed angular reference. The imaginary component alone separates all three at the registered phase in the table. A single real component initially sees only balance in the table. Rotate by \(1/32\) turn and read again. The moment is multiplied by \(i\), so the new real component is the negative of its earlier imaginary component. These two readings identify the start. Magnitudes alone lose the common phase at every frequency.
+
+\callout{\textbf{Experimental meaning.} Equal weights, a regular grid, a common rotation and the allowed angular measurements are testable assumptions. A single marked defect can expose even frequency one. A structural reason to suppress the eighth harmonic or its phase is still needed.}
+
+\head{12}{A boundary with a single return path}
+\flag{Proposed mechanism}Suppose a signal crosses a hidden region and can be read only after returning to the same external port. Associate outward and return gains \(a,b\) with a start. In this model \(a,b\) are fixed, the external and internal signals \(x,y\) begin at zero, and both obey the simultaneous rule
+\[
+ x^+=u+by,\qquad y^+=ax+\phi(y).
+\]
+Every nonnegative pulse strength \(u\) is permitted. Read \(x\) and \(H\). The common internal law maps nonnegative values to nonnegative values, with \(\phi(0)=0\). There is no observed internal clock, preload or second port. The model tests a physical interpretation of reciprocal rescaling in §3.
+
+\sub{When does the observer lose the split?}
+For two preparations \((a,b)\), \((ra,b/r)\) of equal product \(q\), let \(r>0\). Their records agree under every experiment if and only if
+\[
+                   \phi(rt)=r\phi(t)\quad\text{for every }t>0 .
+\]
+\pf The four successive inputs \(v,0,0,0\) give external readings \(v,0,qv,b\phi(av)\). Equality of the last readings for all \(v>0\) forces the law. Conversely, the second preparation has the same \(x\) and \(r\) times the hidden \(y\) initially. The law preserves these relations under each common input. The induction includes adaptive experiments.\done
+
+If the internal gain \(\phi(t)/t\) has a finite limit \(c\) as \(t\downarrow0\), agreement for even one distinct pair of splits forces \(\phi(t)=ct\) everywhere. Choose the order so \(r>1\). The gain at \(t\) equals the gain at \(t/r^n\) for every \(n\). Take the limit. In particular, independent evidence for superposition at the internal stage would suffice. Additivity and nonnegativity imply monotonicity and then linearity by rational approximation.
+
+\sub{Same access, opposite outcome}
+For \(\phi(t)=ct\), the variable \(z=by\) gives \(x^+=u+z,\ z^+=qx+cz\). No pulse can identify the split. For \(\phi(t)=ct+\lambda t^2\) with any \(\lambda>0\), the fourth reading becomes \(q(cv+\lambda av^2)\). At \(q=1089\) and \(v=1\), the coefficients of \(\lambda\) are \(1089\) times \(9,33,121\). The same port can distinguish all three.
+
+\callout{\textbf{Scope.} This is an exact finite-history test. Gains above one can amplify the signal. No long-time stability or unlimited instrument range is inferred. The reduced system retains port memory. Height by itself need not predict the next external signal in this enlarged state space.}
+
+\head{13}{When three starts really are necessary}
+\flag{A sharper test}Suppose the state consists only of the pair. Each permitted action \(F=(F_1,F_2)\) is total on the domain and both coordinates are polynomials in \(a,b\) with nonnegative coefficients. Allow extra readings of the same polynomial kind. If all extra readings and all one-step heights agree at three distinct pairs of a single height, then (4) holds at every height. No two pairs give this universal certificate.
+
+\sub{Proof by convexity}
+For each extra reading, and for the product \(P=F_1 F_2\) of each action, write \(P=\sum c_{ij}a^ib^j\). On the fixed product curve set \(a=H e^t,\ b=H e^{-t}\). Then
+\[
+  \frac{d^2}{dt^2}P(He^t,He^{-t})
+   =\sum c_{ij}(i-j)^2 H^{i+j}e^{(i-j)t}.
+\]
+One term with \(i\ne j\) and \(c_{ij}>0\) makes the function strictly convex everywhere. Three equal values contradict strict convexity at the middle point. Thus every term depends on \(ab\) alone, independently of height. Apply Theorem 3.
+
+For any two equal-product pairs \((x_1,y_1),(x_2,y_2)\) in (2) with \(m=8\) and \(x_1<x_2\), let \(M=y_1-y_2,\ N=x_2-x_1\). Both are positive multiples of eight. The single action
+\[
+                     F(a,b)=(1+Ma+Nb,9)
+\]
+merges the two pairs and preserves the domain. Its output product is strictly convex on each product curve, so it fails the global test at the triple of height 33. This proves sharpness.
+
+\sub{Why a finite trial can still mislead}
+For an integer \(N\ge1\), put \(w=9^{N-1}\). Apply \(f(x)=9x+8\,\mathbf1_{\{x\ge121w\}}\) to both sides at each step. This strictly increasing rule commutes with swapping sides and stays in the arithmetic domain. All heights agree through step \(N-1\). At step \(N\) only the large outer entries trigger. The squared heights are \((297w)^2\) in the middle and \((297w)^2+648w\) at both ends. Allowing a threshold removes the polynomial guarantee.
+
+\callout{\textbf{Conclusion.} Three is necessary for this particular certificate. One record alone cannot count hidden preparations. The geometry, the permitted interventions and a physical explanation for their limits remain separate questions.}
+
+\head{14}{What the boundary would have to hide}
+\sub{Three alternatives or three simultaneous contributions?}
+One preparation of unknown orientation and a superposition of three preparations are different models. To make the latter precise, suppose three grids contribute linearly with nonnegative weights \(p_-,p_0,p_+\) summing to one, and their octagons share the same registered zero direction. Let \(V\) be the complex average of the three eighth moments in §11, divided by 8. Then
+\[
+ V=p_-e^{-2\pi i/3}+p_0+p_+e^{2\pi i/3},
+ \qquad
+ p_0=\frac{1+2\Re V}{3},\qquad
+ p_\pm=\frac{1-p_0}{2}\ \pm\ \frac{\Im V}{\sqrt3}.
+\]
+The formulas follow by taking real and imaginary parts. The weights are uniquely determined under these assumptions. A single preparation has \(|V|=1\), whereas equal contributions give \(V=0\). None of the first seven moments can make this distinction. With exposure averaging, a temporal mixture with the same weights gives exactly the same mean. Inferring coexistence would require independent timing or correlation data.
+
+\sub{What survives a change of apparatus?}
+The arithmetic triple exists before any experiment. A calibrated length change, a phase reference or a nonlinear return can reveal hidden labels in their respective models. An exact symmetry of all accessible preparations, operations and measurements can keep them hidden. To make this a claim about an actual boundary, derive the port, permitted harmonics and calibration from independently observed geometry. A successful fit to 33 alone cannot decide them.
+
+\sub{Related results and verification}
+The companion \emph{Three constants and the arithmetic of 33} examines the signed spectral limits, the level-dependent Hilbert tests and a proposed harmonic extension. \emph{Three-Way} is treated separately in a note on the reciprocal graph in Appendix C of the 2025 paper. Its ratio-sensitive reading supplies a concrete alternative to a height sensor.
+
+For the general setting of hidden-state scaling in continuous linear models, see N. Meshkat and S. Sullivant, \href{https://arxiv.org/abs/1305.5768}{\emph{Identifiable reparametrizations of linear compartment models}}. The discrete pulse and angular tests here use their own assumptions. The repository guide lists each Lean module, its coverage and the remaining analytic or physical assumptions.
+
+\callout{\textbf{A discriminating measurement.} With a registered phase, record both components at frequency eight, or repeat a scalar observation after a known rotation. Equal heights alone cannot tell whether there was one source, three alternatives or a mixture.}

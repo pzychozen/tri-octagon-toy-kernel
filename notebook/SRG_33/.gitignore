@@ -1,0 +1,7 @@
+height/check_output/
+constants/*.csv
+*.log
+*.aux
+*.out
+*.xdv
+__pycache__/

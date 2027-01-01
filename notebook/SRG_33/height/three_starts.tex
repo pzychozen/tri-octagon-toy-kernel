@@ -1,0 +1,260 @@
+% Compile twice with XeLaTeX. The two vector PDFs are included.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=23mm,bottom=23mm,left=24mm,right=24mm,headheight=22pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage{amsmath,unicode-math,graphicx,booktabs,fancyhdr,xcolor,hyperref}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmathfont{Cambria Math}
+\definecolor{ink}{HTML}{132D41}
+\definecolor{sea}{HTML}{006B66}
+\definecolor{rust}{HTML}{9C441F}
+\definecolor{muted}{HTML}{415C6E}
+\definecolor{ruleblue}{HTML}{B7CCCE}
+\definecolor{tint}{HTML}{EBF5F3}
+\hypersetup{pdftitle={Three Starting Points, One Observable Height},pdfauthor={Hilmir Frímann Halldórsson, AI-assisted research},pdfsubject={SRG multiplication geometry, ordered Hilbert pairs and observational equivalence},colorlinks=true,urlcolor=sea,linkcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8.5}{10}\selectfont\bfseries\color{sea} SRG \quad / \quad MULTIPLICATION GEOMETRY \quad\textperiodcentered\quad BOUNDARY STUDY}
+\fancyhead[R]{\sffamily\fontsize{8.5}{10}\selectfont\color{muted}SRG  /  33}
+\fancyfoot[L]{\sffamily\fontsize{8.5}{10}\selectfont\color{muted}RESEARCH EDITION \quad / \quad v0.2 \qquad THREE STARTS}
+\fancyfoot[R]{\sffamily\small\bfseries\color{sea}\thepage\enspace / \enspace 15}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ruleblue}\leaders\hrule height .5pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{ruleblue}\leaders\hrule height .5pt\hfill}\vskip 5pt}
+\setlength\parindent{0pt}\setlength\parskip{5.3pt}
+\setlength\abovedisplayskip{6pt}\setlength\belowdisplayskip{6pt}
+\setlength\abovedisplayshortskip{4pt}\setlength\belowdisplayshortskip{5pt}
+\setlength\emergencystretch{2em}
+\raggedbottom
+\newcommand{\head}[2]{\newpage\pdfbookmark[1]{#2}{p#1}{\sffamily\bfseries\color{sea}\fontsize{10}{12}\selectfont #1\quad\textperiodcentered\quad}\hspace{2pt}{\fontsize{21.4}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\sffamily\bfseries\fontsize{11.1}{13}\selectfont\color{sea}#1}\par\nobreak}
+\newcommand{\captext}[1]{\par{\sffamily\fontsize{9.1}{12}\selectfont\color{muted}#1\par}}
+\newcommand{\flag}[1]{{\sffamily\bfseries\color{rust}#1}\enspace}
+\newcommand{\pf}{\textit{Proof.}\enspace}
+\newcommand{\done}{\unskip\nobreak\hfill{\color{sea}\(\mdlgwhtsquare\)}}
+\newcommand{\callout}[1]{\par\vspace{3pt}{\setlength\fboxsep{9pt}\colorbox{tint}{\parbox{\dimexpr\linewidth-18pt\relax}{\color{ink}\sffamily\fontsize{10.4}{13.7}\selectfont #1}}}\par}
+\newcommand{\tabstart}{\par\smallskip\begingroup\centering\setlength\tabcolsep{5pt}\renewcommand{\arraystretch}{1.19}}
+\newcommand{\tabend}{\par\endgroup\smallskip}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\one}{\mathbf 1}
+\begin{document}
+\color{ink}
+\fontsize{12.2}{15.9}\selectfont
+\pdfbookmark[1]{Three starting points, one observable height}{title}
+{\fontsize{27}{30}\selectfont\bfseries Three starting points,\\[2pt]one observable height\par}
+\vspace{2pt}
+{\sffamily\fontsize{12.2}{15}\selectfont\color{sea}Ordered Hilbert pairs and the three zeros of the SRG operator\par}
+\vspace{6pt}
+{\bfseries Hilmir Frímann Halldórsson}\quad {\small\color{muted}Research hypothesis and SRG framework}\par
+{\small\color{muted}AI-assisted working manuscript \quad\textperiodcentered\quad Research edition \quad\textperiodcentered\quad New results on pp.\,9--15}\par
+\vspace{6pt}
+\flag{Abstract}Can three distinct configurations be indistinguishable from the first observation onward? We study ordered pairs of integers greater than one and congruent to one modulo eight. In the SRG circle construction, the least height with exactly three such representations is \(33\). We classify every height with this multiplicity and give an exact condition for indistinguishability under repeated experiments. The distinction between passive observation and intervention is decisive. Adding eight to one labelled factor reveals all three configurations through height alone. We also test a proposed two-circle geometry and a return path with a single accessible port.
+
+\begin{center}
+\includegraphics[width=.96\linewidth]{height.pdf}
+\end{center}
+\captext{\textbf{Figure 1.} Three distinct points share one height. The two outer points share a semicircle of radius 65. The balanced point lies at the top of a smaller semicircle of radius 33. Both axes use the same scale. The labels give ordered lengths.}
+\sub{The question at the boundary}
+A single record of height \(33\) has three possible sources in this model. No trajectory has to bring them together. At the first reading they already agree. To justify the word \emph{always}, one has to say what an observer can measure and what that observer can do before taking another reading.
+
+\callout{\textbf{Central distinction.} The arithmetic tells us how many starts are compatible with a reading. The permitted experiments determine whether those starts can ever be told apart.}
+
+\head{01}{Which starts give height 33?}
+For a positive ordered pair \((a,b)\), join the two lengths along a diameter. Its midpoint is the coordinate origin and the split has signed displacement \(X\). The upper semicircle has radius \(R\) and height \(H\) above that split. The multiplication construction [1, 2] gives
+\begin{equation}
+ R=\frac{a+b}{2},\qquad X=\frac{a-b}{2},\qquad H^2=R^2-X^2=ab.
+\end{equation}
+Knowing \(R,X\) recovers \(a=R+X,\ b=R-X\). Height alone retains only the product. We take \(Q=H^2\) as an equivalent exact reading since \(H>0\).
+
+\sub{Admissible starts}
+For a positive integer \(m\), use the Hilbert monoid \(\HH_m=\{1+jm:j=0,1,\ldots\}\) [3]. Define the set of starts sharing a given reading, also called its \emph{fibre}, by
+\begin{equation}
+ \FF_m(h)=\{(a,b)\in(\HH_m\setminus\{1\})^2: ab=h^2\},\qquad h>0.
+\end{equation}
+The ordering records which side holds each length. We exclude the unit so that a trivial split such as \((1,h^2)\) cannot create an extra start. We count ordered pairs, including reducible entries. The term \emph{atom} is reserved for a nonunit with no decomposition into two nonunits of the same monoid.
+
+\flag{Proposition 1}The three starts at \(h=33\) in \(\HH_8\) are precisely those below.
+\tabstart
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Start & \((a,b)\) & \(R\) & \(X\) & \(X/R\) & \(H\)\\ \midrule
+Left & \((9,121)\) & 65 & \(-56\) & \(-56/65\) & 33\\
+Middle & \((33,33)\) & 33 & \(0\) & \(0\) & 33\\
+Right & \((121,9)\) & 65 & \(56\) & \(56/65\) & 33\\
+\bottomrule
+\end{tabular*}
+\tabend
+\pf Since \(1089=3^2 11^2\), every divisor is \(3^i11^j\) with \(0\le i,j\le2\). Both primes have residue \(3\) modulo eight and \(3^2\equiv1\). The eligible divisors have even \(i+j\), giving \(1,9,33,121,1089\). Removing the unit at either end leaves the three rows. Each of \(9,33,121\) is an atom here because each has just two prime factors with multiplicity and no single prime factor belongs to \(\HH_8\). \done
+
+\sub{How robust is the count?}
+Allowing the unit adds \((1,1089)\) and its reverse. Forgetting order instead identifies the two outer rows, leaving two unordered nonunit decompositions. In the narrower monoid \(\{1\}\cup\{9+24j:j\ge0\}\), only the middle row survives because \(121\equiv1\pmod{24}\). Over all positive reals the set is continuous, with pairs \((a,1089/a)\) for every \(a>0\).
+
+\callout{The count of three uses the specified arithmetic domain, two labelled positions and the exclusion of unit factors. A height sensor alone cannot infer that count.}
+
+\head{02}{All heights with exactly three starts}
+\flag{Theorem 2}For a positive real height \(h\), the set \(\FF_8(h)\) has exactly three members if and only if \(h\) belongs to one of the following families. Here \(p,q\) denote ordinary primes. All residues in the second column are taken modulo eight. Each row gives a balanced pair \((h,h)\), the displayed pair and its reverse.
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Height & Condition modulo \(8\) & Outer pair & Example\\ \midrule
+\(p^2\) & \(p\equiv1\) & \((p,p^3)\) & \(289=17^2\)\\
+\(p^4\) & \(p\equiv3,5\) or \(7\) & \((p^2,p^6)\) & \(81=3^4\)\\
+\(pq\) & \(p<q,\ \text{same residue }3,5,7\) & \((p^2,q^2)\) & \(33=3\cdot11\)\\
+\bottomrule
+\end{tabular*}
+\tabend
+\pf Swapping the entries pairs up all unbalanced starts. An odd count therefore requires the sole possible fixed point \((h,h)\), so \(h\) is an integer in \(\HH_8\) greater than one. Whenever \(d\mid h^2\) and \(d\equiv1\pmod8\), the complementary divisor \(h^2/d\) has residue one as well. A count of three is equivalent to exactly one eligible divisor strictly between 1 and \(h\).
+
+\sub{Case A. A prime divisor has residue one}
+Take such a prime \(p\). If \(h=p\), there is only the balanced pair. Otherwise \(p\) and \(h/p\) both lie strictly between 1 and \(h\), both divide \(h^2\) and both have residue one. Uniqueness forces \(p=h/p\), so \(h=p^2\). Conversely the eligible proper nonunit divisors of \(p^4\) are \(p,p^2,p^3\).
+
+\sub{Case B. No prime divisor has residue one}
+Every odd residue squares to one modulo eight. If \(h=p^e\), the exponent \(e\) must be even. The proper nonunit divisors in \(\HH_8\) of \(h^2\) have exponents \(2,4,\ldots,2e-2\). Their count is \(e-1\), which is three precisely at \(e=4\).
+
+If \(h\) has at least two distinct prime divisors, every prime divisor \(p\) supplies a proper nonunit divisor \(p^2\) of \(h^2\). None of these squares equals \(h\). There are only two places besides \(h\), so exactly two primes occur. Their squares must be complementary. Thus \(h^2=p^2q^2\), and \(h=pq\). Since \(pq\equiv1\), the primes have equal residue. Conversely, even exponent sum in the nine divisors of \(p^2q^2\) gives precisely the three required proper nonunit divisors as in Proposition 1. \done
+
+\sub{Why the first height is 33}
+The first two families start at \(17^2=289\) and \(3^4=81\). For the third, the least pairs of distinct primes in classes \(3,5,7\) are \((3,11),(5,13),(7,23)\), with products \(33,65,161\). The minimum is \(33\). Modulus matters. In \(\HH_4\), \(21^2=9\cdot49\) already gives the two orientations and the balanced start.
+
+\sub{If both entries must be atoms}
+Among the three families, only the \(pq\) family gives a triple consisting entirely of atom pairs. Its entries \(p^2,pq,q^2\) have no nonunit split in \(\HH_8\) because neither prime is a member. In the other two families the balanced entry \(h\) splits as \(p\cdot p\) or \(p^2\cdot p^2\) within \(\HH_8\). This conclusion concerns the heights with exactly three starts under (2).
+
+\head{03}{What the three zeros measure}
+Take one scalar reading at each start in the order left, middle, right. A mathematical comparison can use the resulting vector \(v=(v_-,v_0,v_+)\). An observer facing a single unknown start need not have access to all three values.
+
+\sub{Two independent differences}
+With \(\one=(1,1,1)^{\mathsf T}\) and \(\bar v=(v_-+v_0+v_+)/3\), the three-site periodic difference operator used here has the sign convention of [5, §5.1] at \(N=3\), before any scaling.
+\begin{equation}
+ G=\begin{pmatrix}-2&1&1\\1&-2&1\\1&1&-2\end{pmatrix}
+   =\one\one^{\mathsf T}-3I,\qquad Gv=-3(v-\bar v\one).
+\end{equation}
+We write vectors as triples when convenient. Equation (3) proves \(Gv=0\) exactly when the three readings agree. Its kernel is one-dimensional. Its image is the plane of zero-sum triples, on which it acts by multiplication by \(-3\). In particular, any two zero outputs force the third.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Reading & \(v\) & \(Gv\) \\ \midrule
+Height \(H\) & \((33,33,33)\) & \((0,0,0)\)\\
+Radius \(R\) & \((65,33,65)\) & \((-32,64,-32)\)\\
+Split \(X\) & \((-56,0,56)\) & \((168,0,-168)\)\\
+\bottomrule
+\end{tabular*}
+\tabend
+Radius separates the balanced start from the other two. Displacement detects which factor is on the left. These contrasts are perpendicular. Writing \(E=(1,-2,1)\) and \(O=(-1,0,1)\), the first is unchanged by exchanging the outer starts and the second changes sign. In this basis,
+\[
+ R=\tfrac{163}{3}\one+\tfrac{32}{3}E,\qquad X=56O.
+\]
+Thus the proposed split into one common quantity and two independent contrasts has a precise meaning. No one component of the zero vector has a privileged physical role. Moreover, \(G(33,33,33)=G(0,0,0)\). To recover the common reading we have to retain the mean separately.
+
+\sub{What survives reciprocal rescaling?}
+On the full positive quadrant consider \(B_\lambda(a,b)=(\lambda a,b/\lambda)\), \(\lambda>0\), from [1, §3]. Two points of the same height are related by such a map. Indeed, choose \(\lambda=a'/a\) and use \(ab=a'b'\). Hence every reading invariant under all \(B_\lambda\) is a function of \(H\), and conversely. From the left start, the three starts of Proposition 1 have respective scale factors \(1,11/3,(11/3)^2\) in this action.
+
+\callout{This symmetry gives a mathematical reason to keep height. The arithmetic restricts the allowed starts. Only \(\lambda=1\) preserves the whole discrete set, since both \(9\lambda\) and \(9/\lambda\) must be at least \(9\). Whether an observer must respect this symmetry remains an assumption.}
+
+\head{04}{What does “only ever” require?}
+Consider a deterministic model with states \(z\) and an exact reading \(H(z)\). The initial states may be the three ordered pairs above. We allow a wider space for subsequent states. The observer can read \(H\) initially and after each action. Each permitted action \(u\) has an update \(F_u\) defined on every state. Any observable side information must be included among the extra readings.
+
+Two starts are \emph{observationally equivalent} if every finite permitted experiment gives identical records from them. This is the experimental criterion used by Moore [4], here applied to an arbitrary state space. The observer may choose the next action in response to earlier readings.
+
+\sub{The criterion for an entire model}
+\flag{Theorem 3}Every two states of equal height remain observationally equivalent if and only if each extra reading \(L\) and each action \(u\) admit functions on the attainable heights such that
+\begin{equation}
+ L(z)=\ell(H(z)),\qquad H(F_u(z))=f_u(H(z)).
+\end{equation}
+\pf For necessity, an extra reading that differs at equal height distinguishes two states immediately. If the same action gives different next heights, one step suffices. Thus the two left sides of (4) are constant at each height and define the required functions.
+
+For sufficiency, start with equal heights. All initial readings agree. Given identical records, the same experimental rule chooses the same next action. Equation (4) makes the next heights and extra readings agree. Induction proves equality for every finite record. Infinite discrete records agree at every finite position as well. \done
+
+\sub{The weaker test for just these three starts}
+Equation (4) is a global condition. A failure elsewhere need not split the three starts at \(33\). For these starts alone, consider the triples reached by applying each common finite action sequence, including the empty one. Indistinguishability holds exactly when all recorded readings agree within every such triple. A first disagreement supplies a finite witness. Conversely, any adaptive experiment follows a common action sequence until such a disagreement occurs.
+
+\sub{An example that lasts}
+On positive pairs allow any fixed positive multipliers \(u,v\) chosen by the experimenter, with \((a,b)\mapsto(ua,vb)\). Then \(H'=\sqrt{uv}\,H\). The measured height may change at every step, yet an observer who sees only height cannot identify the start. Choosing \(u,v\in\HH_8\) also preserves the arithmetic domain.
+
+\callout{\textbf{An information limit.} Under (4), a system with just one state per attainable height can reproduce every observation. Even a perfect record cannot decide between that simpler model and the proposed hidden multiplicity.}
+
+\head{05}{An experiment that separates the starts}
+Translate the labelled lengths by the same prescribed offsets for every possible start, \((a,b)\mapsto(a+s,b+t)\), with \(s,t\ge0\). A second height reading gives
+\begin{equation}
+ Q'=(a+s)(b+t)=Q+st+(s+t)R+(t-s)X.
+\end{equation}
+For the starts at \(33\), the two contrasts in (3) reappear as
+\[
+ GQ'=-32(s+t)E-168(t-s)O.
+\]
+Here \(Q'\) also denotes the triple of squared heights. The independent contrasts vanish together precisely at \(s=t=0\).
+
+\flag{Proposition 4}Except at the origin, exactly two readings agree on each of three rays. Everywhere else, all three readings are distinct.
+\[
+\begin{aligned}
+ Q'_- - Q'_0&=8(11s-3t), &Q'_+ - Q'_0&=8(11t-3s),\\
+ Q'_- - Q'_+&=112(s-t).
+\end{aligned}
+\]
+\pf These differences follow by substituting the three pairs into (5). Their zero sets are the rays in Figure 2, and any two meet only at the origin. The ratios follow from the start lengths. For outer pair \((h/r,hr)\), \(r>1\), the first difference is \((h-h/r)(rs-t)\). Here \(r=11/3\). \done
+
+\begin{center}
+\includegraphics[width=.90\linewidth]{shifts.pdf}
+\end{center}
+\captext{\textbf{Figure 2.} The two axes measure offsets in the same units. The diagonal keeps the mirror pair together. Each oblique ray preserves a different pair.}
+
+\tabstart
+\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+\((s,t)\) & \(Q'_-\) & \(Q'_0\) & \(Q'_+\) & What the reading reveals\\ \midrule
+\((8,8)\) & 2193 & 1681 & 2193 & Balance only\\
+\((24,88)\) & 6897 & 6897 & 14065 & Right start isolated\\
+\((8,0)\) & 2057 & 1353 & 1161 & All three starts\\
+\bottomrule
+\end{tabular*}
+\tabend
+Offsets preserve the entire domain exactly when both are nonnegative multiples of eight. Every row stays in \(\HH_8\). In the last experiment, even for an arbitrary positive starting pair, the two measurements give \(b=(Q'-Q)/8\) and \(a=Q/b\). A height-only instrument therefore suffices if this intervention is permitted.
+
+
+\head{06}{Where the signed twelfths belong}
+The earlier note [6] treats two operations separately. The first tests an existing integer in a fixed Hilbert monoid. For example \(33=1+4\cdot8\) is an atom of \(\HH_8\). The second starts at any nonnegative integer \(x\), forms \(T(x)=x+1\), then tests membership at a chosen level \(K_n=k^{n+1}\), for integers \(k>2,\ n\ge0\). The zero input gives the unit \(T(0)=1\), and \(K_0=k\). For instance, \(T(32)=33\) is outside \(\HH_3\). The step of eight in (5) is a separate experiment.
+
+\sub{A symmetric construction from three powers}
+Write \(K=K_n\), choose \(D=K_{n+1}+K_{n+2}=k(k+1)K\), and place three positions at \(w=(D-K,D,D+K)\). The choice of \(D\) centres the two signed steps. At \(n=0\), the left position is the earlier expression \(k^2+(k^3-k)\) [6, p.\,5]. These choices give
+\begin{equation}
+ \frac{w-D\one}{D}=\frac{(-1,0,1)}{k(k+1)},\qquad Gw=(3K,0,-3K).
+\end{equation}
+At \(k=3,n=0\), this is \(w=(33,36,39)\) with normalized offsets \((-1/12,0,1/12)\). The integer triple \(Gw=(9,0,-9)\) vanishes after reduction modulo \(9\). Generally, reduction modulo \(K_{n+1}=kK\) gives three zeros exactly when \(k\mid3\), hence only at \(k=3\) in this range. The factor \(3\) comes from \(G\). A different centre leaves \(Gw\) unchanged.
+
+\sub{The separate shift, with the original inputs retained}
+In \(\HH_8\), the three raw positions \(33,36,39\) carry residues \(1,4,7\). Shifting each by one gives \(34,37,40\). All three pass membership modulo \(3\), and only \(37\) passes modulo \(9\). More generally each entry of \(w+\one\) has residue one modulo \(K\), and only the middle entry has residue one modulo \(kK\). This follows because \(D\) is a multiple of \(kK\) and \(0<K<kK\).
+
+\sub{Holding radius fixed and holding height fixed}
+Treat the two extreme positions as lengths and then reverse the order. At the midpoint use equal lengths. All three have \(R=36\), while their squared heights are
+\[
+ (33\cdot39,\ 36^2,\ 39\cdot33)=(1287,1296,1287).
+\]
+A radius observer sees one value. A height observer sees two. Conversely the three starts at height \(33\) have displacements \(X/R=0,\pm56/65\).
+
+\flag{Obstruction}No positive integer pair with integer height has \(X/R=\pm1/12\). Indeed, solving \((a-b)/(a+b)=\pm1/12\) gives lengths \(13d\) and \(11d\) in either order, for an integer \(d>0\). The product \(143d^2\) has odd exponents at 11 and 13, so it cannot be a square. At real lengths the restriction disappears. For any \(h>0\), take \(d=h/\sqrt{143}\) and include \((h,h)\).
+
+\callout{The signed twelfths live naturally on a fixed-radius circle. The three starts at height 33 live on a fixed-product curve. A shared number does not identify the two constructions.}
+
+\head{07}{What a physical interpretation would need}
+\flag{Boundary hypothesis}At the limit of observation, three underlying starts could share one observable identity from the outset. In the model studied here, three distinct ordered pairs do so for every allowed history when readings and updates satisfy (4).
+
+A physical theory would have to explain why all accessible measurements and interventions preserve the equivalence of these starts. In particular, an account of the boundary must explain whether one side can be altered independently while preserving the other. A single admissible operation with the effect of \((a,b)\mapsto(a+8,b)\) refutes permanent indistinguishability for these starts. Excluding that one operation is insufficient to establish the universal claim.
+
+\sub{Connections and limits}
+The original SRG grouping \(P=\pi e\varphi,\ \gamma=\zeta(3)/P\) gives \(H=\sqrt{\zeta(3)}\) by construction [1, §2]. The two free redistributions among its first three factors in [1, §7.2] give a continuous set of equivalent descriptions. They do not select the three discrete starts here. The positive and negative spectral twelfths in [5, §5] also use distinct operations. This paper assigns no individual constant to a start and gives no argument that \(\zeta(3)\) forces a modulus.
+
+\sub{Checks and provenance}
+For pp.\,1--8, \texttt{verify.py} compares direct enumeration with Theorem 2 at every integer height from 1 through 4096. All counts agreed, with 191 heights giving three starts. It separately checks 4,225 integer translations and 4,980 combinations of \(k,n\) with exact arithmetic. The proofs cover the stated general cases. The checks do not test a physical apparatus.
+
+\sub{Sources}
+{\fontsize{10.3}{12.5}\selectfont
+\setlength{\parskip}{3.8pt}
+\noindent [1] H. F. Halldórsson. \emph{SRG Multiplication Geometry: Factor Data, Circle Construction, and Mass-Shell Correspondence}. v0.1, 13 October 2026, §§1--3 and 7. Manuscript.\par
+[2] H. F. Halldórsson. \emph{SRG Contribution Geometry: Exact Prefixes, Carry Lattices, and Neighboring-Pair Transformations}. v0.1, 13 October 2026, §§1.1, 4 and 4.3. Manuscript.\par
+[3] P. Baginski, S. T. Chapman and G. J. Schaeffer. \href{https://doi.org/10.5802/jtnb.615}{\emph{On the Delta set of a singular arithmetical congruence monoid}}. J. Théor. Nombres Bordeaux 20 (2008), 45--59, §1. Hilbert monoid convention.\par
+[4] E. F. Moore. \href{https://www.cs.cmu.edu/~cdm/resources/Moore1956-gedanken-experiments.pdf}{\emph{Gedanken-experiments on sequential machines}}. In C. E. Shannon and J. McCarthy, eds., \emph{Automata Studies}, Princeton University Press, 1956, pp. 136--137. Experimental distinguishability.\par
+[5] H. F. Halldórsson. \href{https://github.com/pzychozen/trioctagon-physics/blob/83a7c0f5e21e1314a7fcf542dafebd2556433ff7/SRG_REDISCOVERY/PAPERS/SRG_ORIGINS_FROM_GEOMETRY_TO_RECURSION/publication/v0.1.1/manuscript/SRG_ORIGINS_v0.1.1.md}{\emph{SRG Origins — From Geometry to Recursive Operators}}. Repository edition v0.1.1, 21 October 2026, §5. The three-site operator follows by setting \(N=3\).\par
+[6] \emph{Three constants, two traces and the arithmetic of 33}. Research note prepared for H. F. Halldórsson, 31 December 2026, pp. 1--5. Includes the earlier \(33^2=9\cdot121\) example.\par}
+\vspace{5pt}
+\captext{\textbf{Provenance.} Hilmir Frímann Halldórsson proposed the boundary, the signed-distance question and the geometric reading of 32 plus one. ChatGPT developed v0.1. Codex independently reviewed the mathematics and prepared the extensions. This is a working paper without a priority or peer-review claim.}
+\input{addendum.tex}
+\end{document}
