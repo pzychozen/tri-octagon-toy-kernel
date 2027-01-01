@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The clock inside 3B · Tri-Octagon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08191f;color:#f5f1e8;font:16px/1.53 system-ui,sans-serif;--g:#ffcd71;--a:#76dfca;--r:#fa9987;--bd:#305059;--f:#b2c8cc}main{width:min(1120px,94%);margin:0 auto;padding:34px 0}h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(38px,5vw,60px)/1.15 Georgia,serif;letter-spacing:-.025em}h1{margin:23px 0 12px}h2{font-size:32px;margin:7px 0 16px;color:var(--g)}p{color:var(--f);max-width:77ch}header,.row,.buttons,nav{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{border-bottom:1px solid var(--bd);padding-bottom:14px}.mono,header,output{font:13px/1.5 Consolas,monospace;color:var(--a);letter-spacing:.04em}.mono,header{text-transform:uppercase;font-weight:bold}.gold{color:var(--g)}
+nav{justify-content:flex-start;border-bottom:1px solid var(--bd);margin:18px 0}button{cursor:pointer;padding:10px;color:inherit;border:1px solid #42636d;background:#18343f;font:600 14px/1.4 system-ui;border-radius:8px;flex:1}nav button{border:none;border-bottom:3px solid transparent;background:none;border-radius:0;padding:12px 6px;color:var(--f);flex:0 1 auto}button:hover{background:#1d4652}button[aria-pressed=true]{background:#134039;color:var(--a);border-color:var(--a)}nav button[aria-pressed=true]{background:none}.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:16px}.panel,details{border:1px solid var(--bd);background:#102730;padding:22px;border-radius:15px;min-width:0}svg{display:block;width:100%;max-height:350px;margin:10px auto 14px}.buttons{margin:12px 0 20px}.buttons button{min-width:60px}figcaption,details p,.small{font-size:14px;color:var(--f)}.split{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--bd);margin:16px 0;padding:14px 0;gap:8px}strong{color:#fff}b{font-weight:600}input{accent-color:var(--g);width:100%;margin:15px 0}details{margin-top:16px}summary{cursor:pointer;font-weight:600}details p{margin-top:12px}a{color:var(--a)}footer{margin-top:21px;border-top:1px solid var(--bd);padding-top:16px;font-size:14px;color:var(--f)}table{font:15px Consolas,monospace;width:100%;border-collapse:collapse}td{padding:9px 0;border-bottom:1px solid var(--bd)}td+td{text-align:right}#result{min-height:4.8em}button:focus-visible,summary:focus-visible{outline:3px solid var(--g)}[hidden]{display:none!important}
+@media(max-width:760px){main{padding:18px 0}.grid{grid-template-columns:1fr}.panel,details{padding:15px}nav button{font-size:13px}.mono,header,output{font-size:12px}.buttons{gap:5px}.buttons button{font-size:13px;padding:9px 5px}.small{font-size:13px}#result{min-height:0}}
+</style></head><body><main>
+<header><span>Tri-Octagon &nbsp; / &nbsp; Paper G</span><span>Observer lab &nbsp; 03</span></header>
+<h1>The clock inside 3B</h1>
+<p>Three updates return the labelled triangle to its starting shape, rotated by 121.995°. Keep every recorded state and change how one vertex travels between readings. Does the observer return to its original point?</p>
+<nav><button id="clock">01 &nbsp; Change the clock</button><button id="side">02 &nbsp; Find the octagon</button></nav>
+<section id="p1">
+<div class="grid">
+<figure class="panel"><div class="row"><span class="mono">The second update</span><output>Amplitude · 44.1711%</output></div>
+<svg id="triangle" viewBox="0 0 460 320" aria-label="The three sites and two maximizing origins at the critical section"></svg>
+<figcaption>Teal dots are the three vertices. The gold pair marks the optimal origins at the same instant. At the threshold, the triangle becomes equilateral and the pair merges at the centroid.</figcaption></figure>
+<div class="panel"><div class="mono">Largest difference in site progress</div>
+<div class="buttons" id="options"><button id="c0">0%</button><button id="c1">3.6%</button><button id="c2">Critical</button><button id="c3">3.7%</button></div>
+<div class="mono">After three complete updates</div><h2 id="verdict" aria-live="polite"></h2>
+<p id="result"></p>
+<div class="split"><div><div class="mono">Shape turns</div><strong id="turns"></strong></div><div><div class="mono">Origin separation here</div><strong id="gap"></strong></div></div>
+<div class="row"><span class="mono">Site progress at this instant</span></div>
+<svg id="timing" viewBox="0 0 400 91" aria-label="Progress of each site along its amplitude segment"></svg>
+<p class="small">All three clocks advance continuously. Site A, the weakest well, lags here and catches up later. Each phase kick stays unchanged. Progress is dimensionless.</p></div>
+</div>
+<details><summary>Why the change happens at 3.6608872363%</summary><p>On a straight amplitude leg each Fourier mode is an affine function of the three progress values. At a merger one mode must be zero. Projecting perpendicular to its total change gives a lower bound on the spread of the three clocks. The smallest bound occurs in the second update. It is attained when A lags B and C equally.</p>
+<p>Below the bound every continuous schedule in this straight-segment class gives the same exchange. Above it, a change becomes possible. The 3.7% example uses a specific smooth, reversal-symmetric clock. The spread alone does not determine the answer above the bound. A merger prevents unique continuation.</p></details>
+</section>
+<section id="p2" hidden>
+<div class="grid">
+<figure class="panel"><div class="row"><span class="mono" id="count"></span><output id="angle"></output></div>
+<svg id="ring" viewBox="0 0 460 346" aria-label="Observer directions chosen from squared side comparisons"></svg>
+<figcaption>Opposite gold points mark the current pair of directions. The polygon collects directions from different instants, each shown at unit radius. The inner triangle is centred and scaled separately.</figcaption></figure>
+<div class="panel"><div class="mono">Mark the side opposite a vertex</div>
+<div class="buttons"><button id="m0">A</button><button id="m1">B</button><button id="m2">C</button><button id="m3">All sides</button></div>
+<div class="row"><span id="stage" class="mono"></span><output id="piece"></output></div>
+<h2 id="test"></h2>
+<table aria-label="Squared lengths"><tbody id="lengths"></tbody></table>
+<div class="row" style="margin-top:18px"><label for="event">Side comparison</label><output id="idx"></output></div>
+<input type="range" id="event" min="0" max="11" value="0">
+<div class="buttons"><button id="back">← Previous</button><button id="forward">Next event →</button></div>
+<p id="remark" class="small"></p></div>
+</div>
+<details><summary>Where did the eight directions come from?</summary><p>Stay with the synchronous stages of 3B. Mark the side opposite A. Record an event when the other two squared lengths agree, or when the marked squared length equals their average. No angular spacing enters these two tests. In the fixed Fourier frame, the resulting unit directions satisfy v⁸ = 1.</p><p>With all three labels, the same comparisons pick v²⁴ = 1. Each update of 3B visits all twelve unoriented lines, eleven during the amplitude leg and one during the kick. Each line carries a pair. The recurrence itself does not select the comparison rule.</p></details>
+</section>
+<footer>Hilmir Frímann Halldórsson · Tri-Octagon research &nbsp; / &nbsp; 3B is an unstable relative orbit outside the usual vesica launch region. The drawings use rounded coordinates. Interval checks certify the events.</footer>
+</main>
+<script>
+const [models,events]=@@MODEL@@;
+const $=s=>document.getElementById(s),put=(s,v)=>$(s).textContent=v,sel=(s,x)=>$(s).setAttribute('aria-pressed',String(x));
+const gold='#ffcd71',aqua='#76dfca',f='#adc8ce',dim='#42616b',dark='#102730',red='#fa9987',pi=Math.PI;
+const line=(p,q,col,l=1)=>'<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+col+'" stroke-width="'+l+'"/>',
+dot=(p,r,col,bg=dark)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" stroke="'+col+'" stroke-width="2" fill="'+bg+'"/>',
+txt=(p,s,c=f,n=15)=>'<text x="'+p[0]+'" y="'+p[1]+'" text-anchor="middle" font-family="Consolas,monospace" font-size="'+n+'" fill="'+c+'">'+s+'</text>';
+function draw(z,x,y,r,mark=-1){
+ let out='',p=z.map(([u,v])=>[x+r*u,y-r*v]);
+ for(let j=0;j<3;j++)out+=line(p[(j+1)%3],p[(j+2)%3],mark===j?gold:aqua,mark===j?3:1.7);
+ for(let j=0;j<3;j++){
+   const [u,v]=p[j],angle=Math.atan2(v-y,u-x);
+   out+=dot(p[j],4,aqua,aqua)+txt([u+19*Math.cos(angle),v+19*Math.sin(angle)+5],'ABC'[j],aqua,16);
+ }
+ return out;
+}
+function show(k){
+ let r=models[k],D=r.d,t=.4417106221990241;
+ for(let i=0;i<4;i++)sel('c'+i,k===i);
+ let scale=118/Math.max(...r.z.map(([x,y])=>Math.hypot(x,y)));
+ let u=[230,160],a=dot(u,118,dim,'none')+draw(r.z,...u,scale);
+ for(let s of [-1,1]){
+   let [x,y]=r.off,p=[230+s*x*scale,160-s*y*scale];
+   a+=line(u,p,gold,1.6)+dot(p,5,gold,gold);
+ }
+ if(k===2)a+=dot(u,10,gold,'none');
+ $('triangle').innerHTML=a;
+ put('turns',r.w===null?'Undefined':String(r.w).replace('-','−'));
+ put('verdict',k===2?'The origins merge':k===3?'Both labels return':'The labels exchange');
+ put('result',['All sites advance together. The observer turns through three half-turns in the moving frame.','The weakest site is slightly behind. The two origins pass close together and still exchange.','The first Fourier mode vanishes here. At this point the two optimal origins become one.','The weakest site lags by just a little more. Two half-turns now bring each observer back to itself.'][k]);
+ put('gap',(2*Math.hypot(...r.off)).toFixed(6));
+ let bars='';
+ for(let j=0;j<3;j++){let y=16+30*j,v=t-(j?0:D);
+ bars+=txt([9,y+5],'ABC'[j],f)+line([30,y],[290,y],dim,5)+line([30,y],[30+260*v,y],j?aqua:gold,5)+dot([30+260*v,y],4,j?aqua:gold,j?aqua:gold)+txt([348,y+5],(100*v).toFixed(4)+'%',f,15)}
+ $('timing').innerHTML=bars;
+}
+let marks=0,pool=[];
+function ruler(k){
+ marks=k;for(let i=0;i<4;i++)sel('m'+i,i===k);
+ pool=events.filter(e=>k===3||+e.kind.slice(-1)===k);
+ $('event').max=pool.length-1;visit(0);
+}
+function visit(j){
+ j=(j+pool.length)%pool.length;$('event').value=j;
+ const r=pool[j],who=+r.kind.slice(-1),ids=[who,(who+1)%3,(who+2)%3],name=['BC','CA','AB'],[x,y,z]=ids.map(i=>name[i]),eq=r.kind.startsWith('eq');
+ put('test',eq?y+'² = '+z+'²':x+'² = ('+y+'² + '+z+'²) / 2');
+ put('idx',(j+1)+' / '+pool.length);put('stage','Update '+(1+r.tick)+' · '+r.piece);put('piece',(100*r.t).toFixed(5)+'%');
+ $('lengths').innerHTML=ids.map(i=>'<tr style="color:'+(i===who?gold:f)+'"><td>'+name[i]+'²</td><td>'+r.lens[i].toFixed(6)+'</td></tr>').join('');
+ let N=marks===3?24:8;
+ put('count',N+' unit directions');put('angle',15*r.mark+'°  /  '+(180+15*r.mark)+'°');
+ put('remark',N===8?'Keep one label fixed. Four lines, each with two directions, form the octagon. The first four events cover all eight directions.':'The three octagons interleave. One update visits twelve lines. The whole orbit visits them three times.');
+ const pt=(i,r=140)=>[230+r*Math.cos(i*pi/12),173-r*Math.sin(i*pi/12)];
+ let first=marks===3?0:r.mark%3,st=24/N,plot=dot([230,173],140,dim,'none');
+ for(let i=0;i<24;i++)plot+=line(pt(i,151),pt(i,i%6?155:162),dim);
+ for(let i=first;i<24;i+=st)plot+=line(pt(i),pt(i+st),aqua,1.4);
+ for(let i=first;i<24;i+=st)plot+=dot(pt(i),4,aqua,dark);
+ plot+=line(pt(r.mark),pt(r.mark+12),gold,1.5);
+ for(let a of [r.mark,r.mark+12])plot+=dot(pt(a),8,gold,gold);
+ plot+=draw(r.z,230,173,85/Math.max(...r.z.map(([a,b])=>Math.hypot(a,b))),who);
+ $('ring').innerHTML=plot;
+}
+function page(k){$('p1').hidden=k;$('p2').hidden=!k;sel('clock',!k);sel('side',k)}
+for(let i=0;i<4;i++){$('c'+i).onclick=()=>show(i);$('m'+i).onclick=()=>ruler(i)}
+$('event').oninput=()=>visit(+$('event').value);$('back').onclick=()=>visit(+$('event').value-1);$('forward').onclick=()=>visit(+$('event').value+1);
+$('clock').onclick=()=>page(false);$('side').onclick=()=>page(true);
+show(1);ruler(0);page(false);
+</script></body></html>

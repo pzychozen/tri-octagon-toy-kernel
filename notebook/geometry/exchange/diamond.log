@@ -1,0 +1,13 @@
+C certified unique minimum 15 [0.00197789297596153239375839452715 +/- 4.33e-33]
+O certified unique minimum 1 [0.0776206378521087895639652530085 +/- 3.26e-32]
+400
+800
+1200
+1600
+2000
+Mirror leads {-1: 522, 1: 504}
+Menu counts {2: 11, 4: 42, 3: 1}
+('window', 0, 0, True) [0, 3]
+('window', 0, 1, True) [3, 0]
+('slow', Fraction(8865, 131072), 0, True) [742, 743]
+('slow', Fraction(8865, 131072), 1, True) [743, 742]

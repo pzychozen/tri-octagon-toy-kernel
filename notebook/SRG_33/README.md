@@ -10,6 +10,10 @@ On a circle with a split diameter, the height above the split is the square root
 
 Even an experiment that treats both sides alike can tell the middle start apart. What would keep the three starts indistinguishable forever?
 
+## Further geometry
+
+[Four phases and 309](../geometry/309/README.md) · [Why 441 and 900 go together](../geometry/441/README.md) · [The two optimal origins](../geometry/vesica-g/README.md) · [The 3B clock and the octagon](../geometry/exchange/README.md) · [All five labs and Lean verification](../geometry/README.md)
+
 ## Paper III and its supplements
 
 [When two radii first share a height](sharing/paper_III.pdf) · [Source](sharing/paper_III.tex) · [Download the offline explorer](sharing/explore.html) · [Lean coverage](../../lean/SRG_III.md)

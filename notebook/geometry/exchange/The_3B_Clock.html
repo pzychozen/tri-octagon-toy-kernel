@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The clock inside 3B · Tri-Octagon</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08191f;color:#f5f1e8;font:16px/1.53 system-ui,sans-serif;--g:#ffcd71;--a:#76dfca;--r:#fa9987;--bd:#305059;--f:#b2c8cc}main{width:min(1120px,94%);margin:0 auto;padding:34px 0}h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(38px,5vw,60px)/1.15 Georgia,serif;letter-spacing:-.025em}h1{margin:23px 0 12px}h2{font-size:32px;margin:7px 0 16px;color:var(--g)}p{color:var(--f);max-width:77ch}header,.row,.buttons,nav{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{border-bottom:1px solid var(--bd);padding-bottom:14px}.mono,header,output{font:13px/1.5 Consolas,monospace;color:var(--a);letter-spacing:.04em}.mono,header{text-transform:uppercase;font-weight:bold}.gold{color:var(--g)}
+nav{justify-content:flex-start;border-bottom:1px solid var(--bd);margin:18px 0}button{cursor:pointer;padding:10px;color:inherit;border:1px solid #42636d;background:#18343f;font:600 14px/1.4 system-ui;border-radius:8px;flex:1}nav button{border:none;border-bottom:3px solid transparent;background:none;border-radius:0;padding:12px 6px;color:var(--f);flex:0 1 auto}button:hover{background:#1d4652}button[aria-pressed=true]{background:#134039;color:var(--a);border-color:var(--a)}nav button[aria-pressed=true]{background:none}.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:16px}.panel,details{border:1px solid var(--bd);background:#102730;padding:22px;border-radius:15px;min-width:0}svg{display:block;width:100%;max-height:350px;margin:10px auto 14px}.buttons{margin:12px 0 20px}.buttons button{min-width:60px}figcaption,details p,.small{font-size:14px;color:var(--f)}.split{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--bd);margin:16px 0;padding:14px 0;gap:8px}strong{color:#fff}b{font-weight:600}input{accent-color:var(--g);width:100%;margin:15px 0}details{margin-top:16px}summary{cursor:pointer;font-weight:600}details p{margin-top:12px}a{color:var(--a)}footer{margin-top:21px;border-top:1px solid var(--bd);padding-top:16px;font-size:14px;color:var(--f)}table{font:15px Consolas,monospace;width:100%;border-collapse:collapse}td{padding:9px 0;border-bottom:1px solid var(--bd)}td+td{text-align:right}#result{min-height:4.8em}button:focus-visible,summary:focus-visible{outline:3px solid var(--g)}[hidden]{display:none!important}
+@media(max-width:760px){main{padding:18px 0}.grid{grid-template-columns:1fr}.panel,details{padding:15px}nav button{font-size:13px}.mono,header,output{font-size:12px}.buttons{gap:5px}.buttons button{font-size:13px;padding:9px 5px}.small{font-size:13px}#result{min-height:0}}
+</style></head><body><main>
+<header><span>Tri-Octagon &nbsp; / &nbsp; Paper G</span><span>Observer lab &nbsp; 03</span></header>
+<h1>The clock inside 3B</h1>
+<p>Three updates return the labelled triangle to its starting shape, rotated by 121.995°. Keep every recorded state and change how one vertex travels between readings. Does the observer return to its original point?</p>
+<nav><button id="clock">01 &nbsp; Change the clock</button><button id="side">02 &nbsp; Find the octagon</button></nav>
+<section id="p1">
+<div class="grid">
+<figure class="panel"><div class="row"><span class="mono">The second update</span><output>Amplitude · 44.1711%</output></div>
+<svg id="triangle" viewBox="0 0 460 320" aria-label="The three sites and two maximizing origins at the critical section"></svg>
+<figcaption>Teal dots are the three vertices. The gold pair marks the optimal origins at the same instant. At the threshold, the triangle becomes equilateral and the pair merges at the centroid.</figcaption></figure>
+<div class="panel"><div class="mono">Largest difference in site progress</div>
+<div class="buttons" id="options"><button id="c0">0%</button><button id="c1">3.6%</button><button id="c2">Critical</button><button id="c3">3.7%</button></div>
+<div class="mono">After three complete updates</div><h2 id="verdict" aria-live="polite"></h2>
+<p id="result"></p>
+<div class="split"><div><div class="mono">Shape turns</div><strong id="turns"></strong></div><div><div class="mono">Origin separation here</div><strong id="gap"></strong></div></div>
+<div class="row"><span class="mono">Site progress at this instant</span></div>
+<svg id="timing" viewBox="0 0 400 91" aria-label="Progress of each site along its amplitude segment"></svg>
+<p class="small">All three clocks advance continuously. Site A, the weakest well, lags here and catches up later. Each phase kick stays unchanged. Progress is dimensionless.</p></div>
+</div>
+<details><summary>Why the change happens at 3.6608872363%</summary><p>On a straight amplitude leg each Fourier mode is an affine function of the three progress values. At a merger one mode must be zero. Projecting perpendicular to its total change gives a lower bound on the spread of the three clocks. The smallest bound occurs in the second update. It is attained when A lags B and C equally.</p>
+<p>Below the bound every continuous schedule in this straight-segment class gives the same exchange. Above it, a change becomes possible. The 3.7% example uses a specific smooth, reversal-symmetric clock. The spread alone does not determine the answer above the bound. A merger prevents unique continuation.</p></details>
+</section>
+<section id="p2" hidden>
+<div class="grid">
+<figure class="panel"><div class="row"><span class="mono" id="count"></span><output id="angle"></output></div>
+<svg id="ring" viewBox="0 0 460 346" aria-label="Observer directions chosen from squared side comparisons"></svg>
+<figcaption>Opposite gold points mark the current pair of directions. The polygon collects directions from different instants, each shown at unit radius. The inner triangle is centred and scaled separately.</figcaption></figure>
+<div class="panel"><div class="mono">Mark the side opposite a vertex</div>
+<div class="buttons"><button id="m0">A</button><button id="m1">B</button><button id="m2">C</button><button id="m3">All sides</button></div>
+<div class="row"><span id="stage" class="mono"></span><output id="piece"></output></div>
+<h2 id="test"></h2>
+<table aria-label="Squared lengths"><tbody id="lengths"></tbody></table>
+<div class="row" style="margin-top:18px"><label for="event">Side comparison</label><output id="idx"></output></div>
+<input type="range" id="event" min="0" max="11" value="0">
+<div class="buttons"><button id="back">← Previous</button><button id="forward">Next event →</button></div>
+<p id="remark" class="small"></p></div>
+</div>
+<details><summary>Where did the eight directions come from?</summary><p>Stay with the synchronous stages of 3B. Mark the side opposite A. Record an event when the other two squared lengths agree, or when the marked squared length equals their average. No angular spacing enters these two tests. In the fixed Fourier frame, the resulting unit directions satisfy v⁸ = 1.</p><p>With all three labels, the same comparisons pick v²⁴ = 1. Each update of 3B visits all twelve unoriented lines, eleven during the amplitude leg and one during the kick. Each line carries a pair. The recurrence itself does not select the comparison rule.</p></details>
+</section>
+<footer>Hilmir Frímann Halldórsson · Tri-Octagon research &nbsp; / &nbsp; 3B is an unstable relative orbit outside the usual vesica launch region. The drawings use rounded coordinates. Interval checks certify the events.</footer>
+</main>
+<script>
+const [models,events]=[[{"z":[[-0.29132055942,0.02304882894],[0.03842291674,-0.48340481297],[0.25289764268,0.46035598403]],"off":[0.32744400788,-0.0927736451],"lens":[0.93668385,0.487410999,0.365226051],"d":0,"w":-3,"bearing":56.83872},{"z":[[-0.54066338477,0.12215091516],[0.16309432942,-0.53295585608],[0.37756905536,0.41080494092]],"off":[0.04800199235,-0.01487874548],"lens":[0.93668385,0.926471961,0.924439802],"d":0.036,"w":-3,"bearing":56.83872},{"z":[[-0.5448805502,0.12382704076],[0.16520291213,-0.53379391888],[0.37967763807,0.40996687813]],"off":[0,0],"lens":[0.93668385,0.93668385,0.93668385],"d":0.0366088723633973,"w":null},{"z":[[-0.54758957437,0.12490375089],[0.16655742421,-0.53433227395],[0.38103215015,0.40942852306]],"off":[0.01198437283,0.03859382975],"lens":[0.93668385,0.943292653,0.944598072],"d":0.037,"w":-2,"bearing":56.83872}],[{"z":[[1.28388101199,-0.25257333742],[-0.90977305125,1.22736501986],[-0.37410796074,-0.97479168243]],"off":[0.58580481203,0.612388507],"lens":[5.136431231,3.270526772,7.002335691],"piece":"amplitude","tick":0,"t":0.340868462,"kind":"avg0","mark":3},{"z":[[0.83036857145,-0.08457919575],[-0.57442088186,0.87903270917],[-0.25594768959,-0.79445351342]],"off":[0.43550975733,0.28459225267],"lens":[2.901981311,1.684004566,2.901981311],"piece":"amplitude","tick":0,"t":0.389196306,"kind":"eq1","mark":2},{"z":[[0.63018845991,-0.01042668523],[-0.42639664113,0.72527904207],[-0.20379181878,-0.71485235685]],"off":[0.39888184948,0.14218601523],"lens":[2.123531353,1.191738632,1.657634993],"piece":"amplitude","tick":0,"t":0.410528186,"kind":"avg2","mark":1},{"z":[[0.46056469793,0.05240686851],[-0.30096745447,0.59499499322],[-0.15959724346,-0.64740186173]],"off":[0.38884238929,0.0442457097],"lens":[1.563535482,0.874333092,0.874333092],"piece":"amplitude","tick":0,"t":0.428603877,"kind":"eq0","mark":0},{"z":[[0.23881977476,0.13454760977],[-0.13699699988,0.42467789811],[-0.10182277488,-0.55922550788]],"off":[0.3773816141,-0.0272888448],"lens":[0.969303138,0.597358485,0.225413832],"piece":"amplitude","tick":0,"t":0.452233778,"kind":"avg1","mark":11},{"z":[[-0.02102174655,0.23080043426],[0.05514418541,0.22509969597],[-0.03412243885,-0.45590013023]],"off":[0.32086693427,-0.02401570348],"lens":[0.471729293,0.471729293,0.005833748],"piece":"amplitude","tick":0,"t":0.479923383,"kind":"eq2","mark":10},{"z":[[-0.15156094203,0.27915593268],[0.15167208295,0.12483558956],[-0.00011114091,-0.40399152223]],"off":[0.26664443993,0.02916513373],"lens":[0.302696261,0.489627487,0.115765036],"piece":"amplitude","tick":0,"t":0.493834088,"kind":"avg0","mark":9},{"z":[[-0.2212014009,0.30495277543],[0.20316808806,0.07134638003],[0.01803331284,-0.37629915546]],"off":[0.23814294633,0.08362847445],"lens":[0.23466141,0.521337442,0.234661411],"piece":"amplitude","tick":0,"t":0.501255215,"kind":"eq1","mark":8},{"z":[[-0.2828052463,0.32777262381],[0.2487213769,0.02402990556],[0.0340838694,-0.35180252937]],"off":[0.22554959647,0.14588049135],"lens":[0.187319279,0.5622411,0.37478019],"piece":"amplitude","tick":0,"t":0.507819932,"kind":"avg2","mark":7},{"z":[[-0.37510392634,0.36196272786],[0.31697212333,-0.04686255431],[0.058131803,-0.31510017355]],"off":[0.23311396986,0.24157726379],"lens":[0.138949732,0.64610737,0.64610737],"piece":"amplitude","tick":0,"t":0.517655597,"kind":"eq0","mark":6},{"z":[[-0.67761978053,0.4740233611],[0.54066906945,-0.27921791458],[0.13695071108,-0.19480544651]],"off":[0.33081701611,0.50264528535],"lens":[0.170113978,1.11085706,2.051600141],"piece":"amplitude","tick":0,"t":0.549892725,"kind":"avg1","mark":5},{"z":[[-4.316290034,2.45728456057],[2.71473912536,-4.15918243775],[1.60155090864,1.70189787718]],"off":[2.45230298566,2.60595477982],"lens":[35.591450464,35.591450464,93.21300658],"piece":"kick","tick":0,"t":0.504869452,"kind":"eq2","mark":4},{"z":[[-1.07181959562,0.65202814619],[0.4251321205,-1.40683865094],[0.64668747512,0.75481050474]],"off":[0.73669072504,0.36597100876],"lens":[4.721813847,2.963830765,6.479796929],"piece":"amplitude","tick":1,"t":0.339499269,"kind":"avg0","mark":3},{"z":[[-0.67447114788,0.33181768625],[0.22826025428,-0.93672275702],[0.4462108936,0.60490507078]],"off":[0.47896073821,0.11671297519],"lens":[2.424118841,1.330504958,2.424118841],"piece":"amplitude","tick":1,"t":0.391534596,"kind":"eq1","mark":2},{"z":[[-0.49865546205,0.19013342412],[0.14114990472,-0.72870949114],[0.35750555733,0.53857606702]],"off":[0.39196029015,0.00435793184],"lens":[1.652822454,0.854423967,1.25362321],"piece":"amplitude","tick":1,"t":0.414558787,"kind":"avg2","mark":1},{"z":[[-0.35333008885,0.07302033393],[0.06914640855,-0.55677030747],[0.28418368029,0.48374997355]],"off":[0.34354912316,-0.07099896799],"lens":[1.128923483,0.575122643,0.575122643],"piece":"amplitude","tick":1,"t":0.433590077,"kind":"eq0","mark":0},{"z":[[-0.18302738802,-0.06422118915],[-0.0152324552,-0.35527963376],[0.19825984322,0.41950082291]],"off":[0.30028177798,-0.11138003519],"lens":[0.645863718,0.379366938,0.112870158],"piece":"amplitude","tick":1,"t":0.455892307,"kind":"avg1","mark":11},{"z":[[-0.02543849851,-0.19121705658],[-0.09331208267,-0.16883108442],[0.11875058117,0.360048141]],"off":[0.25308008222,-0.08347052358],"lens":[0.324683808,0.324683809,0.005107955],"piece":"amplitude","tick":1,"t":0.476529583,"kind":"eq2","mark":10},{"z":[[0.05557174851,-0.25650063478],[-0.13344974673,-0.07298522191],[0.07787799822,0.32948585668]],"off":[0.22773670704,-0.03095002389],"lens":[0.206642385,0.343877737,0.069407032],"piece":"amplitude","tick":1,"t":0.487138394,"kind":"avg0","mark":9},{"z":[[0.1055988435,-0.29681587745],[-0.1582363732,-0.01379653597],[0.0526375297,0.31061241342]],"off":[0.22130404392,0.01929536881],"lens":[0.149708969,0.371774029,0.149708969],"piece":"amplitude","tick":1,"t":0.493689763,"kind":"eq1","mark":8},{"z":[[0.15458076366,-0.33628884701],[-0.18250515313,0.04415556958],[0.02792438947,0.29213327743]],"off":[0.23043290242,0.07505404221],"lens":[0.105773536,0.410956204,0.258364869],"piece":"amplitude","tick":1,"t":0.50010426,"kind":"avg2","mark":7},{"z":[[0.23479778911,-0.40093319321],[-0.22224980444,0.13906294582],[-0.01254798467,0.26187024739]],"off":[0.27026759056,0.15827632588],"lens":[0.059056487,0.500488333,0.500488333],"piece":"amplitude","tick":1,"t":0.510609193,"kind":"eq0","mark":6},{"z":[[0.51782911774,-0.62901912744],[-0.36248164927,0.47392653173],[-0.15534746847,0.15509259572]],"off":[0.46313191347,0.37542027632],"lens":[0.144559648,1.067997911,1.991436174],"piece":"amplitude","tick":1,"t":0.547673961,"kind":"avg1","mark":5},{"z":[[3.44775601176,-3.59385509631],[-1.29965836547,4.8076713805],[-2.14809764629,-1.21381628419]],"off":[3.07524190502,1.73771369688],"lens":[36.978162909,36.97816291,93.12359041],"piece":"kick","tick":1,"t":0.406697992,"kind":"eq2","mark":4},{"z":[[1.07705208177,-1.29382690154],[0.02790056723,1.99029828999],[-1.10495264901,-0.69647138846]],"off":[1.12888150836,0.16784182593],"lens":[8.502087715,5.117978254,11.886197174],"piece":"amplitude","tick":2,"t":0.294074344,"kind":"avg0","mark":3},{"z":[[0.68730023346,-0.68328119709],[0.08544164976,1.26819553865],[-0.77274188322,-0.58491434156]],"off":[0.66997969998,-0.04513828433],"lens":[4.170495204,2.141399021,4.170495205],"piece":"amplitude","tick":2,"t":0.367811246,"kind":"eq1","mark":2},{"z":[[0.51767808416,-0.4175683465],[0.11048384554,0.95393244733],[-0.62816192969,-0.53636410082]],"off":[0.50470440764,-0.14936244444],"lens":[2.766581383,1.327061769,2.046821575],"piece":"amplitude","tick":2,"t":0.399901951,"kind":"avg2","mark":1},{"z":[[0.38170445756,-0.20456585788],[0.13055833576,0.70201079435],[-0.51226279332,-0.49744493647]],"off":[0.40857458957,-0.21896629625],"lens":[1.851913054,0.8849556,0.884955601],"piece":"amplitude","tick":2,"t":0.425626714,"kind":"eq0","mark":0},{"z":[[0.23317057721,0.02811225001],[0.15248716125,0.42681845304],[-0.38565773846,-0.45493070305]],"off":[0.33766734468,-0.24391543317],"lens":[1.067081507,0.616278979,0.16547645],"piece":"amplitude","tick":2,"t":0.453727744,"kind":"avg1","mark":11},{"z":[[0.10342862626,0.23135282777],[0.17164163695,0.18644237748],[-0.27507026321,-0.41779520525]],"off":[0.29411037774,-0.19363797861],"lens":[0.564654578,0.564654578,0.006669963],"piece":"amplitude","tick":2,"t":0.47827354,"kind":"eq2","mark":10},{"z":[[0.03120418919,0.34449230357],[0.18230450439,0.05263040212],[-0.21350869358,-0.39712270569]],"off":[0.28551334694,-0.12274208731],"lens":[0.358945946,0.609877217,0.108014675],"piece":"amplitude","tick":2,"t":0.491937635,"kind":"avg0","mark":9},{"z":[[-0.01698657545,0.41998306642],[0.18941915639,-0.03665380241],[-0.17243258093,-0.383329264]],"off":[0.29935259305,-0.05792661583],"lens":[0.251120555,0.669474161,0.251120556],"piece":"amplitude","tick":2,"t":0.501054815,"kind":"eq1","mark":8},{"z":[[-0.06627787105,0.4971978094],[0.19669628546,-0.12797698747],[-0.13041841441,-0.36922082193]],"off":[0.33670414999,0.00987277822],"lens":[0.165202615,0.754795254,0.459998934],"piece":"amplitude","tick":2,"t":0.510380204,"kind":"avg2","mark":7},{"z":[[-0.14917912861,0.62706250899],[0.20893542717,-0.28157016845],[-0.05975629856,-0.34549234055]],"off":[0.42961745136,0.10220664782],"lens":[0.076281288,0.953859378,0.953859378],"piece":"amplitude","tick":2,"t":0.526064239,"kind":"eq0","mark":6},{"z":[[-0.43827937557,1.07993762607],[0.25161679287,-0.81719324412],[0.18666258271,-0.26274438195]],"off":[0.79432141662,0.30549282333],"lens":[0.31163259,2.193347426,4.075062262],"piece":"amplitude","tick":2,"t":0.58075893,"kind":"avg1","mark":5},{"z":[[-1.78680542349,4.62323073823],[-0.62334845054,-4.9171508813],[2.41015387403,0.29392014307]],"off":[3.50219827053,0.42709580822],"lens":[36.357397574,36.357397574,92.372513574],"piece":"kick","tick":2,"t":0.586235658,"kind":"eq2","mark":4}]];
+const $=s=>document.getElementById(s),put=(s,v)=>$(s).textContent=v,sel=(s,x)=>$(s).setAttribute('aria-pressed',String(x));
+const gold='#ffcd71',aqua='#76dfca',f='#adc8ce',dim='#42616b',dark='#102730',red='#fa9987',pi=Math.PI;
+const line=(p,q,col,l=1)=>'<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+col+'" stroke-width="'+l+'"/>',
+dot=(p,r,col,bg=dark)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" stroke="'+col+'" stroke-width="2" fill="'+bg+'"/>',
+txt=(p,s,c=f,n=15)=>'<text x="'+p[0]+'" y="'+p[1]+'" text-anchor="middle" font-family="Consolas,monospace" font-size="'+n+'" fill="'+c+'">'+s+'</text>';
+function draw(z,x,y,r,mark=-1){
+ let out='',p=z.map(([u,v])=>[x+r*u,y-r*v]);
+ for(let j=0;j<3;j++)out+=line(p[(j+1)%3],p[(j+2)%3],mark===j?gold:aqua,mark===j?3:1.7);
+ for(let j=0;j<3;j++){
+   const [u,v]=p[j],angle=Math.atan2(v-y,u-x);
+   out+=dot(p[j],4,aqua,aqua)+txt([u+19*Math.cos(angle),v+19*Math.sin(angle)+5],'ABC'[j],aqua,16);
+ }
+ return out;
+}
+function show(k){
+ let r=models[k],D=r.d,t=.4417106221990241;
+ for(let i=0;i<4;i++)sel('c'+i,k===i);
+ let scale=118/Math.max(...r.z.map(([x,y])=>Math.hypot(x,y)));
+ let u=[230,160],a=dot(u,118,dim,'none')+draw(r.z,...u,scale);
+ for(let s of [-1,1]){
+   let [x,y]=r.off,p=[230+s*x*scale,160-s*y*scale];
+   a+=line(u,p,gold,1.6)+dot(p,5,gold,gold);
+ }
+ if(k===2)a+=dot(u,10,gold,'none');
+ $('triangle').innerHTML=a;
+ put('turns',r.w===null?'Undefined':String(r.w).replace('-','−'));
+ put('verdict',k===2?'The origins merge':k===3?'Both labels return':'The labels exchange');
+ put('result',['All sites advance together. The observer turns through three half-turns in the moving frame.','The weakest site is slightly behind. The two origins pass close together and still exchange.','The first Fourier mode vanishes here. At this point the two optimal origins become one.','The weakest site lags by just a little more. Two half-turns now bring each observer back to itself.'][k]);
+ put('gap',(2*Math.hypot(...r.off)).toFixed(6));
+ let bars='';
+ for(let j=0;j<3;j++){let y=16+30*j,v=t-(j?0:D);
+ bars+=txt([9,y+5],'ABC'[j],f)+line([30,y],[290,y],dim,5)+line([30,y],[30+260*v,y],j?aqua:gold,5)+dot([30+260*v,y],4,j?aqua:gold,j?aqua:gold)+txt([348,y+5],(100*v).toFixed(4)+'%',f,15)}
+ $('timing').innerHTML=bars;
+}
+let marks=0,pool=[];
+function ruler(k){
+ marks=k;for(let i=0;i<4;i++)sel('m'+i,i===k);
+ pool=events.filter(e=>k===3||+e.kind.slice(-1)===k);
+ $('event').max=pool.length-1;visit(0);
+}
+function visit(j){
+ j=(j+pool.length)%pool.length;$('event').value=j;
+ const r=pool[j],who=+r.kind.slice(-1),ids=[who,(who+1)%3,(who+2)%3],name=['BC','CA','AB'],[x,y,z]=ids.map(i=>name[i]),eq=r.kind.startsWith('eq');
+ put('test',eq?y+'² = '+z+'²':x+'² = ('+y+'² + '+z+'²) / 2');
+ put('idx',(j+1)+' / '+pool.length);put('stage','Update '+(1+r.tick)+' · '+r.piece);put('piece',(100*r.t).toFixed(5)+'%');
+ $('lengths').innerHTML=ids.map(i=>'<tr style="color:'+(i===who?gold:f)+'"><td>'+name[i]+'²</td><td>'+r.lens[i].toFixed(6)+'</td></tr>').join('');
+ let N=marks===3?24:8;
+ put('count',N+' unit directions');put('angle',15*r.mark+'°  /  '+(180+15*r.mark)+'°');
+ put('remark',N===8?'Keep one label fixed. Four lines, each with two directions, form the octagon. The first four events cover all eight directions.':'The three octagons interleave. One update visits twelve lines. The whole orbit visits them three times.');
+ const pt=(i,r=140)=>[230+r*Math.cos(i*pi/12),173-r*Math.sin(i*pi/12)];
+ let first=marks===3?0:r.mark%3,st=24/N,plot=dot([230,173],140,dim,'none');
+ for(let i=0;i<24;i++)plot+=line(pt(i,151),pt(i,i%6?155:162),dim);
+ for(let i=first;i<24;i+=st)plot+=line(pt(i),pt(i+st),aqua,1.4);
+ for(let i=first;i<24;i+=st)plot+=dot(pt(i),4,aqua,dark);
+ plot+=line(pt(r.mark),pt(r.mark+12),gold,1.5);
+ for(let a of [r.mark,r.mark+12])plot+=dot(pt(a),8,gold,gold);
+ plot+=draw(r.z,230,173,85/Math.max(...r.z.map(([a,b])=>Math.hypot(a,b))),who);
+ $('ring').innerHTML=plot;
+}
+function page(k){$('p1').hidden=k;$('p2').hidden=!k;sel('clock',!k);sel('side',k)}
+for(let i=0;i<4;i++){$('c'+i).onclick=()=>show(i);$('m'+i).onclick=()=>ruler(i)}
+$('event').oninput=()=>visit(+$('event').value);$('back').onclick=()=>visit(+$('event').value-1);$('forward').onclick=()=>visit(+$('event').value+1);
+$('clock').onclick=()=>page(false);$('side').onclick=()=>page(true);
+show(1);ruler(0);page(false);
+</script></body></html>

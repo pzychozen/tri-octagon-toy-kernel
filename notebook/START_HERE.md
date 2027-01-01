@@ -2,6 +2,10 @@
 
 Started 24 December 2026 · Local research notebook for the author, Codex and GPT
 
+**Geometry collection · From 309 to the observer clock**
+
+[Five offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip) · [Papers and replay](geometry/README.md) · [The octagon and 3B](geometry/exchange/README.md) · [Lean proofs](geometry/lean/README.md)
+
 **Research supplement · When the Euler product overcounts**
 
 [Original note](SRG_33/euler/SRG_First_Euler_Overcount.pdf) · [Why 32 + 1 singles out eight](SRG_33/euler/successor.pdf) · [Interactive comparison](SRG_33/euler/explore.html) · [Reproducible checks](SRG_33/euler/README.md) · [Lean proofs](../lean/SRG_EULER.md)

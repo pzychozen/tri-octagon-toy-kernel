@@ -1,0 +1,12 @@
+Period 3 alpha [3.140990711604855690 +/- 1.09e-19] trace of co-rotating derivative [536.9921705 +/- 3.30e-9]
+contraction q < 2^-100, centered residual after preconditioning < 2^-300
+least linear/amp/kick [0.006289984222678706, 0.001389246616951767, 4.0152233395929215e-05]
+{'chord': {'first': 0, 'second': 1, 'discriminant': 1, 'shape': -1}, 'staged': {'first': 1, 'second': 2, 'discriminant': 3, 'shape': -1}, 'nearest': 0, 'lab_nearest_after_align': -1, 'kick_boxes': 46, 'clearance': [0.006289984222678706, 0.001389246616951767, 4.0152233395929215e-05]}
+Period 3 alpha [2.129220319192644709 +/- 1.37e-19] trace of co-rotating derivative [131.4250754 +/- 1.33e-8]
+contraction q < 2^-100, centered residual after preconditioning < 2^-300
+least linear/amp/kick [0.645619572428624, 0.09654271456629598, 0.46883866377174854]
+{'chord': {'first': 0, 'second': 0, 'discriminant': 0, 'shape': 0}, 'staged': {'first': 0, 'second': 3, 'discriminant': 3, 'shape': -3}, 'nearest': 0, 'lab_nearest_after_align': -1, 'kick_boxes': 3, 'clearance': [0.645619572428624, 0.09654271456629598, 0.46883866377174854]}
+Period 4 alpha [-0.002143377030846663747 +/- 1.51e-22] trace of co-rotating derivative [2705.406718 +/- 1.59e-7]
+contraction q < 2^-100, centered residual after preconditioning < 2^-300
+least linear/amp/kick [0.003623636369109806, 0.0006707135615373635, 7.993826875463128e-05]
+{'chord': {'first': 0, 'second': 1, 'discriminant': 1, 'shape': -1}, 'staged': {'first': 2, 'second': 3, 'discriminant': 5, 'shape': -1}, 'nearest': 0, 'lab_nearest_after_align': 0, 'kick_boxes': 40, 'clearance': [0.003623636369109806, 0.0006707135615373635, 7.993826875463128e-05]}

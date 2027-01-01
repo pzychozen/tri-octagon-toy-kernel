@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Where 45° appears · SRG</title>
+<style>
+:root{color-scheme:dark;--a:#79e5d0;--b:#ffb383;--g:#ffd37a;--d:#a9c0cd;--l:#2c4655}
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;background:#091620;color:#f4f7f1;font:16px/1.54 system-ui;padding:28px 3% 48px}
+h1{font:normal clamp(35px,5.3vw,57px)/1.08 Georgia;margin:12px 0}p{color:var(--d);margin:7px 0 16px}.cap,output,.mono{font:13px/1.55 ui-monospace,monospace}.cap{color:var(--a);font-size:12px;text-transform:uppercase;letter-spacing:1.4px}
+.panel,details{padding:18px;background:#10222f;border:1px solid var(--l);border-radius:14px;min-width:0}#grid{display:grid;grid-template-columns:1.07fr 1fr;gap:14px}.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:7px}.btns{display:flex;gap:7px;flex-wrap:wrap;margin:7px 0 15px}button{font:600 14px system-ui;flex:1 1 auto;color:inherit;background:#1a3141;border:1px solid #395766;cursor:pointer;border-radius:7px;padding:10px 8px}
+button:hover,button[aria-pressed=true]{background:#153c3d;border-color:var(--a);color:var(--a)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid var(--g)}
+svg{width:100%;display:block;max-height:380px}svg text{font:14px ui-monospace,monospace}
+output,.gold{color:var(--g)}.aqua{color:var(--a)}.peach{color:var(--b)}input{width:100%;accent-color:var(--g);cursor:pointer}#event{font:27px Georgia;color:var(--g);margin:14px 0 7px}
+#scene{background:radial-gradient(#193547,#0e202c)}.small{font-size:14px;margin-bottom:0}#track{position:relative;background:#294652;height:6px;margin:12px 4px}#track i{position:absolute;width:3px;height:15px;top:-5px}#stats{padding-top:12px;border-top:1px solid var(--l)}#stats b{font:25px Georgia;display:block}#stats span{font-size:13px;color:var(--d)}details{margin-top:13px}summary{cursor:pointer}details p{font-size:15px;margin:12px 0}.chip{color:var(--d);font:12px monospace}#text{min-height:50px}
+@media(max-width:740px){#grid{grid-template-columns:1fr}body{padding-top:16px}#text{min-height:0}.panel{padding:13px}svg{max-height:315px}}
+</style>
+<header class="row"><span class="cap">Tri-Octagon &nbsp; / &nbsp; SRG</span><span class="chip">OBSERVER EXCHANGE &nbsp; · &nbsp; 01 JAN 2027</span></header>
+<h1>Where 45° appears</h1><p>The gold diameter tracks the two optimal directions. The four coral points mark where the two squared projections tie. Follow one exchange and watch the eight directions appear.</p>
+<div id="grid">
+<div class="panel" id="scene"><div class="row"><span class="cap">Relative direction</span><output id="bearing"></output></div><svg viewBox="0 0 390 360" id="plot" role="img" aria-label="Gold rotating observer diameter and eight marked directions around a unit circle"></svg>
+<div id="event"></div><p class="small" id="text"></p></div>
+<div class="panel">
+<div class="cap">Return orbit</div><div class="btns" id="orbit"><button>3A</button><button>3B</button><button>4</button></div>
+<div class="cap">Path between updates</div><div class="btns"><button id="stg">Follow both stages</button><button id="seg">Straight chords</button></div>
+<div class="row"><label for="time" class="cap" id="leg"></label><output id="val"></output></div>
+<input id="time" type="range" min="0" max="10000000" step="1">
+<div id="track"></div>
+<div class="btns"><button id="from">Start</button><button id="next">Next 45°</button><button id="perp">Next 90°</button><button id="to">End</button></div>
+<div class="row" id="stats"><span><b class="peach" id="cnt"></b>Diagonal</span><span><b class="aqua" id="rc"></b>Perpendicular</span><span><b id="state"></b>Final label</span></div>
+<p class="small" id="hint"></p><p class="small mono" id="balance"></p>
+</div></div>
+<details open><summary>Why the four diagonal points are here</summary>
+<p>Set the initial bearing to 1. An exchange carries it to −1 without passing through zero. Somewhere its real part vanishes. That gives the perpendicular diameter. The diagonal test compares squared projections on the two diameters. Where they tie, the unit coordinates each have magnitude 1/√2. This uses equal weighting and the Euclidean metric.</p>
+<p>Take the portion of the path from its last positive real point before its first negative real point. It stays on one side of the real axis in between. It must pass through both diagonal lines and the perpendicular. Including the opposite point at each moment gives eight directions equally spaced around the circle. This construction samples a continuum. It does not force an eight-state system.</p></details>
+<details><summary>What was measured</summary>
+<p>Use the ordered Fourier modes a and b of the labelled triangle, with a using weights (1, ω, ω²)/3 and ω = exp(2πi/3). For the optimal origin p and centroid g, put d = (p − g)/b. The relative shape S = (a/b)/(a₀/b₀) equals (d/d₀)². The unit direction u follows d/d₀ continuously. The projection difference is Re(S)/|S|. A diagonal has Re(S) = 0. A perpendicular has Im(S) = 0 and Re(S) &lt; 0.</p>
+<p>These three unstable relative returns of Paper G close up to a common rotation. They lie outside the ordinary vesica launch region. The orientation is relative to the Fourier mode and the starting bearing. A physical fold is a different measurement. The order of the marked crossings is verified using interval arithmetic. The slider uses rounded values, with equal display lengths for each piece. Each fraction is local to its own piece.</p>
+<p>Coral marks denote diagonal crossings and aqua marks denote perpendicular crossings. Some marks are very close. The buttons visit them separately. The same three labelled returns are used for the two reconstructions. The 34 diagonal events count all six reconstructions including repeated visits.</p></details>
+<script>
+const traces=@@DATA@@;
+const $=x=>document.getElementById(x),put=(x,y)=>$(x).textContent=y,pi=Math.PI,deg=180/pi;
+const mul=([x,y],[u,v])=>[x*u-y*v,x*v+y*u],conj=([x,y])=>[x,-y],pt=(a,r=131)=>[195+r*Math.cos(a),180-r*Math.sin(a)];
+const tau=2*pi, polar=x=>[Math.cos(x),Math.sin(x)], color=['#79e5d0','#ffb383'],gold='#ffd37a';
+function mode(z){
+ let [[a,b],[c,d],[e,f]]=z,X=a-(c+e)*.5,Y=b-(d+f)*.5,P=(f-d)*Math.sqrt(3)/2,Q=(c-e)*Math.sqrt(3)/2;
+ return mul([X+P,Y+Q],[X-P,Q-Y]);
+}
+function raw(piece,t){
+ const [kind,j,A,B]=piece;
+ return mode(A.map(([x,y],k)=>kind==='kick'?mul([x,y],polar(B[k]*t)):[x+t*(B[k][0]-x),y+t*(B[k][1]-y)]));
+}
+const line=(p,q,c,w=1,d='')=>'<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>',
+ dot=([x,y],r,c,f='none',w=2)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+c+'" fill="'+f+'" stroke-width="'+w+'"/>',
+ txt=([x,y],v,c)=>'<text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" fill="'+c+'">'+v+'</text>';
+let orbit=1,staged=true,D,E,L,now;
+function render(t,hit=null){
+ now=t;let i=Math.min(Math.floor(t),L-1),f=t-i,p=D.pieces[i],v=mul(raw(p,f),conj(raw(D.pieces[0],0)));
+ const count=E.filter(e=>!e[2]&&e[0]+e[1]<t-1e-11).length;
+ let angle=Math.atan2(v[1],v[0])/2-count*pi;
+ if(hit)angle=hit[2]?Math.round(angle/(pi/4))*pi/4:-(count+.5)*pi;
+ const u=Math.cos(angle),s=Math.sin(angle),diff=u*u-s*s;
+ let fig=dot([195,180],131,'#436373','none',1.4)+dot([195,180],75,'#2c4755','none',1);
+ for(let k=0;k<4;k++)fig+=line(pt(k*pi/4),pt(k*pi/4+pi),k%2?'#a47564':'#58958e',1,k%2?'4 5':'');
+ for(let k=0;k<8;k++){
+  const a=k*pi/4,b=a+pi/4,c=color[k%2];
+  fig+=line(pt(a),pt(b),'#466171',1.4)+dot(pt(a),4,c,c)+txt(pt(a,159),k*45+'°',c);
+ }
+ let cur=pt(angle);fig+=line([195,180],[cur[0],180],color[0],3)+line([cur[0],180],cur,color[1],3)+line(cur,pt(angle+pi),gold,2.5)+dot([195,180],3,gold,gold);
+ for(let k=0;k<2;k++)fig+=dot(pt(angle+k*pi),9,gold,k?'#10222f':gold,3);
+ $('plot').innerHTML=fig;put('bearing',(Math.abs(angle)<1e-9?'0.00':(angle*deg).toFixed(2))+'°');
+ put('leg','Tick '+p[1]+' · '+p[0]);put('val','f = '+f.toFixed(8));
+ put('balance','x² = '+(u*u).toFixed(6)+'   y² = '+(s*s).toFixed(6));
+ put('event',hit?(hit[2]?'Equal projections':'Perpendicular to start'):t===L?(D.w%2?'Exchanged':'Returned'):!t?'Initial diameter':'Between readings');
+ put('text',hit?(hit[2]?'The gold pair reaches the '+(hit[2]>0?'45° / 225°':'135° / 315°')+' diagonal. Each squared projection is ½.':'The initial pair and the current pair give the four axial directions.'):'The filled gold point follows one continuous choice. Its partner stays on the opposite side.');
+ $('time').value=Math.round(1e7*t/L);
+}
+function next(diag){
+ let hits=E.filter(e=>!!e[2]===diag);if(!hits.length)return;
+ let e=hits.find(x=>x[0]+x[1]>now+1e-9)||hits[0];render(e[0]+e[1],e);
+}
+function choose(o,h,first=false){
+ orbit=o;staged=h;D=traces[2*o+Number(h)];E=D.events;L=D.pieces.length;
+ document.querySelectorAll('#orbit button').forEach((b,j)=>b.setAttribute('aria-pressed',o===j));
+ $('stg').setAttribute('aria-pressed',h);$('seg').setAttribute('aria-pressed',!h);
+ put('cnt',D.n);put('rc',-D.w);put('state',D.w%2?'Swap':'Return');
+ $('next').disabled=!D.n;$('perp').disabled=!D.w;
+ $('track').innerHTML=E.map(e=>'<i style="left:'+((e[0]+e[1])*100/L)+'%;background:'+color[+!!e[2]]+'"></i>').join('');
+ put('hint',!D.n?'This chord reconstruction stays on the starting side of both diagonals.':D.n===-2*D.w?'All diagonal crossings advance the turning count in the same direction.':'Some diagonal crossings cancel. Counting their directions gives '+(2*D.w)+' net crossings.');
+ render(0);if(first)next(true);
+}
+document.querySelectorAll('#orbit button').forEach((b,j)=>b.onclick=()=>choose(j,staged));
+$('stg').onclick=()=>choose(orbit,true);$('seg').onclick=()=>choose(orbit,false);
+$('next').onclick=()=>next(true);$('perp').onclick=()=>next(false);$('from').onclick=()=>render(0);$('to').onclick=()=>render(L);
+$('time').oninput=()=>render(+$('time').value*L/1e7);
+choose(1,true,true);
+</script></html>

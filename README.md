@@ -4,7 +4,7 @@
 
 Play a recorded run, turn the geometry in 3D, or change the coupling and run your own experiment. The Lab runs locally and opens in your browser.
 
-[Get started](#run-on-windows) · [Take the tour](#a-first-tour) · [Lab manual](notebook/TriOcta_Lab/README.md) · [Research notebook](notebook/START_HERE.md) · [Clock experiments](experiments/README.md) · [Lean proofs](lean/README.md)
+[Get started](#run-on-windows) · [Take the tour](#a-first-tour) · [Lab manual](notebook/TriOcta_Lab/README.md) · [Geometry papers and labs](notebook/geometry/README.md) · [Research notebook](notebook/START_HERE.md) · [Clock experiments](experiments/README.md) · [Lean proofs](lean/README.md)
 
 ![TriOcta Lab showing the three phase hands on nested teal and orange shells above the timeline for seed 24](docs/images/observatory.png)
 
@@ -58,6 +58,7 @@ The average describes a whole turn. The minimum tells you whether the clock can 
 
 | If you want to… | Start here |
 |---|---|
+| See where the octagon comes from | [Download five offline labs and the paper](https://github.com/pzychozen/tri-octagon-toy-kernel/raw/refs/heads/main/notebook/Geometry_Labs.zip). Open **05-The-3B-clock → Find the octagon**. [Read the result](notebook/geometry/exchange/README.md) or [check the 652 Lean theorems](notebook/geometry/lean/README.md). |
 | Compare runs or export measurements | Open **Scans** or browse the eleven examples in **Run library**. See the [Lab manual](notebook/TriOcta_Lab/README.md). |
 | See how the geometry controls contact | Follow the [cube construction](notebook/TriOcta_Lab/CUBE.md) and the [inner gate experiment](notebook/TriOcta_Lab/HARMONICS.md). |
 | Fit the five Platonic solids to the folded shell | Open [Solids](notebook/TriOcta_Lab/SOLIDS.md) and try **Tetrahedron → Edge contact at 60°**. Compare the [Lean proofs](lean/PLATONIC.md). |

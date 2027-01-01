@@ -1,0 +1,14 @@
+Period 3 alpha [3.140990711604855690 +/- 1.09e-19] trace of co-rotating derivative [536.9921705 +/- 3.30e-9]
+contraction q < 2^-100, centered residual after preconditioning < 2^-300
+3A chord relative diagonals 4 by marked side [8, 8, 6] all edge events 22
+3A stages relative diagonals 10 by marked side [18, 16, 18] all edge events 52
+Period 3 alpha [2.129220319192644709 +/- 1.37e-19] trace of co-rotating derivative [131.4250754 +/- 1.33e-8]
+contraction q < 2^-100, centered residual after preconditioning < 2^-300
+3B chord relative diagonals 0 by marked side [0, 0, 0] all edge events 0
+3B stages relative diagonals 6 by marked side [12, 12, 12] all edge events 36
+Period 4 alpha [-0.002143377030846663747 +/- 1.51e-22] trace of co-rotating derivative [2705.406718 +/- 1.59e-7]
+contraction q < 2^-100, centered residual after preconditioning < 2^-300
+4 chord relative diagonals 4 by marked side [8, 8, 8] all edge events 24
+4 stages relative diagonals 10 by marked side [22, 20, 18] all edge events 60
+3B signed side tests: all 12 per tick, 11 amplitude and one kick.
+All 34 relative diagonal brackets and their signs match at 34 bits. 194 intrinsic side events.

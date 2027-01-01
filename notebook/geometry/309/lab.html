@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four starting phases · SRG 309</title>
+<style>
+:root{--foreground:#153b3e;--secondary:#dae7e8;--viz-series-1:#007368;--viz-series-2:#c04b24}
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:var(--foreground);font:16px/1.52 system-ui,sans-serif}
+main{width:min(100% - 36px,880px);margin:4vh auto}h1{font:500 clamp(30px,5vw,50px)/1.1 Georgia,serif;margin:.3em 0}
+p{max-width:79ch}.meta{color:var(--viz-series-1);letter-spacing:.12em;text-transform:uppercase;font-weight:700;font-size:13px}
+#four309{background:white;border:1px solid #cbdfdc;border-radius:12px;padding:clamp(12px,3vw,28px);font-variant-numeric:tabular-nums}
+.viz-row{display:flex;flex-wrap:wrap;gap:5px}.btn{padding:.42em .82em;font:inherit;font-weight:600;border:1px solid #98bfb9;background:white;color:var(--foreground);border-radius:6px;cursor:pointer}
+.btn[aria-pressed=true]{color:white;background:var(--viz-series-1);border-color:var(--viz-series-1)}
+.btn:focus-visible,input:focus-visible{outline:3px solid #bc5b1b;outline-offset:3px}
+input{width:100%;accent-color:var(--viz-series-1)}output,.viz-badge{font-weight:650}.viz-badge{background:#ebf5f2;padding:.08em .6em;border-radius:4px}
+.explain{font-size:15px}.green{color:var(--viz-series-1)}.red{color:var(--viz-series-2)}
+</style></head><body><main>
+<div class="meta">Tri-Octagon · SRG 309</div><h1>Four starting phases</h1>
+<p>Scale the area score by the inner-to-outer ratio 21/350. Where does the <strong class="green">scaled score</strong> touch the <strong class="red">transfer response</strong> of 1/200?</p>
+<div id="four309" class="tabular-nums">
+<style>
+#four309 .main309 { display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px }
+#four309 .dial309 { flex:1 1 240px;min-width:0 }
+#four309 .vals309 { flex:1 1 244px;min-width:0;display:grid;gap:12px }
+#four309 svg { display:block;width:100%;font-family:inherit;font-size:13px }
+#four309 .reading309 { display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap }
+#four309 .track309 { margin-top:5px;background:var(--secondary);height:7px;border-radius:5px;overflow:hidden }
+#four309 .track309 div { height:100%; background:var(--viz-series-1) }
+#four309 .track309 .ref309 { background:var(--viz-series-2) }
+</style>
+
+<div class="main309">
+<div class="dial309">
+<svg id="f309svg" height="252" role="img" aria-label="The area at each starting phase, scaled to the inner mark. Four tips touch the dashed transfer circle at 60, 120, 240 and 300 degrees."></svg>
+</div>
+<div class="vals309">
+<div class="viz-row">
+<button type="button" class="btn" id="f309start" aria-pressed="true">Start</button>
+<button type="button" class="btn" id="f309next" aria-pressed="false">Fourier + 1 step</button>
+</div>
+<label class="form-label" for="f309deg">
+<span class="reading309"><span>Starting phase</span><output id="f309out">60°</output></span>
+<input class="form-range" id="f309deg" type="range" min="0" max="360" value="60" step="1">
+</label>
+<div class="reading309"><span>Outer · area</span><strong id="f309a">1/12</strong></div>
+<div><div class="reading309"><span>Inner · scaled area</span><strong id="f309inner">1/200</strong></div>
+<div class="track309"><div id="f309bar"></div></div></div>
+<div><div class="reading309"><span>Transfer response</span><strong>1/200</strong></div>
+<div class="track309"><div class="ref309"></div></div></div>
+<div class="reading309" aria-live="polite"><span>Difference</span><span class="viz-badge" id="f309delta">0</span></div>
+</div>
+</div>
+<svg id="f309ruler" height="80" role="img" aria-label="The fixed four positions at step 309. Outer marks are plus and minus one twelfth. Inner marks are plus and minus one two-hundredth."></svg>
+</div>
+<script>
+(() => {
+ const root=document.getElementById('four309'), get=id=>root.querySelector('#f309'+id);
+ const deg=get('deg'), svg=get('svg'), ruler=get('ruler'), rad=Math.PI/180;
+ const first='var(--viz-series-1)', second='var(--viz-series-2)', ink='var(--foreground)', guide='color-mix(in srgb,var(--foreground) 25%,transparent)';
+ const ratio=21/350, response=2*(1/20)**2;
+ let tick=false;
+ function area(d){ return (9-(1+2*Math.cos(2*d*rad))**2)/108 }
+ function updated(){
+   const [a,b,c]=[1,1.2208964704604097,6.35310346037241].map(x=>(1-3/5+(x-1)/20)**2);
+   return (a*b+a*c+b*c)/(4*(a+b+c)**2)
+ }
+ function el(parent,name,attrs,label){
+   const item=document.createElementNS('http://www.w3.org/2000/svg',name);
+   for(const [n,v] of Object.entries(attrs)) item.setAttribute(n,v);
+   if(label!==undefined)item.textContent=label;
+   parent.appendChild(item)
+ }
+ function text(parent,x,y,label,anchor='middle'){
+   el(parent,'text',{x,y,fill:ink,'text-anchor':anchor},label)
+ }
+ function line(p,x1,y1,x2,y2,stroke,width=1){
+   el(p,'line',{x1,y1,x2,y2,stroke,'stroke-width':width})
+ }
+ function draw(){
+   const d=tick?60:+deg.value, A=tick?updated():area(d), M=A*ratio, delta=M-response;
+   const hit=Math.abs(delta)<1e-15;
+   const W=svg.clientWidth, X=W/2, Y=126, R=Math.min(97,X-34);
+   if(R<12)return;
+   svg.replaceChildren();svg.setAttribute('viewBox','0 0 '+W+' 252');
+   const pt=(a,r)=>[X+r*Math.cos(a*rad),Y-r*Math.sin(a*rad)];
+   for(let i=0;i<360;i+=30)line(svg,...pt(i,0),...pt(i,R+4),guide);
+   el(svg,'circle',{cx:X,cy:Y,r:R,fill:'none',stroke:second,'stroke-width':1.8,'stroke-dasharray':'4 4'});
+   let path='';
+   for(let i=0;i<360;i++)path+=(i?'L':'M')+pt(i,R*area(i)*ratio/response).join(' ');
+   el(svg,'path',{d:path+'Z',fill:'color-mix(in srgb,var(--viz-series-1) 10%,transparent)',stroke:first,'stroke-width':2});
+   for(const a of [60,120,240,300]){
+     const [cx,cy]=pt(a,R);
+     el(svg,'circle',{cx,cy,r:4,fill:first});
+     const [tx,ty]=pt(a,R+19);text(svg,tx,ty+4,a+'°')
+   }
+   text(svg,X+R+12,Y+4,'0°','start');
+   const [cx,cy]=pt(d,R*M/response);
+   line(svg,X,Y,cx,cy,ink,2);
+   el(svg,'circle',{cx,cy,r:7,fill:'none',stroke:ink,'stroke-width':1.8});
+   el(svg,'circle',{cx:X,cy:Y,r:2.5,fill:ink});
+   get('out').textContent=d+'°'+(d===60?' · Fourier':'');
+   get('a').textContent=hit?'1/12':A.toFixed(8);
+   get('inner').textContent=hit?'1/200':M.toFixed(8);
+   get('delta').textContent=hit?'0 · Exact match':'−'+Math.abs(delta).toFixed(8);
+   get('bar').style.width=Math.max(0,Math.min(100,100*M/response))+'%';
+   get('next').setAttribute('aria-pressed',String(tick)); get('start').setAttribute('aria-pressed',String(!tick));
+   deg.disabled=tick;
+   const width=ruler.clientWidth, mid=width/2, L=mid-27;
+   ruler.replaceChildren();ruler.setAttribute('viewBox','0 0 '+width+' 80');
+   line(ruler,12,37,width-12,37,guide);line(ruler,mid,33,mid,41,ink);
+   text(ruler,mid,18,'Four geometric marks');
+   for(const sign of [-1,1])for(const outer of [true,false]){
+     const x=mid+sign*L*(outer?1:ratio),tx=outer?x:mid+sign*42;
+     line(ruler,x,41,tx,53,guide);
+     el(ruler,'circle',{cx:x,cy:37,r:4.5,fill:outer?first:second});
+     text(ruler,tx,69,(sign<0?'−':'+')+(outer?'1/12':'1/200'))
+   }
+ }
+ deg.addEventListener('input',draw);
+ get('start').onclick=()=>{tick=false;draw()};
+ get('next').onclick=()=>{tick=true;deg.value=60;draw()};
+ draw();
+ new ResizeObserver(draw).observe(root);
+})();
+</script>
+<p class="explain">Move through the phase family in one-degree steps. The curve meets the circle at 60°, 120°, 240° and 300°. Choose <b>Fourier + 1 step</b> to start from 60° and apply the simultaneous Paper G update once. The transfer response stays fixed and the scaled score falls below it.</p>
+<p class="explain">The lower ruler shows signed lengths for the two factor pairs of step 309. The four angles describe a chosen family of launches. A common scale lets us compare the scores.</p>
+</main></body></html>
